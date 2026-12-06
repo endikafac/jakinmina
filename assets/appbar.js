@@ -67,6 +67,7 @@
     const p = document.createElement("div"); p.className = "jmpanel";
     p.innerHTML = `<h4>${tt("Ikasturtea", "Curso")}</h4><div class="gr">${YEARS.map((o) => `<a href="${o.h || "#"}" class="${o.y === y ? "on" : ""} ${o.h ? "" : "soon"}" style="--c:#475569">${o.e} ${o.t}</a>`).join("")}</div>
       <h4>${tt("Ikasgaiak", "Asignaturas")}</h4><div class="gr">${SUBJ.map((s) => `<a href="${yr}${s.h}" class="${s.k === cur ? "on" : ""}" style="--c:${s.c}">${s.e} ${bi({ eu: s.t, es: s.es })}</a>`).join("")}</div>
+      <h4>${tt("Nire aurrerapena", "Mi progreso")}</h4><div class="gr"><a href="${base}progreso/" style="--c:#475569">📊 ${tt("Aurrerapena eta kopia", "Progreso y copia")}</a></div>
       <h4>${tt("Hizkuntza", "Idioma")}</h4><div class="seg"><button data-l="eu">EU</button><button data-l="es">ES</button><button data-l="both">EU+ES</button></div>
       ${window.jmCanInstall && jmCanInstall() ? `<h4>App</h4><div class="gr"><button id="jminst" style="--c:#1d5fd1">📲 ${tt("Instalatu", "Instalar")}</button></div>` : ""}
       <div class="sum">${(document.querySelector(".jmchip") || {}).textContent || ""}</div>`;

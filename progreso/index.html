@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nire aurrerapena · Mi progreso · Jakin-mina</title>
+<meta name="description" content="Jakin-mina: nire aurrerapena. Mi progreso: puntos, racha, minutos y copia de seguridad.">
+<meta property="og:title" content="Nire aurrerapena · Jakin-mina"><meta property="og:image" content="https://endikafac.github.io/jakinmina/assets/og-jakinmina.jpg">
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#17202e;--mut:#5a6678;--pri:#1d5fd1;--pri2:#e6eefc;--line:#dde3ec;--ok:#1b8a3a;--ko:#c92a2a}
+@media (prefers-color-scheme:dark){:root{--bg:#10151d;--card:#18202b;--ink:#e8edf4;--mut:#9aa7b8;--pri:#6ea0ff;--pri2:#18263f;--line:#2a3544;--ok:#51cf66;--ko:#ff6b6b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:16px clamp(12px,3vw,32px) 80px}
+h1{font-size:1.5rem;margin:.3em 0}h2{font-size:1.15rem;color:var(--pri);margin:.2em 0 .5em}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.stat>div{background:var(--pri2);border-radius:14px;padding:10px;text-align:center}.stat b{display:block;font-size:1.7rem;color:var(--pri)}.stat span{font-size:.82rem;color:var(--mut)}
+.week{display:flex;gap:8px;align-items:flex-end;height:130px;margin-top:8px}.week div{flex:1;text-align:center;font-size:.75rem;color:var(--mut);display:flex;flex-direction:column;justify-content:flex-end;height:100%}.week i{display:block;background:var(--pri);border-radius:6px 6px 0 0;min-height:3px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.btns button,.btns label{border:1px solid var(--pri);background:var(--card);color:var(--pri);border-radius:99px;padding:10px 18px;font:inherit;cursor:pointer;min-height:46px}.btns .main{background:var(--pri);color:#fff}
+textarea{width:100%;min-height:90px;font:13px/1.3 ui-monospace,Consolas,monospace;border:2px solid var(--line);border-radius:12px;padding:10px;background:var(--card);color:var(--ink);word-break:break-all}
+.note{color:var(--mut);font-size:.9rem}.msg{padding:10px 12px;border-radius:12px;margin:10px 0;display:none}.msg.ok{display:block;background:#e4f6e9;color:#14532d}.msg.ko{display:block;background:#fdeaea;color:#7f1d1d}
+</style></head>
+<body>
+<main>
+<h1>📊 <span class="eu">Nire aurrerapena</span><span class="es">Mi progreso</span></h1>
+<div class="card"><div class="stat" id="stats"></div><h2 style="margin-top:14px"><span class="eu">Azken 7 egunak (minutuak)</span><span class="es">Últimos 7 días (minutos)</span></h2><div class="week" id="week"></div></div>
+<div class="card"><h2>💾 <span class="eu">Gorde aurrerapena</span><span class="es">Guarda tu progreso</span></h2>
+<p><span class="eu">Zure aurrerapena gailu honetan gordetzen da, kontu gabe. Ez galtzeko, edo beste mugikor edo tableta batera pasatzeko, gorde kopia bat.</span><span class="es">Tu progreso se guarda en este dispositivo, sin cuentas. Para no perderlo, o para pasarlo a otro móvil o tablet, guarda una copia.</span></p>
+<div class="btns"><button class="main" id="bshare">📤 <span class="eu">Partekatu</span><span class="es">Compartir</span></button><button id="bcopy">📋 <span class="eu">Kopiatu kodea</span><span class="es">Copiar código</span></button><button id="bfile">⬇️ <span class="eu">Deskargatu fitxategia</span><span class="es">Descargar archivo</span></button></div>
+<textarea id="code" readonly placeholder="..."></textarea><div class="msg" id="m1"></div>
+<p class="note" id="last"></p></div>
+<div class="card"><h2>📥 <span class="eu">Berreskuratu aurrerapena</span><span class="es">Recuperar progreso</span></h2>
+<p><span class="eu">Itsatsi hemen gordetako kodea edo aukeratu fitxategia.</span><span class="es">Pega aquí el código guardado o elige el archivo.</span></p>
+<textarea id="incode" placeholder="JM1...."></textarea>
+<div class="btns"><button class="main" id="bload"><span class="eu">Kargatu kodea</span><span class="es">Cargar código</span></button><label>📁 <span class="eu">Aukeratu fitxategia</span><span class="es">Elegir archivo</span><input type="file" id="bpick" accept=".json,.txt,application/json" hidden></label></div>
+<div class="msg" id="m2"></div><div id="preview"></div></div>
+<div class="card"><h2>🛡️ <span class="eu">Datuak babestuta</span><span class="es">Datos protegidos</span></h2>
+<p class="note"><span class="eu">Aplikazioa instalatzen baduzu, nabigatzaileak ez ditu datuak ezabatuko. Ez dugu inolako datu pertsonalik biltzen eta ezer ez da zerbitzari batera bidaltzen.</span><span class="es">Si instalas la app, el navegador no borra los datos. No recogemos ningún dato personal y no se envía nada a ningún servidor.</span></p><p class="note" id="persist"></p></div>
+</main>
+<script>
+window.APP_BACK="../";window.APP_TITLE={eu:"📊 Aurrerapena",es:"📊 Progreso"};
+const KEYS=["jm-prof","jm-lang","jm-year","ing-v1","irak-v1","known","plan","qstat","wrong","lang"];
+const $=s=>document.querySelector(s);
+const tt=(eu,es)=>{const l=window.jmLang?jmLang():"both";return l==="eu"?eu:l==="es"?es:eu+" / "+es};
+const b64u=u8=>{let s="";u8.forEach(b=>s+=String.fromCharCode(b));return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")};
+const unb64u=t=>{t=t.replace(/-/g,"+").replace(/_/g,"/");while(t.length%4)t+="=";const s=atob(t);const u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u};
+async function pack(){const data={};for(const k of KEYS){const v=localStorage.getItem(k);if(v!=null)data[k]=v}
+ const json=JSON.stringify({v:1,t:Date.now(),data});
+ if("CompressionStream"in window){const buf=await new Response(new Blob([json]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();return "JM1."+b64u(new Uint8Array(buf))}
+ return "JM0."+b64u(new TextEncoder().encode(json))}
+async function unpack(code){code=code.replace(/\s+/g,"");const tag=code.slice(0,4),bytes=unb64u(code.slice(4));let json;
+ if(tag==="JM1."){json=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text()}else if(tag==="JM0."){json=new TextDecoder().decode(bytes)}else throw new Error("tag");
+ const o=JSON.parse(json);if(!o||o.v!==1||typeof o.data!=="object")throw new Error("format");return o}
+const msg=(id,ok,t)=>{const e=$(id);e.className="msg "+(ok?"ok":"ko");e.textContent=t};
+const prof=()=>{try{return JSON.parse(localStorage.getItem("jm-prof"))||{}}catch(e){return{}}};
+const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+function stats(){const P=window.JM&&JM.getProf?JM.getProf():prof();const ing=(()=>{try{return JSON.parse(localStorage.getItem("ing-v1"))||{}}catch(e){return{}}})();
+ const irk=(()=>{try{return JSON.parse(localStorage.getItem("irak-v1"))||{}}catch(e){return{}}})();
+ const box=ing.box||{};const learned=Object.values(box).filter(x=>x.b>=3).length,seen=Object.keys(box).length;
+ const res=irk.res||[];const avg=res.length?Math.round(res.reduce((a,x)=>a+x.s/x.n,0)*100/res.length):0;
+ const lvl=window.JM&&JM.level?JM.level():["","🌱","Hazia","Semilla"];
+ const day=(P.days||{})[ymd(new Date())]||{min:0};
+ $("#stats").innerHTML=[[lvl[1]+" "+(P.xp||0),tt("puntuak · "+lvl[2],"puntos · "+lvl[3])],["🔥 "+((P.streak||{}).n||0),tt("egun jarraian","días seguidos")],["⏱ "+Math.round(day.min),tt("minutu gaur","minutos hoy")],["🦁 "+learned+"/"+seen,tt("ikasitako hitzak","palabras aprendidas")],["📖 "+res.length,tt("irakurritako testuak ("+avg+"%)","textos leídos ("+avg+"%)")]].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join("");
+ const days=[];for(let i=6;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);days.push([d,((P.days||{})[ymd(d)]||{}).min||0])}
+ const mx=Math.max(10,...days.map(x=>x[1]));
+ $("#week").innerHTML=days.map(([d,m])=>`<div><i style="height:${Math.round(m*100/mx)}%"></i>${Math.round(m)}'<br>${["D","L","M","X","J","V","S"][d.getDay()]}</div>`).join("");
+ const lb=P.lastBackup;$("#last").textContent=lb?tt("Azken kopia: ","Última copia: ")+new Date(lb).toLocaleDateString():tt("Oraindik ez duzu kopiarik gorde.","Todavía no has guardado ninguna copia.")}
+let CODE="";
+async function refresh(){stats();CODE=await pack();$("#code").value=CODE}
+function mark(){if(window.JM&&JM.markBackup)JM.markBackup();stats()}
+$("#bcopy").onclick=async()=>{try{await navigator.clipboard.writeText(CODE)}catch(e){$("#code").select();document.execCommand("copy")}msg("#m1",true,tt("Kodea kopiatuta. Gorde non nahi duzun (WhatsApp, posta...).","Código copiado. Guárdalo donde quieras (WhatsApp, correo...)."));mark()};
+$("#bshare").onclick=async()=>{const text="Jakin-mina "+CODE;if(navigator.share){try{await navigator.share({title:"Jakin-mina",text});mark();return}catch(e){if(e.name==="AbortError")return}}$("#bcopy").click()};
+$("#bfile").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([CODE],{type:"text/plain"}));a.download="jakin-mina-"+ymd(new Date())+".txt";a.click();msg("#m1",true,tt("Fitxategia deskargatuta.","Archivo descargado."));mark()};
+async function preview(code){try{const o=await unpack(code.replace(/^Jakin-mina\s*/i,"").trim());const P=(()=>{try{return JSON.parse(o.data["jm-prof"]||"{}")}catch(e){return{}}})();const cur=prof();
+  $("#preview").innerHTML=`<div class="card" style="border-color:var(--pri)"><p><b>${tt("Kodeak dakar","El código trae")}:</b> ⭐ ${P.xp||0} · 🔥 ${(P.streak||{}).n||0} · ${new Date(o.t).toLocaleDateString()}<br><b>${tt("Gailu honetan dago","Este dispositivo tiene")}:</b> ⭐ ${cur.xp||0} · 🔥 ${(cur.streak||{}).n||0}</p><p class="note">${tt("Kargatzean, gailu honetako aurrerapena ordezkatuko da.","Al cargar, se sustituye el progreso de este dispositivo.")}</p><div class="btns"><button class="main" id="bapply">${tt("Kargatu eta ordezkatu","Cargar y sustituir")}</button></div></div>`;
+  $("#bapply").onclick=()=>{window.__jmNoSave=true;for(const k of KEYS){if(k in o.data&&typeof o.data[k]==="string")localStorage.setItem(k,o.data[k])}msg("#m2",true,tt("Kargatuta!","¡Cargado!"));setTimeout(()=>location.reload(),700)}}
+ catch(e){$("#preview").innerHTML="";msg("#m2",false,tt("Kodea ez da baliozkoa.","El código no es válido."))}}
+$("#bload").onclick=()=>{const v=$("#incode").value.trim();if(!v){msg("#m2",false,tt("Itsatsi kodea.","Pega el código."));return}$("#m2").className="msg";preview(v)};
+$("#bpick").onchange=async e=>{const f=e.target.files[0];if(!f)return;const t=await f.text();$("#incode").value=t.trim();preview(t.trim())};
+(async function init(){for(let i=0;i<40&&!window.JM;i++)await new Promise(r=>setTimeout(r,100));await refresh();
+ if(navigator.storage&&navigator.storage.persisted){const p=await navigator.storage.persisted();$("#persist").textContent=p?tt("✅ Nabigatzaileak datuak babesten ditu.","✅ El navegador protege tus datos."):tt("Aholkua: instalatu aplikazioa datuak ez galtzeko.","Consejo: instala la app para no perder los datos.")}
+ addEventListener("jm-lang",()=>refresh())})();
+</script>
+<script src="../assets/shell.js" data-subject="progreso"></script>
+</body></html>
