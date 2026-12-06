@@ -5,13 +5,16 @@
   const me = document.currentScript;
   const base = me.src.replace(/assets\/shell\.js.*$/, "");
   const cur = me.dataset.subject || "";
+  const year = me.dataset.year || "";
+  const yroot = year ? base + year + "/" : base;
+  const YEARS = [{ y: "5", t: "5. maila", e: "🎒", h: base + "5/" }, { y: "2", t: "2. maila", e: "🧸", h: null }];
   const SUBJ = [
     { k: "ingles", t: "Ingelesa", es: "Inglés", e: "🦁", c: "#1d5fd1", h: "ingelesa/" },
     { k: "lectura", t: "Irakurmena", es: "Lectura", e: "📖", c: "#7b3fe4", h: "irakurmena/" },
     { k: "ef", t: "Gorputz Hezkuntza", es: "Ed. Física", e: "🏃", c: "#0d6e5b", h: "gorputza/" },
     { k: "inguru", t: "Inguru", es: "Conocimiento", e: "🌍", c: "#c2410c", h: "inguru/" },
   ];
-  window.SITE_SUBJECTS = SUBJ; window.SITE_BASE = base;
+  window.SITE_SUBJECTS = SUBJ; window.SITE_BASE = base; window.SITE_YEARS = YEARS;
   const css = `
   .sitebar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:#17202e;color:#fff;font:14px/1.2 system-ui,Segoe UI,Roboto,sans-serif}
   .sitebar a{color:#fff;text-decoration:none;border-radius:99px;padding:6px 12px;border:1px solid #ffffff33;white-space:nowrap}
@@ -32,12 +35,12 @@
   `;
   const st = document.createElement("style"); st.textContent = css; document.head.append(st);
   const nav = document.createElement("nav"); nav.className = "sitebar";
-  nav.innerHTML = `<a class="brand" href="${base}">🎒 5. maila</a><div class="row">` +
-    SUBJ.map((s) => `<a class="${s.k === cur ? "on" : ""}" style="--c:${s.c}" href="${s.h ? base + s.h : base}">${s.e} ${s.t} <small style="opacity:.8">· ${s.es}</small></a>`).join("") + `</div>`;
+  nav.innerHTML = `<a class="brand" href="${base}">🚀 Jakin-mina</a>` + (year ? `<a href="${yroot}" style="--c:#475569">${(YEARS.find((y) => y.y === year) || {}).e || "🎒"} ${year}. maila</a>` : "") + `<div class="row">` +
+    (year ? SUBJ.map((s) => `<a class="${s.k === cur ? "on" : ""}" style="--c:${s.c}" href="${yroot}${s.h}">${s.e} ${s.t} <small style="opacity:.8">· ${s.es}</small></a>`).join("") : YEARS.map((y) => `<a class="${y.h ? "" : "soon"}" href="${y.h || "#"}">${y.e} ${y.t}${y.h ? "" : " · laster"}</a>`).join("")) + `</div>`;
   document.body.prepend(nav);
   const S = SUBJ.find((s) => s.k === cur);
   if (window.LANDING && S) {
-    const L = window.LANDING; document.title = L.title + " · 5. maila";
+    const L = window.LANDING; document.title = L.title + " · " + year + ". maila · Jakin-mina";
     const main = document.createElement("div");
     main.style.setProperty("--c", S.c);
     main.innerHTML = `<div class="ls-head" style="background:${S.c}"><h1>${S.e} ${L.title}</h1><p>${L.intro || ""}</p></div><div class="ls-main">` +
