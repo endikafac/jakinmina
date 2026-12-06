@@ -27,6 +27,8 @@
   .jmlang{display:flex;margin-left:auto}.jmlang button{border:1px solid #ffffff55;background:transparent;color:#fff;padding:5px 11px;cursor:pointer;font:inherit;font-size:13px;font-weight:700}.jmlang button:first-child{border-radius:99px 0 0 99px}.jmlang button:last-child{border-radius:0 99px 99px 0}.jmlang button.on{background:#fff;color:#17202e}
   .bar .lang,#lang{display:none!important}
   [data-l=eu] .es,[data-l=es] .eu{display:none}
+  @media (max-width:700px){.sitebar{gap:6px;padding:6px 8px}.sitebar a.brand{order:1;padding:4px 2px}.sitebar .jmchip{order:2;font-size:11px;padding:3px 8px;gap:5px}.jmlang button{padding:4px 8px;font-size:12px}.sitebar .jmlang{order:3;margin-left:auto}.sitebar .row{order:5;flex:1 1 100%}.sitebar small{display:none}.sitebar a{padding:6px 11px}
+  button.b,.tools button,.opt,.tile,.spk{min-height:44px}.ls-main{padding-top:10px}.ls-head{padding:12px 14px}.ls-head h1{font-size:1.25rem}.ls-head p{font-size:.9rem}}
   .ls-head{padding:18px 16px;color:#fff}.ls-head h1{margin:0;font-size:1.5rem}.ls-head p{margin:4px 0 0;opacity:.92}
   .ls-main{max-width:900px;margin:0 auto;padding:16px clamp(12px,3vw,28px) 60px;font:17px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
   .ls-ev{margin:22px 0 6px;font-size:1.15rem;border-bottom:3px solid var(--c);padding-bottom:4px;display:inline-block}
@@ -38,7 +40,7 @@
   `;
   const st = document.createElement("style"); st.textContent = css; document.head.append(st);
   const nav = document.createElement("nav"); nav.className = "sitebar";
-  nav.innerHTML = `<a class="brand" href="${base}">🚀 Jakin-mina</a>` + (year ? `<a href="${yroot}" style="--c:#475569">${(YEARS.find((y) => y.y === year) || {}).e || "🎒"} ${year}. maila</a>` : "") + `<div class="row">` +
+  nav.innerHTML = `<a class="brand" href="${base}">🚀 Jakin-mina</a>` + `<div class="row">` + (year ? `<a href="${yroot}" style="--c:#475569">${(YEARS.find((y) => y.y === year) || {}).e || "🎒"} ${year}. maila</a>` : "") +
     (year ? SUBJ.map((s) => `<a class="${s.k === cur ? "on" : ""}" style="--c:${s.c}" href="${yroot}${s.h}">${s.e} ${s.t} <small style="opacity:.8">· ${s.es}</small></a>`).join("") : YEARS.map((y) => `<a class="${y.h ? "" : "soon"}" href="${y.h || "#"}">${y.e} ${y.t}${y.h ? "" : " · laster"}</a>`).join("")) + `</div>`;
   document.body.prepend(nav);
   const S = SUBJ.find((s) => s.k === cur);
