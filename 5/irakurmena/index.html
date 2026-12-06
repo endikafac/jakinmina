@@ -40,7 +40,7 @@ button.b.main{background:var(--pri);color:#fff}button.b.on{background:var(--pri)
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Irakurmena · Comprensión lectora"><meta name="twitter:description" content="Textos al azar con preguntas, en euskera, castellano e inglés sencillo."><meta name="twitter:image" content="https://endikafac.github.io/jakinmina/assets/og-lectura.jpg">
 </head>
 <body>
-<header><h1>Irakurmena · Comprensión lectora</h1><p>Irakurri, ulertu eta erantzun. Lee, comprende y responde.</p></header>
+<header><h1><span class="eu">Irakurmena</span><span class="es">Comprensión lectora</span></h1><p><span class="eu">Irakurri, ulertu eta erantzun.</span><span class="es">Lee, comprende y responde.</span></p></header>
 <main id="app"></main>
 <script src="texts-manifest.js"></script>
 <script>for(const f of window.TEXT_FILES)document.write('<script src="'+f+'"><\/script>')</script>
@@ -110,6 +110,6 @@ function quiz(x,i,score,helps){const d=x[L],qs=d.qs;
  $("#nx").onclick=()=>{const g=$$(".opt").some(y=>y.dataset.g==="1");quiz(x,i+1,score+(g?1:0),h)}}
 home();
 </script>
-<script>window.APP_TABS=[{id:"home",i:"🏠",eu:"Hasiera",es:"Inicio",run:()=>home()},{id:"rand",i:"🎲",eu:"Ausazkoa",es:"Al azar",run:()=>pick()}];</script>
+<script>window.APP_BACK="../../";</script>
 <script src="../../assets/shell.js" data-year="5" data-subject="lectura"></script>
 </body></html>

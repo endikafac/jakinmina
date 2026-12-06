@@ -38,6 +38,7 @@ button.b:disabled{opacity:.45;cursor:default}
 .sets label:has(input:checked){background:var(--pri2);border-color:var(--pri)}
 .sets input{margin-right:6px}
 .eu+.es:before{content:" · ";color:var(--mut)}
+.sup:before{content:" · ";color:var(--mut)}
 [data-l=eu] .es,[data-l=es] .eu{display:none}
 [data-l=eu] .eu+.es:before,[data-l=es] .eu+.es:before{content:""}
 .en{font-weight:700}
@@ -234,8 +235,8 @@ function say(text,rate=.9){stopAll();return new Promise(res=>{const a=new Audio(
  a.onended=res;a.onerror=f;a.play().catch(f)})}
 $("#stop").onclick=stopAll;
 /* ===================== NAV / LANG ===================== */
-const PAGES=[["home","Inicio · Hasiera"],["vocab","Vocabulary"],["cards","Flashcards"],["prac","Practice"],["dict","Dictation"],["paper","Paper ✍️"],["quiz","Quiz"],["gram","Grammar"],["idioms","Idioms"]];
-$("#nav").innerHTML=PAGES.map(([k,t])=>`<button data-p="${k}">${t}</button>`).join("");
+const PAGES=[["home","Hasiera","Inicio"],["vocab","Hiztegia","Vocabulario"],["cards","Txartelak","Tarjetas"],["prac","Praktika","Práctica"],["paper","Paperean ✍️","En papel ✍️"],["dict","Diktaketa","Dictado"],["quiz","Galderak","Quiz"],["gram","Gramatika","Gramática"],["idioms","Esaldiak","Expresiones"]];
+$("#nav").innerHTML=PAGES.map(([k,eu,es])=>`<button data-p="${k}"><span class="eu">${eu}</span><span class="es">${es}</span></button>`).join("");
 function go(k){$$(".pg").forEach(p=>p.classList.toggle("on",p.id==="p-"+k));$$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.p===k));scrollTo(0,0);stopAll();window.jmSetTab&&jmSetTab(k);(R[k]||(()=>{}))();location.hash=k}
 $("#nav").onclick=e=>{const b=e.target.closest("button");if(b)go(b.dataset.p)};
 $("#lang").onclick=e=>{const b=e.target.closest("button");if(!b)return;document.body.dataset.l=b.dataset.l;$$("#lang button").forEach(x=>x.classList.toggle("on",x===b));D.lang=b.dataset.l;store.save()};
@@ -249,7 +250,7 @@ const R={};
 R.home=()=>{const a=all(),td=todayS();const seen=a.filter(i=>D.box[i.en]),due=dueItems(),fresh=a.filter(i=>!D.box[i.en]),mastered=a.filter(i=>D.box[i.en]&&D.box[i.en].b>=3).length;const ms=D.mis[td]||{};
  const tick=k=>ms[k]?"&#9989;":"&#11036;";
  $("#p-home").innerHTML=`<h2>Unit 2 · At the safari park</h2>
- <div class="card"><div class="stat"><div><b>${a.length}</b><span>words / hitzak</span></div><div><b>${mastered}</b><span>learned / ikasita</span></div><div><b>${due.length}</b><span>review today / gaurko errepasoa</span></div><div><b>${IDV().length}</b><span>idioms</span></div></div>
+ <div class="card"><div class="stat"><div><b>${a.length}</b><span>words<span class="sup"><span class="eu">hitzak</span><span class="es">palabras</span></span></span></div><div><b>${mastered}</b><span>learned<span class="sup"><span class="eu">ikasita</span><span class="es">aprendidas</span></span></span></div><div><b>${due.length}</b><span>review today<span class="sup"><span class="eu">gaurko errepasoa</span><span class="es">repaso de hoy</span></span></span></div><div><b>${IDV().length}</b><span>idioms</span></div></div>
  <div class="prog"><i style="width:${a.length?mastered*100/a.length:0}%"></i></div></div>
  <div class="card"><h3>&#127919; <span class="eu">Gaurko misioa (15 minutu)</span><span class="es">Misión de hoy (15 minutos)</span></h3>
  <p class="note"><span class="eu">Egunero apur bat ikasten da hobeto: ez da ordubete batera behar.</span><span class="es">Se aprende mejor un poco cada día que una hora de golpe.</span></p>
@@ -279,7 +280,7 @@ R.cards=()=>{let only=false,dir=0;
   $("#cgrid").innerHTML=items.map(i=>`<div class="fc ${D.known[i.en]?"known":""}" data-en="${esc(i.en)}"><div class="in">
    <div class="f">${(!dir&&hasPic(i))?picHtml(i):""}${dir?`<div class="big">${tr(i)}</div>`:`<div class="big en">${esc(i.en)}</div>`}<div class="tag">${esc(i.setTitle)}</div></div>
    <div class="k">${dir?`<div class="big en">${esc(i.en)}</div>`:`<div class="big">${tr(i)}</div>`}</div>
-   <div class="mk"><button class="spk" data-say="${esc(i.en)}">&#128266;</button><button class="y" data-k="1">&#10003;</button><button class="n" data-k="0">&#10007;</button></div></div></div>`).join("")||"<p>&#127881; Done / Eginda!</p>";
+   <div class="mk"><button class="spk" data-say="${esc(i.en)}">&#128266;</button><button class="y" data-k="1">&#10003;</button><button class="n" data-k="0">&#10007;</button></div></div></div>`).join("")||`<p>&#127881; <span class="eu">Eginda!</span><span class="es">¡Hecho!</span></p>`;
   $("#cstat").textContent=`${sel().filter(i=>D.known[i.en]).length}/${sel().length}`};
  $("#p-cards").innerHTML=`<h2>Flashcards</h2>${setPicker("pk1")}<div class="tools"><button id="cdir"><span class="eu">Alderantziz (EU/ES &rarr; EN)</span><span class="es">Al revés (EU/ES &rarr; EN)</span></button><button id="cf"><span class="eu">Ez dakizkidanak bakarrik</span><span class="es">Solo las que no sé</span></button><button id="csh"><span class="eu">Nahastu</span><span class="es">Mezclar</span></button><b id="cstat"></b></div><div class="grid" id="cgrid"></div>`;
  bindPicker("pk1",draw);draw();
@@ -296,7 +297,7 @@ const EMO={"greenhouse effect":"🏭🌡️","biodiversity":"🦋🌿🐠","a bo
 const hasPic=w=>PHOTOS.has(slug(w.en))||!!EMO[w.en];
 const picHtml=w=>PHOTOS.has(slug(w.en))?`<img class="pimg" src="img/${slug(w.en)}.jpg" alt="">`:`<div class="pic">${EMO[w.en]||""}</div>`;
 R.prac=()=>{let q=[],i=0,ok=0,done=false,revMode=false;
- const home=()=>{$("#p-prac").innerHTML=`<h2>Practice · Praktika</h2><div class="card"><p><span class="eu">Irudia ikusi eta idatzi, edo letrak ordenatu.</span><span class="es">Mira la imagen y escribe, o ordena las letras.</span></p>${setPicker("pk4")}
+ const home=()=>{$("#p-prac").innerHTML=`<h2>Practice<span class="sup"><span class="eu">Praktika</span><span class="es">Práctica</span></span></h2><div class="card"><p><span class="eu">Irudia ikusi eta idatzi, edo letrak ordenatu.</span><span class="es">Mira la imagen y escribe, o ordena las letras.</span></p>${setPicker("pk4")}
   <div class="tools"><button class="b main" data-m="pic">&#128444; Picture &rarr; write</button><button class="b main" data-m="scr">&#128292; Unscramble</button><button class="b main" data-m="mix">&#127922; Mix</button><button class="b main" data-m="rev">&#129504; <span class="eu">Gaurko errepasoa</span><span class="es">Repaso de hoy</span> (${Math.min(dueItems().length,10)})</button><button class="b main" data-m="lcwc">&#128064; Look-Cover-Write-Check</button></div><p class="note"><span class="eu">Azkena: begiratu, estali, paperean idatzi eta egiaztatu.</span><span class="es">El último: mira, tapa, escribe en papel y comprueba.</span></p></div>`;
   bindPicker("pk4",()=>{});$$("[data-m]","#p-prac").forEach(b=>b.onclick=()=>begin(b.dataset.m))};
  const begin=m=>{const pool=sel();let items;if(m==="lcwc"){return lcwc(shuffle(pool).slice(0,8))}
@@ -306,23 +307,23 @@ R.prac=()=>{let q=[],i=0,ok=0,done=false,revMode=false;
   if(m==="pic")items=shuffle(pool.filter(hasPic)).slice(0,10).map(w=>({t:"pic",w}));
   else if(m==="scr")items=shuffle(pool).slice(0,10).map(w=>({t:"scr",w}));
   else items=shuffle(pool).slice(0,12).map((w,k)=>({t:(hasPic(w)&&k%3===0)?"pic":(k%3===1?"scr":"tr"),w}));
-  if(!items.length){$("#p-prac").innerHTML='<p>No pictures here / Ez dago irudirik.</p><button class="b" id="bk">Back</button>';$("#bk").onclick=home;return}
+  if(!items.length){$("#p-prac").innerHTML='<p>No pictures here<span class="sup"><span class="eu">Ez dago irudirik.</span><span class="es">No hay imágenes.</span></span></p><button class="b" id="bk">Back</button>';$("#bk").onclick=home;return}
   q=items;i=0;ok=0;ask()};
- const lcwc=list=>{let k=0,good=0;const step=()=>{if(k>=list.length){$("#p-prac").innerHTML='<h2>Look-Cover-Write-Check</h2><div class="card"><div class="stat"><div><b>'+good+'/'+list.length+'</b><span>correct / zuzen</span></div></div><div class="tools"><button class="b main" id="ag2"><span class="eu">Berriro</span><span class="es">Otra vez</span></button><button class="b" id="bk2"><span class="eu">Atzera</span><span class="es">Volver</span></button></div></div>';if(window.JM&&good/list.length>=.8){JM.xp(10);JM.celebrate()}$("#ag2").onclick=()=>begin("lcwc");$("#bk2").onclick=home;return}
+ const lcwc=list=>{let k=0,good=0;const step=()=>{if(k>=list.length){$("#p-prac").innerHTML='<h2>Look-Cover-Write-Check</h2><div class="card"><div class="stat"><div><b>'+good+'/'+list.length+'</b><span>correct<span class="sup"><span class="eu">zuzen</span><span class="es">aciertos</span></span></span></div></div><div class="tools"><button class="b main" id="ag2"><span class="eu">Berriro</span><span class="es">Otra vez</span></button><button class="b" id="bk2"><span class="eu">Atzera</span><span class="es">Volver</span></button></div></div>';if(window.JM&&good/list.length>=.8){JM.xp(10);JM.celebrate()}$("#ag2").onclick=()=>begin("lcwc");$("#bk2").onclick=home;return}
    const w=list[k];const head='<h2>Look-Cover-Write-Check <span class="note">'+(k+1)+'/'+list.length+'</span></h2><div class="prog"><i style="width:'+(k*100/list.length)+'%"></i></div>';
-   $("#p-prac").innerHTML=head+'<div class="card"><p><b>1. LOOK / BEGIRATU / MIRA</b></p>'+(hasPic(w)?picHtml(w):'')+'<div class="big en">'+esc(w.en)+'</div><div>'+tr(w)+'</div><div class="tools"><button class="b" data-say="'+esc(w.en)+'">&#128266; Listen</button><button class="b main" id="cv">2. COVER / ESTALI / TAPA &rarr;</button></div></div>';
-   $("#cv").onclick=()=>{$("#p-prac").innerHTML=head+'<div class="card"><p><b>3. WRITE / IDATZI / ESCRIBE</b></p>'+(hasPic(w)?picHtml(w):'<div class="big">'+tr(w)+'</div>')+'<p><span class="eu">Paperean idatzi hitza 3 aldiz, begiratu gabe.</span><span class="es">Escribe la palabra 3 veces en tu papel, sin mirar.</span></p><div class="tools"><button class="b" data-say="'+esc(w.en)+'">&#128266; Listen</button><button class="b main" id="ck">4. CHECK / EGIAZTATU / COMPRUEBA &rarr;</button></div></div>';
-    $("#ck").onclick=()=>{$("#p-prac").innerHTML=head+'<div class="card"><p><b>4. CHECK</b></p><div class="big en">'+esc(w.en)+'</div><p><span class="eu">Zuzen idatzi duzu?</span><span class="es">¿Lo escribiste bien?</span></p><div class="tools"><button class="b main" id="yy">&#10003; Yes / Bai / Sí</button><button class="b" id="nn">&#10007; No / Ez</button></div></div>';
+   $("#p-prac").innerHTML=head+'<div class="card"><p><b>1. LOOK<span class="sup"><span class="eu">BEGIRATU</span><span class="es">MIRA</span></span></b></p>'+(hasPic(w)?picHtml(w):'')+'<div class="big en">'+esc(w.en)+'</div><div>'+tr(w)+'</div><div class="tools"><button class="b" data-say="'+esc(w.en)+'">&#128266; Listen</button><button class="b main" id="cv">2. COVER<span class="sup"><span class="eu">ESTALI</span><span class="es">TAPA</span></span> &rarr;</button></div></div>';
+   $("#cv").onclick=()=>{$("#p-prac").innerHTML=head+'<div class="card"><p><b>3. WRITE<span class="sup"><span class="eu">IDATZI</span><span class="es">ESCRIBE</span></span></b></p>'+(hasPic(w)?picHtml(w):'<div class="big">'+tr(w)+'</div>')+'<p><span class="eu">Paperean idatzi hitza 3 aldiz, begiratu gabe.</span><span class="es">Escribe la palabra 3 veces en tu papel, sin mirar.</span></p><div class="tools"><button class="b" data-say="'+esc(w.en)+'">&#128266; Listen</button><button class="b main" id="ck">4. CHECK<span class="sup"><span class="eu">EGIAZTATU</span><span class="es">COMPRUEBA</span></span> &rarr;</button></div></div>';
+    $("#ck").onclick=()=>{$("#p-prac").innerHTML=head+'<div class="card"><p><b>4. CHECK</b></p><div class="big en">'+esc(w.en)+'</div><p><span class="eu">Zuzen idatzi duzu?</span><span class="es">¿Lo escribiste bien?</span></p><div class="tools"><button class="b main" id="yy">&#10003; Yes<span class="sup"><span class="eu">Bai</span><span class="es">Sí</span></span></button><button class="b" id="nn">&#10007; No<span class="sup"><span class="eu">Ez</span><span class="es">No</span></span></button></div></div>';
      $("#yy").onclick=()=>{good++;delete D.weak[w.en];mark(w.en,true);window.JM&&JM.xp(3);store.save();k++;step()};$("#nn").onclick=()=>{D.weak[w.en]=1;mark(w.en,false);store.save();k++;step()}}}};step()};
  const ask=()=>{if(i>=q.length)return end();const {t,w}=q[i];done=false;const target=noArt(w.en),flat=target.replace(/ /g,""),lens=target.split(" ").map(x=>x.length);
   const pattern=lens.map(n=>"_ ".repeat(n).trim()).join("  /  ");
   let prompt,body;
-  if(t==="pic")prompt=`${picHtml(w)}<p>Write it in English / Idatzi ingelesez</p>`;
-  else if(t==="tr")prompt=`<div class="big">${tr(w)}</div><p>Write it in English / Idatzi ingelesez</p>`;
-  else prompt=`${hasPic(w)?picHtml(w):`<div class="big">${tr(w)}</div>`}<p>Put the letters in order / Ordenatu letrak</p><div class="hint">${pattern}</div>`;
+  if(t==="pic")prompt=`${picHtml(w)}<p>Write it in English<span class="sup"><span class="eu">Idatzi ingelesez</span><span class="es">Escríbelo en inglés</span></span></p>`;
+  else if(t==="tr")prompt=`<div class="big">${tr(w)}</div><p>Write it in English<span class="sup"><span class="eu">Idatzi ingelesez</span><span class="es">Escríbelo en inglés</span></span></p>`;
+  else prompt=`${hasPic(w)?picHtml(w):`<div class="big">${tr(w)}</div>`}<p>Put the letters in order<span class="sup"><span class="eu">Ordenatu letrak</span><span class="es">Ordena las letras</span></span></p><div class="hint">${pattern}</div>`;
   let letters;if(t==="scr"){letters=shuffle(flat.split(""));for(let k=0;k<6&&letters.join("")===flat&&flat.length>2;k++)letters=shuffle(letters);
    body=`<div class="ans"><b id="sa" class="big" style="letter-spacing:.12em">&nbsp;</b></div><div class="tiles" id="st">${letters.map((c,k)=>`<button class="tile" data-k="${k}">${esc(c)}</button>`).join("")}</div><div class="tools"><button class="b" id="su">&#8630; Undo</button><button class="b" id="sr">Reset</button></div>`}
-  else body=`<p><input class="t" id="pin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="English..."></p><div class="tools"><button class="b main" id="pc">Check / Egiaztatu</button></div>`;
+  else body=`<p><input class="t" id="pin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="English..."></p><div class="tools"><button class="b main" id="pc">Check<span class="sup"><span class="eu">Egiaztatu</span><span class="es">Comprobar</span></span></button></div>`;
   $("#p-prac").innerHTML=`<h2>Practice <span class="note">${i+1}/${q.length}</span></h2><div class="prog"><i style="width:${i*100/q.length}%"></i></div><div class="card">${prompt}${body}<div class="tools"><button class="b" data-say="${esc(w.en)}">&#128266; Listen</button><button class="b" id="pn" disabled>Next &rarr;</button></div><div id="pfb" class="fb"></div></div>`;
   const fin=good=>{if(done)return;done=true;if(good){ok++;delete D.weak[w.en];mark(w.en,true);window.JM&&JM.xp(3);}else{D.weak[w.en]=1;mark(w.en,false)}store.save();const fb=$("#pfb");fb.className="fb "+(good?"ok":"ko");fb.innerHTML=(good?"&#10003; ":"&#10007; ")+`<b>${esc(w.en)}</b> &middot; ${tr(w)}`;say(w.en);$("#pn").disabled=false;$("#pn").focus()};
   $("#pn").onclick=()=>{i++;ask()};
@@ -331,18 +332,18 @@ R.prac=()=>{let q=[],i=0,ok=0,done=false,revMode=false;
    $("#su").onclick=()=>{if(done)return;const x=built.pop();if(x)x.el.classList.remove("used");show()};
    $("#sr").onclick=()=>{if(done)return;built.forEach(x=>x.el.classList.remove("used"));built=[];show()}}
   else{const c=()=>{const v=$("#pin").value;if(!v.trim()||done)return;fin(noArt(v)===target)};$("#pc").onclick=c;$("#pin").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();done?$("#pn").click():c()}};$("#pin").focus()}};
- const end=()=>{if(revMode)missionDone("rev");if(ok/q.length>=.8&&window.JM){JM.xp(10);JM.celebrate()}$("#p-prac").innerHTML=`<h2>Practice</h2><div class="card"><div class="stat"><div><b>${ok}/${q.length}</b><span>correct / zuzen</span></div><div><b>${Math.round(ok*100/q.length)}%</b><span>score</span></div></div><div class="tools"><button class="b main" id="ag"><span class="eu">Berriro</span><span class="es">Otra vez</span></button><button class="b" id="bk"><span class="eu">Atzera</span><span class="es">Volver</span></button></div></div>`;$("#ag").onclick=()=>begin(revMode?"rev":"mix");$("#bk").onclick=home};
+ const end=()=>{if(revMode)missionDone("rev");if(ok/q.length>=.8&&window.JM){JM.xp(10);JM.celebrate()}$("#p-prac").innerHTML=`<h2>Practice</h2><div class="card"><div class="stat"><div><b>${ok}/${q.length}</b><span>correct<span class="sup"><span class="eu">zuzen</span><span class="es">aciertos</span></span></span></div><div><b>${Math.round(ok*100/q.length)}%</b><span>score</span></div></div><div class="tools"><button class="b main" id="ag"><span class="eu">Berriro</span><span class="es">Otra vez</span></button><button class="b" id="bk"><span class="eu">Atzera</span><span class="es">Volver</span></button></div></div>`;$("#ag").onclick=()=>begin(revMode?"rev":"mix");$("#bk").onclick=home};
  home()};
 
 /* ---- PAPER DICTATION ---- */
-R.paper=()=>{$("#p-paper").innerHTML=`<h2>Paper dictation · Paperezko dictatua</h2><div class="card"><p><span class="eu">Ikasgelan bezala: paperean idatzi, ez pantailan. Gero zuzendu.</span><span class="es">Como en clase: escribe en papel, no en la pantalla. Luego corrige.</span></p>${setPicker("pk5")}<div class="tools"><button class="b main" data-n="5">5 words</button><button class="b main" data-n="10">10 words</button><button class="b" data-n="99">All / Denak</button></div></div><div id="pdbox"></div>`;
+R.paper=()=>{$("#p-paper").innerHTML=`<h2>Paper dictation<span class="sup"><span class="eu">Paperezko dictatua</span><span class="es">Dictado en papel</span></span></h2><div class="card"><p><span class="eu">Ikasgelan bezala: paperean idatzi, ez pantailan. Gero zuzendu.</span><span class="es">Como en clase: escribe en papel, no en la pantalla. Luego corrige.</span></p>${setPicker("pk5")}<div class="tools"><button class="b main" data-n="5">5 words</button><button class="b main" data-n="10">10 words</button><button class="b" data-n="99">All<span class="sup"><span class="eu">Denak</span><span class="es">Todas</span></span></button></div></div><div id="pdbox"></div>`;
  bindPicker("pk5",()=>{});
  $$("[data-n]","#p-paper").forEach(b=>b.onclick=()=>{if(!window.JM){alert("...");return}const list=shuffle(sel()).slice(0,+b.dataset.n);if(!list.length)return;$("#pdbox").innerHTML="";
   JM.paperDictation($("#pdbox"),{items:list.map(w=>({say:w.en,show:w.en,mean:tr(w)})),speak:(t,slow)=>say(t,slow?.55:.9),onDone:(g,n,wrong)=>{const ws=new Set(wrong.map(x=>x.show));list.forEach(w=>mark(w.en,!ws.has(w.en)));wrong.forEach(x=>{D.weak[x.show]=1});missionDone("paper");store.save()}});$("#pdbox").scrollIntoView({behavior:"smooth"})})};
 /* ---- DICTATION ---- */
 R.dict=()=>{let q=[],i=0,ok=0,fails=[],hinted=false,showMean=false,answered=false;
- const home=()=>{$("#p-dict").innerHTML=`<h2>Dictation · Dictado</h2><div class="card"><p><span class="eu">Entzun hitza eta idatzi ingelesez. Azterketan bezala!</span><span class="es">Escucha la palabra y escríbela en inglés. ¡Como en el examen!</span></p>${setPicker("pk2")}
-  <div class="tools"><button class="b main" id="d10">10 random / ausaz</button><button class="b main" id="dall"><span class="eu">Guztiak</span><span class="es">Todas</span></button><button class="b" id="dweak"><span class="eu">Huts egindakoak</span><span class="es">Las que fallo</span> (${Object.keys(D.weak).length})</button></div>
+ const home=()=>{$("#p-dict").innerHTML=`<h2>Dictation<span class="sup"><span class="eu">Diktaketa</span><span class="es">Dictado</span></span></h2><div class="card"><p><span class="eu">Entzun hitza eta idatzi ingelesez. Azterketan bezala!</span><span class="es">Escucha la palabra y escríbela en inglés. ¡Como en el examen!</span></p>${setPicker("pk2")}
+  <div class="tools"><button class="b main" id="d10">10 <span class="eu">ausaz</span><span class="es">al azar</span></button><button class="b main" id="dall"><span class="eu">Guztiak</span><span class="es">Todas</span></button><button class="b" id="dweak"><span class="eu">Huts egindakoak</span><span class="es">Las que fallo</span> (${Object.keys(D.weak).length})</button></div>
   <p class="note"><span class="eu">Artikulua (a/an) ez da beharrezkoa.</span><span class="es">El artículo (a/an) es opcional.</span></p></div>`;
   bindPicker("pk2",()=>{});$("#d10").onclick=()=>start(shuffle(sel()).slice(0,10));$("#dall").onclick=()=>start(shuffle(sel()));
   $("#dweak").onclick=()=>{const w=all().filter(x=>D.weak[x.en]);w.length?start(shuffle(w)):alert("0")}};
@@ -351,8 +352,8 @@ R.dict=()=>{let q=[],i=0,ok=0,fails=[],hinted=false,showMean=false,answered=fals
   $("#p-dict").innerHTML=`<h2>Dictation <span class="note">${i+1}/${q.length}</span></h2><div class="prog"><i style="width:${i*100/q.length}%"></i></div>
   <div class="card"><div class="tools"><button class="b main" id="dp">&#128266; Listen</button><button class="b" id="ds">&#128034; Slow</button><button class="b" id="dh"><span class="eu">Pista</span><span class="es">Pista</span></button><button class="b" id="dm"><span class="eu">Esanahia</span><span class="es">Significado</span></button></div>
   <div id="dhint" class="hint"></div><div id="dmean" style="min-height:1.6em"></div>
-  <p><input class="t" id="din" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type here / Idatzi hemen"></p>
-  <div class="tools"><button class="b main" id="dc">Check / Egiaztatu</button><button class="b" id="dn" disabled>Next / Hurrengoa &rarr;</button></div><div id="dfb" class="fb"></div></div>`;
+  <p><input class="t" id="din" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type here..."></p>
+  <div class="tools"><button class="b main" id="dc">Check<span class="sup"><span class="eu">Egiaztatu</span><span class="es">Comprobar</span></span></button><button class="b" id="dn" disabled>Next<span class="sup"><span class="eu">Hurrengoa</span><span class="es">Siguiente</span></span> &rarr;</button></div><div id="dfb" class="fb"></div></div>`;
   $("#dp").onclick=()=>say(w.en,.9);$("#ds").onclick=()=>say(w.en,.5);
   $("#dh").onclick=()=>{hinted=true;const n=noArt(w.en);$("#dhint").textContent=n[0]+n.slice(1).replace(/[a-z]/gi,"_ ").replace(/ $/,"")+`  (${n.replace(/\s/g,"").length})`};
   $("#dm").onclick=()=>{showMean=true;$("#dmean").innerHTML=tr(w)};
@@ -365,8 +366,8 @@ R.dict=()=>{let q=[],i=0,ok=0,fails=[],hinted=false,showMean=false,answered=fals
   $("#din").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();answered?$("#dn").click():check()}};
   $("#din").focus();setTimeout(()=>say(w.en,.9),250)};
  const end=()=>{const pct=Math.round(ok*100/q.length);if(pct>=80&&window.JM){JM.xp(10);JM.celebrate()}if(q.length>=5&&pct>(D.dict.best||0))D.dict.best=pct;D.dict.runs++;store.save();
-  $("#p-dict").innerHTML=`<h2>Dictation</h2><div class="card"><div class="stat"><div><b>${ok}/${q.length}</b><span>correct / zuzen</span></div><div><b>${pct}%</b><span>score</span></div></div>
-  ${fails.length?`<h3>Review / Berrikusi</h3><ul>${fails.map(f=>`<li><b>${esc(f.en)}</b> &middot; ${tr(f)} <button class="spk" data-say="${esc(f.en)}">&#128266;</button></li>`).join("")}</ul>`:"<p>&#127881; Perfect! / Bikain!</p>"}
+  $("#p-dict").innerHTML=`<h2>Dictation</h2><div class="card"><div class="stat"><div><b>${ok}/${q.length}</b><span>correct<span class="sup"><span class="eu">zuzen</span><span class="es">aciertos</span></span></span></div><div><b>${pct}%</b><span>score</span></div></div>
+  ${fails.length?`<h3>Review<span class='sup'><span class='eu'>Berrikusi</span><span class='es'>Repasa</span></span></h3><ul>${fails.map(f=>`<li><b>${esc(f.en)}</b> &middot; ${tr(f)} <button class="spk" data-say="${esc(f.en)}">&#128266;</button></li>`).join("")}</ul>`:"<p>&#127881; <span class='eu'>Bikain!</span><span class='es'>¡Perfecto!</span></p>"}
   <div class="tools">${fails.length?`<button class="b main" id="dre"><span class="eu">Huts egindakoak berriro</span><span class="es">Repetir los fallos</span></button>`:""}<button class="b" id="dback"><span class="eu">Hasiera</span><span class="es">Volver</span></button></div></div>`;
   if($("#dre"))$("#dre").onclick=()=>start(shuffle(fails));$("#dback").onclick=home};
  home()};
@@ -407,7 +408,7 @@ R.gram=()=>{
  <div class="card"><h3>Irregular <span class="note">· <span class="eu">Irregularrak</span><span class="es">Irregulares</span></span></h3>
   <div class="tw"><table><tr><th>Adjective</th><th>Comparative</th><th>Superlative</th></tr>${ADJ.map(a=>`<tr><td class="en">${a.adj}</td><td>${a.cmp}</td><td>the ${a.sup}</td></tr>`).join("")}</table></div>
   <p class="note"><span class="eu">Oharra: best / worst gehitu ditut (koadernoan good-better eta bad-worse bakarrik ageri dira).</span><span class="es">Nota: he añadido best / worst (en el cuaderno solo aparecen good-better y bad-worse).</span></p></div>
- <div class="card"><h3>Practice / Praktika</h3><div id="gq"></div></div>`;
+ <div class="card"><h3>Practice<span class="sup"><span class="eu">Praktika</span><span class="es">Práctica</span></span></h3><div id="gq"></div></div>`;
  let q=[],i=0,ok=0,done=false;
  const startG=()=>{q=shuffle(SENT).slice(0,10);i=0;ok=0;askG()};
  const askG=()=>{const g=$("#gq");if(i>=q.length){g.innerHTML=`<div class="stat"><div><b>${ok}/${q.length}</b><span>correct</span></div></div><div class="tools"><button class="b main" id="gr"><span class="eu">Berriro</span><span class="es">Otra vez</span></button></div>`;$("#gr").onclick=startG;return}
@@ -442,6 +443,6 @@ R.idioms=()=>{
 document.addEventListener("click",e=>{});
 const start=(location.hash||"#home").slice(1);go(R[start]||start==="home"?start:"home");
 </script>
-<script>window.APP_TABS=[{id:"home",i:"🏠",eu:"Hasiera",es:"Inicio",run:()=>go("home")},{id:"cards",i:"🃏",eu:"Txartelak",es:"Tarjetas",run:()=>go("cards")},{id:"prac",i:"🖼️",eu:"Praktika",es:"Práctica",run:()=>go("prac")},{id:"paper",i:"✍️",eu:"Paperean",es:"En papel",run:()=>go("paper")}];</script>
+<script>window.APP_BACK="../";window.APP_TITLE={eu:"🦁 Unit 2",es:"🦁 Unit 2"};</script>
 <script src="../../../assets/shell.js" data-year="5" data-subject="ingles"></script>
 </body></html>

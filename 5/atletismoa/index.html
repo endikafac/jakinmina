@@ -920,7 +920,8 @@ document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{
 document.querySelectorAll(".bar nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".bar nav").classList.remove("sheet")));
 document.addEventListener("click",e=>{const c=e.target.closest(".cl");if(c)c.classList.toggle("rev")});
 $("#clall").onclick=()=>{const all=[...document.querySelectorAll(".cl")];const on=all.some(c=>!c.classList.contains("rev"));all.forEach(c=>c.classList.toggle("rev",on))};
-if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});
+/* offline/update handling now lives in the site-wide service worker (see /sw.js); retire the old per-page worker */
+if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>{if(new RegExp("atletismoa/?$").test(r.scope))r.unregister()})).catch(()=>{});
 {
  const ids=[];["top10","laburpena","historia","pista","familiak","eskemak","teknika","araudia","zenbakiak"].forEach(x=>ids.push("s-"+x));
  CARDS.forEach((_,i)=>{ids.push("c"+i+"f","c"+i+"b")});Q.forEach((_,i)=>{ids.push("q"+i,"e"+i)});
@@ -1025,5 +1026,6 @@ $("#hidebtn").onclick=function(){$("#numtab").classList.toggle("hide");this.clas
 $("#numtab").addEventListener("click",e=>{const td=e.target.closest("td");if(td)td.classList.toggle("rev")});
 $("#listenall").onclick=()=>{const w=document.createElement("div");["#laburpena","#historia","#pista","#familiak","#eskemak","#teknika","#araudia"].forEach(id=>w.append(document.querySelector(id).cloneNode(true)));say(w,["laburpena","historia","pista","familiak","eskemak","teknika","araudia"].map(x=>"s-"+x))};
 </script>
+<script>window.APP_BACK="../gorputza/";window.APP_TITLE={eu:"🏃 Atletismoa",es:"🏃 Atletismo"};</script>
 <script src="../../assets/shell.js" data-year="5" data-subject="ef"></script>
 </body></html>

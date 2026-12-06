@@ -18,10 +18,10 @@ main{max-width:900px;margin:0 auto;padding:22px clamp(12px,3vw,28px) 60px}
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Jakin-mina · Ikasi jolastuz"><meta name="twitter:description" content="Aprende jugando: inglés, lectura, educación física y más. Ikasi jolastuz!"><meta name="twitter:image" content="https://endikafac.github.io/jakinmina/assets/og-jakinmina.jpg">
 </head>
 <body>
-<div class="hero"><h1>🚀 Jakin-mina</h1><p>Ikasi jolastuz &middot; Aprende jugando</p></div>
+<div class="hero"><h1>🚀 Jakin-mina</h1><p><span class="eu">Ikasi jolastuz</span><span class="es">Aprende jugando</span></p></div>
 <main><div class="g" id="g"></div></main>
 <script src="assets/shell.js"></script>
 <script>
-document.getElementById("g").innerHTML=SITE_YEARS.map(y=>`<a class="c ${y.h?"":"soon"}" href="${y.h||"#"}"><span class="em">${y.e}</span><b>${y.t}</b><small>${y.h?"Ingelesa, irakurmena, gorputz hezkuntza...":"Laster / Próximamente"}</small></a>`).join("");
+document.getElementById("g").innerHTML=SITE_YEARS.map(y=>`<a class="c ${y.h?"":"soon"}" href="${y.h||"#"}"><span class="em">${y.e}</span><b>${y.t}</b><small>${y.h?jmBi({eu:"Ingelesa, irakurmena, gorputz hezkuntza...",es:"Inglés, lectura, educación física..."}):jmBi({eu:"Laster",es:"Próximamente"})}</small></a>`).join("");
 </script>
 </body></html>

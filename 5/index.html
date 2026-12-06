@@ -19,12 +19,12 @@ main{max-width:900px;margin:0 auto;padding:18px clamp(12px,3vw,28px) 60px;font:1
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="5. maila · Jakin-mina"><meta name="twitter:description" content="Ingelesa, irakurmena eta gorputz hezkuntza. Inglés, lectura y educación física para practicar."><meta name="twitter:image" content="https://endikafac.github.io/jakinmina/assets/og-5.jpg">
 </head>
 <body>
-<div class="hero"><h1>🎒 5. maila · 5º</h1><p>Ikasi, praktikatu eta buruz ikasi. Estudia, practica y memoriza.</p></div>
+<div class="hero"><h1>🎒 5. maila · 5º</h1><p><span class="eu">Ikasi, praktikatu eta buruz ikasi.</span><span class="es">Estudia, practica y memoriza.</span></p></div>
 <main><div class="g" id="g"></div>
-<p style="margin-top:28px;color:#5a6678;font-size:.9rem">Ebaluazio bakoitzak bere gaiak ditu. Cada asignatura se organiza por evaluaciones.</p></main>
+<p style="margin-top:28px;color:#5a6678;font-size:.9rem"><span class="eu">Ebaluazio bakoitzak bere gaiak ditu.</span><span class="es">Cada asignatura se organiza por evaluaciones.</span></p></main>
 <script src="../assets/shell.js" data-year="5"></script>
 <script>
-const INFO={ingles:"1. ebaluazioa: Unit 2, At the safari park. Hiztegia, irudiak, dictadoa, gramatika. Vocabulario, imágenes, dictado, gramática.",lectura:"Testuak galderekin (euskaraz, gaztelaniaz eta ingeles errazean). Textos con preguntas.",ef:"Atletismoa. Pista, probak, arauak, azterketa.",inguru:"Laster. Próximamente."};
-document.getElementById("g").innerHTML=SITE_SUBJECTS.map(s=>`<a class="c ${s.k==="inguru"?"soon":""}" style="--c:${s.c}" href="${s.h}"><span class="em">${s.e}</span><b>${s.t} <small>· ${s.es}</small></b><small>${INFO[s.k]}</small></a>`).join("");
+const INFO={ingles:{eu:"1. ebaluazioa: Unit 2, At the safari park. Hiztegia, irudiak, dictadoa, gramatika.",es:"1ª evaluación: Unit 2, At the safari park. Vocabulario, imágenes, dictado, gramática."},lectura:{eu:"Testuak galderekin (euskaraz, gaztelaniaz eta ingeles errazean).",es:"Textos con preguntas (euskera, castellano e inglés sencillo)."},ef:{eu:"Atletismoa. Pista, probak, arauak, azterketa.",es:"Atletismo. Pista, pruebas, reglas, examen."},inguru:{eu:"Laster.",es:"Próximamente."}};
+document.getElementById("g").innerHTML=SITE_SUBJECTS.map(s=>`<a class="c ${s.k==="inguru"?"soon":""}" style="--c:${s.c}" href="${s.h}"><span class="em">${s.e}</span><b>${jmBi({eu:s.t,es:s.es})}</b><small>${jmBi(INFO[s.k])}</small></a>`).join("");
 </script>
 </body></html>

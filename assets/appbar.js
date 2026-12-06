@@ -1,100 +1,97 @@
-/* Jakin-mina app bar: on phones, a bottom tab bar (same look as the athletics app) + a menu sheet that holds the
-   global navigation and the page's own sections. Pages can define, before shell.js loads:
-     window.APP_TABS = [{id, i:"🏠", eu, es, run:()=>{...} | href:"..."}]   (up to 4; the ☰ Menu button is always added)
-   and call window.jmSetTab(id) when the active tab changes. Sections are auto-detected from `.bar nav` (a / button).
-   The athletics page already has its own #tabs bar: its ☰ button just opens this menu. */
+/* Jakin-mina app bar (phones): ONE fixed bottom bar, identical on every page:
+     🏠 Inicio  |  🦁 Inglés  |  📖 Lectura  |  🏃 Educ. Física  |  ☰ Menú
+   Menu = course, all subjects, language, progress, install. Each app keeps its own sections in a scrollable pill row
+   under the top bar (`.bar nav` of the page). Desktop keeps the top navigation. */
 (function () {
-  const base = window.SITE_BASE, SUBJ = window.SITE_SUBJECTS || [];
+  const base = window.SITE_BASE, SUBJ = window.SITE_SUBJECTS || [], YEARS = window.SITE_YEARS || [];
   const me = document.querySelector('script[src*="assets/shell.js"]');
-  const year = (me && me.dataset.year) || "5", cur = (me && me.dataset.subject) || "";
-  const yr = base + year + "/";
+  const year = (me && me.dataset.year) || "";
+  const cur = (me && me.dataset.subject) || "";
+  let y = year; try { if (year) localStorage.setItem("jm-year", year); else y = localStorage.getItem("jm-year") || "5"; } catch (e) { y = y || "5"; }
+  const yr = base + y + "/";
   const g = () => (window.jmLang ? window.jmLang() : "both");
   const tt = (eu, es) => { const l = g(); return l === "eu" ? eu : l === "es" ? es : eu + " / " + es; };
-  const L = (o) => (g() === "es" ? o.es : o.eu);
-  const L2 = (o) => (g() === "both" && o.es && o.es !== o.eu ? `<small>${o.es}</small>` : "");
+  const bi = (o) => window.jmBi(o);
 
   const css = `
-  html{--sbh:0px}
+  html{--sbh:0px;-webkit-text-size-adjust:100%}body{-webkit-tap-highlight-color:transparent}
   .bar{top:var(--sbh,0px)!important}
   .sitebar{position:sticky;top:0;z-index:100}
   #jmtabs{display:none}
   .jmov{position:fixed;inset:0;z-index:9991;background:#0006}
-  .jmpanel{position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:9995;background:var(--card,#fff);color:var(--ink,#17202e);border:1px solid var(--line,#dde3ec);border-radius:18px;padding:14px;max-height:72vh;overflow:auto;box-shadow:0 10px 40px #0006;font:16px/1.4 system-ui,Segoe UI,Roboto,sans-serif}
-  .jmpanel h4{margin:10px 0 6px;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut,#5a6678)}.jmpanel h4:first-child{margin-top:0}
-  .jmpanel .gr{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-  .jmpanel .gr a,.jmpanel .gr button{display:flex;align-items:center;gap:8px;min-height:46px;padding:8px 12px;border-radius:12px;border:1px solid var(--line,#dde3ec);background:var(--card,#fff);color:inherit;font:inherit;font-size:.95rem;text-decoration:none;cursor:pointer;text-align:left;border-left:5px solid var(--c,#94a3b8)}
-  .jmpanel .gr .on{background:var(--pri2,#eef);font-weight:700}
-  .jmpanel .seg{display:flex}.jmpanel .seg button{flex:1;min-height:44px;border:1px solid var(--pri,#1d5fd1);background:transparent;color:var(--pri,#1d5fd1);font:inherit;font-weight:700;cursor:pointer}
-  .jmpanel .seg button:first-child{border-radius:99px 0 0 99px}.jmpanel .seg button:last-child{border-radius:0 99px 99px 0}.jmpanel .seg .on{background:var(--pri,#1d5fd1);color:#fff}
-  .jmpanel{overflow-x:hidden}.jmpanel .gr>*{min-width:0}.jmpanel .gr button{white-space:normal;flex-wrap:wrap;gap:2px 6px}
-  .jmpanel .sum{font-size:.9rem;color:var(--mut,#5a6678);margin-top:8px}
+  .jmpanel{position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:9995;background:var(--card,#fff);color:var(--ink,#17202e);border:1px solid var(--line,#dde3ec);border-radius:18px;padding:14px;max-height:74vh;overflow:auto;overflow-x:hidden;box-shadow:0 10px 40px #0006;font:16px/1.4 system-ui,Segoe UI,Roboto,sans-serif}
+  .jmpanel h4{margin:12px 0 6px;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut,#5a6678)}.jmpanel h4:first-child{margin-top:0}
+  .jmpanel .gr{display:grid;grid-template-columns:1fr 1fr;gap:8px}.jmpanel .gr>*{min-width:0}
+  .jmpanel .gr a,.jmpanel .gr button{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 12px;border-radius:12px;border:1px solid var(--line,#dde3ec);background:var(--card,#fff);color:inherit;font:inherit;font-size:.95rem;text-decoration:none;cursor:pointer;text-align:left;border-left:5px solid var(--c,#94a3b8);white-space:normal}
+  .jmpanel .gr .on{background:var(--pri2,#eef);font-weight:700}.jmpanel .gr .soon{opacity:.5;pointer-events:none}
+  .jmpanel .seg{display:flex}.jmpanel .seg button{flex:1;min-height:46px;border:1px solid #1d5fd1;background:transparent;color:#1d5fd1;font:inherit;font-weight:700;cursor:pointer}
+  .jmpanel .seg button:first-child{border-radius:99px 0 0 99px}.jmpanel .seg button:last-child{border-radius:0 99px 99px 0}.jmpanel .seg .on{background:#1d5fd1;color:#fff}
+  .jmpanel .sum{font-size:.9rem;color:var(--mut,#5a6678);margin-top:10px}
+  @media (display-mode:standalone){body{overscroll-behavior-y:contain;user-select:none;-webkit-user-select:none}input,textarea,.txt,.pd{user-select:text;-webkit-user-select:text}}
   @media (max-width:700px){
-   body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
-   .sitebar .row,.sitebar .jmlang{display:none}.sitebar .jmchip{margin-left:auto}
+   body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+   .sitebar{background:var(--sc,#17202e)!important;gap:8px;padding:max(8px,env(safe-area-inset-top)) 10px 8px!important;min-height:54px;flex-wrap:nowrap}
+   .sitebar a.brand,.sitebar .row,.sitebar .jmlang{display:none}
+   .sitebar .back{display:flex;align-items:center;justify-content:center;width:40px;height:40px;font-size:30px;line-height:1;border:0;padding:0 0 4px}
+   .sitebar .ptitle{display:block;font-weight:800;font-size:1.1rem;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+   [data-l=both] .sitebar .ptitle .es{display:none}
+   .sitebar .jmchip{margin-left:0!important;font-size:12px;padding:4px 9px}
+   header,.ls-head{display:none}
+   .hero{padding:18px 14px!important}.hero h1{font-size:1.5rem!important}
+   button.b,.tools button,.opt,.tile,.spk{min-height:44px}
+   .bar{display:flex!important;flex-wrap:nowrap!important;gap:6px!important;padding:6px 8px!important;border-bottom:1px solid var(--line,#dde3ec);background:var(--card,#fff)}
+   .bar nav{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;flex:1 1 auto!important;order:0!important;gap:6px;scrollbar-width:none;position:static!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important}
+   .bar nav::-webkit-scrollbar{display:none}
+   .bar nav a,.bar nav button{white-space:nowrap;flex:none;padding:8px 14px!important;font-size:.92rem!important;border-radius:99px;min-height:40px}
+   .bar .apptitle,.bar #vtest{display:none!important}
+   #tabs{display:none!important}
    #jmtabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9990;background:var(--card,#fff);border-top:1px solid var(--line,#dde3ec);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 18px #0002}
-   #jmtabs button{flex:1;border:0;background:none;color:var(--mut,#5a6678);font:inherit;font-size:.72rem;padding:7px 2px 6px;display:flex;flex-direction:column;align-items:center;gap:1px;min-height:58px;cursor:pointer;line-height:1.15}
+   #jmtabs button{flex:1;border:0;background:none;color:var(--mut,#5a6678);font:inherit;font-size:.72rem;padding:7px 2px 6px;display:flex;flex-direction:column;align-items:center;gap:1px;min-height:60px;cursor:pointer;line-height:1.15;border-top:3px solid transparent}
    #jmtabs button .i{font-size:1.45rem;line-height:1.2}#jmtabs button small{font-size:.62rem;opacity:.75}
-   #jmtabs button.on{color:var(--pri,#1d5fd1);font-weight:700}#jmtabs button.on .i{transform:scale(1.12)}
-   .jmtoast{bottom:78px}.jmbanner{bottom:78px}
-   .bar nav{display:none!important}
+   #jmtabs button.on{color:var(--c,#1d5fd1);font-weight:700;border-top-color:var(--c,#1d5fd1)}#jmtabs button.on .i{transform:scale(1.12)}
+   .jmtoast{bottom:84px}.jmbanner{bottom:84px}
+   #stop{bottom:84px!important}
+   .sticky{bottom:calc(66px + env(safe-area-inset-bottom))!important}
   }
   @media (min-width:701px){.jmov,.jmpanel{display:none}}
   `;
   const st = document.createElement("style"); st.textContent = css; document.head.append(st);
 
-  /* sticky offset for page-level bars */
   const setH = () => { const n = document.querySelector(".sitebar"); if (n) document.documentElement.style.setProperty("--sbh", n.offsetHeight + "px"); };
   setH(); addEventListener("resize", setH); addEventListener("jm-lang", () => setTimeout(setH, 50)); setInterval(setH, 1500);
 
-  /* menu sheet */
   function closeMenu() { document.querySelectorAll(".jmov,.jmpanel").forEach((e) => e.remove()); }
   function openMenu() {
     if (document.querySelector(".jmpanel")) { closeMenu(); return; }
     const ov = document.createElement("div"); ov.className = "jmov"; ov.onclick = closeMenu;
     const p = document.createElement("div"); p.className = "jmpanel";
-    const secs = [...document.querySelectorAll(".bar nav > a, .bar nav > button")];
-    p.innerHTML = `<h4>🚀 Jakin-mina</h4><div class="gr">
-      <a href="${base}" style="--c:#475569">🏠 ${tt("Hasiera", "Inicio")}</a><a href="${yr}" style="--c:#475569">🎒 ${year}. maila</a>
-      ${SUBJ.map((s) => `<a href="${yr}${s.h}" class="${s.k === cur ? "on" : ""}" style="--c:${s.c}">${s.e} ${s.t}</a>`).join("")}</div>
-      ${secs.length ? `<h4>${tt("Orri honetan", "En esta página")}</h4><div class="gr" id="jmsec"></div>` : ""}
+    p.innerHTML = `<h4>${tt("Ikasturtea", "Curso")}</h4><div class="gr">${YEARS.map((o) => `<a href="${o.h || "#"}" class="${o.y === y ? "on" : ""} ${o.h ? "" : "soon"}" style="--c:#475569">${o.e} ${o.t}</a>`).join("")}</div>
+      <h4>${tt("Ikasgaiak", "Asignaturas")}</h4><div class="gr">${SUBJ.map((s) => `<a href="${yr}${s.h}" class="${s.k === cur ? "on" : ""}" style="--c:${s.c}">${s.e} ${bi({ eu: s.t, es: s.es })}</a>`).join("")}</div>
       <h4>${tt("Hizkuntza", "Idioma")}</h4><div class="seg"><button data-l="eu">EU</button><button data-l="es">ES</button><button data-l="both">EU+ES</button></div>
+      ${window.jmCanInstall && jmCanInstall() ? `<h4>App</h4><div class="gr"><button id="jminst" style="--c:#1d5fd1">📲 ${tt("Instalatu", "Instalar")}</button></div>` : ""}
       <div class="sum">${(document.querySelector(".jmchip") || {}).textContent || ""}</div>`;
     document.body.append(ov, p);
-    const box = p.querySelector("#jmsec");
-    secs.forEach((el) => { const b = document.createElement("button"); b.style.setProperty("--c", "var(--pri,#1d5fd1)"); b.innerHTML = el.innerHTML; b.onclick = () => { closeMenu(); el.click(); }; box.append(b); });
-    const seg = p.querySelector(".seg");
-    seg.querySelectorAll("button").forEach((b) => { b.classList.toggle("on", b.dataset.l === g()); b.onclick = () => { const o = document.querySelector('.jmlang button[data-l="' + b.dataset.l + '"]'); if (o) o.click(); closeMenu(); }; });
+    const ib = p.querySelector("#jminst"); if (ib) ib.onclick = () => { closeMenu(); window.jmInstall(); };
+    p.querySelectorAll(".seg button").forEach((b) => { b.classList.toggle("on", b.dataset.l === g()); b.onclick = () => { const o = document.querySelector('.jmlang button[data-l="' + b.dataset.l + '"]'); if (o) o.click(); closeMenu(); }; });
   }
-  window.jmOpenMenu = openMenu;
+  window.jmOpenMenu = openMenu; window.jmSetTab = () => {};
 
-  /* bottom tabs */
-  const own = document.getElementById("tabs"); // athletics' own bottom bar
-  if (own) {
-    const mb = own.querySelector('button[data-t="menu"]'); if (mb) mb.onclick = openMenu;
-    return;
-  }
-  const here = location.pathname.replace(/index\.html$/, "");
-  const DEF = [
-    { id: "home", i: "🏠", eu: "Hasiera", es: "Inicio", href: yr },
-    { id: "ingles", i: "🦁", eu: "Ingelesa", es: "Inglés", href: yr + "ingelesa/" },
-    { id: "lectura", i: "📖", eu: "Irakurmena", es: "Lectura", href: yr + "irakurmena/" },
-    { id: "ef", i: "🏃", eu: "Gorputza", es: "Ed. Fís.", href: yr + "gorputza/" },
+  const TABS = [
+    { id: "home", i: "🏠", eu: "Hasiera", es: "Inicio", href: base, c: "#1d5fd1" },
+    { id: "ingles", i: "🦁", eu: "Ingelesa", es: "Inglés", href: yr + "ingelesa/", c: "#1d5fd1" },
+    { id: "lectura", i: "📖", eu: "Irakurmena", es: "Lectura", href: yr + "irakurmena/", c: "#7b3fe4" },
+    { id: "ef", i: "🏃", eu: "Gorputza", es: "Ed. Física", href: yr + "gorputza/", c: "#0d6e5b" },
   ];
   const bar = document.createElement("div"); bar.id = "jmtabs"; document.body.append(bar);
-  let active = "";
-  function tabs() { return window.APP_TABS || DEF; }
   function render() {
-    const T = tabs();
-    bar.innerHTML = T.map((t, k) => `<button data-k="${k}" class="${t.id === active ? "on" : ""}"><span class="i">${t.i}</span><span>${L(t)}</span>${L2(t)}</button>`).join("") +
-      `<button data-k="menu"><span class="i">☰</span><span>${g() === "es" ? "Menú" : "Menua"}</span>${g() === "both" ? "<small>Menú</small>" : ""}</button>`;
+    const l = g();
+    bar.innerHTML = TABS.map((t, k) => `<button data-k="${k}" style="--c:${t.c}" class="${(cur || "home") === t.id ? "on" : ""}"><span class="i">${t.i}</span><span>${l === "es" ? t.es : t.eu}</span>${l === "both" && t.es !== t.eu ? `<small>${t.es}</small>` : ""}</button>`).join("") +
+      `<button data-k="menu"><span class="i">☰</span><span>${l === "es" ? "Menú" : "Menua"}</span>${l === "both" ? "<small>Menú</small>" : ""}</button>`;
   }
   bar.onclick = (e) => {
     const b = e.target.closest("button"); if (!b) return;
     if (b.dataset.k === "menu") { openMenu(); return; }
-    closeMenu(); const t = tabs()[+b.dataset.k];
-    if (t.run) t.run(); else if (t.href) location.href = t.href;
+    closeMenu(); location.href = TABS[+b.dataset.k].href;
   };
-  window.jmSetTab = (id) => { active = id; render(); };
-  if (!window.APP_TABS) { const t = DEF.find((x) => x.href.replace(/^https?:\/\/[^/]+/, "") === here || (x.id !== "home" && here.startsWith(x.href.replace(/^https?:\/\/[^/]+/, "")))); active = t ? t.id : "home"; if (cur === "inguru") active = ""; }
   render(); addEventListener("jm-lang", render);
 })();
