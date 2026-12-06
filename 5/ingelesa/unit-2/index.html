@@ -22,6 +22,7 @@ header a{color:#fff}
 .lang button{border:1px solid var(--pri);background:transparent;color:var(--pri);padding:4px 12px;cursor:pointer;font:inherit;font-size:.85rem;font-weight:700}
 .lang button:first-child{border-radius:99px 0 0 99px}.lang button:last-child{border-radius:0 99px 99px 0}
 .lang button.on{background:var(--pri);color:#fff}
+@media (max-width:700px){.bar{border:0;padding:0;background:transparent;min-height:0}#stop{bottom:80px!important}}
 #stop{position:fixed;right:12px;bottom:12px;z-index:50;width:48px;height:48px;box-shadow:0 4px 12px #0003;background:var(--card)}
 main{max-width:1400px;margin:0 auto;padding:16px clamp(12px,3vw,40px) 70px}
 h2{color:var(--pri);margin:.2em 0 .5em;font-size:1.3rem}
@@ -235,7 +236,7 @@ $("#stop").onclick=stopAll;
 /* ===================== NAV / LANG ===================== */
 const PAGES=[["home","Inicio · Hasiera"],["vocab","Vocabulary"],["cards","Flashcards"],["prac","Practice"],["dict","Dictation"],["paper","Paper ✍️"],["quiz","Quiz"],["gram","Grammar"],["idioms","Idioms"]];
 $("#nav").innerHTML=PAGES.map(([k,t])=>`<button data-p="${k}">${t}</button>`).join("");
-function go(k){$$(".pg").forEach(p=>p.classList.toggle("on",p.id==="p-"+k));$$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.p===k));scrollTo(0,0);stopAll();(R[k]||(()=>{}))();location.hash=k}
+function go(k){$$(".pg").forEach(p=>p.classList.toggle("on",p.id==="p-"+k));$$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.p===k));scrollTo(0,0);stopAll();window.jmSetTab&&jmSetTab(k);(R[k]||(()=>{}))();location.hash=k}
 $("#nav").onclick=e=>{const b=e.target.closest("button");if(b)go(b.dataset.p)};
 $("#lang").onclick=e=>{const b=e.target.closest("button");if(!b)return;document.body.dataset.l=b.dataset.l;$$("#lang button").forEach(x=>x.classList.toggle("on",x===b));D.lang=b.dataset.l;store.save()};
 document.addEventListener("click",e=>{const s=e.target.closest("[data-say]");if(s){e.stopPropagation();say(s.dataset.say,+s.dataset.rate||.9)}});
@@ -441,5 +442,6 @@ R.idioms=()=>{
 document.addEventListener("click",e=>{});
 const start=(location.hash||"#home").slice(1);go(R[start]||start==="home"?start:"home");
 </script>
+<script>window.APP_TABS=[{id:"home",i:"🏠",eu:"Hasiera",es:"Inicio",run:()=>go("home")},{id:"cards",i:"🃏",eu:"Txartelak",es:"Tarjetas",run:()=>go("cards")},{id:"prac",i:"🖼️",eu:"Praktika",es:"Práctica",run:()=>go("prac")},{id:"paper",i:"✍️",eu:"Paperean",es:"En papel",run:()=>go("paper")}];</script>
 <script src="../../../assets/shell.js" data-year="5" data-subject="ingles"></script>
 </body></html>

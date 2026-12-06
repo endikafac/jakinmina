@@ -12,9 +12,9 @@ header{background:var(--pri);color:#fff;padding:16px}header h1{margin:0;font-siz
 main{max-width:none;width:100%;margin:0;padding:16px clamp(12px,3vw,48px) 70px}
 .txt{font-size:1.15rem;line-height:1.8}
 @media (min-width:1000px){.txt.cols{column-count:2;column-gap:56px}.txt.cols p{break-inside:avoid-column}.opts{grid-template-columns:repeat(3,1fr)}.opt{font-size:1.1rem;padding:16px}}
-.sticky{position:sticky;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 0;margin:14px 0 -6px;z-index:5}
+.sticky{position:sticky;bottom:calc(var(--tabh,0px));background:var(--card);border-top:1px solid var(--line);padding:10px 0;margin:14px 0 -6px;z-index:5}
 .seg{display:flex;gap:8px;flex-wrap:wrap}.seg button{flex:1 1 140px}
-@media (max-width:700px){header{padding:10px 14px}header h1{font-size:1.15rem}header p{display:none}.card{padding:12px}.txt{font-size:1.08rem;line-height:1.7}h2{font-size:1.15rem}.seg button{flex:1 1 45%}}
+@media (max-width:700px){.sticky{bottom:calc(64px + env(safe-area-inset-bottom))}header{padding:10px 14px}header h1{font-size:1.15rem}header p{display:none}.card{padding:12px}.txt{font-size:1.08rem;line-height:1.7}h2{font-size:1.15rem}.seg button{flex:1 1 45%}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
 h2{color:var(--pri);margin:.2em 0 .4em;font-size:1.3rem}
 .tools{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;align-items:center}
@@ -75,7 +75,7 @@ const stop=()=>{if(cur){cur.onerror=null;cur.pause();cur=null}if("speechSynthesi
 // recorded audio first (audio/<lang>/<id>.mp3), browser voice as fallback
 function play(x,title,text){stop();const a=new Audio("audio/"+L+"/"+x.id+".mp3");cur=a;a.onerror=()=>speak(title+". "+text,L);a.play().catch(()=>speak(title+". "+text,L))}
 /* ---------- screens ---------- */
-function home(){redraw=home;stop();const n=TEXTS.length,seen=Object.keys(S.seen[L]||{}).length;const r=S.res.filter(x=>x.l===L);const avg=r.length?Math.round(r.reduce((a,x)=>a+x.s/x.n,0)*100/r.length):0;
+function home(){redraw=home;stop();window.jmSetTab&&jmSetTab("home");const n=TEXTS.length,seen=Object.keys(S.seen[L]||{}).length;const r=S.res.filter(x=>x.l===L);const avg=r.length?Math.round(r.reduce((a,x)=>a+x.s/x.n,0)*100/r.length):0;
  $("#app").innerHTML=`<div class="card"><h2>${t("pick")}: <span class="note">${both({eu:"testuaren hizkuntza",es:"idioma del texto"})}</span></h2><div class="seg">${Object.keys(VL).map(k=>`<button class="b ${k===L?"main":""}" data-tl="${k}">${VL[k]}</button>`).join("")}</div>
  <div class="stat"><div><b>${n}</b><span>${t("texts")}</span></div><div><b>${seen}/${n}</b><span>${t("read_")}</span></div><div><b>${avg}%</b><span>${t("avg")}</span></div></div>
  <div class="seg" style="margin-top:10px"><b style="flex:1 1 100%">${both({eu:"Luzera:",es:"Longitud:"})}</b>${[["auto",{eu:"Laburrak lehenik",es:"Primero cortos"}],["short",{eu:"Laburrak",es:"Cortos"}],["long",{eu:"Luzeak",es:"Largos"}],["all",{eu:"Denak",es:"Todos"}]].map(([k,o])=>`<button class="b ${k===LEN?"main":""}" data-len="${k}">${both(o)}</button>`).join("")}</div>
@@ -88,7 +88,7 @@ function pick(){const seen=S.seen[L]=S.seen[L]||{};const isL=x=>x.len==="long";c
  if(LEN==="auto"){const sh=pool.filter(x=>!isL(x));if(sh.length)pool=sh}
  if(!pool.length){S.seen[L]={};pool=TEXTS.filter(okLen);if(LEN==="auto"){const sh=pool.filter(x=>!isL(x));if(sh.length)pool=sh}}
  if(!pool.length)return;const x=pool[Math.random()*pool.length|0];reading(x)}
-function reading(x){redraw=()=>reading(x);const d=x[L];$("#app").innerHTML=`<div class="card"><span class="tag">${x.emoji} ${esc(x.tag[L])}</span><h2>${esc(d.title)}</h2><p class="note">${t("read")}</p><div class="tools"><button class="b" id="ls">&#128266; ${t("listen")}</button><button class="b" id="st">&#9209; ${t("stop")}</button></div>
+function reading(x){redraw=()=>reading(x);window.jmSetTab&&jmSetTab("rand");const d=x[L];$("#app").innerHTML=`<div class="card"><span class="tag">${x.emoji} ${esc(x.tag[L])}</span><h2>${esc(d.title)}</h2><p class="note">${t("read")}</p><div class="tools"><button class="b" id="ls">&#128266; ${t("listen")}</button><button class="b" id="st">&#9209; ${t("stop")}</button></div>
  <div class="txt ${d.text.length>900?"cols":""}">${d.text.split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</div>
  <div class="sticky"><button class="b main" id="dn" style="width:100%">${t("done")} &rarr;</button></div></div><p><button class="b" id="hm">${t("home")}</button></p>`;
  $("#ls").onclick=()=>play(x,d.title,d.text);$("#st").onclick=stop;$("#hm").onclick=home;$("#dn").onclick=()=>{stop();(S.seen[L]=S.seen[L]||{})[x.id]=1;save();quiz(x,0,0,0)};scrollTo(0,0)}
@@ -110,5 +110,6 @@ function quiz(x,i,score,helps){const d=x[L],qs=d.qs;
  $("#nx").onclick=()=>{const g=$$(".opt").some(y=>y.dataset.g==="1");quiz(x,i+1,score+(g?1:0),h)}}
 home();
 </script>
+<script>window.APP_TABS=[{id:"home",i:"🏠",eu:"Hasiera",es:"Inicio",run:()=>home()},{id:"rand",i:"🎲",eu:"Ausazkoa",es:"Al azar",run:()=>pick()}];</script>
 <script src="../../assets/shell.js" data-year="5" data-subject="lectura"></script>
 </body></html>

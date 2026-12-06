@@ -861,7 +861,7 @@ function build(list){
    el.querySelectorAll(".opt").forEach(o=>o.disabled=true);
    el.querySelector('.opt[data-j="'+x.a+'"]').classList.add("ok");
    let w=J.get("wrong",[]);
-   if(j===x.a){score++;w=w.filter(k=>k!==qi)}else{b.classList.add("ko");if(!w.includes(qi))w.push(qi)}
+   if(j===x.a){score++;window.JM&&JM.xp(2);w=w.filter(k=>k!==qi)}else{b.classList.add("ko");if(!w.includes(qi))w.push(qi)}
    J.set("wrong",w);
    done++;
    el.querySelector(".why").innerHTML=(j===x.a?"✔ ":"✘ ")+two(x.w)+' <button class="spk" data-say="e">🔊</button>';
