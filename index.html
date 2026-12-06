@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>5. maila · Ikasgidak</title>
+<link rel="icon" type="image/png" href="atletismoa/icon-192.png"><link rel="apple-touch-icon" href="atletismoa/icon-192.png">
+<meta name="description" content="5. maila: ingelesa, irakurmena, gorputz hezkuntza eta gehiago. 5º de Primaria: inglés, comprensión lectora, educación física y más.">
+<meta property="og:title" content="5. maila · Ikasgidak"><meta property="og:description" content="Inglés, comprensión lectora, educación física y más, para practicar.">
+<style>
+body{margin:0;background:#f6f8fb;color:#17202e;font:17px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+.hero{padding:26px 16px;background:linear-gradient(120deg,#1d5fd1,#7b3fe4);color:#fff}.hero h1{margin:0;font-size:1.8rem}.hero p{margin:6px 0 0;opacity:.95}
+main{max-width:900px;margin:0 auto;padding:18px clamp(12px,3vw,28px) 60px;font:17px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.c{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #dde3ec;border-top:6px solid var(--c);border-radius:16px;padding:16px}
+.c:hover{box-shadow:0 6px 18px #0002}.c .em{font-size:2.4rem}.c b{display:block;font-size:1.15rem}.c small{color:#5a6678}
+.c.soon{opacity:.6}
+@media (prefers-color-scheme:dark){body{background:#10151d;color:#e8edf4}.c{background:#18202b;border-color:#2a3544}.c small{color:#9aa7b8}}
+</style></head>
+<body>
+<div class="hero"><h1>🎒 5. maila · 5º</h1><p>Ikasi, praktikatu eta buruz ikasi. Estudia, practica y memoriza.</p></div>
+<main><div class="g" id="g"></div>
+<p style="margin-top:28px;color:#5a6678;font-size:.9rem">Ebaluazio bakoitzak bere gaiak ditu. Cada asignatura se organiza por evaluaciones.</p></main>
+<script src="assets/shell.js"></script>
+<script>
+const INFO={ingles:"1. ebaluazioa: Unit 2, At the safari park. Hiztegia, irudiak, dictadoa, gramatika. Vocabulario, imágenes, dictado, gramática.",lectura:"Testuak galderekin (euskaraz, gaztelaniaz eta ingeles errazean). Textos con preguntas.",ef:"Atletismoa. Pista, probak, arauak, azterketa.",inguru:"Laster. Próximamente."};
+document.getElementById("g").innerHTML=SITE_SUBJECTS.map(s=>`<a class="c ${s.k==="inguru"?"soon":""}" style="--c:${s.c}" href="${s.h}"><span class="em">${s.e}</span><b>${s.t} <small>· ${s.es}</small></b><small>${INFO[s.k]}</small></a>`).join("");
+</script>
+</body></html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Irakurmena · Comprensión lectora</title>
+<meta name="theme-color" content="#7b3fe4">
+<link rel="icon" type="image/png" href="../atletismoa/icon-192.png">
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#17202e;--mut:#5a6678;--pri:#7b3fe4;--pri2:#efe7fd;--line:#dde3ec;--ok:#1b8a3a;--ok2:#e4f6e9;--ko:#c92a2a;--ko2:#fdeaea}
+@media (prefers-color-scheme:dark){:root{--bg:#10151d;--card:#18202b;--ink:#e8edf4;--mut:#9aa7b8;--pri:#b394ff;--pri2:#251b3d;--line:#2a3544;--ok:#51cf66;--ok2:#14301b;--ko:#ff6b6b;--ko2:#351a1a}}
+*{box-sizing:border-box}html{font-size:18px}
+body{margin:0;font:1rem/1.6 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--pri);color:#fff;padding:16px}header h1{margin:0;font-size:1.45rem}header p{margin:4px 0 0;opacity:.92;font-size:.95rem}header a{color:#fff}
+main{max-width:820px;margin:0 auto;padding:16px clamp(12px,3vw,24px) 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+h2{color:var(--pri);margin:.2em 0 .4em;font-size:1.3rem}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;align-items:center}
+button.b{border:1px solid var(--pri);background:var(--card);color:var(--pri);border-radius:99px;padding:8px 16px;font:inherit;font-size:.95rem;cursor:pointer;min-height:42px}
+button.b.main{background:var(--pri);color:#fff}button.b.on{background:var(--pri);color:#fff}
+.txt{font-size:1.12rem;line-height:1.75}.txt p{margin:.7em 0}
+.opts{display:grid;gap:8px;margin:12px 0}
+.opt{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:12px 14px;font:inherit;text-align:left;cursor:pointer}
+.opt:hover{border-color:var(--pri)}.opt.ok{border-color:var(--ok);background:var(--ok2)}.opt.ko{border-color:var(--ko);background:var(--ko2)}.opt:disabled{cursor:default}
+.fb{display:none;margin:10px 0;padding:10px 12px;border-radius:12px;background:var(--pri2)}.fb.on{display:block}
+.prog{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0}.prog>i{display:block;height:100%;background:var(--pri);width:0;transition:width .3s}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}.stat>div{background:var(--pri2);border-radius:12px;padding:8px;text-align:center}.stat b{display:block;font-size:1.5rem;color:var(--pri)}.stat span{font-size:.8rem;color:var(--mut)}
+.tag{display:inline-block;background:var(--pri2);color:var(--pri);border-radius:99px;padding:1px 12px;font-size:.85rem}
+.big{font-size:3rem;line-height:1}.note{font-size:.85rem;color:var(--mut)}
+.stars{font-size:2rem;letter-spacing:4px}
+@media (max-width:700px){html{font-size:16px}}
+</style></head>
+<body>
+<header><h1>Irakurmena · Comprensión lectora</h1><p>Irakurri, ulertu eta erantzun. Lee, comprende y responde. &middot; </p></header>
+<main id="app"></main>
+<script src="texts-a.js"></script>
+<script src="texts-b.js"></script>
+<script>
+"use strict";
+const TEXTS=window.TEXTS||[];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const S=(()=>{let d={};try{d=JSON.parse(localStorage.getItem("irak-v1"))||{}}catch(e){}d.seen=d.seen||{};d.res=d.res||[];d.lang=d.lang||"eu";return d})();
+const save=()=>{try{localStorage.setItem("irak-v1",JSON.stringify(S))}catch(e){}};
+const UI={
+ eu:{pick:"Aukeratu hizkuntza",rand:"Ausazko testua",read:"Irakurri arretaz. Behar adina aldiz irakur dezakezu.",done:"Irakurrita dut: galderak",again:"Berriro irakurri",listen:"Entzun",stop:"Gelditu",next:"Hurrengoa",q:"Galdera",why:"Zergatik",finish:"Amaitu",score:"Zuzen",help:"Testua berriro irakurri duzu",nextText:"Beste testu bat (ausaz)",home:"Hasiera",texts:"testu",read_:"irakurrita",avg:"batez bestekoa",reset:"Ezabatu aurrerapena",first:"Lehen irakurketan ulertu duzu!",hide:"Testua ezkutatu",back:"Galderetara itzuli"},
+ es:{pick:"Elige idioma",rand:"Texto al azar",read:"Lee con atención. Puedes leerlo todas las veces que necesites.",done:"Ya lo he leído: preguntas",again:"Leer otra vez",listen:"Escuchar",stop:"Parar",next:"Siguiente",q:"Pregunta",why:"Por qué",finish:"Terminar",score:"Aciertos",help:"Has vuelto a leer el texto",nextText:"Otro texto (al azar)",home:"Inicio",texts:"textos",read_:"leídos",avg:"media",reset:"Borrar progreso",first:"¡Lo entendiste a la primera!",hide:"Ocultar texto",back:"Volver a las preguntas"},
+ en:{pick:"Choose language",rand:"Random text",read:"Read carefully. You can read it as many times as you need.",done:"I have read it: questions",again:"Read again",listen:"Listen",stop:"Stop",next:"Next",q:"Question",why:"Why",finish:"Finish",score:"Correct",help:"You read the text again",nextText:"Another text (random)",home:"Home",texts:"texts",read_:"read",avg:"average",reset:"Reset progress",first:"You understood it the first time!",hide:"Hide text",back:"Back to questions"}};
+const VL={eu:"Euskara",es:"Castellano",en:"English (simple)"};
+const TTSL={eu:"eu-ES",es:"es-ES",en:"en-GB"};
+let L=S.lang;
+const t=k=>UI[L][k];
+/* TTS: chunked to avoid cut-offs */
+function speak(text,lang){if(!("speechSynthesis"in window))return;speechSynthesis.cancel();const vs=speechSynthesis.getVoices();const code=TTSL[lang];
+ let v=vs.find(x=>x.lang.replace("_","-")===code)||vs.find(x=>x.lang.toLowerCase().startsWith(code.slice(0,2)));if(!v&&lang==="eu")v=vs.find(x=>x.lang.toLowerCase().startsWith("es"));
+ const parts=text.replace(/\n+/g," ").match(/[^.!?]+[.!?]*/g)||[text];
+ for(const p of parts){const u=new SpeechSynthesisUtterance(p.trim());u.lang=v?v.lang:code;if(v)u.voice=v;u.rate=lang==="en"?.88:.95;speechSynthesis.speak(u)}}
+let cur=null;
+const stop=()=>{if(cur){cur.onerror=null;cur.pause();cur=null}if("speechSynthesis"in window)speechSynthesis.cancel()};
+// recorded audio first (audio/<lang>/<id>.mp3), browser voice as fallback
+function play(x,title,text){stop();const a=new Audio("audio/"+L+"/"+x.id+".mp3");cur=a;a.onerror=()=>speak(title+". "+text,L);a.play().catch(()=>speak(title+". "+text,L))}
+/* ---------- screens ---------- */
+function home(){stop();const n=TEXTS.length,seen=Object.keys(S.seen[L]||{}).length;const r=S.res.filter(x=>x.l===L);const avg=r.length?Math.round(r.reduce((a,x)=>a+x.s/x.n,0)*100/r.length):0;
+ $("#app").innerHTML=`<div class="card"><h2>${t("pick")}</h2><div class="tools">${Object.keys(VL).map(k=>`<button class="b ${k===L?"main":""}" data-lang="${k}">${VL[k]}</button>`).join("")}</div>
+ <div class="stat"><div><b>${n}</b><span>${t("texts")}</span></div><div><b>${seen}/${n}</b><span>${t("read_")}</span></div><div><b>${avg}%</b><span>${t("avg")}</span></div></div>
+ <div class="tools"><button class="b main" id="go">&#127922; ${t("rand")}</button></div>
+ <p class="note">${{eu:"Testua ausaz ateratzen da, ez dakizu zein den. Irakurri, ulertu eta erantzun.",es:"El texto sale al azar, no sabes cuál será. Lee, comprende y responde.",en:"The text is random. Read it, understand it and answer."}[L]}</p></div>
+ <p><button class="b" id="rs">${t("reset")}</button></p>`;
+ $$("[data-lang]").forEach(b=>b.onclick=()=>{L=b.dataset.lang;S.lang=L;save();home()});
+ $("#go").onclick=pick;$("#rs").onclick=()=>{if(confirm("Reset?")){localStorage.removeItem("irak-v1");location.reload()}}}
+function pick(){const seen=S.seen[L]=S.seen[L]||{};let pool=TEXTS.filter(x=>x[L]&&!seen[x.id]);if(!pool.length){S.seen[L]={};pool=TEXTS.filter(x=>x[L])}
+ if(!pool.length)return;const x=pool[Math.random()*pool.length|0];reading(x)}
+function reading(x){const d=x[L];$("#app").innerHTML=`<div class="card"><span class="tag">${x.emoji} ${esc(x.tag[L])}</span><h2>${esc(d.title)}</h2><p class="note">${t("read")}</p>
+ <div class="txt">${d.text.split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</div>
+ <div class="tools"><button class="b" id="ls">&#128266; ${t("listen")}</button><button class="b" id="st">&#9209; ${t("stop")}</button><button class="b main" id="dn">${t("done")} &rarr;</button></div></div><p><button class="b" id="hm">${t("home")}</button></p>`;
+ $("#ls").onclick=()=>play(x,d.title,d.text);$("#st").onclick=stop;$("#hm").onclick=home;$("#dn").onclick=()=>{stop();(S.seen[L]=S.seen[L]||{})[x.id]=1;save();quiz(x,0,0,0)};scrollTo(0,0)}
+function quiz(x,i,score,helps){const d=x[L],qs=d.qs;
+ if(i>=qs.length){S.res.push({id:x.id,l:L,s:score,n:qs.length,h:helps,d:Date.now()});S.res=S.res.slice(-300);save();const stars=score===qs.length?3:score>=qs.length-1?2:score>=Math.ceil(qs.length/2)?1:0;
+  $("#app").innerHTML=`<div class="card"><h2>${esc(d.title)}</h2><p class="stars">${"&#11088;".repeat(stars)||"&#128170;"}</p><div class="stat"><div><b>${score}/${qs.length}</b><span>${t("score")}</span></div></div><p>${helps?t("help")+" ("+helps+")":t("first")}</p>
+  <div class="tools"><button class="b main" id="nx">&#127922; ${t("nextText")}</button><button class="b" id="rl">${t("again")}</button><button class="b" id="hm">${t("home")}</button></div></div>`;
+  $("#nx").onclick=pick;$("#rl").onclick=()=>reading(x);$("#hm").onclick=home;scrollTo(0,0);return}
+ const q=qs[i];const order=shuffle(q.o.map((o,k)=>({o,k})));let done=false;
+ $("#app").innerHTML=`<div class="card"><p class="note">${esc(d.title)} &middot; ${t("q")} ${i+1}/${qs.length}</p><div class="prog"><i style="width:${i*100/qs.length}%"></i></div>
+ <h2 style="color:var(--ink)">${esc(q.q)}</h2><div class="opts">${order.map(o=>`<button class="opt" data-k="${o.k}">${esc(o.o)}</button>`).join("")}</div>
+ <div class="fb" id="fb"></div><div class="tools"><button class="b" id="rd">&#128214; ${t("again")}</button><button class="b main" id="nx" disabled>${i+1<qs.length?t("next"):t("finish")} &rarr;</button></div><div id="txbox"></div></div>`;
+ let h=helps;
+ $("#rd").onclick=()=>{const b=$("#txbox");if(b.innerHTML){b.innerHTML="";$("#rd").innerHTML="&#128214; "+t("again");return}if(!done)h++;b.innerHTML=`<hr><div class="txt">${d.text.split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</div>`;$("#rd").innerHTML="&#128214; "+t("hide")};
+ $$(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=true;const g=+b.dataset.k===q.a;b.classList.add(g?"ok":"ko");if(!g)$$(".opt").find(y=>+y.dataset.k===q.a).classList.add("ok");$$(".opt").forEach(y=>y.disabled=true);
+  const fb=$("#fb");fb.className="fb on";fb.innerHTML=(g?"&#10003; ":"&#10007; ")+`<b>${t("why")}:</b> ${esc(q.w)}`;$("#nx").disabled=false;$("#nx").focus();b.dataset.g=g?1:0});
+ $("#nx").onclick=()=>{const g=$$(".opt").some(y=>y.dataset.g==="1");quiz(x,i+1,score+(g?1:0),h)}}
+home();
+</script>
+<script src="../assets/shell.js" data-subject="lectura"></script>
+</body></html>
