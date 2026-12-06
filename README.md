@@ -23,3 +23,11 @@ Images are public domain / CC0 (credits in `5/ingelesa/unit-2/img/CREDITS.md`). 
 ## Adding a new year
 
 Copy `5/` to e.g. `2/`, replace its content, set `data-year="2"` in its pages' `shell.js` tag, and give it a link in `assets/shell.js` (`YEARS`).
+
+## App install and updates (PWA)
+
+The site is an installable app (`manifest.webmanifest`, `sw.js`). **Before every commit that changes the site run `node tools/build-sw.mjs`**: it regenerates `sw.js` with a new version, so people who installed the app see the "Actualizar / Eguneratu" banner. Audio is cached on first use.
+
+## Mobile navigation
+
+One fixed bottom bar on every page (`assets/appbar.js`): Home, English, Reading, PE, Menu. Each app keeps its own sections in a pill row under the top bar. Language (EU / ES / EU+ES) is global: write texts as `<span class="eu">..</span><span class="es">..</span>`.
