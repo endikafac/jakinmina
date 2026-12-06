@@ -37,11 +37,8 @@ button.b.main{background:var(--pri);color:#fff}button.b.on{background:var(--pri)
 <body>
 <header><h1>Irakurmena · Comprensión lectora</h1><p>Irakurri, ulertu eta erantzun. Lee, comprende y responde. &middot; </p></header>
 <main id="app"></main>
-<script src="texts-a.js"></script>
-<script src="texts-b.js"></script>
-<script src="texts-c.js"></script>
-<script src="texts-d.js"></script>
-<script src="texts-e.js"></script>
+<script src="texts-manifest.js"></script>
+<script>for(const f of window.TEXT_FILES)document.write('<script src="'+f+'"><\/script>')</script>
 <script>
 "use strict";
 const TEXTS=window.TEXTS||[];
@@ -56,7 +53,7 @@ const UI={
  en:{pick:"Choose language",rand:"Random text",read:"Read carefully. You can read it as many times as you need.",done:"I have read it: questions",again:"Read again",listen:"Listen",stop:"Stop",next:"Next",q:"Question",why:"Why",finish:"Finish",score:"Correct",help:"You read the text again",nextText:"Another text (random)",home:"Home",texts:"texts",read_:"read",avg:"average",reset:"Reset progress",first:"You understood it the first time!",hide:"Hide text",back:"Back to questions"}};
 const VL={eu:"Euskara",es:"Castellano",en:"English (simple)"};
 const TTSL={eu:"eu-ES",es:"es-ES",en:"en-GB"};
-let L=S.lang;let LEN=S.len||"all";
+let L=["eu","es","en"].includes(S.lang)?S.lang:"eu";let LEN=S.len||"auto";
 const G=()=>(window.jmLang?window.jmLang():"both");
 const t=k=>{const g=G();return g==="both"?(UI.eu[k]===UI.es[k]?UI.eu[k]:UI.eu[k]+" / "+UI.es[k]):UI[g][k]};
 const both=o=>{const g=G();return g==="both"?o.eu+" / "+o.es:o[g]};
@@ -68,29 +65,34 @@ function speak(text,lang){if(!("speechSynthesis"in window))return;speechSynthesi
  const parts=text.replace(/\n+/g," ").match(/[^.!?]+[.!?]*/g)||[text];
  for(const p of parts){const u=new SpeechSynthesisUtterance(p.trim());u.lang=v?v.lang:code;if(v)u.voice=v;u.rate=lang==="en"?.88:.95;speechSynthesis.speak(u)}}
 let cur=null;
+function ttsP(text,slow,lang){return new Promise(res=>{if(!("speechSynthesis"in window))return res();speechSynthesis.cancel();const vs=speechSynthesis.getVoices();const code=TTSL[lang];let v=vs.find(x=>x.lang.replace("_","-")===code)||vs.find(x=>x.lang.toLowerCase().startsWith(code.slice(0,2)));if(!v&&lang==="eu")v=vs.find(x=>x.lang.toLowerCase().startsWith("es"));const u=new SpeechSynthesisUtterance(text);u.lang=v?v.lang:code;if(v)u.voice=v;u.rate=slow?.6:(lang==="en"?.85:.9);u.onend=res;u.onerror=res;speechSynthesis.speak(u)})}
 const stop=()=>{if(cur){cur.onerror=null;cur.pause();cur=null}if("speechSynthesis"in window)speechSynthesis.cancel()};
 // recorded audio first (audio/<lang>/<id>.mp3), browser voice as fallback
 function play(x,title,text){stop();const a=new Audio("audio/"+L+"/"+x.id+".mp3");cur=a;a.onerror=()=>speak(title+". "+text,L);a.play().catch(()=>speak(title+". "+text,L))}
 /* ---------- screens ---------- */
 function home(){redraw=home;stop();const n=TEXTS.length,seen=Object.keys(S.seen[L]||{}).length;const r=S.res.filter(x=>x.l===L);const avg=r.length?Math.round(r.reduce((a,x)=>a+x.s/x.n,0)*100/r.length):0;
- $("#app").innerHTML=`<div class="card"><h2>${t("pick")}: <span class="note">${both({eu:"testuaren hizkuntza",es:"idioma del texto"})}</span></h2><div class="tools">${Object.keys(VL).map(k=>`<button class="b ${k===L?"main":""}" data-lang="${k}">${VL[k]}</button>`).join("")}</div>
+ $("#app").innerHTML=`<div class="card"><h2>${t("pick")}: <span class="note">${both({eu:"testuaren hizkuntza",es:"idioma del texto"})}</span></h2><div class="tools">${Object.keys(VL).map(k=>`<button class="b ${k===L?"main":""}" data-tl="${k}">${VL[k]}</button>`).join("")}</div>
  <div class="stat"><div><b>${n}</b><span>${t("texts")}</span></div><div><b>${seen}/${n}</b><span>${t("read_")}</span></div><div><b>${avg}%</b><span>${t("avg")}</span></div></div>
- <div class="tools"><b>${both({eu:"Luzera:",es:"Longitud:"})}</b>${[["all",{eu:"Denak",es:"Todos"}],["long",{eu:"Luzeak",es:"Largos"}],["short",{eu:"Laburrak",es:"Cortos"}]].map(([k,o])=>`<button class="b ${k===LEN?"main":""}" data-len="${k}">${both(o)}</button>`).join("")}</div>
+ <div class="tools"><b>${both({eu:"Luzera:",es:"Longitud:"})}</b>${[["auto",{eu:"Laburrak lehenik",es:"Primero cortos"}],["short",{eu:"Laburrak",es:"Cortos"}],["long",{eu:"Luzeak",es:"Largos"}],["all",{eu:"Denak",es:"Todos"}]].map(([k,o])=>`<button class="b ${k===LEN?"main":""}" data-len="${k}">${both(o)}</button>`).join("")}</div>
  <div class="tools"><button class="b main" id="go">&#127922; ${t("rand")}</button></div>
  <p class="note">${both({eu:"Testua ausaz ateratzen da, ez dakizu zein den. Irakurri, ulertu eta erantzun.",es:"El texto sale al azar, no sabes cuál será. Lee, comprende y responde."})}</p></div>
  <p><button class="b" id="rs">${t("reset")}</button></p>`;
- $$("[data-lang]").forEach(b=>b.onclick=()=>{L=b.dataset.lang;S.lang=L;save();home()});
+ $$("[data-tl]").forEach(b=>b.onclick=()=>{L=b.dataset.tl;S.lang=L;save();home()});
  $$("[data-len]").forEach(b=>b.onclick=()=>{LEN=b.dataset.len;S.len=LEN;save();home()});$("#go").onclick=pick;$("#rs").onclick=()=>{if(confirm("Reset?")){localStorage.removeItem("irak-v1");location.reload()}}}
-function pick(){const seen=S.seen[L]=S.seen[L]||{};const okLen=x=>x[L]&&(LEN==="all"||(LEN==="long")===(x.len==="long"));let pool=TEXTS.filter(x=>okLen(x)&&!seen[x.id]);if(!pool.length){S.seen[L]={};pool=TEXTS.filter(okLen)}
+function pick(){const seen=S.seen[L]=S.seen[L]||{};const isL=x=>x.len==="long";const okLen=x=>x[L]&&(LEN==="all"||LEN==="auto"||(LEN==="long")===isL(x));let pool=TEXTS.filter(x=>okLen(x)&&!seen[x.id]);
+ if(LEN==="auto"){const sh=pool.filter(x=>!isL(x));if(sh.length)pool=sh}
+ if(!pool.length){S.seen[L]={};pool=TEXTS.filter(okLen);if(LEN==="auto"){const sh=pool.filter(x=>!isL(x));if(sh.length)pool=sh}}
  if(!pool.length)return;const x=pool[Math.random()*pool.length|0];reading(x)}
 function reading(x){redraw=()=>reading(x);const d=x[L];$("#app").innerHTML=`<div class="card"><span class="tag">${x.emoji} ${esc(x.tag[L])}</span><h2>${esc(d.title)}</h2><p class="note">${t("read")}</p>
  <div class="txt">${d.text.split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</div>
  <div class="tools"><button class="b" id="ls">&#128266; ${t("listen")}</button><button class="b" id="st">&#9209; ${t("stop")}</button><button class="b main" id="dn">${t("done")} &rarr;</button></div></div><p><button class="b" id="hm">${t("home")}</button></p>`;
  $("#ls").onclick=()=>play(x,d.title,d.text);$("#st").onclick=stop;$("#hm").onclick=home;$("#dn").onclick=()=>{stop();(S.seen[L]=S.seen[L]||{})[x.id]=1;save();quiz(x,0,0,0)};scrollTo(0,0)}
 function quiz(x,i,score,helps){const d=x[L],qs=d.qs;
- if(i>=qs.length){S.res.push({id:x.id,l:L,s:score,n:qs.length,h:helps,d:Date.now()});S.res=S.res.slice(-300);save();const stars=score===qs.length?3:score>=qs.length-1?2:score>=Math.ceil(qs.length/2)?1:0;
+ if(i>=qs.length){S.res.push({id:x.id,l:L,s:score,n:qs.length,h:helps,d:Date.now()});S.res=S.res.slice(-300);save();if(window.JM&&score/qs.length>=.8){JM.xp(10);JM.celebrate()}const stars=score===qs.length?3:score>=qs.length-1?2:score>=Math.ceil(qs.length/2)?1:0;
   $("#app").innerHTML=`<div class="card"><h2>${esc(d.title)}</h2><p class="stars">${"&#11088;".repeat(stars)||"&#128170;"}</p><div class="stat"><div><b>${score}/${qs.length}</b><span>${t("score")}</span></div></div><p>${helps?t("help")+" ("+helps+")":t("first")}</p>
-  <div class="tools"><button class="b main" id="nx">&#127922; ${t("nextText")}</button><button class="b" id="rl">${t("again")}</button><button class="b" id="hm">${t("home")}</button></div></div>`;
+  <div class="tools"><button class="b main" id="nx">&#127922; ${t("nextText")}</button><button class="b" id="rl">${t("again")}</button><button class="b" id="hm">${t("home")}</button></div></div>
+  <div class="card"><h2>&#9997;&#65039; ${both({eu:"Paperean egin",es:"Hazlo en papel"})}</h2><p>${both({eu:"Idatzi koadernoan testuaren laburpena 2 esaldiatan, begiratu gabe.",es:"Escribe en tu cuaderno un resumen del texto en 2 frases, sin mirar."})}</p><div class="tools"><button class="b main" id="pdb">${both({eu:"Testuaren dictatua",es:"Dictado del texto"})}</button></div><div id="pdbox"></div></div>`;
+  $("#pdb").onclick=()=>{if(!window.JM)return;const sents=(d.text.split("\n").join(" ").match(/[^.!?]+[.!?]/g)||[]).map(s=>s.trim()).slice(0,5);$("#pdbox").innerHTML="";JM.paperDictation($("#pdbox"),{title:both({eu:"Testuaren dictatua",es:"Dictado del texto"}),items:sents.map(s=>({say:s,show:s})),speak:(tx,slow)=>ttsP(tx,slow,L),pause:12})};
   $("#nx").onclick=pick;$("#rl").onclick=()=>reading(x);$("#hm").onclick=home;scrollTo(0,0);return}
  const q=qs[i];const order=shuffle(q.o.map((o,k)=>({o,k})));let done=false;
  $("#app").innerHTML=`<div class="card"><p class="note">${esc(d.title)} &middot; ${t("q")} ${i+1}/${qs.length}</p><div class="prog"><i style="width:${i*100/qs.length}%"></i></div>
@@ -98,7 +100,7 @@ function quiz(x,i,score,helps){const d=x[L],qs=d.qs;
  <div class="fb" id="fb"></div><div class="tools"><button class="b" id="rd">&#128214; ${t("again")}</button><button class="b main" id="nx" disabled>${i+1<qs.length?t("next"):t("finish")} &rarr;</button></div><div id="txbox"></div></div>`;
  let h=helps;
  $("#rd").onclick=()=>{const b=$("#txbox");if(b.innerHTML){b.innerHTML="";$("#rd").innerHTML="&#128214; "+t("again");return}if(!done)h++;b.innerHTML=`<hr><div class="txt">${d.text.split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</div>`;$("#rd").innerHTML="&#128214; "+t("hide")};
- $$(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=true;const g=+b.dataset.k===q.a;b.classList.add(g?"ok":"ko");if(!g)$$(".opt").find(y=>+y.dataset.k===q.a).classList.add("ok");$$(".opt").forEach(y=>y.disabled=true);
+ $$(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=true;const g=+b.dataset.k===q.a;if(g&&window.JM)JM.xp(3);b.classList.add(g?"ok":"ko");if(!g)$$(".opt").find(y=>+y.dataset.k===q.a).classList.add("ok");$$(".opt").forEach(y=>y.disabled=true);
   const fb=$("#fb");fb.className="fb on";fb.innerHTML=(g?"&#10003; ":"&#10007; ")+`<b>${t("why")}:</b> ${esc(q.w)}`;$("#nx").disabled=false;$("#nx").focus();b.dataset.g=g?1:0});
  $("#nx").onclick=()=>{const g=$$(".opt").some(y=>y.dataset.g==="1");quiz(x,i+1,score+(g?1:0),h)}}
 home();

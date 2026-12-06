@@ -1,0 +1,2 @@
+// List every texts file here; the reading page loads them all. New batches: add the file name to this list.
+window.TEXT_FILES=["texts-a.js","texts-b.js","texts-c.js","texts-d.js","texts-e.js"];

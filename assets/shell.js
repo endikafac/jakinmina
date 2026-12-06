@@ -67,5 +67,6 @@
   }
   lb.onclick = (e) => { const b = e.target.closest("button"); if (b) applyLang(b.dataset.l, true); };
   applyLang(lang, false);
+  const kit = document.createElement("script"); kit.src = base + "assets/kit.js"; document.head.append(kit);
   const theme = document.createElement("meta"); theme.name = "theme-color"; theme.content = S ? S.c : "#17202e"; document.head.append(theme);
 })();
