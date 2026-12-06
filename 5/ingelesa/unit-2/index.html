@@ -3,7 +3,6 @@
 <title>Ingelesa · English practice</title>
 <meta name="theme-color" content="#1d5fd1">
 <link rel="icon" type="image/png" href="../../../assets/icon-192.png">
-<meta name="description" content="Ingelesa: hiztegia, dictadoa, idiomak eta gramatika. Inglés: vocabulario, dictado, idioms y gramática.">
 <style>
 :root{--bg:#f6f8fb;--card:#fff;--ink:#17202e;--mut:#5a6678;--pri:#1d5fd1;--pri2:#e6eefc;--acc:#e8590c;--line:#dde3ec;--ok:#1b8a3a;--ok2:#e4f6e9;--ko:#c92a2a;--ko2:#fdeaea}
 @media (prefers-color-scheme:dark){:root{--bg:#10151d;--card:#18202b;--ink:#e8edf4;--mut:#9aa7b8;--pri:#6ea0ff;--pri2:#18263f;--acc:#ff9a52;--line:#2a3544;--ok:#51cf66;--ok2:#14301b;--ko:#ff6b6b;--ko2:#351a1a}}
@@ -93,8 +92,15 @@ section.pg{display:none}section.pg.on{display:block}
 #vnote{display:none;background:#fff3cd;color:#664d03;padding:8px 12px;font-size:.85rem}
 .ok{color:var(--ok)}.ko{color:var(--ko)}
 @media (max-width:700px){html{font-size:16px}.grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
-</style></head>
-<body data-l="both">
+</style><meta name="description" content="Practica el vocabulario con fotos, dictado, ordenar letras, quiz, gramática e idioms.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Jakin-mina">
+<meta property="og:title" content="Unit 2: At the safari park · Jakin-mina"><meta property="og:description" content="Practica el vocabulario con fotos, dictado, ordenar letras, quiz, gramática e idioms.">
+<meta property="og:url" content="https://endikafac.github.io/jakinmina/5/ingelesa/unit-2/"><meta property="og:image" content="https://endikafac.github.io/jakinmina/assets/og-ingles.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Unit 2: At the safari park · Jakin-mina">
+<meta property="og:locale" content="eu_ES"><meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Unit 2: At the safari park · Jakin-mina"><meta name="twitter:description" content="Practica el vocabulario con fotos, dictado, ordenar letras, quiz, gramática e idioms."><meta name="twitter:image" content="https://endikafac.github.io/jakinmina/assets/og-ingles.jpg">
+</head>
+<body data-l="both" data-lang="both">
 <header><h1>Ingelesa · English</h1><p>Unit 2: At the safari park &middot; <span class="eu">Entzun, idatzi eta buruz ikasi.</span><span class="es">Escucha, escribe y memoriza.</span> &middot; <a href="../">&larr; Ingelesa</a></p></header>
 <div id="vnote"></div>
 <div class="bar">
@@ -222,7 +228,6 @@ $("#nav").innerHTML=PAGES.map(([k,t])=>`<button data-p="${k}">${t}</button>`).jo
 function go(k){$$(".pg").forEach(p=>p.classList.toggle("on",p.id==="p-"+k));$$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.p===k));scrollTo(0,0);stopAll();(R[k]||(()=>{}))();location.hash=k}
 $("#nav").onclick=e=>{const b=e.target.closest("button");if(b)go(b.dataset.p)};
 $("#lang").onclick=e=>{const b=e.target.closest("button");if(!b)return;document.body.dataset.l=b.dataset.l;$$("#lang button").forEach(x=>x.classList.toggle("on",x===b));D.lang=b.dataset.l;store.save()};
-if(D.lang){document.body.dataset.l=D.lang;$$("#lang button").forEach(x=>x.classList.toggle("on",x.dataset.l===D.lang))}
 document.addEventListener("click",e=>{const s=e.target.closest("[data-say]");if(s){e.stopPropagation();say(s.dataset.say,+s.dataset.rate||.9)}});
 function setPicker(id,onchange){const ids=D.sel||SETSV().map(s=>s.id);
  return `<div class="sets" id="${id}">${SETSV().map(s=>`<label><input type="checkbox" value="${s.id}" ${ids.includes(s.id)?"checked":""}>${esc(s.title)}</label>`).join("")}</div>`}

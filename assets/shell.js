@@ -24,6 +24,9 @@
   .sitebar a.soon{opacity:.55}
   .sitebar .row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1}
   .sitebar .row::-webkit-scrollbar{display:none}
+  .jmlang{display:flex;margin-left:auto}.jmlang button{border:1px solid #ffffff55;background:transparent;color:#fff;padding:5px 11px;cursor:pointer;font:inherit;font-size:13px;font-weight:700}.jmlang button:first-child{border-radius:99px 0 0 99px}.jmlang button:last-child{border-radius:0 99px 99px 0}.jmlang button.on{background:#fff;color:#17202e}
+  .bar .lang,#lang{display:none!important}
+  [data-l=eu] .es,[data-l=es] .eu{display:none}
   .ls-head{padding:18px 16px;color:#fff}.ls-head h1{margin:0;font-size:1.5rem}.ls-head p{margin:4px 0 0;opacity:.92}
   .ls-main{max-width:900px;margin:0 auto;padding:16px clamp(12px,3vw,28px) 60px;font:17px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
   .ls-ev{margin:22px 0 6px;font-size:1.15rem;border-bottom:3px solid var(--c);padding-bottom:4px;display:inline-block}
@@ -48,5 +51,21 @@
         (ev.topics.length ? ev.topics.map((t) => `<a class="ls-card ${t.soon ? "soon" : ""}" href="${t.href || "#"}"><span class="em">${t.e}</span><b>${t.title}</b><span class="d">${t.desc || ""}</span></a>`).join("") : `<div class="ls-card soon"><span class="em">⏳</span><b>Laster / Próximamente</b></div>`) + `</div>`).join("") + `</div>`;
     nav.after(main);
   }
+  // Shared language setting (EU / ES / EU+ES), default EU+ES, remembered across all pages
+  const LK = "jm-lang"; let lang = "both";
+  try { lang = localStorage.getItem(LK) || "both"; } catch (e) {}
+  const lb = document.createElement("div"); lb.className = "jmlang";
+  lb.innerHTML = '<button data-l="eu">EU</button><button data-l="es">ES</button><button data-l="both">EU+ES</button>';
+  nav.append(lb);
+  window.jmLang = () => lang;
+  function applyLang(l, user) {
+    lang = l; document.body.dataset.lang = l; document.body.dataset.l = l;
+    lb.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.l === l));
+    if (user) { try { localStorage.setItem(LK, l); } catch (e) {} }
+    if (typeof window.setLang === "function") { try { window.setLang(l); } catch (e) {} }
+    window.dispatchEvent(new CustomEvent("jm-lang", { detail: l }));
+  }
+  lb.onclick = (e) => { const b = e.target.closest("button"); if (b) applyLang(b.dataset.l, true); };
+  applyLang(lang, false);
   const theme = document.createElement("meta"); theme.name = "theme-color"; theme.content = S ? S.c : "#17202e"; document.head.append(theme);
 })();

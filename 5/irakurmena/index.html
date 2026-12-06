@@ -26,12 +26,22 @@ button.b.main{background:var(--pri);color:#fff}button.b.on{background:var(--pri)
 .big{font-size:3rem;line-height:1}.note{font-size:.85rem;color:var(--mut)}
 .stars{font-size:2rem;letter-spacing:4px}
 @media (max-width:700px){html{font-size:16px}}
-</style></head>
+</style><meta name="description" content="Textos al azar con preguntas, en euskera, castellano e inglés sencillo.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Jakin-mina">
+<meta property="og:title" content="Irakurmena · Comprensión lectora"><meta property="og:description" content="Textos al azar con preguntas, en euskera, castellano e inglés sencillo.">
+<meta property="og:url" content="https://endikafac.github.io/jakinmina/5/irakurmena/"><meta property="og:image" content="https://endikafac.github.io/jakinmina/assets/og-lectura.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Irakurmena · Comprensión lectora">
+<meta property="og:locale" content="eu_ES"><meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Irakurmena · Comprensión lectora"><meta name="twitter:description" content="Textos al azar con preguntas, en euskera, castellano e inglés sencillo."><meta name="twitter:image" content="https://endikafac.github.io/jakinmina/assets/og-lectura.jpg">
+</head>
 <body>
 <header><h1>Irakurmena · Comprensión lectora</h1><p>Irakurri, ulertu eta erantzun. Lee, comprende y responde. &middot; </p></header>
 <main id="app"></main>
 <script src="texts-a.js"></script>
 <script src="texts-b.js"></script>
+<script src="texts-c.js"></script>
+<script src="texts-d.js"></script>
+<script src="texts-e.js"></script>
 <script>
 "use strict";
 const TEXTS=window.TEXTS||[];
@@ -46,8 +56,12 @@ const UI={
  en:{pick:"Choose language",rand:"Random text",read:"Read carefully. You can read it as many times as you need.",done:"I have read it: questions",again:"Read again",listen:"Listen",stop:"Stop",next:"Next",q:"Question",why:"Why",finish:"Finish",score:"Correct",help:"You read the text again",nextText:"Another text (random)",home:"Home",texts:"texts",read_:"read",avg:"average",reset:"Reset progress",first:"You understood it the first time!",hide:"Hide text",back:"Back to questions"}};
 const VL={eu:"Euskara",es:"Castellano",en:"English (simple)"};
 const TTSL={eu:"eu-ES",es:"es-ES",en:"en-GB"};
-let L=S.lang;
-const t=k=>UI[L][k];
+let L=S.lang;let LEN=S.len||"all";
+const G=()=>(window.jmLang?window.jmLang():"both");
+const t=k=>{const g=G();return g==="both"?(UI.eu[k]===UI.es[k]?UI.eu[k]:UI.eu[k]+" / "+UI.es[k]):UI[g][k]};
+const both=o=>{const g=G();return g==="both"?o.eu+" / "+o.es:o[g]};
+let redraw=()=>{};
+addEventListener("jm-lang",()=>redraw());
 /* TTS: chunked to avoid cut-offs */
 function speak(text,lang){if(!("speechSynthesis"in window))return;speechSynthesis.cancel();const vs=speechSynthesis.getVoices();const code=TTSL[lang];
  let v=vs.find(x=>x.lang.replace("_","-")===code)||vs.find(x=>x.lang.toLowerCase().startsWith(code.slice(0,2)));if(!v&&lang==="eu")v=vs.find(x=>x.lang.toLowerCase().startsWith("es"));
@@ -58,17 +72,18 @@ const stop=()=>{if(cur){cur.onerror=null;cur.pause();cur=null}if("speechSynthesi
 // recorded audio first (audio/<lang>/<id>.mp3), browser voice as fallback
 function play(x,title,text){stop();const a=new Audio("audio/"+L+"/"+x.id+".mp3");cur=a;a.onerror=()=>speak(title+". "+text,L);a.play().catch(()=>speak(title+". "+text,L))}
 /* ---------- screens ---------- */
-function home(){stop();const n=TEXTS.length,seen=Object.keys(S.seen[L]||{}).length;const r=S.res.filter(x=>x.l===L);const avg=r.length?Math.round(r.reduce((a,x)=>a+x.s/x.n,0)*100/r.length):0;
- $("#app").innerHTML=`<div class="card"><h2>${t("pick")}</h2><div class="tools">${Object.keys(VL).map(k=>`<button class="b ${k===L?"main":""}" data-lang="${k}">${VL[k]}</button>`).join("")}</div>
+function home(){redraw=home;stop();const n=TEXTS.length,seen=Object.keys(S.seen[L]||{}).length;const r=S.res.filter(x=>x.l===L);const avg=r.length?Math.round(r.reduce((a,x)=>a+x.s/x.n,0)*100/r.length):0;
+ $("#app").innerHTML=`<div class="card"><h2>${t("pick")}: <span class="note">${both({eu:"testuaren hizkuntza",es:"idioma del texto"})}</span></h2><div class="tools">${Object.keys(VL).map(k=>`<button class="b ${k===L?"main":""}" data-lang="${k}">${VL[k]}</button>`).join("")}</div>
  <div class="stat"><div><b>${n}</b><span>${t("texts")}</span></div><div><b>${seen}/${n}</b><span>${t("read_")}</span></div><div><b>${avg}%</b><span>${t("avg")}</span></div></div>
+ <div class="tools"><b>${both({eu:"Luzera:",es:"Longitud:"})}</b>${[["all",{eu:"Denak",es:"Todos"}],["long",{eu:"Luzeak",es:"Largos"}],["short",{eu:"Laburrak",es:"Cortos"}]].map(([k,o])=>`<button class="b ${k===LEN?"main":""}" data-len="${k}">${both(o)}</button>`).join("")}</div>
  <div class="tools"><button class="b main" id="go">&#127922; ${t("rand")}</button></div>
- <p class="note">${{eu:"Testua ausaz ateratzen da, ez dakizu zein den. Irakurri, ulertu eta erantzun.",es:"El texto sale al azar, no sabes cuál será. Lee, comprende y responde.",en:"The text is random. Read it, understand it and answer."}[L]}</p></div>
+ <p class="note">${both({eu:"Testua ausaz ateratzen da, ez dakizu zein den. Irakurri, ulertu eta erantzun.",es:"El texto sale al azar, no sabes cuál será. Lee, comprende y responde."})}</p></div>
  <p><button class="b" id="rs">${t("reset")}</button></p>`;
  $$("[data-lang]").forEach(b=>b.onclick=()=>{L=b.dataset.lang;S.lang=L;save();home()});
- $("#go").onclick=pick;$("#rs").onclick=()=>{if(confirm("Reset?")){localStorage.removeItem("irak-v1");location.reload()}}}
-function pick(){const seen=S.seen[L]=S.seen[L]||{};let pool=TEXTS.filter(x=>x[L]&&!seen[x.id]);if(!pool.length){S.seen[L]={};pool=TEXTS.filter(x=>x[L])}
+ $$("[data-len]").forEach(b=>b.onclick=()=>{LEN=b.dataset.len;S.len=LEN;save();home()});$("#go").onclick=pick;$("#rs").onclick=()=>{if(confirm("Reset?")){localStorage.removeItem("irak-v1");location.reload()}}}
+function pick(){const seen=S.seen[L]=S.seen[L]||{};const okLen=x=>x[L]&&(LEN==="all"||(LEN==="long")===(x.len==="long"));let pool=TEXTS.filter(x=>okLen(x)&&!seen[x.id]);if(!pool.length){S.seen[L]={};pool=TEXTS.filter(okLen)}
  if(!pool.length)return;const x=pool[Math.random()*pool.length|0];reading(x)}
-function reading(x){const d=x[L];$("#app").innerHTML=`<div class="card"><span class="tag">${x.emoji} ${esc(x.tag[L])}</span><h2>${esc(d.title)}</h2><p class="note">${t("read")}</p>
+function reading(x){redraw=()=>reading(x);const d=x[L];$("#app").innerHTML=`<div class="card"><span class="tag">${x.emoji} ${esc(x.tag[L])}</span><h2>${esc(d.title)}</h2><p class="note">${t("read")}</p>
  <div class="txt">${d.text.split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</div>
  <div class="tools"><button class="b" id="ls">&#128266; ${t("listen")}</button><button class="b" id="st">&#9209; ${t("stop")}</button><button class="b main" id="dn">${t("done")} &rarr;</button></div></div><p><button class="b" id="hm">${t("home")}</button></p>`;
  $("#ls").onclick=()=>play(x,d.title,d.text);$("#st").onclick=stop;$("#hm").onclick=home;$("#dn").onclick=()=>{stop();(S.seen[L]=S.seen[L]||{})[x.id]=1;save();quiz(x,0,0,0)};scrollTo(0,0)}
