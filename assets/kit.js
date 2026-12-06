@@ -46,12 +46,13 @@
   }
   function openModal() {
     const l = level(); const next = LEVELS.find((x) => x[0] > P.xp);
+    let learned = 0, texts = 0;
+    try { const ing = JSON.parse(localStorage.getItem("ing-v1") || "{}"); learned = Object.values(ing.box || {}).filter((x) => x.b >= 3).length; texts = ((JSON.parse(localStorage.getItem("irak-v1") || "{}")).res || []).length; } catch (e) {}
     const m = document.createElement("div"); m.className = "jmmodal";
     m.innerHTML = `<div><h3>${l[1]} ${t(l[2], l[3])}</h3>
-      <p>⭐ ${P.xp} ${t("puntu", "puntos")}${next ? " &middot; " + t("hurrengora", "siguiente nivel") + ": " + next[0] : ""}<br>🔥 ${P.streak.n || 0} ${t("egun jarraian", "días seguidos")}<br>⏱ ${Math.round(day().min)} ${t("minutu gaur", "minutos hoy")}</p>
+      <p>⭐ ${P.xp} ${t("puntu", "puntos")}${next ? " &middot; " + t("hurrengora", "siguiente nivel") + ": " + next[0] : ""}<br>🔥 ${P.streak.n || 0} ${t("egun jarraian", "días seguidos")}<br>⏱ ${Math.round(day().min)} ${t("minutu gaur", "minutos hoy")}<br>🦁 ${learned} ${t("hitz ikasi dituzu", "palabras aprendidas")}<br>📖 ${texts} ${t("testu irakurri dituzu", "textos leídos")}</p>
       <p><b>${t("Gomendioa", "Consejo")}:</b> ${t("egunero 15-30 minutu, hobe egunero apur bat ordu bat batean baino. Ikasi ondoren, atseden hartu.", "15-30 minutos cada día; mejor un poco cada día que una hora de golpe. Descansa entre sesiones.")}</p>
       <p>✍️ ${t("Idatzi paperean eta egin dictado bat, ikasgelan bezala.", "Escribe en papel y haz un dictado, como en clase.")}</p>
-      <p><a href="${(window.SITE_BASE || "/")}progreso/" style="color:#1d5fd1;font-weight:700">📊 ${t("Nire aurrerapena eta kopia", "Mi progreso y copia de seguridad")}</a></p>
       <button>${t("Ados", "Vale")}</button></div>`;
     m.onclick = (e) => { if (e.target === m || e.target.tagName === "BUTTON") m.remove(); };
     document.body.append(m);
@@ -144,15 +145,5 @@
     intro();
     return { stop: () => { stop = true; } };
   }
-  /* backup reminder: gentle, at most once a day, only after some real progress */
-  function remindBackup() {
-    const dk = ymd(new Date());
-    if (!P.xp || P.xp < 40 || P.remind === dk || location.pathname.includes("/progreso")) return;
-    if (P.lastBackup && Date.now() - P.lastBackup < 7 * 864e5) return;
-    if (day().min < 3) return;
-    P.remind = dk; save(true);
-    banner(`<b>💾 ${t("Gorde zure aurrerapena", "Guarda tu progreso")}</b>${t("Kopia bat gordetzen baduzu, ez duzu ezer galduko mugikorra aldatzen baduzu.", "Si guardas una copia, no perderás nada si cambias de móvil.")}<br><button onclick="location.href='${(window.SITE_BASE || "/")}progreso/'">${t("Gorde orain", "Guardar ahora")}</button><button style="background:#e5e7eb;color:#374151">${t("Gero", "Luego")}</button>`);
-  }
-  setInterval(remindBackup, 20000);
-  window.JM = { xp, celebrate, t, toast, paperDictation, level, getProf: () => P, markBackup: () => { P.lastBackup = Date.now(); save(true); drawChip(); } };
+  window.JM = { xp, celebrate, t, toast, paperDictation, level, getProf: () => P };
 })();
