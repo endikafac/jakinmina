@@ -6,7 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 const ROOT = path.resolve(import.meta.dirname, "..");
-const SKIP_DIRS = new Set([".git", "node_modules", "tools", "audio"]);
+const SKIP_DIRS = new Set([".git", "node_modules", "tools", "audio", "descargas"]);
 const SKIP_FILES = new Set(["sw.js", "README.md", "LAST_SESSION.md", ".gitignore"]);
 const files = [];
 (function walk(d) {

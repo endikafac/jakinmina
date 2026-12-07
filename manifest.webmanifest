@@ -17,6 +17,7 @@
   "shortcuts": [
     { "name": "Ingelesa · Inglés", "url": "5/ingelesa/unit-2/", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
     { "name": "Irakurmena · Lectura", "url": "5/irakurmena/", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Atletismoa", "url": "5/atletismoa/", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] }
+    { "name": "Atletismoa", "url": "5/atletismoa/", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Taula periodikoa · Tabla periódica", "url": "2/taula-periodikoa/", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] }
   ]
 }

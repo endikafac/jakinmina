@@ -10,6 +10,7 @@ Every page shares the same top menu (`assets/shell.js`); each subject has its ow
 | `5/irakurmena/` | Reading comprehension (EU / ES / simple EN), random texts with questions | purple |
 | `5/gorputza/` + `5/atletismoa/` | Physical Education (athletics) | green |
 | `5/inguru/` | Environment (coming soon) | orange |
+| `2/taula-periodikoa/` | 2nd grade: periodic table for kids (copy of `endikafac/tabla-periodica`, which stays online unchanged) | teal |
 
 ## Adding content
 

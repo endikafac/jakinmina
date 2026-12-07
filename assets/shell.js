@@ -7,7 +7,7 @@
   const cur = me.dataset.subject || "";
   const year = me.dataset.year || "";
   const yroot = year ? base + year + "/" : base;
-  const YEARS = [{ y: "5", t: "5. maila", e: "🎒", h: base + "5/" }, { y: "2", t: "2. maila", e: "🧸", h: null }];
+  const YEARS = [{ y: "5", t: "5. maila", e: "🎒", h: base + "5/", subj: ["ingles", "lectura", "ef", "inguru"] }, { y: "2", t: "2. maila", e: "🧸", h: base + "2/", subj: ["tabla"] }];
   const bi = (o) => (typeof o === "string" ? o : `<span class="eu">${o.eu}</span><span class="es">${o.es}</span>`);
   window.jmBi = bi;
   const bl = (o) => (typeof o === "string" ? o : `<span class="bl">${bi(o)}</span>`);
@@ -16,7 +16,10 @@
     { k: "lectura", t: "Irakurmena", es: "Lectura", e: "📖", c: "#7b3fe4", h: "irakurmena/" },
     { k: "ef", t: "Gorputz Hezkuntza", es: "Ed. Física", e: "🏃", c: "#0d6e5b", h: "gorputza/" },
     { k: "inguru", t: "Inguru", es: "Conocimiento", e: "🌍", c: "#c2410c", h: "inguru/" },
+    { k: "tabla", t: "Taula periodikoa", es: "Tabla periódica", e: "🧪", c: "#0891b2", h: "taula-periodikoa/" },
   ];
+  const ysubj = (yy) => { const Y = YEARS.find((o) => o.y === yy); return Y ? SUBJ.filter((s) => Y.subj.includes(s.k)) : SUBJ; };
+  window.SITE_YEAR_SUBJ = ysubj;
   window.SITE_SUBJECTS = SUBJ; window.SITE_BASE = base; window.SITE_YEARS = YEARS;
   const css = `
   .sitebar .back,.sitebar .ptitle{display:none}
@@ -48,7 +51,7 @@
   [data-l=eu] .eu+.es:before,[data-l=es] .eu+.es:before{content:""}`; document.head.append(st);
   const nav = document.createElement("nav"); nav.className = "sitebar";
   nav.innerHTML = `<a class="brand" href="${base}">🚀 Jakin-mina</a>` + `<div class="row">` + (year ? `<a href="${yroot}" style="--c:#475569">${(YEARS.find((y) => y.y === year) || {}).e || "🎒"} ${year}. maila</a>` : "") +
-    (year ? SUBJ.map((s) => `<a class="${s.k === cur ? "on" : ""}" style="--c:${s.c}" href="${yroot}${s.h}">${s.e} ${bi({ eu: s.t, es: s.es })}</a>`).join("") : YEARS.map((y) => `<a class="${y.h ? "" : "soon"}" href="${y.h || "#"}">${y.e} ${y.t}${y.h ? "" : " · laster"}</a>`).join("")) + `</div>`;
+    (year ? ysubj(year).map((s) => `<a class="${s.k === cur ? "on" : ""}" style="--c:${s.c}" href="${yroot}${s.h}">${s.e} ${bi({ eu: s.t, es: s.es })}</a>`).join("") : YEARS.map((y) => `<a class="${y.h ? "" : "soon"}" href="${y.h || "#"}">${y.e} ${y.t}${y.h ? "" : " · laster"}</a>`).join("")) + `</div>`;
   document.body.prepend(nav);
   // app-like head: manifest, icons, iOS standalone, safe areas
   document.querySelectorAll('link[rel="manifest"],link[rel="apple-touch-icon"],link[rel="icon"],meta[name="theme-color"]').forEach((l) => l.remove());
@@ -62,7 +65,7 @@
   {
     const S0 = SUBJ.find((x) => x.k === cur);
     const back = window.APP_BACK || (window.LANDING ? yroot : (year && !cur ? base : ""));
-    const pt = document.createElement("span"); pt.className = "ptitle"; pt.innerHTML = window.APP_TITLE ? bi(window.APP_TITLE) : S0 ? S0.e + " " + bi({ eu: S0.t, es: S0.es }) : (year ? "🎒 " + year + ". maila" : "🚀 Jakin-mina");
+    const pt = document.createElement("span"); pt.className = "ptitle"; pt.innerHTML = window.APP_TITLE ? bi(window.APP_TITLE) : S0 ? S0.e + " " + bi({ eu: S0.t, es: S0.es }) : (year ? ((YEARS.find((o) => o.y === year) || {}).e || "🎒") + " " + year + ". maila" : "🚀 Jakin-mina");
     nav.prepend(pt);
     if (back) { const bk = document.createElement("a"); bk.className = "back"; bk.href = back; bk.textContent = "‹"; bk.setAttribute("aria-label", "Back"); nav.prepend(bk); }
     nav.style.setProperty("--sc", S0 ? S0.c : "#17202e");

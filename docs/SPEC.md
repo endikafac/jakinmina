@@ -21,6 +21,9 @@ index.html                year picker (5., 2. maila ...)
   irakurmena/             reading comprehension (60 texts x EU/ES/EN, texts-*.js + texts-manifest.js)
   gorputza/ atletismoa/   PE landing and the athletics app
   inguru/                 environment (placeholder)
+2/                        2nd grade
+  index.html              subjects of the year
+  taula-periodikoa/       periodic table for kids, copy of endikafac/tabla-periodica (see NOTICE.md)
 assets/shell.js           shared top bar, landing renderer, i18n helpers, PWA head tags
 assets/appbar.js          fixed mobile bottom bar + menu sheet (same on every page)
 assets/kit.js             points, streak, study-time advice, paper dictation, read-only summary (tap the points chip)
@@ -29,7 +32,7 @@ sw.js / manifest.webmanifest   generated / PWA files
 tools/build-sw.mjs        regenerates sw.js (run before every commit that changes the site)
 ```
 
-Subject colours: English blue, Reading purple, PE green, Inguru orange. Same menu on every page.
+Subject colours: English blue, Reading purple, PE green, Inguru orange, Periodic table teal. Each year has its own subject list (`YEARS[].subj` in `assets/shell.js`); the mobile bottom bar shows the courses on the home page and the year's subjects inside a course. Same menu on every page.
 
 ## 3. Conventions
 
@@ -45,6 +48,10 @@ Subject colours: English blue, Reading purple, PE green, Inguru orange. Same men
 - Everything is stored in the browser (`localStorage`): `jm-prof` (points, streak, minutes per day), `jm-lang`, `jm-year`, `ing-v1` (English: Leitner boxes, known/weak), `irak-v1` (reading history), and athletics keys.
 - Pupils can only see what they have done (tap the ⭐🔥⏱ chip): points, level, streak, minutes, words learned, texts read. There is no export/import screen on purpose (too much hassle for a child).
 - Limits: no sync across devices, no profiles per child on one device, iOS Safari may clear data of web pages unused for a week (installed app is safer). The browser is asked to keep the data (`storage.persist`).
+
+## 4b. Duplicated project: periodic table
+
+`2/taula-periodikoa/` is a copy of https://github.com/endikafac/tabla-periodica (used by other people at https://endikafac.github.io/tabla-periodica/). The original repo and URL must not be changed. The copy keeps its own look (es/ and eu/ pages) and gets the Jakin-mina landing, the site-wide service worker and manifest. Updates to the original are not synced automatically (see `2/taula-periodikoa/NOTICE.md`).
 
 ## 5. Parked ideas (decided not to ship for now, 2026-12-07)
 

@@ -25,6 +25,6 @@ main{max-width:900px;margin:0 auto;padding:18px clamp(12px,3vw,28px) 60px;font:1
 <script src="../assets/shell.js" data-year="5"></script>
 <script>
 const INFO={ingles:{eu:"1. ebaluazioa: Unit 2, At the safari park. Hiztegia, irudiak, dictadoa, gramatika.",es:"1ª evaluación: Unit 2, At the safari park. Vocabulario, imágenes, dictado, gramática."},lectura:{eu:"Testuak galderekin (euskaraz, gaztelaniaz eta ingeles errazean).",es:"Textos con preguntas (euskera, castellano e inglés sencillo)."},ef:{eu:"Atletismoa. Pista, probak, arauak, azterketa.",es:"Atletismo. Pista, pruebas, reglas, examen."},inguru:{eu:"Laster.",es:"Próximamente."}};
-document.getElementById("g").innerHTML=SITE_SUBJECTS.map(s=>`<a class="c ${s.k==="inguru"?"soon":""}" style="--c:${s.c}" href="${s.h}"><span class="em">${s.e}</span><b>${jmBi({eu:s.t,es:s.es})}</b><small>${jmBi(INFO[s.k])}</small></a>`).join("");
+document.getElementById("g").innerHTML=SITE_YEAR_SUBJ("5").map(s=>`<a class="c ${s.k==="inguru"?"soon":""}" style="--c:${s.c}" href="${s.h}"><span class="em">${s.e}</span><b>${jmBi({eu:s.t,es:s.es})}</b><small>${jmBi(INFO[s.k])}</small></a>`).join("");
 </script>
 </body></html>

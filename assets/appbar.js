@@ -7,8 +7,8 @@
   const me = document.querySelector('script[src*="assets/shell.js"]');
   const year = (me && me.dataset.year) || "";
   const cur = (me && me.dataset.subject) || "";
-  let y = year; try { if (year) localStorage.setItem("jm-year", year); else y = localStorage.getItem("jm-year") || "5"; } catch (e) { y = y || "5"; }
-  const yr = base + y + "/";
+  const y = year, yr = base + (y || "5") + "/";
+  const ysub = () => (window.SITE_YEAR_SUBJ ? SITE_YEAR_SUBJ(y) : SUBJ);
   const g = () => (window.jmLang ? window.jmLang() : "both");
   const tt = (eu, es) => { const l = g(); return l === "eu" ? eu : l === "es" ? es : eu + " / " + es; };
   const bi = (o) => window.jmBi(o);
@@ -71,7 +71,7 @@
     const ov = document.createElement("div"); ov.className = "jmov"; ov.onclick = closeMenu;
     const p = document.createElement("div"); p.className = "jmpanel";
     p.innerHTML = `<h4>${tt("Ikasturtea", "Curso")}</h4><div class="gr">${YEARS.map((o) => `<a href="${o.h || "#"}" class="${o.y === y ? "on" : ""} ${o.h ? "" : "soon"}" style="--c:#475569">${o.e} ${o.t}</a>`).join("")}</div>
-      <h4>${tt("Ikasgaiak", "Asignaturas")}</h4><div class="gr">${SUBJ.map((s) => `<a href="${yr}${s.h}" class="${s.k === cur ? "on" : ""}" style="--c:${s.c}">${s.e} ${bi({ eu: s.t, es: s.es })}</a>`).join("")}</div>
+      ${y ? `<h4>${tt("Ikasgaiak", "Asignaturas")}</h4>` : ""}<div class="gr">${(y ? ysub() : []).map((s) => `<a href="${yr}${s.h}" class="${s.k === cur ? "on" : ""}" style="--c:${s.c}">${s.e} ${bi({ eu: s.t, es: s.es })}</a>`).join("")}</div>
       <h4>${tt("Hizkuntza", "Idioma")}</h4><div class="seg"><button data-l="eu">EU</button><button data-l="es">ES</button><button data-l="both">EU+ES</button></div>
       ${window.jmCanInstall && jmCanInstall() ? `<h4>App</h4><div class="gr"><button id="jminst" style="--c:#1d5fd1">📲 ${tt("Instalatu", "Instalar")}</button></div>` : ""}
       <div class="sum">${(document.querySelector(".jmchip") || {}).textContent || ""}</div>`;
@@ -106,12 +106,10 @@
   }
   renderSec(); setInterval(renderSec, 500); addEventListener("jm-lang", () => setTimeout(renderSec, 60));
 
-  const TABS = [
-    { id: "home", i: "🏠", eu: "Hasiera", es: "Inicio", href: base, c: "#1d5fd1" },
-    { id: "ingles", i: "🦁", eu: "Ingelesa", es: "Inglés", href: yr + "ingelesa/", c: "#1d5fd1" },
-    { id: "lectura", i: "📖", eu: "Irakurmena", es: "Lectura", href: yr + "irakurmena/", c: "#7b3fe4" },
-    { id: "ef", i: "🏃", eu: "Gorputza", es: "Ed. Física", href: yr + "gorputza/", c: "#0d6e5b" },
-  ];
+  /* tabs follow the context: on the home page the courses, inside a course its subjects */
+  const TABS = [{ id: "home", i: "🏠", eu: "Hasiera", es: "Inicio", href: base, c: "#1d5fd1" }].concat(
+    y ? ysub().slice(0, 3).map((s) => ({ id: s.k, i: s.e, eu: s.t.split(" ")[0], es: s.es.length > 11 ? s.es.split(" ")[0] : s.es, href: yr + s.h, c: s.c }))
+      : YEARS.map((o) => ({ id: "y" + o.y, i: o.e, eu: o.t, es: o.t, href: o.h, c: "#475569" })));
   const bar = document.createElement("div"); bar.id = "jmtabs"; document.body.append(bar);
   function render() {
     const l = g();
