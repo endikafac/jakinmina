@@ -33,3 +33,18 @@ All images are public domain (PDM) or CC0, found through Openverse. Thumbnails o
 | tusks.jpg | African elephant bull | USFWS Headquarters | pdm | https://www.flickr.com/photos/50838842@N06/6987533681 |
 | paws.jpg | Free dog's paw background image |  | cc0 | https://www.rawpixel.com/image/5910147/image-background-public-domain-dog |
 | claws.jpg | Closeup golden eagle talons |  | cc0 | https://www.rawpixel.com/image/6037331/photo-image-public-domain-golden-bird |
+| greenhouse-effect.jpg | glasshouse I | marcostetter | pdm | https://www.flickr.com/photos/149556095@N03/38808963010 |
+| biodiversity.jpg | Rose Atoll coral, reef fish | USFWS Pacific | pdm | https://www.flickr.com/photos/52133016@N08/53525289494 |
+| a-box-jellyfish.jpg | Jellyfish | Bruce.Emmerling | cc0 | https://www.flickr.com/photos/76515327@N08/39297913634 |
+| it-is-raining-cats-and-dogs.jpg | Rain Drops | thinkrorbot | pdm | https://www.flickr.com/photos/134921587@N06/23134181153 |
+| kill-two-birds-with-one-stone.jpg | [Two birds branch, one gazing | libraryofcongress | cc0 | https://www.rawpixel.com/image/7688889/image-art-vintage-public-domain |
+| piece-of-cake.jpg | A slice of cake with white frosting, topped with blue and purple edible flowers, seeds, and nuts, sits on a white plate. A fork rests next to it on a wooden table, with a folded napkin beneath the fork. | Sam Alderson | cc0 | https://wordpress.org/photos/photo/7006710dbd/ |
+| break-a-leg.jpg | Project 365 #363: 291211 The Final Curtain | comedy_nose | pdm | https://www.flickr.com/photos/23408922@N07/6597361489 |
+| once-in-a-blue-moon.jpg | Rukia-Bleach-Anime-Full-Moon-Night | MusicAngel101 | pdm | https://www.flickr.com/photos/67479534@N05/9471696604 |
+| under-the-weather.jpg | Small waves reaching an empty sandy beach beneath a cloudy gray sky, with the sea extending to the horizon. | Emmanuel Salazar Arias. | cc0 | https://wordpress.org/photos/photo/5146aff47a/ |
+| hit-the-books.jpg | Woman holding stack old books |  | cc0 | https://www.rawpixel.com/image/6113312/photo-image-public-domain-vintage-person |
+| spill-the-beans.jpg | Sack Coffee | Ylanite Koppens | cc0 | https://stocksnap.io/photo/sack-coffee-VDKZHTBQK0 |
+| cost-an-arm-and-a-leg.jpg | 한국 동전 돈 잔돈 Korea penny coin money | CC0photo | cc0 | https://www.flickr.com/photos/137346712@N07/28534274240 |
+| a-blessing-in-disguise.jpg | California Rainbow | moonjazz | pdm | https://www.flickr.com/photos/8398907@N02/5324589727 |
+
+- tusks.jpg: "Asymmetrical tusk, ivory", Museo Egizio, Turin (Wikimedia Commons, public domain / CC0), cropped.

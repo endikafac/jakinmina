@@ -91,6 +91,7 @@ input.t:focus{outline:0;border-color:var(--pri)}
 .stat b{display:block;font-size:1.6rem;color:var(--pri)}
 .stat span{font-size:.8rem;color:var(--mut)}
 .note{font-size:.85rem;color:var(--mut)}
+.ipa{display:block;font-size:.85rem;color:#64748b;font-weight:400;font-family:"Segoe UI",system-ui,sans-serif}
 .pic{font-size:5.5rem;line-height:1.15}.pimg{display:block;max-width:100%;width:min(100%,460px);height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;margin:6px 0}
 .sub{margin:.1em 0 .6em;color:var(--mut);font-weight:600}
 .acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
@@ -102,7 +103,7 @@ input.t:focus{outline:0;border-color:var(--pri)}
 .step .ai{font-size:2rem}.step span:last-child{color:var(--mut);font-size:.85rem}.step:hover{border-color:var(--pri)}
 #crumb{min-height:0}#crumb .b{margin:0 0 6px}
 .why{background:var(--pri2)}
-.gopts.photos{grid-template-columns:1fr 1fr}.gopts.photos .opt{padding:6px}.gopts.photos .pimg{width:100%;margin:0}.gopts.photos .pic{font-size:3.2rem;text-align:center}
+.gopts.photos{grid-template-columns:1fr 1fr;max-width:380px}.gopts.photos .pimg{aspect-ratio:4/3;max-height:96px}.gopts.photos .opt{padding:6px}.gopts.photos .pimg{width:100%;margin:0}.gopts.photos .pic{font-size:3.2rem;text-align:center}
 .mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}@media (min-width:700px){.mgrid{grid-template-columns:repeat(4,1fr)}}
 .mc{aspect-ratio:1/1;border:2px solid var(--line);border-radius:14px;background:var(--pri2);font-size:2rem;cursor:pointer;padding:4px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--ink);font-family:inherit}
 .mc .back{display:none;width:100%;height:100%;align-items:center;justify-content:center}.mc.open .back,.mc.done .back{display:flex}.mc.open .front,.mc.done .front{display:none}.mc.done{border-color:var(--ok);background:var(--card)}
@@ -220,7 +221,15 @@ const IDIOMS=[
  {id:"i1",ev:1,en:"It is raining cats and dogs",eu:"Euria pilaka ari du",es:"Llueve a cántaros",
   how:{eu:"Euria asko ari duenean esaten da. Ez da literalki: katuak eta txakurrak ez dira erortzen.",es:"Se dice cuando llueve muchísimo. No es literal: no caen gatos y perros."}},
  {id:"i2",ev:1,en:"Kill two birds with one stone",eu:"Bi txori tiro batez hil",es:"Matar dos pájaros de un tiro",
-  how:{eu:"Ekintza bakar batekin bi gauza lortzea.",es:"Conseguir dos cosas con una sola acción."}}
+  how:{eu:"Ekintza bakar batekin bi gauza lortzea.",es:"Conseguir dos cosas con una sola acción."}},
+ {id:"i3",ev:1,x:1,en:"Piece of cake",eu:"Oso erraza",es:"Pan comido",how:{eu:"Zerbait oso erraza denean esaten da.",es:"Se dice cuando algo es muy fácil."}},
+ {id:"i4",ev:1,x:1,en:"Break a leg",eu:"Zorte on!",es:"¡Mucha suerte!",how:{eu:"Zorte on desiratzeko, adibidez antzezlan baten aurretik.",es:"Se dice para desear suerte, por ejemplo antes de actuar."}},
+ {id:"i5",ev:1,x:1,en:"Once in a blue moon",eu:"Noizean behin",es:"De higos a brevas",how:{eu:"Oso gutxitan gertatzen den zerbait.",es:"Algo que ocurre muy pocas veces."}},
+ {id:"i6",ev:1,x:1,en:"Under the weather",eu:"Gaixo samar egon",es:"Estar pachucho",how:{eu:"Ez zaudenean ondo, apur bat gaixo.",es:"Cuando no te encuentras bien, un poco enfermo."}},
+ {id:"i7",ev:1,x:1,en:"Hit the books",eu:"Ikasten jarri",es:"Ponerse a estudiar",how:{eu:"Ikasteko ordua dela esateko.",es:"Para decir que toca ponerse a estudiar."}},
+ {id:"i8",ev:1,x:1,en:"Spill the beans",eu:"Sekretua kontatu",es:"Soltar la liebre",how:{eu:"Sekretu bat bota gabe esan behar zena kontatzea.",es:"Contar un secreto sin querer."}},
+ {id:"i9",ev:1,x:1,en:"Cost an arm and a leg",eu:"Begi bat kostatu",es:"Costar un ojo de la cara",how:{eu:"Zerbait oso garestia denean.",es:"Cuando algo es carísimo."}},
+ {id:"i10",ev:1,x:1,en:"A blessing in disguise",eu:"Txarretik on bat ateratzen da",es:"No hay mal que por bien no venga",how:{eu:"Gauza txar bat dirudi, baina azkenean ona da.",es:"Parece algo malo, pero al final sale bien."}}
 ];
 SETS.push({id:"idi",title:"Idioms · Esaldiak",unit:"Unit 2",ev:1,items:IDIOMS.map(d=>({en:d.en,eu:d.eu,es:d.es}))});
 /* ===================== HELPERS ===================== */
@@ -247,7 +256,7 @@ function missionDone(k){const t=todayS();(D.mis[t]=D.mis[t]||{})[k]=1;store.save
 const sel=()=>{if(window.__idiOnly)return all().filter(i=>i.set==="idi");const ids=D.sel||SETSV().map(s=>s.id);return all().filter(i=>ids.includes(i.set))};
 /* ===================== SPEECH ===================== */
 let voice=null;
-function pickVoice(){const v=speechSynthesis.getVoices();voice=v.find(x=>/en[-_]GB/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null;
+function pickVoice(){const v=speechSynthesis.getVoices();const gb=v.filter(x=>/en[-_]GB/i.test(x.lang));voice=gb.find(x=>/natural|online|neural|google|libby|sonia|daniel/i.test(x.name))||gb[0]||v.find(x=>/^en/i.test(x.lang))||null;
  if(!v.length)return;}
 if("speechSynthesis"in window){pickVoice();speechSynthesis.onvoiceschanged=pickVoice}
 const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
@@ -295,6 +304,9 @@ const STAGES=[
    {i:"👀",prac:"lcwc",eu:"Begiratu-estali-idatzi",es:"Mira-tapa-escribe",d:{eu:"Begiratu, estali, paperean idatzi eta egiaztatu.",es:"Mira, tapa, escribe en papel y comprueba."}},
    {i:"🔊",game:"listen",eu:"Entzun eta aukeratu",es:"Escucha y elige",d:{eu:"Hitza entzun eta argazki zuzena aukeratu.",es:"Oye la palabra y elige la foto correcta."}},
    {i:"🧩",game:"memory",eu:"Bikoteak",es:"Parejas",d:{eu:"Bilatu hitza eta bere argazkia (memoria jokoa).",es:"Busca cada palabra y su foto (juego de memoria)."}},
+   {i:"💡",game:"idmean",eu:"Esaldiak: zer esan nahi du?",es:"Expresiones: ¿qué significa?",d:{eu:"Esaldia irakurri eta esanahi zuzena aukeratu.",es:"Lee la expresión y elige lo que significa."}},
+   {i:"🧩",game:"idfill",eu:"Esaldiak: osatu",es:"Expresiones: completa",d:{eu:"Falta den hitza aukeratu.",es:"Elige la palabra que falta."}},
+   {i:"📏",game:"gramx",eu:"Gramatika: ariketak",es:"Gramática: ejercicios",d:{eu:"Aukeratu, idatzi, ordenatu eta akatsak aurkitu.",es:"Elige, escribe, ordena y encuentra el error."}},
    {i:"🔡",game:"hangman",eu:"Urkatua",es:"Ahorcado",d:{eu:"Asmatu hitza letraz letra.",es:"Adivina la palabra letra a letra."}},
    {i:"🎲",prac:"mix",eu:"Nahasketa",es:"Mezcla",d:{eu:"Ariketa mota guztiak batera.",es:"Todos los tipos de ejercicio juntos."}}],
   rec:()=>0},
@@ -332,7 +344,7 @@ function hub(k){const s=STAGES.find(x=>x.k===k),rec=s.rec(),nx=STAGES[STAGES.ind
  $("#p-"+k).innerHTML=`<h2>${s.n}. ${s.i} ${bi2(s)} <small class="note">· ~${s.time} min</small></h2>
  <p class="sub">${bi2(s.sub)}</p>
  <div class="card why">💡 ${bi2(s.why)}</div>
- <div class="acts">${s.acts.map((a,j)=>`<button class="act ${j===rec?"rec":""}" data-j="${j}">${j===rec?`<span class="star">⭐ ${bi2({eu:"Gaur gomendatua",es:"Recomendado hoy"})}</span>`:""}<span class="ai">${a.i}</span><b>${bi2(a)}</b><span class="ad">${bi2(a.d)}</span>${a.due?`<span class="cnt">${Math.min(dueItems().length,10)}</span>`:""}</button>`).join("")}</div>
+ <div class="acts">${s.acts.map((a,j)=>`<button class="act ${j===rec?"rec":""}" data-j="${j}">${j===rec?`<span class="star">⭐ ${bi2({eu:"Gaur gomendatua",es:"Recomendado hoy"})}</span>`:""}<span class="ai">${a.i}</span><b>${bi2(a)}</b><span class="ad">${bi2(a.d)}</span>${a.due?`<span class="cnt">${dueItems().length?Math.min(dueItems().length,10):"∞"}</span>`:""}</button>`).join("")}</div>
  ${nx?`<p style="margin-top:16px"><button class="b main" id="nxt">${bi2({eu:"Hurrengo pausoa",es:"Siguiente paso"})}: ${nx.i} ${bi2(nx)} &rarr;</button></p>`:`<p class="note" style="margin-top:16px">&#127881; ${bi2({eu:"Amaitu duzu! Bihar errepasatu, horrela ez da ahazten.",es:"¡Terminaste! Repasa mañana y no se olvida."})}</p>`}`;
  $$(".act","#p-"+k).forEach(b=>b.onclick=()=>openAct(s.acts[+b.dataset.j]));
  if(nx)$("#nxt").onclick=()=>go(nx.k)}
@@ -364,7 +376,7 @@ R.vocab=()=>{
  <div class="tools"><button id="hv1"><span class="eu">Ezkutatu itzulpena</span><span class="es">Ocultar traducción</span></button><button id="hv2"><span class="eu">Ezkutatu ingelesa</span><span class="es">Ocultar inglés</span></button><button id="hl">&#128266; <span class="eu">Entzun dena</span><span class="es">Escuchar todo</span></button></div>
  <p class="note"><span class="eu">Ezkutatuta dagoena ikusteko, sakatu gainean.</span><span class="es">Toca una palabra borrosa para verla.</span></p>
  <div class="tw"><table id="vt"><thead><tr><th>English</th><th>Euskara · Castellano</th><th></th></tr></thead><tbody>
- ${SETSV().map(s=>`<tr class="setrow"><td colspan="3">${esc(s.unit)} · ${esc(s.title)}</td></tr>`+s.items.map(i=>`<tr><td class="enc en">${esc(i.en)}</td><td class="tr">${tr(i)}</td><td><button class="spk" data-say="${esc(i.en)}">&#128266;</button></td></tr>`).join("")).join("")}
+ ${SETSV().map(s=>`<tr class="setrow"><td colspan="3">${esc(s.unit)} · ${esc(s.title)}</td></tr>`+s.items.map(i=>`<tr><td class="enc en">${esc(i.en)}${ipa(i)}</td><td class="tr">${tr(i)}</td><td><button class="spk" data-say="${esc(i.en)}">&#128266;</button></td></tr>`).join("")).join("")}
  </tbody></table></div>`;
  const t=$("#vt");$("#hv1").onclick=e=>{t.classList.toggle("hide-tr");e.currentTarget.classList.toggle("on")};
  $("#hv2").onclick=e=>{t.classList.toggle("hide-en");e.currentTarget.classList.toggle("on")};
@@ -375,7 +387,7 @@ R.cards=()=>{let only=false,dir=0;
  const draw=()=>{const items=sel().filter(i=>!only||!D.known[i.en]);
   $("#cgrid").innerHTML=items.map(i=>`<div class="fc ${D.known[i.en]?"known":""}" data-en="${esc(i.en)}"><div class="in">
    <div class="f">${(!dir&&hasPic(i))?picHtml(i):""}${dir?`<div class="big">${tr(i)}</div>`:`<div class="big en">${esc(i.en)}</div>`}<div class="tag">${esc(i.setTitle)}</div></div>
-   <div class="k">${dir?`<div class="big en">${esc(i.en)}</div>`:`<div class="big">${tr(i)}</div>`}</div>
+   <div class="k">${dir?`<div class="big en">${esc(i.en)}${ipa(i)}</div>`:`<div class="big">${tr(i)}</div>`}</div>
    <div class="mk"><button class="spk" data-say="${esc(i.en)}">&#128266;</button><button class="y" data-k="1">&#10003;</button><button class="n" data-k="0">&#10007;</button></div></div></div>`).join("")||`<p>&#127881; <span class="eu">Eginda!</span><span class="es">¡Hecho!</span></p>`;
   $("#cstat").textContent=`${sel().filter(i=>D.known[i.en]).length}/${sel().length}`};
  $("#p-cards").innerHTML=`<h2>Flashcards</h2>${setPicker("pk1")}<div class="tools"><button id="cdir"><span class="eu">Alderantziz (EU/ES &rarr; EN)</span><span class="es">Al revés (EU/ES &rarr; EN)</span></button><button id="cf"><span class="eu">Ez dakizkidanak bakarrik</span><span class="es">Solo las que no sé</span></button><button id="csh"><span class="eu">Nahastu</span><span class="es">Mezclar</span></button><b id="cstat"></b></div><div class="grid" id="cgrid"></div>`;
@@ -388,8 +400,10 @@ R.cards=()=>{let only=false,dir=0;
   if(!e.target.closest("[data-say]"))c.classList.toggle("flip")}};
 /* ---- PRACTICE: pictures + unscramble ---- */
 // photos in img/<slug>.jpg (public domain, see img/CREDITS.md); emoji only where no photo exists
-const PHOTOS=new Set(["a-bear","a-camel","a-lion","a-monkey","an-elephant","a-snake","a-giraffe","a-zebra","kingdom","desert","rainforest","jungle","reef","a-wombat","a-wallaby","a-kookaburra","feathers","enclosures","trail","a-platypus","an-axolotl","a-chameleon","a-guinea-pig","a-kangaroo","a-crocodile","environment","tusks","paws","claws"]);
-const EMO={"greenhouse effect":"🏭🌡️","biodiversity":"🦋🌿🐠","a box jellyfish":"🪼"};
+const PHOTOS=new Set(["a-bear","a-camel","a-lion","a-monkey","an-elephant","a-snake","a-giraffe","a-zebra","kingdom","desert","rainforest","jungle","reef","a-wombat","a-wallaby","a-kookaburra","feathers","enclosures","trail","a-platypus","an-axolotl","a-chameleon","a-guinea-pig","a-kangaroo","a-crocodile","environment","tusks","paws","claws","greenhouse-effect","biodiversity","a-box-jellyfish","it-is-raining-cats-and-dogs","kill-two-birds-with-one-stone","piece-of-cake","break-a-leg","once-in-a-blue-moon","under-the-weather","hit-the-books","spill-the-beans","cost-an-arm-and-a-leg","a-blessing-in-disguise"]);
+const EMO={};
+const IPA={"a bear":"/beə/","a kangaroo":"/ˌkæŋɡəˈruː/","a camel":"/ˈkæməl/","a lion":"/ˈlaɪən/","a crocodile":"/ˈkrɒkədaɪl/","a monkey":"/ˈmʌŋki/","an elephant":"/ˈelɪfənt/","a snake":"/sneɪk/","a giraffe":"/dʒɪˈrɑːf/","a zebra":"/ˈzebrə/","environment":"/ɪnˈvaɪrənmənt/","kingdom":"/ˈkɪŋdəm/","greenhouse effect":"/ˈɡriːnhaʊs ɪˌfekt/","biodiversity":"/ˌbaɪəʊdaɪˈvɜːsəti/","desert":"/ˈdezət/","rainforest":"/ˈreɪnfɒrɪst/","jungle":"/ˈdʒʌŋɡl/","reef":"/riːf/","a wombat":"/ˈwɒmbæt/","a wallaby":"/ˈwɒləbi/","a box jellyfish":"/ˈbɒks ˈdʒelifɪʃ/","a kookaburra":"/ˈkʊkəbʌrə/","tusks":"/tʌsks/","paws":"/pɔːz/","claws":"/klɔːz/","feathers":"/ˈfeðəz/","enclosures":"/ɪnˈkləʊʒəz/","trail":"/treɪl/","a platypus":"/ˈplætɪpəs/","an axolotl":"/ˈæksəlɒtl/","a chameleon":"/kəˈmiːliən/","a guinea pig":"/ˈɡɪni pɪɡ/"};
+const ipa=w=>IPA[w.en]?'<span class="ipa">'+IPA[w.en]+'</span>':"";
 const hasPic=w=>PHOTOS.has(slug(w.en))||!!EMO[w.en];
 const picHtml=w=>PHOTOS.has(slug(w.en))?`<img class="pimg" src="img/${slug(w.en)}.jpg" alt="">`:`<div class="pic">${EMO[w.en]||""}</div>`;
 R.prac=()=>{let q=[],i=0,ok=0,done=false,revMode=false;
@@ -397,7 +411,7 @@ R.prac=()=>{let q=[],i=0,ok=0,done=false,revMode=false;
   <div class="tools"><button class="b main" data-m="pic">&#128444; Picture &rarr; write</button><button class="b main" data-m="scr">&#128292; Unscramble</button><button class="b main" data-m="mix">&#127922; Mix</button><button class="b main" data-m="rev">&#129504; <span class="eu">Gaurko errepasoa</span><span class="es">Repaso de hoy</span> (${Math.min(dueItems().length,10)})</button><button class="b main" data-m="lcwc">&#128064; Look-Cover-Write-Check</button></div><p class="note"><span class="eu">Azkena: begiratu, estali, paperean idatzi eta egiaztatu.</span><span class="es">El último: mira, tapa, escribe en papel y comprueba.</span></p></div>`;
   bindPicker("pk4",()=>{});$$("[data-m]","#p-prac").forEach(b=>b.onclick=()=>begin(b.dataset.m))};
  const begin=m=>{const pool=sel();let items;if(m==="lcwc"){return lcwc(shuffle(pool).slice(0,8))}
-  if(m==="rev"){const du=dueItems().slice(0,10);if(!du.length){$("#p-prac").innerHTML='<div class="card"><h3>&#127881; <span class="eu">Gaur ez dago errepasatzeko ezer!</span><span class="es">¡Hoy no hay nada que repasar!</span></h3><p><span class="eu">Probatu hitz berriak.</span><span class="es">Prueba con palabras nuevas.</span></p><button class="b main" id="bk3">Back</button></div>';$("#bk3").onclick=home;return}
+  if(m==="rev"){const du=dueItems().slice(0,10);const free=!du.length;if(free){const weak=pool.filter(w=>D.weak[w.en]),seen=pool.filter(w=>D.box[w.en]&&!D.weak[w.en]);du.push(...shuffle(weak).concat(shuffle(seen),shuffle(pool)).filter((w,k,a)=>a.indexOf(w)===k).slice(0,10))}
    q=du.map((w,k)=>({t:(hasPic(w)&&k%3===0)?"pic":(k%3===1?"scr":"tr"),w}));i=0;ok=0;revMode=true;return ask()}
   revMode=false;
   if(m==="pic")items=shuffle(pool.filter(hasPic)).slice(0,10).map(w=>({t:"pic",w}));
@@ -438,7 +452,7 @@ R.paper=()=>{$("#p-paper").innerHTML=`<h2>Paper dictation<span class="sup"><span
   JM.paperDictation($("#pdbox"),{items:list.map(w=>({say:w.en,show:w.en,mean:tr(w)})),speak:(t,slow)=>say(t,slow?.55:.9),onDone:(g,n,wrong)=>{const ws=new Set(wrong.map(x=>x.show));list.forEach(w=>mark(w.en,!ws.has(w.en)));wrong.forEach(x=>{D.weak[x.show]=1});missionDone("paper");store.save()}});$("#pdbox").scrollIntoView({behavior:"smooth"})})};
 /* ---- GAMES: listen & pick, memory pairs, hangman ---- */
 let gameKind="listen";
-R.game=()=>{({listen:gListen,memory:gMemory,hangman:gHang})[gameKind]()};
+R.game=()=>{({listen:gListen,memory:gMemory,hangman:gHang,idmean:gIdMean,idfill:gIdFill,gramx:gGram})[gameKind]()};
 const GB=()=>$("#p-game");
 const gProg=(i,n)=>`<div class="prog"><i style="width:${i*100/n}%"></i></div>`;
 function gEnd(title,ok,total,extra){
@@ -489,6 +503,68 @@ function gHang(){const pool=sel().filter(w=>{const t=noArt(w.en);return t.split(
    if(won()){over=true;ok++;mark(w.en,true);window.JM&&JM.xp(3);say(w.en)}else if(lives<=0){over=true;mark(w.en,false);D.weak[w.en]=1;store.save();say(w.en)}
    draw()};
   window.__hk=pick;draw()};
+ ask()}
+
+/* 4. idioms: meaning */
+const IDP=()=>IDIOMS.filter(inEv);
+function gIdMean(){const pool=IDP(),items=shuffle(pool).slice(0,8);let i=0,ok=0;
+ const ask=()=>{if(i>=items.length)return gEnd("💡 "+bi2({eu:"Zer esan nahi du?",es:"¿Qué significa?"}),ok,items.length);
+  const w=items[i],opts=shuffle([w,...shuffle(pool.filter(x=>x.id!==w.id)).slice(0,3)]);let done=false;
+  GB().innerHTML=`<h2>💡 ${bi2({eu:"Zer esan nahi du?",es:"¿Qué significa?"})} <span class="note">${i+1}/${items.length}</span></h2>${gProg(i,items.length)}
+  <div class="card">${hasPic(w)?picHtml(w):""}<div class="big en">${esc(w.en)} <button class="spk" data-say="${esc(w.en)}">&#128266;</button></div>
+  <div class="opts">${opts.map(o=>`<button class="opt" data-id="${o.id}">${tr(o)}</button>`).join("")}</div>
+  <div id="gfb" class="fb"></div><div class="tools"><button class="b" id="gnx" disabled>Next &rarr;</button></div></div>`;
+  $$(".opt","#p-game").forEach(b=>b.onclick=()=>{if(done)return;done=true;const g=b.dataset.id===w.id;b.classList.add(g?"ok":"ko");if(!g)$$(".opt","#p-game").find(x=>x.dataset.id===w.id).classList.add("ok");
+   if(g){ok++;window.JM&&JM.xp(2)}mark(w.en,g);const fb=$("#gfb");fb.className="fb "+(g?"ok":"ko");fb.innerHTML=(g?"&#10003; ":"&#10007; ")+`<span class="eu">${esc(w.how.eu)}</span><span class="es">${esc(w.how.es)}</span>`;say(w.en);$("#gnx").disabled=false});
+  $("#gnx").onclick=()=>{i++;ask()}};
+ ask()}
+/* 5. idioms: fill the gap */
+function gIdFill(){const pool=IDP(),items=shuffle(pool).slice(0,8);let i=0,ok=0;
+ const STOP=new Set(["a","an","the","is","it","in","of","one","and","with"]);
+ const ask=()=>{if(i>=items.length)return gEnd("🧩 "+bi2({eu:"Osatu esaldia",es:"Completa"}),ok,items.length);
+  const w=items[i],ws=w.en.split(" "),cand=ws.map((x,k)=>k).filter(k=>!STOP.has(ws[k].toLowerCase())),k0=cand[Math.floor(Math.random()*cand.length)],ans=ws[k0];
+  const bank=[...new Set(IDIOMS.flatMap(d=>d.en.split(" ")).filter(x=>!STOP.has(x.toLowerCase())&&x.toLowerCase()!==ans.toLowerCase()))];
+  const opts=shuffle([ans,...shuffle(bank).slice(0,3)]);let done=false;
+  GB().innerHTML=`<h2>🧩 ${bi2({eu:"Osatu esaldia",es:"Completa la expresión"})} <span class="note">${i+1}/${items.length}</span></h2>${gProg(i,items.length)}
+  <div class="card"><p class="note">${tr(w)}</p><div class="big en">${ws.map((x,k)=>k===k0?'<span class="w" id="gap" style="min-width:80px">&nbsp;</span>':esc(x)).join(" ")}</div>
+  <div class="opts">${opts.map(o=>`<button class="opt en" data-w="${esc(o)}">${esc(o)}</button>`).join("")}</div>
+  <div id="gfb" class="fb"></div><div class="tools"><button class="b" id="gnx" disabled>Next &rarr;</button></div></div>`;
+  $$(".opt","#p-game").forEach(b=>b.onclick=()=>{if(done)return;done=true;const g=b.dataset.w===ans;b.classList.add(g?"ok":"ko");if(!g)$$(".opt","#p-game").find(x=>x.dataset.w===ans).classList.add("ok");
+   if(g){ok++;window.JM&&JM.xp(2)}mark(w.en,g);$("#gap").textContent=ans;const fb=$("#gfb");fb.className="fb "+(g?"ok":"ko");fb.innerHTML=(g?"&#10003; ":"&#10007; ")+"<b>"+esc(w.en)+"</b>";say(w.en);$("#gnx").disabled=false});
+  $("#gnx").onclick=()=>{i++;ask()}};
+ ask()}
+/* 6. grammar exercises: choose, type, order, find the mistake, which rule */
+const GA=[["tall","taller","tallest",1],["small","smaller","smallest",1],["old","older","oldest",1],["fast","faster","fastest",1],["slow","slower","slowest",1],["strong","stronger","strongest",1],["long","longer","longest",1],["short","shorter","shortest",1],["cold","colder","coldest",1],["loud","louder","loudest",1],["big","bigger","biggest",1],["hot","hotter","hottest",1],["happy","happier","happiest",1],["funny","funnier","funniest",1],["easy","easier","easiest",1],["heavy","heavier","heaviest",1],["beautiful","more beautiful","most beautiful",2],["dangerous","more dangerous","most dangerous",2],["intelligent","more intelligent","most intelligent",2],["interesting","more interesting","most interesting",2],["expensive","more expensive","most expensive",2],["good","better","best",3],["bad","worse","worst",3]];
+const GN=[["An elephant","a monkey"],["A giraffe","a zebra"],["A lion","a snake"],["A kangaroo","a koala"],["A crocodile","a turtle"],["A camel","a rabbit"],["A wombat","a bear"],["A cheetah","a dog"]];
+function gGram(){const items=[];const kinds=["choose","type","order","mistake","rule"];
+ for(let n=0;n<10;n++){const a=GA[Math.floor(Math.random()*GA.length)],p=GN[Math.floor(Math.random()*GN.length)],sup=Math.random()<.4,kind=kinds[n%5];items.push({a,p,sup,kind})}
+ let i=0,ok=0;
+ const form=(a,sup)=>sup?"the "+a[2]:a[1];
+ const sentence=(it,f)=>it.sup?it.p[0]+" is "+f+" animal in the zoo.":it.p[0]+" is "+f+" than "+it.p[1].toLowerCase()+".";
+ const wrong=(a,sup)=>{const w=sup?["the most "+a[0],"the "+a[0]+"est","the "+a[0]+"er"]:["more "+a[0],a[0]+"er","more "+a[1],a[0]+"est"];return w.filter(x=>x!==form(a,sup)&&x!=="the "+a[2]&&x!==a[1])};
+ const ask=()=>{if(i>=items.length)return gEnd("📏 "+bi2({eu:"Gramatika",es:"Gramática"}),ok,items.length);
+  const it=items[i],{a,sup}=it,good=form(a,sup),G=GB();let done=false;
+  const head=`<h2>📏 ${bi2({eu:"Gramatika",es:"Gramática"})} <span class="note">${i+1}/${items.length}</span></h2>${gProg(i,items.length)}`;
+  const fin=(g,msg)=>{if(done)return;done=true;if(g){ok++;window.JM&&JM.xp(2)}const fb=$("#gfb");fb.className="fb "+(g?"ok":"ko");fb.innerHTML=(g?"&#10003; ":"&#10007; ")+msg;$("#gnx").disabled=false;$("#gnx").focus()};
+  const foot='<div id="gfb" class="fb"></div><div class="tools"><button class="b" id="gnx" disabled>Next &rarr;</button></div></div>';
+  const full=sentence(it,good);
+  const tip=a[3]===1?bi2({eu:"Silaba bat edo -y: -er / -est.",es:"Corta: -er / -est."}):a[3]===2?bi2({eu:"Luzea: more / most.",es:"Larga: more / most."}):bi2({eu:"Irregularra!",es:"¡Irregular!"});
+  if(it.kind==="choose"){const opts=shuffle([good,...shuffle(wrong(a,sup)).slice(0,2)]);
+   G.innerHTML=head+`<div class="card"><p class="note">${bi2({eu:"Aukeratu zuzena",es:"Elige la correcta"})}</p><p class="big en">${esc(sentence(it,"____"))} (${a[0]})</p><div class="opts">${opts.map(o=>`<button class="opt en" data-w="${esc(o)}">${esc(o)}</button>`).join("")}</div>`+foot;
+   $$(".opt","#p-game").forEach(b=>b.onclick=()=>{if(done)return;const g=b.dataset.w===good;b.classList.add(g?"ok":"ko");if(!g)$$(".opt","#p-game").find(x=>x.dataset.w===good).classList.add("ok");fin(g,"<b>"+esc(full)+"</b> "+tip)})}
+  else if(it.kind==="type"){G.innerHTML=head+`<div class="card"><p class="note">${bi2({eu:"Idatzi forma zuzena",es:"Escribe la forma correcta"})}</p><p class="big en">${esc(sentence(it,"____"))} (${a[0]})</p><p><input class="t" id="gin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"> <button class="b main" id="gc">Check</button></p>`+foot;
+   const c=()=>{if(done)return;const v=norm($("#gin").value).replace(/^the /,"");if(!v)return;fin(v===norm(good).replace(/^the /,""),"<b>"+esc(full)+"</b> "+tip)};$("#gc").onclick=c;$("#gin").onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();done?$("#gnx").click():c()}};$("#gin").focus()}
+  else if(it.kind==="order"){const ws=full.replace(/\.$/,"").split(" "),sh=shuffle(ws.map((w,k)=>({w,k})));let ans=[];
+   G.innerHTML=head+`<div class="card"><p class="note">${bi2({eu:"Ordenatu esaldia",es:"Ordena la frase"})}</p><div class="ans"><span class="a"></span>&nbsp;</div><div class="tiles">${sh.map(t=>`<button class="tile" data-k="${t.k}">${esc(t.w)}</button>`).join("")}</div>`+foot;
+   $(".tiles","#p-game").onclick=e=>{const t=e.target.closest(".tile");if(!t||done||t.classList.contains("used"))return;t.classList.add("used");ans.push(ws[+t.dataset.k]);$(".a","#p-game").textContent=ans.join(" ");
+    if(ans.length===ws.length)fin(ans.join(" ")+"."===full,"<b>"+esc(full)+"</b>")}}
+  else if(it.kind==="mistake"){const bad=wrong(a,sup)[0],opts=shuffle([{t:sentence(it,good),g:true},{t:sentence(it,bad),g:false}]);
+   G.innerHTML=head+`<div class="card"><p class="note">${bi2({eu:"Zein da zuzena?",es:"¿Cuál es correcta?"})}</p><div class="opts">${opts.map((o,k)=>`<button class="opt en" data-g="${o.g?1:0}">${esc(o.t)}</button>`).join("")}</div>`+foot;
+   $$(".opt","#p-game").forEach(b=>b.onclick=()=>{if(done)return;const g=b.dataset.g==="1";b.classList.add(g?"ok":"ko");if(!g)$$(".opt","#p-game").find(x=>x.dataset.g==="1").classList.add("ok");fin(g,"<b>"+esc(full)+"</b> "+tip)})}
+  else{const want=a[3]===1?"er":a[3]===2?"more":"irr",opts=[["er","-ER / -EST"],["more","MORE / MOST"],["irr","Irregular"]];
+   G.innerHTML=head+`<div class="card"><p class="note">${bi2({eu:"Zein arau erabiltzen da?",es:"¿Qué regla se usa?"})}</p><p class="big en">${a[0]}</p><div class="opts">${opts.map(o=>`<button class="opt" data-w="${o[0]}">${o[1]}</button>`).join("")}</div>`+foot;
+   $$(".opt","#p-game").forEach(b=>b.onclick=()=>{if(done)return;const g=b.dataset.w===want;b.classList.add(g?"ok":"ko");if(!g)$$(".opt","#p-game").find(x=>x.dataset.w===want).classList.add("ok");fin(g,"<b>"+esc(a[0]+" → "+a[1]+" → "+a[2])+"</b>")})}
+  $("#gnx").onclick=()=>{i++;ask()}};
  ask()}
 addEventListener("keydown",e=>{if(window.__hk&&$("#p-game").classList.contains("on")&&/^[a-z]$/i.test(e.key)&&!e.ctrlKey&&!e.metaKey)window.__hk(e.key.toLowerCase())});
 /* ---- DICTATION ---- */
