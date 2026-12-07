@@ -94,7 +94,7 @@ input.t:focus{outline:0;border-color:var(--pri)}
 .ipa{display:block;font-size:.85rem;color:#64748b;font-weight:400;font-family:"Segoe UI",system-ui,sans-serif}
 .pic{font-size:5.5rem;line-height:1.15}.pimg{display:block;max-width:100%;width:min(100%,460px);height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;margin:6px 0}
 .sub{margin:.1em 0 .6em;color:var(--mut);font-weight:600}
-.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.lv{grid-column:1/-1;margin:10px 0 0;font-size:1.05rem;color:var(--ink)}.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .act{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:14px;font:inherit;cursor:pointer;min-height:130px}
 .act:hover{border-color:var(--pri)}.act.rec{border-color:var(--pri);background:var(--pri2)}.act .ai{font-size:2rem;line-height:1}.act b{font-size:1.1rem}.act .ad{color:var(--mut);font-size:.9rem}
 .act .star{font-size:.75rem;font-weight:700;color:var(--pri)}.act .cnt{position:absolute;right:12px;top:12px;background:var(--pri);color:#fff;border-radius:99px;min-width:28px;text-align:center;padding:1px 8px;font-weight:700}
@@ -296,19 +296,19 @@ const STAGES=[
    {i:"📏",go:"gram",eu:"Gramatika",es:"Gramática",d:{eu:"Konparatiboak eta superlatiboak.",es:"Comparativos y superlativos."}}],
   rec:()=>all().some(i=>!D.box[i.en])?1:0},
  {k:"practice",i:"✋",n:2,eu:"Praktikatu",es:"Practica",time:7,
-  sub:{eu:"Eraiki eta idatzi",es:"Construye y escribe"},
-  why:{eu:"Zuk egiten duzuna gogoratzen da: hitzak eraiki, letrak ordenatu eta paperean idatzi.",es:"Se recuerda lo que haces tú: construye palabras, ordena letras y escribe."},
+  sub:{eu:"Pausoz pauso: aukeratu, eraiki, idatzi",es:"Paso a paso: elige, construye, escribe"},
+  why:{eu:"Lehenengo erraza: zuzena aukeratu. Gero letrekin eraiki. Azkenik zuk bakarrik idatzi. Gero diktaketa.",es:"Primero lo fácil: elige la correcta. Luego construye con letras. Al final escribe tú solo. Después, el dictado."},
   acts:[
-   {i:"🖼️",prac:"pic",eu:"Argazkia, idatzi",es:"Foto, escribe",d:{eu:"Argazkia ikusi eta hitza ingelesez idatzi.",es:"Mira la foto y escribe la palabra en inglés."}},
-   {i:"🔤",prac:"scr",eu:"Ordenatu letrak",es:"Ordena letras",d:{eu:"Letrekin hitza osatu (esaldietan, hitzekin).",es:"Forma la palabra con sus letras (en frases, con palabras)."}},
-   {i:"👀",prac:"lcwc",eu:"Begiratu-estali-idatzi",es:"Mira-tapa-escribe",d:{eu:"Begiratu, estali, paperean idatzi eta egiaztatu.",es:"Mira, tapa, escribe en papel y comprueba."}},
-   {i:"🔊",game:"listen",eu:"Entzun eta aukeratu",es:"Escucha y elige",d:{eu:"Hitza entzun eta argazki zuzena aukeratu.",es:"Oye la palabra y elige la foto correcta."}},
-   {i:"🧩",game:"memory",eu:"Bikoteak",es:"Parejas",d:{eu:"Bilatu hitza eta bere argazkia (memoria jokoa).",es:"Busca cada palabra y su foto (juego de memoria)."}},
-   {i:"💡",game:"idmean",eu:"Esaldiak: zer esan nahi du?",es:"Expresiones: ¿qué significa?",d:{eu:"Esaldia irakurri eta esanahi zuzena aukeratu.",es:"Lee la expresión y elige lo que significa."}},
-   {i:"🧩",game:"idfill",eu:"Esaldiak: osatu",es:"Expresiones: completa",d:{eu:"Falta den hitza aukeratu.",es:"Elige la palabra que falta."}},
-   {i:"📏",game:"gramx",eu:"Gramatika: ariketak",es:"Gramática: ejercicios",d:{eu:"Aukeratu, idatzi, ordenatu eta akatsak aurkitu.",es:"Elige, escribe, ordena y encuentra el error."}},
-   {i:"🔡",game:"hangman",eu:"Urkatua",es:"Ahorcado",d:{eu:"Asmatu hitza letraz letra.",es:"Adivina la palabra letra a letra."}},
-   {i:"🎲",prac:"mix",eu:"Nahasketa",es:"Mezcla",d:{eu:"Ariketa mota guztiak batera.",es:"Todos los tipos de ejercicio juntos."}}],
+   {g:1,i:"🔊",game:"listen",eu:"Entzun eta aukeratu",es:"Escucha y elige",d:{eu:"Hitza entzun eta argazki zuzena aukeratu.",es:"Oye la palabra y elige la foto correcta."}},
+   {g:1,i:"🧩",game:"memory",eu:"Bikoteak",es:"Parejas",d:{eu:"Bilatu hitza eta bere argazkia (memoria jokoa).",es:"Busca cada palabra y su foto (juego de memoria)."}},
+   {g:1,i:"💡",game:"idmean",eu:"Esaldiak: zer esan nahi du?",es:"Expresiones: ¿qué significa?",d:{eu:"Esaldia irakurri eta esanahi zuzena aukeratu.",es:"Lee la expresión y elige lo que significa."}},
+   {g:1,i:"🧩",game:"idfill",eu:"Esaldiak: osatu",es:"Expresiones: completa",d:{eu:"Falta den hitza aukeratu.",es:"Elige la palabra que falta."}},
+   {g:2,i:"🔤",prac:"scr",eu:"Ordenatu letrak",es:"Ordena letras",d:{eu:"Letrekin hitza osatu (esaldietan, hitzekin).",es:"Forma la palabra con sus letras (en frases, con palabras)."}},
+   {g:2,i:"📏",game:"gramx",eu:"Gramatika: ariketak",es:"Gramática: ejercicios",d:{eu:"Aukeratu, idatzi, ordenatu eta akatsak aurkitu.",es:"Elige, escribe, ordena y encuentra el error."}},
+   {g:2,i:"🔡",game:"hangman",eu:"Urkatua",es:"Ahorcado",d:{eu:"Asmatu hitza letraz letra.",es:"Adivina la palabra letra a letra."}},
+   {g:3,i:"🖼️",prac:"pic",eu:"Argazkia, idatzi",es:"Foto, escribe",d:{eu:"Argazkia ikusi eta hitza ingelesez idatzi.",es:"Mira la foto y escribe la palabra en inglés."}},
+   {g:3,i:"👀",prac:"lcwc",eu:"Begiratu-estali-idatzi",es:"Mira-tapa-escribe",d:{eu:"Begiratu, estali, paperean idatzi eta egiaztatu.",es:"Mira, tapa, escribe en papel y comprueba."}},
+   {g:3,i:"🎲",prac:"mix",eu:"Nahasketa",es:"Mezcla",d:{eu:"Ariketa mota guztiak batera.",es:"Todos los tipos de ejercicio juntos."}}],
   rec:()=>0},
  {k:"dictate",i:"🎧",n:3,eu:"Diktaketak",es:"Dictados",time:5,
   sub:{eu:"Entzun eta idatzi",es:"Escribe lo que oyes"},
@@ -330,6 +330,7 @@ const STAGES=[
    {i:"🔁",quiz:"tr2en",eu:"Aukeratu ingelesez",es:"Elige en inglés",d:{eu:"Esanahia ikusi eta hitz zuzena aukeratu.",es:"Mira el significado y elige la palabra correcta."}}],
   rec:()=>dueItems().length?0:1}
 ];
+const LEVELS={1:{eu:"1 · Aukeratu (3-4 aukeratik)",es:"1 · Elige (entre 3 o 4)"},2:{eu:"2 · Eraiki letrekin",es:"2 · Construye con letras"},3:{eu:"3 · Idatzi zuk zeuk",es:"3 · Escribe tú solo"}};
 const STAGE_OF={game:"practice",vocab:"learn",cards:"learn",idioms:"learn",gram:"learn",prac:"practice",dict:"dictate",paper:"dictate",quiz:"test"};
 const stName=k=>{const s=STAGES.find(x=>x.k===k);return s?`<span class="eu">${s.i} ${s.eu}</span><span class="es">${s.i} ${s.es}</span>`:""};
 function openAct(a){
@@ -344,7 +345,7 @@ function hub(k){const s=STAGES.find(x=>x.k===k),rec=s.rec(),nx=STAGES[STAGES.ind
  $("#p-"+k).innerHTML=`<h2>${s.n}. ${s.i} ${bi2(s)} <small class="note">· ~${s.time} min</small></h2>
  <p class="sub">${bi2(s.sub)}</p>
  <div class="card why">💡 ${bi2(s.why)}</div>
- <div class="acts">${s.acts.map((a,j)=>`<button class="act ${j===rec?"rec":""}" data-j="${j}">${j===rec?`<span class="star">⭐ ${bi2({eu:"Gaur gomendatua",es:"Recomendado hoy"})}</span>`:""}<span class="ai">${a.i}</span><b>${bi2(a)}</b><span class="ad">${bi2(a.d)}</span>${a.due?`<span class="cnt">${dueItems().length?Math.min(dueItems().length,10):"∞"}</span>`:""}</button>`).join("")}</div>
+ <div class="acts">${s.acts.map((a,j)=>`${a.g&&(j===0||s.acts[j-1].g!==a.g)?`<h3 class="lv">${bi2(LEVELS[a.g])}</h3>`:""}<button class="act ${j===rec?"rec":""}" data-j="${j}">${j===rec?`<span class="star">⭐ ${bi2({eu:"Gaur gomendatua",es:"Recomendado hoy"})}</span>`:""}<span class="ai">${a.i}</span><b>${bi2(a)}</b><span class="ad">${bi2(a.d)}</span>${a.due?`<span class="cnt">${dueItems().length?Math.min(dueItems().length,10):"∞"}</span>`:""}</button>`).join("")}</div>
  ${nx?`<p style="margin-top:16px"><button class="b main" id="nxt">${bi2({eu:"Hurrengo pausoa",es:"Siguiente paso"})}: ${nx.i} ${bi2(nx)} &rarr;</button></p>`:`<p class="note" style="margin-top:16px">&#127881; ${bi2({eu:"Amaitu duzu! Bihar errepasatu, horrela ez da ahazten.",es:"¡Terminaste! Repasa mañana y no se olvida."})}</p>`}`;
  $$(".act","#p-"+k).forEach(b=>b.onclick=()=>openAct(s.acts[+b.dataset.j]));
  if(nx)$("#nxt").onclick=()=>go(nx.k)}
