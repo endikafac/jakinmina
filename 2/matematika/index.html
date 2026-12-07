@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Matematika · Matemáticas · Jakin-mina</title>
+<link rel="icon" type="image/png" href="../../assets/icon-192.png"><link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="description" content="Matematika: batuketak, kenketak, biderketa-taulak, erlojua. Matemáticas: sumas, restas, tablas, reloj.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Jakin-mina"><meta property="og:title" content="Matematika · Matemáticas · Jakin-mina"><meta property="og:description" content="Batuketak, kenketak, taulak eta erlojua. Sumas, restas, tablas y reloj."><meta property="og:url" content="https://endikafac.github.io/jakinmina/2/matematika/"><meta property="og:image" content="https://endikafac.github.io/jakinmina/assets/og-2.jpg">
+<style>
+:root{--c:#be185d;--bg:#f6f8fb;--card:#fff;--ink:#17202e;--mut:#5a6678;--line:#dde3ec}
+@media (prefers-color-scheme:dark){:root{--bg:#10151d;--card:#18202b;--ink:#e8edf4;--mut:#9aa7b8;--line:#2a3544}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px clamp(12px,3vw,24px) 120px}
+h1{font-size:1.6rem;margin:6px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.t{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:14px;padding:12px 14px;font:inherit;color:inherit;cursor:pointer}
+.t:hover{box-shadow:0 5px 16px #0002}.t .em{font-size:2rem;display:block}.t b{display:block}.t small{color:var(--mut)}
+.b{font:inherit;border:1px solid var(--line);background:var(--card);color:inherit;border-radius:12px;padding:10px 16px;cursor:pointer}.b.main{background:var(--c);color:#fff;border-color:var(--c)}
+.big{font-size:2rem;font-weight:700;margin:6px 0 12px;text-align:center}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.opt{font:inherit;font-size:1.4rem;font-weight:700;padding:14px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:inherit;cursor:pointer}
+.opt.ok{background:#16a34a;color:#fff;border-color:#16a34a}.opt.ko{background:#dc2626;color:#fff;border-color:#dc2626}
+.fb{min-height:1.6em;margin:10px 0;font-weight:600}.fb.ok{color:#15803d}.fb.ko{color:#b91c1c}
+.prog{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0}.prog i{display:block;height:100%;background:var(--c)}
+.note{color:var(--mut);font-size:.9rem}.stat{display:flex;gap:18px;margin:10px 0}.stat b{display:block;font-size:2rem}
+svg.clock{display:block;margin:0 auto 12px;width:180px;max-width:60%}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.objs{font-size:1.6rem;text-align:center;letter-spacing:2px;word-break:break-all}
+</style></head><body>
+<main id="m"></main>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const bi=o=>`<span class="eu">${o.eu}</span><span class="es">${o.es}</span>`;
+const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const near=(n,k=3)=>{const s=new Set([n]);let g=0;while(s.size<k+1&&g++<60){const d=rnd(1,10)*(Math.random()<.5?-1:1);if(n+d>=0)s.add(n+d)}return shuffle([...s])};
+const clockSvg=(h,m)=>{const a=(h%12+m/60)*30-90,b=m*6-90,p=(x,r)=>[50+r*Math.cos(x*Math.PI/180),50+r*Math.sin(x*Math.PI/180)];const [hx,hy]=p(a,24),[mx,my]=p(b,36);
+ let ticks="";for(let i=0;i<12;i++){const q=(i*30-90),[x1,y1]=p(q,40),[x2,y2]=p(q,45);const [tx,ty]=p(q,33);ticks+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="currentColor" stroke-width="2"/>`;ticks+=`<text x="${tx}" y="${ty+3}" font-size="8" text-anchor="middle" fill="currentColor">${i||12}</text>`}
+ return `<svg class="clock" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="none" stroke="currentColor" stroke-width="2"/>${ticks}<line x1="50" y1="50" x2="${hx}" y2="${hy}" stroke="#be185d" stroke-width="4" stroke-linecap="round"/><line x1="50" y1="50" x2="${mx}" y2="${my}" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>`};
+const T=[
+ {k:"add",e:"➕",eu:"Batuketak",es:"Sumas",d:{eu:"100 arte",es:"Hasta 100"},mk:()=>{const a=rnd(10,60),b=rnd(5,39);return{q:`${a} + ${b} = ?`,a:a+b}}},
+ {k:"sub",e:"➖",eu:"Kenketak",es:"Restas",d:{eu:"100 arte",es:"Hasta 100"},mk:()=>{const a=rnd(30,99),b=rnd(5,a-5);return{q:`${a} − ${b} = ?`,a:a-b}}},
+ {k:"tab",e:"✖️",eu:"Biderketa-taulak",es:"Tablas de multiplicar",d:{eu:"2, 3, 4, 5 eta 10",es:"Del 2, 3, 4, 5 y 10"},mk:()=>{const a=[2,3,4,5,10][rnd(0,4)],b=rnd(1,10);return{q:`${a} × ${b} = ?`,a:a*b}}},
+ {k:"half",e:"✂️",eu:"Erdia eta bikoitza",es:"Mitad y doble",d:{eu:"Erdia, bikoitza",es:"La mitad, el doble"},mk:()=>Math.random()<.5?(n=>({q:`${bi({eu:"Bikoitza",es:"Doble"})} 2 × ${n} = ?`,a:n*2}))(rnd(2,40)):(n=>({q:`${bi({eu:"Erdia",es:"Mitad"})} ${n*2} ÷ 2 = ?`,a:n}))(rnd(2,40))},
+ {k:"cmp",e:"⚖️",eu:"Zenbakiak konparatu",es:"Comparar números",d:{eu:"< > =",es:"< > ="},mk:()=>{const a=rnd(10,99);let b=Math.random()<.2?a:rnd(10,99);return{q:`${a}  ?  ${b}`,a:a>b?">":a<b?"<":"=",opts:["<",">","="]}}},
+ {k:"seq",e:"🔢",eu:"Segidak",es:"Series",d:{eu:"Zein zenbaki dator?",es:"¿Qué número sigue?"},mk:()=>{const s=[2,3,5,10][rnd(0,3)],st=rnd(0,10)*s,n=[0,1,2,3].map(i=>st+i*s);return{q:`${n.join(", ")}, ?`,a:st+4*s}}},
+ {k:"ord",e:"🧮",eu:"Hamarrekoak eta unitateak",es:"Decenas y unidades",d:{eu:"Zenbat hamarreko?",es:"¿Cuántas decenas?"},mk:()=>{const d=rnd(1,9),u=rnd(0,9);return{q:`${d*10+u} = ? ${bi({eu:"hamarreko",es:"decenas"})} + ${u} ${bi({eu:"unitate",es:"unidades"})}`,a:d}}},
+ {k:"clock",e:"🕒",eu:"Erlojua",es:"El reloj",d:{eu:"Zer ordu da?",es:"¿Qué hora es?"},mk:()=>{const h=rnd(1,12),m=[0,15,30,45][rnd(0,3)],f=x=>`${h}:${String(x).padStart(2,"0")}`;const al=shuffle([[0,15,30,45].map(x=>f(x)),[f(m),`${h%12+1}:${String(m).padStart(2,"0")}`]].flat().filter((x,i,a)=>a.indexOf(x)===i)).slice(0,4);if(!al.includes(f(m)))al[0]=f(m);return{pre:clockSvg(h,m),q:bi({eu:"Zer ordu da?",es:"¿Qué hora es?"}),a:f(m),opts:shuffle([...new Set(al)])}}},
+ {k:"coin",e:"🪙",eu:"Dirua",es:"Dinero",d:{eu:"Zenbat euro?",es:"¿Cuántos euros?"},mk:()=>{const a=rnd(2,20),b=rnd(1,9);return{q:`${a} € + ${b} € = ? €`,a:a+b}}}
+];
+const view=h=>$("#m").innerHTML=h;
+function home(){view(`<h1>🔢 ${bi({eu:"Matematika",es:"Matemáticas"})}</h1><p class="note">${bi({eu:"Aukeratu gai bat. 10 galdera dira, lasai.",es:"Elige un tema. Son 10 preguntas, con calma."})}</p>
+ <div class="g">${T.map((t,i)=>`<button class="t" data-i="${i}"><span class="em">${t.e}</span><b>${bi(t)}</b><small>${bi(t.d)}</small></button>`).join("")}<button class="t" data-i="mix"><span class="em">🎲</span><b>${bi({eu:"Nahasketa",es:"Mezcla"})}</b><small>${bi({eu:"Gai guztiak",es:"Todos los temas"})}</small></button></div>`);
+ $$(".t").forEach(b=>b.onclick=()=>play(b.dataset.i==="mix"?"mix":+b.dataset.i))}
+function play(which){let i=0,ok=0,N=10;
+ const ask=()=>{if(i>=N){const pct=ok/N;if(window.JM&&pct>=.8){JM.xp(10);JM.celebrate&&JM.celebrate()}
+   return view(`<h1>${pct>=.8?"🎉":"💪"} ${ok}/${N}</h1><div class="card"><p>${bi(pct>=.8?{eu:"Oso ondo! Berriro saiatu edo beste gai bat aukeratu.",es:"¡Muy bien! Repite o elige otro tema."}:{eu:"Ondo ari zara. Praktikatuz hobetzen da!",es:"Vas bien. ¡Practicando se mejora!"})}</p><div class="tools"><button class="b main" id="ag">${bi({eu:"Berriro",es:"Otra vez"})}</button><button class="b" id="bk">&lsaquo; ${bi({eu:"Gaiak",es:"Temas"})}</button></div></div>`),$("#ag").onclick=()=>{i=0;ok=0;ask()},$("#bk").onclick=home}
+  const t=which==="mix"?T[rnd(0,T.length-1)]:T[which],x=t.mk(),opts=x.opts||near(x.a).map(String);let done=false;
+  view(`<p class="note"><a href="#" id="bk">&lsaquo; ${bi({eu:"Gaiak",es:"Temas"})}</a> · ${bi(t)} · ${i+1}/${N}</p><div class="prog"><i style="width:${i*10}%"></i></div><div class="card">${x.pre||""}<div class="big">${x.q}</div><div class="opts">${opts.map(o=>`<button class="opt" data-v="${o}">${o}</button>`).join("")}</div><div class="fb" id="fb"></div><div class="tools"><button class="b main" id="nx" disabled>${bi({eu:"Hurrengoa",es:"Siguiente"})} &rarr;</button></div></div>`);
+  $("#bk").onclick=e=>{e.preventDefault();home()};
+  $$(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=true;const g=b.dataset.v===String(x.a);b.classList.add(g?"ok":"ko");if(!g)$$(".opt").find(y=>y.dataset.v===String(x.a)).classList.add("ok");if(g){ok++;window.JM&&JM.xp(1)}
+   $("#fb").className="fb "+(g?"ok":"ko");$("#fb").innerHTML=g?"✓ "+bi({eu:"Ongi!",es:"¡Bien!"}):"✗ "+bi({eu:"Erantzuna:",es:"Respuesta:"})+" <b>"+x.a+"</b>";$("#nx").disabled=false});
+  $("#nx").onclick=()=>{i++;ask()}};
+ ask()}
+home();
+</script>
+<script>window.APP_BACK="../";window.APP_TITLE={eu:"🔢 Matematika",es:"🔢 Matemáticas"};</script>
+<script src="../../assets/shell.js" data-year="2" data-subject="mates"></script>
+</body></html>

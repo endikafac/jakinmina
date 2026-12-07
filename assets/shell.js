@@ -7,7 +7,7 @@
   const cur = me.dataset.subject || "";
   const year = me.dataset.year || "";
   const yroot = year ? base + year + "/" : base;
-  const YEARS = [{ y: "5", t: "5. maila", e: "🎒", h: base + "5/", subj: ["ingles", "lectura", "ef", "inguru"] }, { y: "2", t: "2. maila", e: "🧸", h: base + "2/", subj: ["tabla"] }];
+  const YEARS = [{ y: "5", t: "5. maila", e: "🎒", h: base + "5/", subj: ["ingles", "lectura", "ef", "inguru"] }, { y: "2", t: "2. maila", e: "🧸", h: base + "2/", subj: ["ingles", "lectura", "mates", "tabla"] }];
   const bi = (o) => (typeof o === "string" ? o : `<span class="eu">${o.eu}</span><span class="es">${o.es}</span>`);
   window.jmBi = bi;
   const bl = (o) => (typeof o === "string" ? o : `<span class="bl">${bi(o)}</span>`);
@@ -16,6 +16,7 @@
     { k: "lectura", t: "Irakurmena", es: "Lectura", e: "📖", c: "#7b3fe4", h: "irakurmena/" },
     { k: "ef", t: "Gorputz Hezkuntza", es: "Ed. Física", e: "🏃", c: "#0d6e5b", h: "gorputza/" },
     { k: "inguru", t: "Inguru", es: "Conocimiento", e: "🌍", c: "#c2410c", h: "inguru/" },
+    { k: "mates", t: "Matematika", es: "Matemáticas", e: "🔢", c: "#be185d", h: "matematika/" },
     { k: "tabla", t: "Taula periodikoa", es: "Tabla periódica", e: "🧪", c: "#0891b2", h: "taula-periodikoa/" },
   ];
   const ysubj = (yy) => { const Y = YEARS.find((o) => o.y === yy); return Y ? SUBJ.filter((s) => Y.subj.includes(s.k)) : SUBJ; };

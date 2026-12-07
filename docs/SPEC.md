@@ -23,6 +23,7 @@ index.html                year picker (5., 2. maila ...)
   inguru/                 environment (placeholder)
 2/                        2nd grade
   index.html              subjects of the year
+  ingelesa/ irakurmena/ matematika/   English basics (animals, colours, numbers), reading (24 texts), generated maths exercises
   taula-periodikoa/       periodic table for kids, copy of endikafac/tabla-periodica (see NOTICE.md)
 assets/shell.js           shared top bar, landing renderer, i18n helpers, PWA head tags
 assets/appbar.js          fixed mobile bottom bar + menu sheet (same on every page)
@@ -32,7 +33,7 @@ sw.js / manifest.webmanifest   generated / PWA files
 tools/build-sw.mjs        regenerates sw.js (run before every commit that changes the site)
 ```
 
-Subject colours: English blue, Reading purple, PE green, Inguru orange, Periodic table teal. Each year has its own subject list (`YEARS[].subj` in `assets/shell.js`); the mobile bottom bar shows the courses on the home page and the year's subjects inside a course. Same menu on every page.
+Subject colours: English blue, Reading purple, PE green, Inguru orange, Maths pink, Periodic table teal. Each year has its own subject list (`YEARS[].subj` in `assets/shell.js`); the mobile bottom bar shows the courses on the home page and the year's subjects inside a course. Same menu on every page.
 
 ## 3. Conventions
 

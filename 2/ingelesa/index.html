@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ingelesa · Inglés · Jakin-mina</title>
+<link rel="icon" type="image/png" href="../../assets/icon-192.png"><link rel="apple-touch-icon" href="../../assets/icon-192.png">
+<meta name="description" content="Ingelesa 2. mailarentzat: animaliak, koloreak eta zenbakiak. Inglés para 2º: animales, colores y números.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Jakin-mina"><meta property="og:title" content="Ingelesa · Inglés · Jakin-mina"><meta property="og:description" content="Animaliak, koloreak eta zenbakiak. Animales, colores y números."><meta property="og:url" content="https://endikafac.github.io/jakinmina/2/ingelesa/"><meta property="og:image" content="https://endikafac.github.io/jakinmina/assets/og-ingles.jpg">
+<style>
+:root{--c:#1d5fd1;--bg:#f6f8fb;--card:#fff;--ink:#17202e;--mut:#5a6678;--line:#dde3ec}
+@media (prefers-color-scheme:dark){:root{--bg:#10151d;--card:#18202b;--ink:#e8edf4;--mut:#9aa7b8;--line:#2a3544}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:16px clamp(12px,3vw,24px) 120px}
+h1{font-size:1.6rem;margin:6px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.t{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:14px;padding:12px 14px;font:inherit;color:inherit;cursor:pointer}
+.t .em{font-size:2rem;display:block}.t small{color:var(--mut)}
+.b{font:inherit;border:1px solid var(--line);background:var(--card);color:inherit;border-radius:12px;padding:10px 16px;cursor:pointer}.b.main{background:var(--c);color:#fff;border-color:var(--c)}.b.on{background:var(--c);color:#fff}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;text-align:center;cursor:pointer}
+.im{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}.sw{width:100%;aspect-ratio:4/3;border-radius:10px;border:1px solid var(--line)}.nm{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/3;font-size:3rem;font-weight:800;color:var(--c)}
+.w{font-weight:700;font-size:1.1rem;margin-top:4px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:380px}.opt{font:inherit;padding:6px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:inherit;cursor:pointer;font-weight:700}
+.opt.ok{border-color:#16a34a;background:#dcfce7;color:#14532d}.opt.ko{border-color:#dc2626;background:#fee2e2}
+.opt .im,.opt .sw,.opt .nm{aspect-ratio:4/3;max-height:90px}.opt .nm{font-size:2rem}
+.fb{min-height:1.6em;margin:10px 0;font-weight:600}.fb.ok{color:#15803d}.fb.ko{color:#b91c1c}
+.prog{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0}.prog i{display:block;height:100%;background:var(--c)}
+.note{color:var(--mut);font-size:.9rem}.stat b{font-size:2rem}
+.slots,.keys{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.slot{width:40px;height:48px;border-bottom:3px solid var(--c);text-align:center;font-size:1.6rem;font-weight:800}
+.key{font:inherit;font-size:1.4rem;font-weight:700;width:46px;height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:inherit;cursor:pointer}.key.used{opacity:.25}
+.mg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:420px}.mc{aspect-ratio:1;border-radius:12px;border:2px solid var(--line);background:var(--card);font:inherit;font-weight:800;color:inherit;cursor:pointer;padding:3px;overflow:hidden}.mc.back{background:var(--c);color:#fff;font-size:1.6rem}.mc.done{opacity:.45}.mc .im,.mc .sw{height:100%;aspect-ratio:auto}
+</style></head><body><main id="m"></main>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const bi=o=>`<span class="eu">${o.eu}</span><span class="es">${o.es}</span>`;
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const IMG="../../5/ingelesa/unit-2/img/",AU="../../5/ingelesa/unit-2/audio/en/";
+const A=(en,eu,es,img)=>({en,eu,es,img,au:AU});
+const SETS=[
+ {k:"animals",e:"🦁",eu:"Animaliak",es:"Animales",items:[["a bear","hartza","oso"],["a camel","gamelua","camello"],["a lion","lehoia","león"],["a monkey","tximinoa","mono"],["an elephant","elefantea","elefante"],["a snake","sugea","serpiente"],["a giraffe","jirafa","jirafa"],["a zebra","zebra","cebra"],["a kangaroo","kanguroa","canguro"],["a crocodile","krokodiloa","cocodrilo"]].map(([en,eu,es])=>({en,eu,es,img:IMG+slug(en)+".jpg",au:AU}))},
+ {k:"colours",e:"🎨",eu:"Koloreak",es:"Colores",items:[["red","gorria","rojo","#e11d48"],["blue","urdina","azul","#2563eb"],["green","berdea","verde","#16a34a"],["yellow","horia","amarillo","#facc15"],["orange","laranja","naranja","#f97316"],["pink","arrosa","rosa","#ec4899"],["purple","morea","morado","#7c3aed"],["black","beltza","negro","#111827"],["white","zuria","blanco","#ffffff"],["brown","marroia","marrón","#92400e"]].map(([en,eu,es,col])=>({en,eu,es,col,au:"audio/en/"}))},
+ {k:"numbers",e:"🔢",eu:"Zenbakiak",es:"Números",items:[["one","bat","uno",1],["two","bi","dos",2],["three","hiru","tres",3],["four","lau","cuatro",4],["five","bost","cinco",5],["six","sei","seis",6],["seven","zazpi","siete",7],["eight","zortzi","ocho",8],["nine","bederatzi","nueve",9],["ten","hamar","diez",10]].map(([en,eu,es,num])=>({en,eu,es,num,au:"audio/en/"}))}
+];
+let cur=null,au=null;
+function say(w,slow){if(au){au.pause()}au=new Audio(w.au+slug(w.en)+(slow?"-slow":"")+".mp3");au.play().catch(()=>{try{const u=new SpeechSynthesisUtterance(w.en);u.lang="en-GB";u.rate=slow?.5:.85;speechSynthesis.speak(u)}catch(e){}})}
+const vis=w=>w.img?`<img class="im" src="${w.img}" alt="">`:w.col?`<div class="sw" style="background:${w.col}"></div>`:`<div class="nm">${w.num}</div>`;
+const view=h=>{$("#m").innerHTML=h};
+function home(){view(`<h1>🦁 ${bi({eu:"Ingelesa",es:"Inglés"})}</h1><p class="note">${bi({eu:"Aukeratu gai bat: ikusi, entzun eta jolastu.",es:"Elige un tema: mira, escucha y juega."})}</p><div class="g">${SETS.map((s,i)=>`<button class="t" data-i="${i}"><span class="em">${s.e}</span><b>${bi(s)}</b><small>${s.items.length} words</small></button>`).join("")}</div>`);
+ $$(".t").forEach(b=>b.onclick=()=>menu(SETS[+b.dataset.i]))}
+function menu(s){cur=s;view(`<p class="note"><a href="#" id="bk">&lsaquo; ${bi({eu:"Gaiak",es:"Temas"})}</a></p><h1>${s.e} ${bi(s)}</h1>
+ <div class="tools"><button class="b main" id="a1">👀 ${bi({eu:"Ikasi",es:"Aprende"})}</button><button class="b main" id="a2">🔊 ${bi({eu:"Entzun eta aukeratu",es:"Escucha y elige"})}</button><button class="b main" id="a3">🔤 ${bi({eu:"Idatzi letrekin",es:"Escribe con letras"})}</button><button class="b main" id="a4">🧩 ${bi({eu:"Bikoteak",es:"Parejas"})}</button></div>
+ <div class="items">${s.items.map((w,i)=>`<div class="it" data-i="${i}">${vis(w)}<div class="w">${w.en}</div><div class="note">${bi(w)}</div></div>`).join("")}</div><p class="note">${bi({eu:"Sakatu txartel bat hitza entzuteko.",es:"Toca una tarjeta para oír la palabra."})}</p>`);
+ $("#bk").onclick=e=>{e.preventDefault();home()};$$(".it").forEach(c=>c.onclick=()=>say(s.items[+c.dataset.i]));
+ $("#a1").onclick=()=>$(".items").scrollIntoView({behavior:"smooth"});$("#a2").onclick=()=>listen(s);$("#a3").onclick=()=>spell(s);$("#a4").onclick=()=>pairs(s)}
+function end(s,ok,n,again){const pct=ok/n;if(window.JM&&pct>=.8){JM.xp(8);JM.celebrate&&JM.celebrate()}view(`<h1>${pct>=.8?"🎉":"💪"} ${ok}/${n}</h1><div class="tools"><button class="b main" id="ag">${bi({eu:"Berriro",es:"Otra vez"})}</button><button class="b" id="bk">&lsaquo; ${bi(s)}</button></div>`);$("#ag").onclick=again;$("#bk").onclick=()=>menu(s)}
+function listen(s){const items=shuffle(s.items).slice(0,8);let i=0,ok=0;
+ const ask=()=>{if(i>=items.length)return end(s,ok,items.length,()=>listen(s));const w=items[i],opts=shuffle([w,...shuffle(s.items.filter(x=>x!==w)).slice(0,3)]);let done=false;
+  view(`<p class="note">${i+1}/${items.length}</p><div class="prog"><i style="width:${i*100/items.length}%"></i></div><div class="card"><div class="tools"><button class="b main" id="p1">🔊 Listen</button><button class="b" id="p2">🐢 Slow</button></div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${vis(o)}</button>`).join("")}</div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
+  $("#p1").onclick=()=>say(w);$("#p2").onclick=()=>say(w,1);setTimeout(()=>say(w),200);
+  $$(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=true;const o=opts[+b.dataset.k],g=o===w;b.classList.add(g?"ok":"ko");if(!g)$$(".opt")[opts.indexOf(w)].classList.add("ok");if(g){ok++;window.JM&&JM.xp(1)}$("#fb").className="fb "+(g?"ok":"ko");$("#fb").innerHTML=(g?"✓ ":"✗ ")+`<b>${w.en}</b> · ${bi(w)}`;$("#nx").disabled=false});
+  $("#nx").onclick=()=>{i++;ask()}};ask()}
+function spell(s){const items=shuffle(s.items).slice(0,6);let i=0,ok=0;
+ const ask=()=>{if(i>=items.length)return end(s,ok,items.length,()=>spell(s));const w=items[i],t=w.en.replace(/^(a|an) /,"").replace(/ /g,"").toLowerCase(),L=[...t];let got=[],done=false;
+  view(`<p class="note">${i+1}/${items.length}</p><div class="prog"><i style="width:${i*100/items.length}%"></i></div><div class="card"><div style="max-width:220px;margin:auto">${vis(w)}</div><div class="tools" style="justify-content:center"><button class="b" id="p1">🔊</button><span class="note" style="align-self:center">${bi(w)}</span></div><div class="slots" id="sl" style="justify-content:center">${L.map(()=>'<span class="slot"></span>').join("")}</div><div class="keys" style="justify-content:center">${shuffle(L.map((c,k)=>({c,k}))).map(x=>`<button class="key" data-k="${x.k}">${x.c}</button>`).join("")}</div><div class="tools"><button class="b" id="rs">↺</button></div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
+  $("#p1").onclick=()=>say(w);
+  const draw=()=>{$$(".slot").forEach((e,k)=>e.textContent=got[k]?got[k].c:"")};
+  $$(".key").forEach(b=>b.onclick=()=>{if(done||b.classList.contains("used"))return;b.classList.add("used");got.push({c:b.textContent,b});draw();if(got.length===L.length){done=true;const g=got.map(x=>x.c).join("")===t;if(g){ok++;window.JM&&JM.xp(2)}$("#fb").className="fb "+(g?"ok":"ko");$("#fb").innerHTML=(g?"✓ ":"✗ ")+`<b>${w.en}</b>`;say(w);$("#nx").disabled=false}});
+  $("#rs").onclick=()=>{if(done)return;got.forEach(x=>x.b.classList.remove("used"));got=[];draw()};
+  $("#nx").onclick=()=>{i++;ask()}};ask()}
+function pairs(s){const ch=shuffle(s.items).slice(0,6),cards=shuffle(ch.flatMap(w=>[{w,t:"w"},{w,t:"p"}]));let first=null,lock=false,found=0;
+ view(`<h1>🧩 ${bi({eu:"Bikoteak",es:"Parejas"})}</h1><p class="note">${bi({eu:"Bilatu hitza eta bere irudia.",es:"Busca la palabra y su imagen."})}</p><div class="mg">${cards.map((c,k)=>`<button class="mc back" data-k="${k}">?</button>`).join("")}</div>`);
+ $$(".mc").forEach(b=>b.onclick=()=>{if(lock||!b.classList.contains("back")||b.classList.contains("done"))return;const c=cards[+b.dataset.k];b.classList.remove("back");b.innerHTML=c.t==="w"?c.w.en:vis(c.w);if(c.t==="w")say(c.w);
+  if(!first){first=b;return}const a=cards[+first.dataset.k];
+  if(a.w===c.w){first.classList.add("done");b.classList.add("done");first=null;found++;window.JM&&JM.xp(1);if(found===ch.length)setTimeout(()=>end(s,found,ch.length,()=>pairs(s)),600)}
+  else{lock=true;const f=first;setTimeout(()=>{[f,b].forEach(x=>{x.classList.add("back");x.textContent="?"});first=null;lock=false},900)}})}
+home();
+</script>
+<script>window.APP_BACK="../";window.APP_TITLE={eu:"🦁 Ingelesa",es:"🦁 Inglés"};</script>
+<script src="../../assets/shell.js" data-year="2" data-subject="ingles"></script>
+</body></html>
