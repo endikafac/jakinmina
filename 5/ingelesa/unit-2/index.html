@@ -95,7 +95,7 @@ input.t:focus{outline:0;border-color:var(--pri)}
 .ipa{display:block;font-size:.85rem;color:#64748b;font-weight:400;font-family:"Segoe UI",system-ui,sans-serif}
 .pic{font-size:5.5rem;line-height:1.15}.pimg{display:block;max-width:100%;width:min(100%,460px);height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:14px;margin:6px 0}
 .sub{margin:.1em 0 .6em;color:var(--mut);font-weight:600}
-.lv{grid-column:1/-1;margin:10px 0 0;font-size:1.05rem;color:var(--ink)}.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.opt.sel{border-color:var(--pri);background:var(--pri2)}.lv{grid-column:1/-1;margin:10px 0 0;font-size:1.05rem;color:var(--ink)}.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .act{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:14px;font:inherit;cursor:pointer;min-height:130px}
 .act:hover{border-color:var(--pri)}.act.rec{border-color:var(--pri);background:var(--pri2)}.act .ai{font-size:2rem;line-height:1}.act b{font-size:1.1rem}.act .ad{color:var(--mut);font-size:.9rem}
 .act .star{font-size:.75rem;font-weight:700;color:var(--pri)}.act .cnt{position:absolute;right:12px;top:12px;background:var(--pri);color:#fff;border-radius:99px;min-width:28px;text-align:center;padding:1px 8px;font-weight:700}
@@ -269,9 +269,9 @@ function say(text,rate=.9){stopAll();return new Promise(res=>{const a=new Audio(
  a.onended=res;a.onerror=f;a.play().catch(f)})}
 $("#stop").onclick=stopAll;
 /* ===================== NAV / LANG ===================== */
-const PAGES=[["home","","🏠 Hasiera","🏠 Inicio"],["learn","1 · ","👀 Ikasi","👀 Aprende"],["practice","2 · ","✋ Praktikatu","✋ Practica"],["dictate","3 · ","🎧 Diktaketak","🎧 Dictados"],["test","4 · ","🏆 Probatu","🏆 Pruébate"]];
+const PAGES=[["home","","🏠 Hasiera","🏠 Inicio"],["learn","1 · ","👀 Ikasi","👀 Aprende"],["practice","2 · ","✋ Ariketak","✋ Ejercicios"],["test","3 · ","📋 Azterketa","📋 Examen"]];
 $("#nav").innerHTML=PAGES.map(([k,pre,eu,es])=>`<button data-p="${k}">${pre}<span class="eu">${eu}</span><span class="es">${es}</span></button>`).join("");
-function go(k){$$(".pg").forEach(p=>p.classList.toggle("on",p.id==="p-"+k));$$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.p===(STAGE_OF[k]||k)));scrollTo(0,0);crumb(k);if(k!=="dict")window.__idiOnly=0;stopAll();window.jmSetTab&&jmSetTab(k);(R[k]||(()=>{}))();if(k==="dict"&&window.__idiOnly)idiBanner();location.hash=k}
+function go(k){$$(".pg").forEach(p=>p.classList.toggle("on",p.id==="p-"+k));$$("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.p===((k==="game"&&gameKind==="exam")?"test":(STAGE_OF[k]||k))));scrollTo(0,0);crumb(k);if(k!=="dict")window.__idiOnly=0;stopAll();window.jmSetTab&&jmSetTab(k);(R[k]||(()=>{}))();if(k==="dict"&&window.__idiOnly)idiBanner();location.hash=k}
 $("#nav").onclick=e=>{const b=e.target.closest("button");if(b)go(b.dataset.p)};
 $("#lang").onclick=e=>{const b=e.target.closest("button");if(!b)return;document.body.dataset.l=b.dataset.l;$$("#lang button").forEach(x=>x.classList.toggle("on",x===b));D.lang=b.dataset.l;store.save()};
 document.addEventListener("click",e=>{const s=e.target.closest("[data-say]");if(s){e.stopPropagation();say(s.dataset.say,+s.dataset.rate||.9)}});
@@ -296,9 +296,9 @@ const STAGES=[
    {i:"💬",go:"idioms",eu:"Esaldiak",es:"Expresiones",d:{eu:"Esaldi egituak eta haien esanahia.",es:"Frases hechas y lo que significan."}},
    {i:"📏",go:"gram",eu:"Gramatika",es:"Gramática",d:{eu:"Konparatiboak eta superlatiboak.",es:"Comparativos y superlativos."}}],
   rec:()=>all().some(i=>!D.box[i.en])?1:0},
- {k:"practice",i:"✋",n:2,eu:"Praktikatu",es:"Practica",time:7,
-  sub:{eu:"Pausoz pauso: aukeratu, eraiki, idatzi",es:"Paso a paso: elige, construye, escribe"},
-  why:{eu:"Lehenengo erraza: zuzena aukeratu. Gero letrekin eraiki. Azkenik zuk bakarrik idatzi. Gero diktaketa.",es:"Primero lo fácil: elige la correcta. Luego construye con letras. Al final escribe tú solo. Después, el dictado."},
+ {k:"practice",i:"✋",n:2,eu:"Ariketak",es:"Ejercicios",time:10,
+  sub:{eu:"Ariketa mota guztiak batera, erraztik zailera",es:"Todos los tipos de ejercicio juntos, de fácil a difícil"},
+  why:{eu:"Lehenengo erraza: zuzena aukeratu. Gero letrekin eraiki. Azkenik zuk bakarrik idatzi. Azkenik diktaketa.",es:"Primero lo fácil: elige la correcta. Luego construye con letras. Después escribe tú solo. Al final, el dictado."},
   acts:[
    {g:1,i:"🔊",game:"listen",eu:"Entzun eta aukeratu",es:"Escucha y elige",d:{eu:"Hitza entzun eta argazki zuzena aukeratu.",es:"Oye la palabra y elige la foto correcta."}},
    {g:1,i:"🧩",game:"memory",eu:"Bikoteak",es:"Parejas",d:{eu:"Bilatu hitza eta bere argazkia (memoria jokoa).",es:"Busca cada palabra y su foto (juego de memoria)."}},
@@ -309,30 +309,26 @@ const STAGES=[
    {g:2,i:"🔡",game:"hangman",eu:"Urkatua",es:"Ahorcado",d:{eu:"Asmatu hitza letraz letra.",es:"Adivina la palabra letra a letra."}},
    {g:3,i:"🖼️",prac:"pic",eu:"Argazkia, idatzi",es:"Foto, escribe",d:{eu:"Argazkia ikusi eta hitza ingelesez idatzi.",es:"Mira la foto y escribe la palabra en inglés."}},
    {g:3,i:"👀",prac:"lcwc",eu:"Begiratu-estali-idatzi",es:"Mira-tapa-escribe",d:{eu:"Begiratu, estali, paperean idatzi eta egiaztatu.",es:"Mira, tapa, escribe en papel y comprueba."}},
-   {g:3,i:"🎲",prac:"mix",eu:"Nahasketa",es:"Mezcla",d:{eu:"Ariketa mota guztiak batera.",es:"Todos los tipos de ejercicio juntos."}}],
+   {g:3,i:"🎲",prac:"mix",eu:"Nahasketa",es:"Mezcla",d:{eu:"Ariketa mota guztiak batera.",es:"Todos los tipos de ejercicio juntos."}},
+   {g:4,i:"⌨️",go:"dict",eu:"Diktaketa pantailan",es:"Dictado en pantalla",d:{eu:"Entzun hitza eta idatzi. Berehala zuzentzen da.",es:"Escucha la palabra y escríbela. Se corrige al momento."}},
+   {g:4,i:"✍️",go:"paper",eu:"Diktaketa paperean",es:"Dictado en papel",d:{eu:"Zerrenda bat entzun eta koadernoan idatzi, azterketa bezala.",es:"Escucha una lista y escribe en tu cuaderno, como en un examen."}},
+   {g:4,i:"🎯",dict:"d10",eu:"10 hitz ausaz",es:"10 palabras al azar",d:{eu:"Diktaketa azkarra, ausazko 10 hitzekin.",es:"Dictado rápido con 10 palabras al azar."}},
+   {g:4,i:"🔥",dict:"weak",eu:"Zailak zaizkidanak",es:"Las que me cuestan",d:{eu:"Huts egin dituzun hitzak berriro.",es:"Repite las palabras que has fallado."}},
+   {g:4,i:"💬",idi:true,eu:"Esaldien diktaketa",es:"Dictado de frases",d:{eu:"Esaldi osoak entzun eta idatzi.",es:"Escucha frases enteras y escríbelas."}}],
   rec:()=>0},
- {k:"dictate",i:"🎧",n:3,eu:"Diktaketak",es:"Dictados",time:5,
-  sub:{eu:"Entzun eta idatzi",es:"Escribe lo que oyes"},
-  why:{eu:"Ikasgelan bezala: belarria, eskua eta burua batera lan egiten dute. Horrela gogoratzen da gehien.",es:"Como en clase: el oído, la mano y la cabeza trabajan a la vez. Así se recuerda más."},
-  acts:[
-   {i:"⌨️",go:"dict",eu:"Diktaketa pantailan",es:"Dictado en pantalla",d:{eu:"Entzun hitza eta idatzi. Berehala zuzentzen da.",es:"Escucha la palabra y escríbela. Se corrige al momento."}},
-   {i:"✍️",go:"paper",eu:"Diktaketa paperean",es:"Dictado en papel",d:{eu:"Zerrenda bat entzun eta koadernoan idatzi, azterketa bezala.",es:"Escucha una lista y escribe en tu cuaderno, como en un examen."}},
-   {i:"🎯",dict:"d10",eu:"10 hitz ausaz",es:"10 palabras al azar",d:{eu:"Diktaketa azkarra, ausazko 10 hitzekin.",es:"Dictado rápido con 10 palabras al azar."}},
-   {i:"🔥",dict:"weak",eu:"Zailak zaizkidanak",es:"Las que me cuestan",d:{eu:"Huts egin dituzun hitzak berriro.",es:"Repite las palabras que has fallado."}},
-   {i:"💬",idi:true,eu:"Esaldien diktaketa",es:"Dictado de frases",d:{eu:"Esaldi osoak entzun eta idatzi.",es:"Escucha frases enteras y escríbelas."}}],
-  rec:()=>1},
- {k:"test",i:"🏆",n:4,eu:"Probatu",es:"Pruébate",time:5,
-  sub:{eu:"Gogoratu begiratu gabe",es:"Recuerda sin mirar"},
+ {k:"test",i:"📋",n:3,eu:"Azterketa",es:"Examen",time:10,
+  sub:{eu:"Ikasgelan bezala: zuzenketa amaieran",es:"Como en clase: la corrección al final"},
   why:{eu:"Begiratu gabe gogoratzen saiatzea da ikasteko modurik onena. Errepasatu bihar eta berriro hiru egunetan.",es:"Intentar recordar sin mirar es la mejor forma de aprender. Repasa mañana y otra vez en tres días."},
   acts:[
+   {i:"📋",game:"exam",eu:"Azterketa osoa",es:"Examen completo",d:{eu:"20 galdera: hiztegia, diktaketa, argazkiak, gramatika eta esaldiak. Nota amaieran.",es:"20 preguntas: vocabulario, dictado, fotos, gramática y expresiones. Nota al final."}},
    {i:"🧠",prac:"rev",eu:"Gaurko errepasoa",es:"Repaso de hoy",d:{eu:"Gaur errepasatu behar dituzun hitzak.",es:"Las palabras que toca repasar hoy."},due:true},
    {i:"✅",quiz:"en2tr",eu:"Galderak: aukeratu",es:"Quiz: elige",d:{eu:"Hautatu esanahi zuzena.",es:"Elige el significado correcto."}},
-   {i:"📝",quiz:"write",eu:"Azterketa: idatzi",es:"Examen: escribe",d:{eu:"Esanahia ikusi eta ingelesez idatzi.",es:"Mira el significado y escríbelo en inglés."}},
+   {i:"📝",quiz:"write",eu:"Proba: idatzi",es:"Prueba: escribe",d:{eu:"Esanahia ikusi eta ingelesez idatzi.",es:"Mira el significado y escríbelo en inglés."}},
    {i:"🔁",quiz:"tr2en",eu:"Aukeratu ingelesez",es:"Elige en inglés",d:{eu:"Esanahia ikusi eta hitz zuzena aukeratu.",es:"Mira el significado y elige la palabra correcta."}}],
-  rec:()=>dueItems().length?0:1}
+  rec:()=>0}
 ];
-const LEVELS={1:{eu:"1 · Aukeratu (3-4 aukeratik)",es:"1 · Elige (entre 3 o 4)"},2:{eu:"2 · Eraiki letrekin",es:"2 · Construye con letras"},3:{eu:"3 · Idatzi zuk zeuk",es:"3 · Escribe tú solo"}};
-const STAGE_OF={game:"practice",vocab:"learn",cards:"learn",idioms:"learn",gram:"learn",prac:"practice",dict:"dictate",paper:"dictate",quiz:"test"};
+const LEVELS={4:{eu:"4 · Entzun eta idatzi (diktaketa)",es:"4 · Escucha y escribe (dictado)"},1:{eu:"1 · Aukeratu (3-4 aukeratik)",es:"1 · Elige (entre 3 o 4)"},2:{eu:"2 · Eraiki letrekin",es:"2 · Construye con letras"},3:{eu:"3 · Idatzi zuk zeuk",es:"3 · Escribe tú solo"}};
+const STAGE_OF={game:"practice",vocab:"learn",cards:"learn",idioms:"learn",gram:"learn",prac:"practice",dict:"practice",paper:"practice",quiz:"test"};
 const stName=k=>{const s=STAGES.find(x=>x.k===k);return s?`<span class="eu">${s.i} ${s.eu}</span><span class="es">${s.i} ${s.es}</span>`:""};
 function openAct(a){
  if(a.go){go(a.go);return}
@@ -352,7 +348,7 @@ function hub(k){const s=STAGES.find(x=>x.k===k),rec=s.rec(),nx=STAGES[STAGES.ind
  if(nx)$("#nxt").onclick=()=>go(nx.k)}
 R.learn=()=>hub("learn");R.practice=()=>hub("practice");R.dictate=()=>hub("dictate");R.test=()=>hub("test");
 function idiBanner(){$("#p-dict").insertAdjacentHTML("afterbegin",`<div class="card why">&#128172; <b>${bi2({eu:"Esaldiak bakarrik",es:"Solo frases"})}</b> <button class="b" id="idoff">${bi2({eu:"Hitz guztiak",es:"Todas las palabras"})}</button></div>`);$("#idoff").onclick=()=>{window.__idiOnly=0;go("dict")}}
-function crumb(k){const st=STAGE_OF[k],c=$("#crumb");if(!c)return;c.innerHTML=st?`<button class="b" id="crumbb">&lsaquo; ${stName(st)}</button>`:"";if(st)$("#crumbb").onclick=()=>go(st)}
+function crumb(k){const st=(k==="game"&&gameKind==="exam")?"test":STAGE_OF[k],c=$("#crumb");if(!c)return;c.innerHTML=st?`<button class="b" id="crumbb">&lsaquo; ${stName(st)}</button>`:"";if(st)$("#crumbb").onclick=()=>go(st)}
 R.home=()=>{const a=all(),td=todayS();const seen=a.filter(i=>D.box[i.en]),due=dueItems(),fresh=a.filter(i=>!D.box[i.en]),mastered=a.filter(i=>D.box[i.en]&&D.box[i.en].b>=3).length;const ms=D.mis[td]||{};
  const tick=k=>ms[k]?"&#9989;":"&#11036;";
  $("#p-home").innerHTML=`<h2>Unit 2 · At the safari park</h2>
@@ -367,7 +363,7 @@ R.home=()=>{const a=all(),td=todayS();const seen=a.filter(i=>D.box[i.en]),due=du
   <button class="b" data-go="extra">${ms.rev&&ms.new&&ms.paper?"&#127881; ":""}&#127922; <span class="eu">Jolas gehiago (ausaz)</span><span class="es">Más práctica (juego al azar)</span></button></div>
   ${ms.rev&&ms.paper?'<p class="note">&#127881; <span class="eu">Eguneko misioa eginda! Nahi baduzu, jarraitu: beti dago zer praktikatu.</span><span class="es">¡Misión de hoy hecha! Si quieres, sigue: siempre hay algo que practicar.</span></p>':""}</div>
  <div class="card"><h3>&#129517; <span class="eu">Ikasteko bidea</span><span class="es">Ruta para aprender</span></h3>
- <p class="note"><span class="eu">4 urrats, bakoitza 5 minutu inguru. Ordena honetan egiten bada, hobeto gogoratzen da.</span><span class="es">4 pasos de unos 5 minutos. En este orden se recuerda mejor.</span></p>
+ <p class="note"><span class="eu">3 urrats: ikasi, ariketak eta azterketa. Ordena honetan egiten bada, hobeto gogoratzen da.</span><span class="es">3 pasos: aprende, ejercicios y examen. En este orden se recuerda mejor.</span></p>
  <div class="path">${STAGES.map(st=>'<button class="step" data-go="'+st.k+'"><span class="ai">'+st.i+'</span><b>'+st.n+' · '+bi2(st)+'</b><span>'+bi2(st.sub)+'</span></button>').join("")}</div>
  <p class="note">&#128161; <span class="eu">Txapeldunen trikimailua: begiratu gabe gogoratu + bihar errepasatu = ez da ahazten.</span><span class="es">Truco de campeones: recordar sin mirar + repasar mañana = no se olvida.</span></p>
  <div class="tools"><button class="b" id="rst"><span class="eu">Aurrerapena ezabatu</span><span class="es">Borrar progreso</span></button></div></div>
@@ -456,7 +452,7 @@ R.paper=()=>{$("#p-paper").innerHTML=`<h2>Paper dictation<span class="sup"><span
   JM.paperDictation($("#pdbox"),{items:list.map(w=>({say:w.en,show:w.en,mean:tr(w)})),speak:(t,slow)=>say(t,slow?.55:.9),onDone:(g,n,wrong)=>{const ws=new Set(wrong.map(x=>x.show));list.forEach(w=>mark(w.en,!ws.has(w.en)));wrong.forEach(x=>{D.weak[x.show]=1});missionDone("paper");store.save()}});$("#pdbox").scrollIntoView({behavior:"smooth"})})};
 /* ---- GAMES: listen & pick, memory pairs, hangman ---- */
 let gameKind="listen";
-R.game=()=>{({listen:gListen,memory:gMemory,hangman:gHang,idmean:gIdMean,idfill:gIdFill,gramx:gGram})[gameKind]()};
+R.game=()=>{({listen:gListen,memory:gMemory,hangman:gHang,idmean:gIdMean,idfill:gIdFill,gramx:gGram,exam:gExam})[gameKind]()};
 const GB=()=>$("#p-game");
 const gProg=(i,n)=>`<div class="prog"><i style="width:${i*100/n}%"></i></div>`;
 function gEnd(title,ok,total,extra){
@@ -569,6 +565,45 @@ function gGram(){const items=[];const kinds=["choose","type","order","mistake","
    G.innerHTML=head+`<div class="card"><p class="note">${bi2({eu:"Zein arau erabiltzen da?",es:"¿Qué regla se usa?"})}</p><p class="big en">${a[0]}</p><div class="opts">${opts.map(o=>`<button class="opt" data-w="${o[0]}">${o[1]}</button>`).join("")}</div>`+foot;
    $$(".opt","#p-game").forEach(b=>b.onclick=()=>{if(done)return;const g=b.dataset.w===want;b.classList.add(g?"ok":"ko");if(!g)$$(".opt","#p-game").find(x=>x.dataset.w===want).classList.add("ok");fin(g,"<b>"+esc(a[0]+" → "+a[1]+" → "+a[2])+"</b>")})}
   $("#gnx").onclick=()=>{i++;ask()}};
+ ask()}
+/* 7. EXAM: like in class. No feedback until the end, then the correction. */
+function gExam(){
+ const W=all().filter(i=>i.set!=="idi"),P=W.filter(hasPic),Q=[];
+ shuffle(W).slice(0,6).forEach(w=>Q.push({s:"A",t:"mc",w}));
+ shuffle(W).slice(0,4).forEach(w=>Q.push({s:"B",t:"dict",w}));
+ shuffle(P).slice(0,4).forEach(w=>Q.push({s:"C",t:"pic",w}));
+ shuffle(SENT).slice(0,4).forEach(x=>Q.push({s:"D",t:"gram",x}));
+ shuffle(IDIOMS).slice(0,2).forEach(d=>Q.push({s:"E",t:"idm",d}));
+ const SEC={A:{eu:"Hiztegia: aukeratu",es:"Vocabulario: elige"},B:{eu:"Diktaketa",es:"Dictado"},C:{eu:"Argazkia: idatzi",es:"Foto: escribe"},D:{eu:"Gramatika",es:"Gramática"},E:{eu:"Esaldiak",es:"Expresiones"}};
+ const res=[];let i=0;
+ const ans=q=>q.t==="gram"?q.x.a[0]:q.t==="idm"?q.d.en+" = "+q.d.es:q.w.en;
+ const ask=()=>{if(i>=Q.length)return fin();const q=Q[i];let opts=[],body="";
+  const head=`<h2>📋 ${bi2({eu:"Azterketa",es:"Examen"})} <span class="note">${i+1}/${Q.length}</span></h2>${gProg(i,Q.length)}<p class="note"><b>${bi2(SEC[q.s])}</b></p>`;
+  const INP=`<p><input class="t" id="exin" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></p>`;
+  if(q.t==="mc"){opts=shuffle([q.w,...shuffle(W.filter(x=>x.en!==q.w.en)).slice(0,3)]);body=`<div class="big en">${esc(q.w.en)} <button class="spk" data-say="${esc(q.w.en)}">&#128266;</button></div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${tr(o)}</button>`).join("")}</div>`}
+  else if(q.t==="idm"){opts=shuffle([q.d,...shuffle(IDIOMS.filter(x=>x.id!==q.d.id)).slice(0,3)]);body=`<div class="big en">${esc(q.d.en)}</div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${tr(o)}</button>`).join("")}</div>`}
+  else if(q.t==="dict")body=`<p class="note">${bi2({eu:"Entzun eta idatzi ingelesez.",es:"Escucha y escribe en inglés."})}</p><div class="tools"><button class="b main" data-say="${esc(q.w.en)}">&#128266; Listen</button><button class="b" data-say="${esc(q.w.en)}" data-rate="0.5">&#128034; Slow</button></div>${INP}`;
+  else if(q.t==="pic")body=`${picHtml(q.w)}<p class="note">${tr(q.w)}</p>${INP}`;
+  else body=`<p class="big en" style="font-size:1.2rem">${esc(q.x.s).replace("____","<span class='w' style='min-width:90px'>&nbsp;</span>")}</p>${INP}`;
+  GB().innerHTML=head+`<div class="card">${body}<div class="tools"><button class="b main" id="exn">${i+1<Q.length?"Next &rarr;":bi2({eu:"Amaitu",es:"Terminar"})}</button></div></div>`;
+  let pick=null;
+  const next=(g,given)=>{res.push({q,g,given});i++;ask()};
+  if(opts.length){$$(".opt","#p-game").forEach(b=>b.onclick=()=>{$$(".opt","#p-game").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");pick=+b.dataset.k});
+   $("#exn").onclick=()=>{if(pick===null)return;const o=opts[pick];next(q.t==="mc"?o.en===q.w.en:o.id===q.d.id,o.es)}}
+  else{const inp=$("#exin");const go1=()=>{const v=inp.value;if(!v.trim())return;let g;
+    if(q.t==="gram")g=q.x.a.some(a=>norm(a).replace(/^the /,"")===norm(v).replace(/^the /,""));else g=noArt(v)===noArt(q.w.en);next(g,v)};
+   $("#exn").onclick=go1;inp.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();go1()}};inp.focus();if(q.t==="dict")setTimeout(()=>say(q.w.en),300)}};
+ const fin=()=>{const ok=res.filter(r=>r.g).length,n=res.length,grade=Math.round(ok*100/n)/10,pct=ok/n;
+  res.forEach(r=>{const w=r.q.w||(r.q.d&&{en:r.q.d.en});if(w&&r.q.t!=="gram"){mark(w.en,r.g);if(!r.g)D.weak[w.en]=1;else delete D.weak[w.en]}});store.save();
+  if(window.JM){JM.xp(Math.round(pct*20));if(pct>=.8)JM.celebrate()}missionDone("exam");
+  const by=Object.keys(SEC).map(k=>{const r=res.filter(x=>x.q.s===k);return `<tr><td>${bi2(SEC[k])}</td><td><b>${r.filter(x=>x.g).length}/${r.length}</b></td></tr>`}).join("");
+  const bad=res.filter(r=>!r.g);
+  GB().innerHTML=`<h2>📋 ${bi2({eu:"Azterketaren emaitza",es:"Resultado del examen"})}</h2><div class="card"><div class="stat"><div><b>${grade.toFixed(1)}</b><span>/ 10</span></div><div><b>${ok}/${n}</b><span>${bi2({eu:"zuzen",es:"aciertos"})}</span></div></div>
+  <p>${bi2(pct>=.9?{eu:"Bikain! Ia ez duzu akatsik egin.",es:"¡Excelente! Casi sin fallos."}:pct>=.7?{eu:"Oso ondo. Akatsak errepasatu eta berriro saiatu.",es:"Muy bien. Repasa los fallos y repite."}:pct>=.5?{eu:"Aprobatuta. Pixka bat gehiago praktikatu.",es:"Aprobado. Practica un poco más."}:{eu:"Ez da ezer gertatzen: praktikatu eta berriro saiatu.",es:"No pasa nada: practica y repite."})}</p>
+  <div class="tw"><table>${by}</table></div></div>
+  ${bad.length?`<div class="card"><h3>${bi2({eu:"Zuzenketa",es:"Corrección"})}</h3>${bad.map(r=>`<p>&#10007; <b>${esc(ans(r.q))}</b>${r.given?` <span class="note">(${esc(String(r.given))})</span>`:""}</p>`).join("")}<p class="note">${bi2({eu:"Akatsak 'zailak' zerrendan gorde dira.",es:"Los fallos se han guardado en 'las que me cuestan'."})}</p></div>`:""}
+  <div class="tools"><button class="b main" id="exa">${bi2({eu:"Beste azterketa bat",es:"Otro examen"})}</button><button class="b" id="exb">&lsaquo; ${stName("test")}</button><button class="b" id="exp">${stName("practice")}</button></div>`;
+  $("#exa").onclick=()=>R.game();$("#exb").onclick=()=>go("test");$("#exp").onclick=()=>go("practice")};
  ask()}
 addEventListener("keydown",e=>{if(window.__hk&&$("#p-game").classList.contains("on")&&/^[a-z]$/i.test(e.key)&&!e.ctrlKey&&!e.metaKey)window.__hk(e.key.toLowerCase())});
 /* ---- DICTATION ---- */
