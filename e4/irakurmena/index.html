@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Irakurmena · Comprensión lectora</title>
+<meta name="theme-color" content="#7b3fe4">
+<link rel="icon" type="image/png" href="../../assets/icon-192.png">
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--ink:#17202e;--mut:#5a6678;--pri:#7b3fe4;--pri2:#efe7fd;--line:#dde3ec;--ok:#1b8a3a;--ok2:#e4f6e9;--ko:#c92a2a;--ko2:#fdeaea}
+@media (prefers-color-scheme:dark){:root{--bg:#10151d;--card:#18202b;--ink:#e8edf4;--mut:#9aa7b8;--pri:#b394ff;--pri2:#251b3d;--line:#2a3544;--ok:#51cf66;--ok2:#14301b;--ko:#ff6b6b;--ko2:#351a1a}}
+*{box-sizing:border-box}html{font-size:18px}
+body{margin:0;font:1rem/1.6 system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--pri);color:#fff;padding:16px}header h1{margin:0;font-size:1.45rem}header p{margin:4px 0 0;opacity:.92;font-size:.95rem}header a{color:#fff}
+main{max-width:none;width:100%;margin:0;padding:16px clamp(12px,3vw,48px) 70px}
+.txt{font-size:1.15rem;line-height:1.8}
+@media (min-width:1000px){.txt.cols{column-count:2;column-gap:56px}.txt.cols p{break-inside:avoid-column}.opts{grid-template-columns:repeat(3,1fr)}.opt{font-size:1.1rem;padding:16px}}
+.sticky{position:sticky;bottom:calc(var(--tabh,0px));background:var(--card);border-top:1px solid var(--line);padding:10px 0;margin:14px 0 -6px;z-index:5}
+.seg{display:flex;gap:8px;flex-wrap:wrap}.seg button{flex:1 1 140px}
+@media (max-width:700px){.sticky{bottom:calc(64px + env(safe-area-inset-bottom))}header{padding:10px 14px}header h1{font-size:1.15rem}header p{display:none}.card{padding:12px}.txt{font-size:1.08rem;line-height:1.7}h2{font-size:1.15rem}.seg button{flex:1 1 45%}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+h2{color:var(--pri);margin:.2em 0 .4em;font-size:1.3rem}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;align-items:center}
+button.b{border:1px solid var(--pri);background:var(--card);color:var(--pri);border-radius:99px;padding:8px 16px;font:inherit;font-size:.95rem;cursor:pointer;min-height:42px}
+button.b.main{background:var(--pri);color:#fff}button.b.on{background:var(--pri);color:#fff}
+.txt p{margin:.7em 0}
+.opts{display:grid;gap:8px;margin:12px 0}
+.opt{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:12px 14px;font:inherit;text-align:left;cursor:pointer}
+.opt:hover{border-color:var(--pri)}.opt.ok{border-color:var(--ok);background:var(--ok2)}.opt.ko{border-color:var(--ko);background:var(--ko2)}.opt:disabled{cursor:default}
+.fb{display:none;margin:10px 0;padding:10px 12px;border-radius:12px;background:var(--pri2)}.fb.on{display:block}
+.prog{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0}.prog>i{display:block;height:100%;background:var(--pri);width:0;transition:width .3s}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}.stat>div{background:var(--pri2);border-radius:12px;padding:8px;text-align:center}.stat b{display:block;font-size:1.5rem;color:var(--pri)}.stat span{font-size:.8rem;color:var(--mut)}
+.tag{display:inline-block;background:var(--pri2);color:var(--pri);border-radius:99px;padding:1px 12px;font-size:.85rem}
+.big{font-size:3rem;line-height:1}.note{font-size:.85rem;color:var(--mut)}
+.stars{font-size:2rem;letter-spacing:4px}
+@media (max-width:700px){html{font-size:16px}}
+</style><meta name="description" content="Textos al azar con preguntas, en euskera, castellano e inglés sencillo.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Jakin-mina">
+<meta property="og:title" content="Irakurmena · Comprensión lectora"><meta property="og:description" content="Textos al azar con preguntas, en euskera, castellano e inglés sencillo.">
+<meta property="og:url" content="https://endikafac.github.io/jakinmina/e4/irakurmena/"><meta property="og:image" content="https://endikafac.github.io/jakinmina/assets/og-lectura.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Irakurmena · Comprensión lectora">
+<meta property="og:locale" content="eu_ES"><meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Irakurmena · Comprensión lectora"><meta name="twitter:description" content="Textos al azar con preguntas, en euskera, castellano e inglés sencillo."><meta name="twitter:image" content="https://endikafac.github.io/jakinmina/assets/og-lectura.jpg">
+</head>
+<body>
+<header><h1><span class="eu">Irakurmena</span><span class="es">Comprensión lectora</span></h1><p><span class="eu">Irakurri, ulertu eta erantzun.</span><span class="es">Lee, comprende y responde.</span></p></header>
+<main id="app"></main>
+<script src="texts-manifest.js"></script>
+<script>for(const f of window.TEXT_FILES)document.write('<script src="'+f+'"><\/script>')</script>
+<script>
+"use strict";
+const TEXTS=window.TEXTS||[];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const S=(()=>{let d={};try{d=JSON.parse(localStorage.getItem("irake4-v1"))||{}}catch(e){}d.seen=d.seen||{};d.res=d.res||[];d.lang=d.lang||"eu";return d})();
+const save=()=>{try{localStorage.setItem("irake4-v1",JSON.stringify(S))}catch(e){}};
+const UI={
+ eu:{pick:"Aukeratu hizkuntza",rand:"Ausazko testua",read:"Irakurri arretaz. Behar adina aldiz irakur dezakezu.",done:"Irakurrita dut: galderak",again:"Berriro irakurri",listen:"Entzun",stop:"Gelditu",next:"Hurrengoa",q:"Galdera",why:"Zergatik",finish:"Amaitu",score:"Zuzen",help:"Testua berriro irakurri duzu",nextText:"Beste testu bat (ausaz)",home:"Hasiera",texts:"testu",read_:"irakurrita",avg:"batez bestekoa",reset:"Ezabatu aurrerapena",first:"Lehen irakurketan ulertu duzu!",hide:"Testua ezkutatu",back:"Galderetara itzuli"},
+ es:{pick:"Elige idioma",rand:"Texto al azar",read:"Lee con atención. Puedes leerlo todas las veces que necesites.",done:"Ya lo he leído: preguntas",again:"Leer otra vez",listen:"Escuchar",stop:"Parar",next:"Siguiente",q:"Pregunta",why:"Por qué",finish:"Terminar",score:"Aciertos",help:"Has vuelto a leer el texto",nextText:"Otro texto (al azar)",home:"Inicio",texts:"textos",read_:"leídos",avg:"media",reset:"Borrar progreso",first:"¡Lo entendiste a la primera!",hide:"Ocultar texto",back:"Volver a las preguntas"},
+ en:{pick:"Choose language",rand:"Random text",read:"Read carefully. You can read it as many times as you need.",done:"I have read it: questions",again:"Read again",listen:"Listen",stop:"Stop",next:"Next",q:"Question",why:"Why",finish:"Finish",score:"Correct",help:"You read the text again",nextText:"Another text (random)",home:"Home",texts:"texts",read_:"read",avg:"average",reset:"Reset progress",first:"You understood it the first time!",hide:"Hide text",back:"Back to questions"}};
+const VL={eu:"Euskara",es:"Castellano",en:"English (simple)"};
+// Audio can live in other repos/sites. window.AUDIO_BASE (set in texts-manifest.js) is "" (local), a URL prefix, or a list [[idRegex, urlPrefix], ...] so several repos can share the load.
+const abf=id=>{const b=window.AUDIO_BASE;if(!b)return"";if(typeof b==="string")return b;for(const [re,u] of b)if(new RegExp(re).test(id))return u;return""};
+const TTSL={eu:"eu-ES",es:"es-ES",en:"en-GB"};
+let L=["eu","es","en"].includes(S.lang)?S.lang:"eu";let LEN=S.len||"auto";
+const G=()=>(window.jmLang?window.jmLang():"both");
+const t=k=>{const g=G();return g==="both"?(UI.eu[k]===UI.es[k]?UI.eu[k]:UI.eu[k]+" / "+UI.es[k]):UI[g][k]};
+const both=o=>{const g=G();return g==="both"?o.eu+" / "+o.es:o[g]};
+let redraw=()=>{};
+addEventListener("jm-lang",()=>redraw());
+/* TTS: chunked to avoid cut-offs */
+function speak(text,lang){if(!("speechSynthesis"in window))return;speechSynthesis.cancel();const vs=speechSynthesis.getVoices();const code=TTSL[lang];
+ let v=vs.find(x=>x.lang.replace("_","-")===code)||vs.find(x=>x.lang.toLowerCase().startsWith(code.slice(0,2)));if(!v&&lang==="eu")v=vs.find(x=>x.lang.toLowerCase().startsWith("es"));
+ const parts=text.replace(/\n+/g," ").match(/[^.!?]+[.!?]*/g)||[text];
+ for(const p of parts){const u=new SpeechSynthesisUtterance(p.trim());u.lang=v?v.lang:code;if(v)u.voice=v;u.rate=lang==="en"?.88:.95;speechSynthesis.speak(u)}}
+let cur=null;
+function ttsP(text,slow,lang){return new Promise(res=>{if(!("speechSynthesis"in window))return res();speechSynthesis.cancel();const vs=speechSynthesis.getVoices();const code=TTSL[lang];let v=vs.find(x=>x.lang.replace("_","-")===code)||vs.find(x=>x.lang.toLowerCase().startsWith(code.slice(0,2)));if(!v&&lang==="eu")v=vs.find(x=>x.lang.toLowerCase().startsWith("es"));const u=new SpeechSynthesisUtterance(text);u.lang=v?v.lang:code;if(v)u.voice=v;u.rate=slow?.6:(lang==="en"?.85:.9);u.onend=res;u.onerror=res;speechSynthesis.speak(u)})}
+const stop=()=>{if(cur){cur.onerror=null;cur.pause();cur=null}if("speechSynthesis"in window)speechSynthesis.cancel()};
+// recorded audio first (audio/<lang>/<id>.mp3), browser voice as fallback
+function play(x,title,text){stop();const a=new Audio(abf(x.id)+"audio/"+L+"/"+x.id+".mp3");cur=a;a.onerror=()=>speak(title+". "+text,L);a.play().catch(()=>speak(title+". "+text,L))}
+/* ---------- dictation: listen to a short passage and write it on paper ---------- */
+function dtext(x,l){const ss=(x[l].text.split("\n").join(" ").match(/[^.!?]+[.!?]+/g)||[x[l].text]).map(s=>s.trim());const out=[];let w=0;for(const s of ss){out.push(s);w+=s.split(" ").length;if(w>=32||out.length>=4)break}return out}
+function pickDict(){const seen=S.dseen=S.dseen||{};seen[L]=seen[L]||{};let pool=TEXTS.filter(x=>x[L]&&x.len!=="long"&&!seen[L][x.id]);if(!pool.length){seen[L]={};pool=TEXTS.filter(x=>x[L]&&x.len!=="long")}if(!pool.length)return;dictation(pool[Math.random()*pool.length|0])}
+function dictation(x){redraw=()=>dictation(x);window.jmSetTab&&jmSetTab("dict");stop();const ss=dtext(x,L),full=ss.join(" ");
+ const run=rate=>{stop();const au=new Audio(abf(x.id)+"audio/"+L+"/d-"+x.id+".mp3");au.playbackRate=rate;au.preservesPitch=true;cur=au;au.onerror=()=>ttsP(full,rate<1,L);au.play().catch(()=>ttsP(full,rate<1,L))};
+ $("#app").innerHTML=`<div class="card"><span class="tag">&#9997;&#65039; ${both({eu:"Diktaketa",es:"Dictado"})}</span><h2>${both({eu:"Entzun eta idatzi koadernoan",es:"Escucha y escribe en tu cuaderno"})}</h2>
+ <p class="note">${both({eu:"Entzun testua nahi adina aldiz. Idatzi koadernoan, puntuazioarekin. Gero ikusi testua eta zuzendu.",es:"Escucha el texto las veces que quieras. Escríbelo en el cuaderno, con puntuación. Luego mira el texto y corrígelo."})}</p>
+ <div class="tools"><button class="b main" id="d1">&#128266; ${t("listen")}</button><button class="b" id="d2">&#128034; ${both({eu:"Poliki",es:"Despacio"})}</button><button class="b" id="d3">&#9209; ${t("stop")}</button></div>
+ <div id="dres"></div><div class="tools"><button class="b main" id="dsee">${both({eu:"Idatzi dut: testua ikusi",es:"Ya lo he escrito: ver el texto"})}</button></div></div>
+ <p><button class="b" id="hm">${t("home")}</button></p>`;
+ $("#d1").onclick=()=>run(1);$("#d2").onclick=()=>run(.7);$("#d3").onclick=stop;$("#hm").onclick=home;
+ $("#dsee").onclick=()=>{stop();const n=ss.length;$("#dres").innerHTML=`<hr><div class="txt">${ss.map(s=>"<span>"+esc(s)+"</span>").join(" ")}</div><p><b>${both({eu:"Zenbat esaldi dituzu ondo idatzita?",es:"¿Cuántas frases tienes bien escritas?"})}</b></p><div class="tools">${Array.from({length:n+1},(_,i)=>`<button class="b" data-n="${i}">${i}/${n}</button>`).join("")}</div>`;$("#dsee").style.display="none";
+  $$("[data-n]").forEach(b=>b.onclick=()=>{const g=+b.dataset.n;(S.dseen[L]=S.dseen[L]||{})[x.id]=1;save();if(window.JM){JM.xp(g*2);if(g===n)JM.celebrate()}
+   $("#dres").innerHTML=`<p class="stars">${g===n?"&#11088;&#11088;&#11088;":g>=n/2?"&#11088;":"&#128170;"}</p><p>${both(g===n?{eu:"Bikain! Akatsik gabe.",es:"¡Genial! Sin fallos."}:{eu:"Ondo ari zara. Akatsak berrikusi eta berriro saiatu!",es:"Vas bien. ¡Revisa los fallos y repite!"})}</p><div class="tools"><button class="b main" id="dnx">&#9997;&#65039; ${both({eu:"Beste diktaketa bat",es:"Otro dictado"})}</button><button class="b" id="dh">${t("home")}</button></div>`;$("#dnx").onclick=pickDict;$("#dh").onclick=home})};scrollTo(0,0)}
+/* ---------- screens ---------- */
+function home(){redraw=home;stop();window.jmSetTab&&jmSetTab("home");const n=TEXTS.length,seen=Object.keys(S.seen[L]||{}).length;const r=S.res.filter(x=>x.l===L);const avg=r.length?Math.round(r.reduce((a,x)=>a+x.s/x.n,0)*100/r.length):0;
+ $("#app").innerHTML=`<div class="card"><h2>${t("pick")}: <span class="note">${both({eu:"testuaren hizkuntza",es:"idioma del texto"})}</span></h2><div class="seg">${Object.keys(VL).map(k=>`<button class="b ${k===L?"main":""}" data-tl="${k}">${VL[k]}</button>`).join("")}</div>
+ <div class="stat"><div><b>${n}</b><span>${t("texts")}</span></div><div><b>${seen}/${n}</b><span>${t("read_")}</span></div><div><b>${avg}%</b><span>${t("avg")}</span></div></div>
+ ${TEXTS.some(x=>x.len==="long")?`<div class="seg" style="margin-top:10px"><b style="flex:1 1 100%">${both({eu:"Luzera:",es:"Longitud:"})}</b>${[["auto",{eu:"Laburrak lehenik",es:"Primero cortos"}],["short",{eu:"Laburrak",es:"Cortos"}],["long",{eu:"Luzeak",es:"Largos"}],["all",{eu:"Denak",es:"Todos"}]].map(([k,o])=>`<button class="b ${k===LEN?"main":""}" data-len="${k}">${both(o)}</button>`).join("")}</div>`:""}
+ <div class="tools"><button class="b main" id="go">&#127922; ${t("rand")}</button><button class="b main" id="dk">&#9997;&#65039; ${both({eu:"Diktaketa",es:"Dictado"})}</button></div>
+ <p class="note">${both({eu:"Testua ausaz ateratzen da, ez dakizu zein den. Irakurri, ulertu eta erantzun.",es:"El texto sale al azar, no sabes cuál será. Lee, comprende y responde."})}</p></div>
+ <p><button class="b" id="rs">${t("reset")}</button></p>`;
+ $$("[data-tl]").forEach(b=>b.onclick=()=>{L=b.dataset.tl;S.lang=L;save();home()});
+ $$("[data-len]").forEach(b=>b.onclick=()=>{LEN=b.dataset.len;S.len=LEN;save();home()});$("#go").onclick=pick;$("#dk").onclick=pickDict;$("#rs").onclick=()=>{if(confirm("Reset?")){localStorage.removeItem("irake4-v1");location.reload()}}}
+function pick(){const seen=S.seen[L]=S.seen[L]||{};const isL=x=>x.len==="long";const okLen=x=>x[L]&&(LEN==="all"||LEN==="auto"||(LEN==="long")===isL(x));let pool=TEXTS.filter(x=>okLen(x)&&!seen[x.id]);
+ if(LEN==="auto"){const sh=pool.filter(x=>!isL(x));if(sh.length)pool=sh}
+ if(!pool.length){S.seen[L]={};pool=TEXTS.filter(okLen);if(LEN==="auto"){const sh=pool.filter(x=>!isL(x));if(sh.length)pool=sh}}
+ if(!pool.length)return;const x=pool[Math.random()*pool.length|0];reading(x)}
+function reading(x){redraw=()=>reading(x);window.jmSetTab&&jmSetTab("rand");const d=x[L];$("#app").innerHTML=`<div class="card"><span class="tag">${x.emoji} ${esc(x.tag[L])}</span><h2>${esc(d.title)}</h2><p class="note">${t("read")}</p><div class="tools"><button class="b" id="ls">&#128266; ${t("listen")}</button><button class="b" id="st">&#9209; ${t("stop")}</button></div>
+ <div class="txt ${d.text.length>900?"cols":""}">${d.text.split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</div>
+ <div class="sticky"><button class="b main" id="dn" style="width:100%">${t("done")} &rarr;</button></div></div><p><button class="b" id="hm">${t("home")}</button></p>`;
+ $("#ls").onclick=()=>play(x,d.title,d.text);$("#st").onclick=stop;$("#hm").onclick=home;$("#dn").onclick=()=>{stop();(S.seen[L]=S.seen[L]||{})[x.id]=1;save();quiz(x,0,0,0)};scrollTo(0,0)}
+/* ---------- comprehension help: the text paragraph by paragraph with a translation underneath ---------- */
+let TR=S.tr&&S.tr!==L?S.tr:(L==="es"?"eu":"es");
+function trHTML(x){if(TR===L)TR=L==="es"?"eu":"es";const a=x[L],b=x[TR];if(!b)return"";const pa=a.text.split(/\n+/),pb=b.text.split(/\n+/);
+ return '<hr><div class="seg">'+["eu","es","en"].filter(k=>k!==L&&x[k]).map(k=>'<button class="b '+(k===TR?"main":"")+'" data-tr="'+k+'">'+VL[k]+'</button>').join("")+'</div><div class="txt">'+pa.map((p,i)=>'<p><b>'+esc(p)+'</b></p><p class="note" style="border-left:3px solid #94a3b8;padding-left:8px">'+esc(pb[i]||"")+'</p>').join("")+'</div><div class="tools"><button class="b" id="trl">&#128266; '+VL[TR]+'</button></div>'}
+function trBind(x,box,redo){$$("[data-tr]",box).forEach(b=>b.onclick=()=>{TR=b.dataset.tr;S.tr=TR;save();box.innerHTML=trHTML(x);trBind(x,box,redo)});const l=$("#trl",box);if(l)l.onclick=()=>{stop();const a=new Audio(abf(x.id)+"audio/"+TR+"/"+x.id+".mp3");cur=a;a.onerror=()=>speak(x[TR].title+". "+x[TR].text,TR);a.play().catch(()=>speak(x[TR].title+". "+x[TR].text,TR))}}
+function trToggle(x,box){if(box.innerHTML){box.innerHTML="";return false}box.innerHTML=trHTML(x);trBind(x,box);return true}
+function quiz(x,i,score,helps){const d=x[L],qs=d.qs;
+ if(i>=qs.length){S.res.push({id:x.id,l:L,s:score,n:qs.length,h:helps,d:Date.now()});S.res=S.res.slice(-300);save();if(window.JM&&score/qs.length>=.8){JM.xp(10);JM.celebrate()}const stars=score===qs.length?3:score>=qs.length-1?2:score>=Math.ceil(qs.length/2)?1:0;
+  $("#app").innerHTML=`<div class="card"><h2>${esc(d.title)}</h2><p class="stars">${"&#11088;".repeat(stars)||"&#128170;"}</p><div class="stat"><div><b>${score}/${qs.length}</b><span>${t("score")}</span></div></div><p>${helps?t("help")+" ("+helps+")":(score>=Math.ceil(qs.length*.67)?t("first"):"")}</p>
+  ${score<Math.ceil(qs.length*.67)?'<p class="note"><b>'+both({eu:"Ez al duzu ondo ulertu? Ikusi testua beste hizkuntza batean, paragrafoz paragrafo.",es:"¿No lo has entendido bien? Mira el texto en otro idioma, párrafo a párrafo."})+'</b></p>':""}<div class="tools"><button class="b main" id="tr">&#127760; ${both({eu:"Ikusi beste hizkuntzan",es:"Ver en otro idioma"})}</button><button class="b main" id="nx">&#127922; ${t("nextText")}</button><button class="b" id="rl">${t("again")}</button><button class="b" id="hm">${t("home")}</button></div></div>
+  <div class="card"><h2>&#9997;&#65039; ${both({eu:"Paperean egin",es:"Hazlo en papel"})}</h2><p>${both({eu:"Idatzi koadernoan testuaren laburpena 2 esaldiatan, begiratu gabe.",es:"Escribe en tu cuaderno un resumen del texto en 2 frases, sin mirar."})}</p><div class="tools"><button class="b main" id="pdb">${both({eu:"Testuaren dictatua",es:"Dictado del texto"})}</button></div><div id="pdbox"></div></div>`;
+  $("#pdb").onclick=()=>{if(!window.JM)return;const sents=(d.text.split("\n").join(" ").match(/[^.!?]+[.!?]/g)||[]).map(s=>s.trim()).slice(0,5);$("#pdbox").innerHTML="";JM.paperDictation($("#pdbox"),{title:both({eu:"Testuaren dictatua",es:"Dictado del texto"}),items:sents.map(s=>({say:s,show:s})),speak:(tx,slow)=>ttsP(tx,slow,L),pause:12})};
+  $("#tr").parentNode.insertAdjacentHTML("afterend",'<div id="trbox"></div>');$("#tr").onclick=()=>trToggle(x,$("#trbox"));$("#nx").onclick=pick;$("#rl").onclick=()=>reading(x);$("#hm").onclick=home;scrollTo(0,0);return}
+ const q=qs[i];const order=shuffle(q.o.map((o,k)=>({o,k})));let done=false;
+ $("#app").innerHTML=`<div class="card"><p class="note">${esc(d.title)} &middot; ${t("q")} ${i+1}/${qs.length}</p><div class="prog"><i style="width:${i*100/qs.length}%"></i></div>
+ <h2 style="color:var(--ink)">${esc(q.q)}</h2><div class="opts">${order.map(o=>`<button class="opt" data-k="${o.k}">${esc(o.o)}</button>`).join("")}</div>
+ <div class="fb" id="fb"></div><div class="tools"><button class="b" id="rd">&#128214; ${t("again")}</button><button class="b" id="tq">&#127760;</button><button class="b main" id="nx" disabled>${i+1<qs.length?t("next"):t("finish")} &rarr;</button></div><div id="txbox"></div></div>`;
+ let h=helps;
+ $("#rd").onclick=()=>{const b=$("#txbox");if(b.innerHTML){b.innerHTML="";$("#rd").innerHTML="&#128214; "+t("again");return}if(!done)h++;b.innerHTML=`<hr><div class="txt">${d.text.split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}</div>`;$("#rd").innerHTML="&#128214; "+t("hide")};
+ $("#tq").onclick=()=>{if(!done&&!$("#txbox").innerHTML)h++;const bx=$("#txbox");const on=trToggle(x,bx);$("#rd").innerHTML="&#128214; "+t("again")};$$(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=true;const g=+b.dataset.k===q.a;if(g&&window.JM)JM.xp(3);b.classList.add(g?"ok":"ko");if(!g)$$(".opt").find(y=>+y.dataset.k===q.a).classList.add("ok");$$(".opt").forEach(y=>y.disabled=true);
+  const fb=$("#fb");fb.className="fb on";fb.innerHTML=(g?"&#10003; ":"&#10007; ")+`<b>${t("why")}:</b> ${esc(q.w)}`;$("#nx").disabled=false;$("#nx").focus();b.dataset.g=g?1:0});
+ $("#nx").onclick=()=>{const g=$$(".opt").some(y=>y.dataset.g==="1");quiz(x,i+1,score+(g?1:0),h)}}
+home();
+</script>
+<script>window.APP_BACK="../../";</script>
+<script src="../../assets/shell.js" data-year="e4" data-subject="lectura"></script>
+</body></html>

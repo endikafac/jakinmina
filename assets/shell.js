@@ -7,7 +7,8 @@
   const cur = me.dataset.subject || "";
   const year = me.dataset.year || "";
   const yroot = year ? base + year + "/" : base;
-  const YEARS = [{ y: "2", t: "2. maila", e: "🧸", h: base + "2/", subj: ["ingles", "lectura", "mates", "tabla"] }, { y: "3", t: "3. maila", e: "🧩", h: base + "3/", subj: ["lectura"] }, { y: "5", t: "5. maila", e: "🎒", h: base + "5/", subj: ["ingles", "lectura", "ef", "inguru"] }];
+  const YEARS = [{ y: "1", t: "1. maila", s: "1. maila", e: "🐣", h: base + "1/", subj: ["lectura"] }, { y: "2", t: "2. maila", s: "2º", e: "🧸", h: base + "2/", subj: ["ingles","lectura","mates","tabla"] }, { y: "3", t: "3. maila", s: "3º", e: "🧩", h: base + "3/", subj: ["lectura"] }, { y: "4", t: "4. maila", s: "4º", e: "🚲", h: base + "4/", subj: ["lectura"] }, { y: "5", t: "5. maila", s: "5º", e: "🎒", h: base + "5/", subj: ["ingles","lectura","ef","inguru"] }, { y: "6", t: "6. maila", s: "6º", e: "🏅", h: base + "6/", subj: ["lectura"] }, { y: "e1", t: "ESO 1", s: "ESO 1", e: "🔭", h: base + "e1/", subj: ["lectura"] }, { y: "e2", t: "ESO 2", s: "ESO 2", e: "🧪", h: base + "e2/", subj: ["lectura"] }, { y: "e3", t: "ESO 3", s: "ESO 3", e: "🧭", h: base + "e3/", subj: ["lectura"] }, { y: "e4", t: "ESO 4", s: "ESO 4", e: "🎓", h: base + "e4/", subj: ["lectura"] }];
+  const yt = (yy) => ((YEARS.find((o) => o.y === yy) || {}).t || yy);
   const bi = (o) => (typeof o === "string" ? o : `<span class="eu">${o.eu}</span><span class="es">${o.es}</span>`);
   window.jmBi = bi;
   const bl = (o) => (typeof o === "string" ? o : `<span class="bl">${bi(o)}</span>`);
@@ -51,7 +52,7 @@
   [data-l=eu] .es,[data-l=es] .eu{display:none!important}
   [data-l=eu] .eu+.es:before,[data-l=es] .eu+.es:before{content:""}`; document.head.append(st);
   const nav = document.createElement("nav"); nav.className = "sitebar";
-  nav.innerHTML = `<a class="brand" href="${base}">🚀 Jakin-mina</a>` + `<div class="row">` + (year ? `<a href="${yroot}" style="--c:#475569">${(YEARS.find((y) => y.y === year) || {}).e || "🎒"} ${year}. maila</a>` : "") +
+  nav.innerHTML = `<a class="brand" href="${base}">🚀 Jakin-mina</a>` + `<div class="row">` + (year ? `<a href="${yroot}" style="--c:#475569">${(YEARS.find((y) => y.y === year) || {}).e || "🎒"} ${yt(year)}</a>` : "") +
     (year ? ysubj(year).map((s) => `<a class="${s.k === cur ? "on" : ""}" style="--c:${s.c}" href="${yroot}${s.h}">${s.e} ${bi({ eu: s.t, es: s.es })}</a>`).join("") : YEARS.map((y) => `<a class="${y.h ? "" : "soon"}" href="${y.h || "#"}">${y.e} ${y.t}${y.h ? "" : " · laster"}</a>`).join("")) + `</div>`;
   document.body.prepend(nav);
   // app-like head: manifest, icons, iOS standalone, safe areas
@@ -66,14 +67,14 @@
   {
     const S0 = SUBJ.find((x) => x.k === cur);
     const back = window.APP_BACK || (window.LANDING ? yroot : (year && !cur ? base : ""));
-    const pt = document.createElement("span"); pt.className = "ptitle"; pt.innerHTML = window.APP_TITLE ? bi(window.APP_TITLE) : S0 ? S0.e + " " + bi({ eu: S0.t, es: S0.es }) : (year ? ((YEARS.find((o) => o.y === year) || {}).e || "🎒") + " " + year + ". maila" : "🚀 Jakin-mina");
+    const pt = document.createElement("span"); pt.className = "ptitle"; pt.innerHTML = window.APP_TITLE ? bi(window.APP_TITLE) : S0 ? S0.e + " " + bi({ eu: S0.t, es: S0.es }) : (year ? ((YEARS.find((o) => o.y === year) || {}).e || "🎒") + " " + yt(year) : "🚀 Jakin-mina");
     nav.prepend(pt);
     if (back) { const bk = document.createElement("a"); bk.className = "back"; bk.href = back; bk.textContent = "‹"; bk.setAttribute("aria-label", "Back"); nav.prepend(bk); }
     nav.style.setProperty("--sc", S0 ? S0.c : "#17202e");
   }
   const S = SUBJ.find((s) => s.k === cur);
   if (window.LANDING && S) {
-    const L = window.LANDING; document.title = (L.title.eu || L.title) + " · " + year + ". maila · Jakin-mina";
+    const L = window.LANDING; document.title = (L.title.eu || L.title) + " · " + yt(year) + " · Jakin-mina";
     const main = document.createElement("div");
     main.style.setProperty("--c", S.c);
     main.innerHTML = `<div class="ls-head" style="background:${S.c}"><h1>${S.e} ${bi(L.title)}</h1><p>${bl(L.intro || "")}</p></div><div class="ls-main">` +

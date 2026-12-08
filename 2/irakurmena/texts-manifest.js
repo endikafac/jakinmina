@@ -1,2 +1,2 @@
-window.TEXT_FILES=["texts-k.js","texts-l.js","texts-p.js","texts-q.js","texts-u.js","texts-v.js","texts-x.js","texts-y.js","texts-z.js"];
+window.TEXT_FILES=["texts-a.js","texts-b.js","texts-c.js","texts-d.js","texts-e.js","texts-k.js","texts-l.js","texts-p.js","texts-q.js","texts-u.js","texts-v.js","texts-x.js","texts-y.js","texts-z.js"];
 window.AUDIO_BASE="https://endikafac.github.io/jakinmina-audio-2/2/irakurmena/";

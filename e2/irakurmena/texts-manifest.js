@@ -1,0 +1,2 @@
+window.TEXT_FILES=["texts-a.js","texts-b.js","texts-c.js","texts-d.js"];
+window.AUDIO_BASE="https://endikafac.github.io/jakinmina-audio-e2/e2/irakurmena/";
