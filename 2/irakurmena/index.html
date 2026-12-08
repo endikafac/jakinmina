@@ -43,6 +43,7 @@ button.b.main{background:var(--pri);color:#fff}button.b.on{background:var(--pri)
 <header><h1><span class="eu">Irakurmena</span><span class="es">Comprensión lectora</span></h1><p><span class="eu">Irakurri, ulertu eta erantzun.</span><span class="es">Lee, comprende y responde.</span></p></header>
 <main id="app"></main>
 <script src="texts-manifest.js"></script>
+<script>if(window.DICT_FILES)for(const f of window.DICT_FILES)document.write('<script src="'+f+'"></'+'script>')</script>
 <script>for(const f of window.TEXT_FILES)document.write('<script src="'+f+'"><\/script>')</script>
 <script>
 "use strict";
@@ -77,7 +78,8 @@ const stop=()=>{if(cur){cur.onerror=null;cur.pause();cur=null}if("speechSynthesi
 // recorded audio first (audio/<lang>/<id>.mp3), browser voice as fallback
 function play(x,title,text){stop();const a=new Audio(abf(x.id)+"audio/"+L+"/"+x.id+".mp3");cur=a;a.onerror=()=>speak(title+". "+text,L);a.play().catch(()=>speak(title+". "+text,L))}
 /* ---------- dictation: listen to a short passage and write it on paper ---------- */
-function dtext(x,l){const ss=(x[l].text.split("\n").join(" ").match(/[^.!?]+[.!?]+/g)||[x[l].text]).map(s=>s.trim());const out=[];let w=0;for(const s of ss){out.push(s);w+=s.split(" ").length;if(w>=32||out.length>=4)break}return out}
+const YR=(location.pathname.match(/[/](e?b?[0-9])[/]irakurmena/)||[])[1]||"2";const DCF={e1:[45,5],e2:[45,5],e3:[60,6],e4:[60,6],b1:[90,8],b2:[90,8]}[YR]||[32,4],DW=DCF[0],DS=DCF[1];
+function dtext(x,l){const ss=(x[l].text.split("\n").join(" ").match(/[^.!?]+[.!?]+/g)||[x[l].text]).map(s=>s.trim());const out=[];let w=0;for(const s of ss){out.push(s);w+=s.split(" ").length;if(w>=DW||out.length>=DS)break}return out}
 function pickDict(){const seen=S.dseen=S.dseen||{};seen[L]=seen[L]||{};let pool=TEXTS.filter(x=>x[L]&&x.len!=="long"&&!seen[L][x.id]);if(!pool.length){seen[L]={};pool=TEXTS.filter(x=>x[L]&&x.len!=="long")}if(!pool.length)return;dictation(pool[Math.random()*pool.length|0])}
 function dictation(x){redraw=()=>dictation(x);window.jmSetTab&&jmSetTab("dict");stop();const ss=dtext(x,L),full=ss.join(" ");
  const run=rate=>{stop();const au=new Audio(abf(x.id)+"audio/"+L+"/d-"+x.id+".mp3");au.playbackRate=rate;au.preservesPitch=true;cur=au;au.onerror=()=>ttsP(full,rate<1,L);au.play().catch(()=>ttsP(full,rate<1,L))};
@@ -90,16 +92,28 @@ function dictation(x){redraw=()=>dictation(x);window.jmSetTab&&jmSetTab("dict");
  $("#dsee").onclick=()=>{stop();const n=ss.length;$("#dres").innerHTML=`<hr><div class="txt">${ss.map(s=>"<span>"+esc(s)+"</span>").join(" ")}</div><p><b>${both({eu:"Zenbat esaldi dituzu ondo idatzita?",es:"¿Cuántas frases tienes bien escritas?"})}</b></p><div class="tools">${Array.from({length:n+1},(_,i)=>`<button class="b" data-n="${i}">${i}/${n}</button>`).join("")}</div>`;$("#dsee").style.display="none";
   $$("[data-n]").forEach(b=>b.onclick=()=>{const g=+b.dataset.n;(S.dseen[L]=S.dseen[L]||{})[x.id]=1;save();if(window.JM){JM.xp(g*2);if(g===n)JM.celebrate()}
    $("#dres").innerHTML=`<p class="stars">${g===n?"&#11088;&#11088;&#11088;":g>=n/2?"&#11088;":"&#128170;"}</p><p>${both(g===n?{eu:"Bikain! Akatsik gabe.",es:"¡Genial! Sin fallos."}:{eu:"Ondo ari zara. Akatsak berrikusi eta berriro saiatu!",es:"Vas bien. ¡Revisa los fallos y repite!"})}</p><div class="tools"><button class="b main" id="dnx">&#9997;&#65039; ${both({eu:"Beste diktaketa bat",es:"Otro dictado"})}</button><button class="b" id="dh">${t("home")}</button></div>`;$("#dnx").onclick=pickDict;$("#dh").onclick=home})};scrollTo(0,0)}
+/* ---------- hard sentences dictation (dict-*.js, window.DICT = [{id,l,s,f}]) ---------- */
+function dictHard(){redraw=dictHard;stop();window.jmSetTab&&jmSetTab("dict");
+ const pool=shuffle((window.DICT||[]).filter(x=>x.l===L)).slice(0,6);if(!pool.length)return home();
+ const sayMap={};pool.forEach(x=>{sayMap[x.s]=x.id});
+ const gen={eu:{s:"Hasi gaitezen.",n:"zenbakia",e:"Amaitu dugu. Zuzen dezagun."},es:{s:"Empezamos.",n:"Número",e:"Se acabó. Vamos a corregir."},en:{s:"Let us start.",n:"Number",e:"Stop. Let us check."}}[L];
+ const say=(tx,slow)=>{let t2=tx;const m=/^Number ([0-9]+)$/.exec(tx);
+  if(m)t2=L==="eu"?m[1]+". "+gen.n:gen.n+" "+m[1];else if(tx==="Let's start.")t2=gen.s;else if(tx==="Stop. Let's check.")t2=gen.e;
+  const id=sayMap[tx];if(!id)return ttsP(t2,false,L);
+  return new Promise(res=>{stop();const a=new Audio(abf(id)+"audio/"+L+"/s-"+id+".mp3");cur=a;a.playbackRate=slow?.7:1;a.preservesPitch=true;a.onended=()=>res();a.onerror=()=>{ttsP(tx,slow,L).then(res)};a.play().catch(()=>{ttsP(tx,slow,L).then(res)})})};
+ $("#app").innerHTML='<div class="card"><span class="tag">&#127919; '+both({eu:"Diktaketa zailak",es:"Dictado difícil"})+'</span><h2>'+both({eu:"Esaldi zailak entzun eta paperean idatzi",es:"Escucha y escribe frases difíciles en papel"})+'</h2><p class="note">'+both({eu:"Ortografia, azentuak eta puntuazioa lantzeko.",es:"Para practicar ortografía, tildes y puntuación."})+'</p><div id="dhbox"></div></div><p><button class="b" id="hm">'+t("home")+'</button></p>';
+ $("#hm").onclick=()=>{stop();home()};
+ JM.paperDictation($("#dhbox"),{title:both({eu:"Diktaketa zailak",es:"Dictado difícil"}),items:pool.map(x=>({say:x.s,show:esc(x.s),mean:x.f?"("+esc(x.f)+")":""})),speak:say,pause:12});scrollTo(0,0)}
 /* ---------- screens ---------- */
 function home(){redraw=home;stop();window.jmSetTab&&jmSetTab("home");const n=TEXTS.length,seen=Object.keys(S.seen[L]||{}).length;const r=S.res.filter(x=>x.l===L);const avg=r.length?Math.round(r.reduce((a,x)=>a+x.s/x.n,0)*100/r.length):0;
  $("#app").innerHTML=`<div class="card"><h2>${t("pick")}: <span class="note">${both({eu:"testuaren hizkuntza",es:"idioma del texto"})}</span></h2><div class="seg">${Object.keys(VL).map(k=>`<button class="b ${k===L?"main":""}" data-tl="${k}">${VL[k]}</button>`).join("")}</div>
  <div class="stat"><div><b>${n}</b><span>${t("texts")}</span></div><div><b>${seen}/${n}</b><span>${t("read_")}</span></div><div><b>${avg}%</b><span>${t("avg")}</span></div></div>
  ${TEXTS.some(x=>x.len==="long")?`<div class="seg" style="margin-top:10px"><b style="flex:1 1 100%">${both({eu:"Luzera:",es:"Longitud:"})}</b>${[["auto",{eu:"Laburrak lehenik",es:"Primero cortos"}],["short",{eu:"Laburrak",es:"Cortos"}],["long",{eu:"Luzeak",es:"Largos"}],["all",{eu:"Denak",es:"Todos"}]].map(([k,o])=>`<button class="b ${k===LEN?"main":""}" data-len="${k}">${both(o)}</button>`).join("")}</div>`:""}
- <div class="tools"><button class="b main" id="go">&#127922; ${t("rand")}</button><button class="b main" id="dk">&#9997;&#65039; ${both({eu:"Diktaketa",es:"Dictado"})}</button></div>
+ <div class="tools"><button class="b main" id="go">&#127922; ${t("rand")}</button>${(window.DICT&&DICT.some(x=>x.l===L))?'<button class="b main" id="dh">&#127919; '+both({eu:"Diktaketa zailak",es:"Dictado difícil"})+'</button>':""}<button class="b main" id="dk">&#9997;&#65039; ${both({eu:"Diktaketa",es:"Dictado"})}</button></div>
  <p class="note">${both({eu:"Testua ausaz ateratzen da, ez dakizu zein den. Irakurri, ulertu eta erantzun.",es:"El texto sale al azar, no sabes cuál será. Lee, comprende y responde."})}</p></div>
  <p><button class="b" id="rs">${t("reset")}</button></p>`;
  $$("[data-tl]").forEach(b=>b.onclick=()=>{L=b.dataset.tl;S.lang=L;save();home()});
- $$("[data-len]").forEach(b=>b.onclick=()=>{LEN=b.dataset.len;S.len=LEN;save();home()});$("#go").onclick=pick;$("#dk").onclick=pickDict;$("#rs").onclick=()=>{if(confirm("Reset?")){localStorage.removeItem("irak2-v1");location.reload()}}}
+ $$("[data-len]").forEach(b=>b.onclick=()=>{LEN=b.dataset.len;S.len=LEN;save();home()});$("#go").onclick=pick;$("#dk").onclick=pickDict;if($("#dh"))$("#dh").onclick=dictHard;$("#rs").onclick=()=>{if(confirm("Reset?")){localStorage.removeItem("irak2-v1");location.reload()}}}
 function pick(){const seen=S.seen[L]=S.seen[L]||{};const isL=x=>x.len==="long";const okLen=x=>x[L]&&(LEN==="all"||LEN==="auto"||(LEN==="long")===isL(x));let pool=TEXTS.filter(x=>okLen(x)&&!seen[x.id]);
  if(LEN==="auto"){const sh=pool.filter(x=>!isL(x));if(sh.length)pool=sh}
  if(!pool.length){S.seen[L]={};pool=TEXTS.filter(okLen);if(LEN==="auto"){const sh=pool.filter(x=>!isL(x));if(sh.length)pool=sh}}

@@ -21,7 +21,14 @@ for (const y of process.argv.slice(2)) {
     }
     if (t.eu && t.es && t.en && t.eu.qs.some((q, i) => q.a !== t.es.qs[i]?.a || q.a !== t.en.qs[i]?.a)) problems.push("answer mismatch " + t.id);
   }
-  fs.writeFileSync(`${dir}/texts-manifest.js`, "window.TEXT_FILES=" + JSON.stringify(files) + ";\n" + `window.AUDIO_BASE="https://endikafac.github.io/jakinmina-audio-${y}/${y}/irakurmena/";\n`);
+  // hard-sentence dictation files: dict-<x>.js with window.DICT=[{id,l,s,f}]
+  const dfiles = fs.readdirSync(dir).filter((f) => /^dict-[a-z0-9]+\.js$/.test(f)).sort();
+  const sd = { window: {} }; vm.createContext(sd);
+  for (const f of dfiles) { try { vm.runInContext(fs.readFileSync(`${dir}/${f}`, "utf8"), sd); } catch (e) { problems.push(f + " parse: " + e.message); } }
+  const D = sd.window.DICT || [], dseen = new Set();
+  for (const x of D) { if (dseen.has(x.id)) problems.push("dup dict id " + x.id); dseen.add(x.id); if (!["eu", "es", "en"].includes(x.l) || !x.s || /[—–]/.test(x.s)) problems.push("bad dict " + x.id); }
+  fs.writeFileSync(`${dir}/texts-manifest.js`, "window.TEXT_FILES=" + JSON.stringify(files) + ";\n" + (dfiles.length ? "window.DICT_FILES=" + JSON.stringify(dfiles) + ";\n" : "") + `window.AUDIO_BASE="https://endikafac.github.io/jakinmina-audio-${y}/${y}/irakurmena/";\n`);
+  if (D.length) console.log(y, D.length, "dictation sentences");
   console.log(y, T.length, "texts", problems.length ? "PROBLEMS: " + problems.join(", ") : "ok");
   bad += problems.length;
 }

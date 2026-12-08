@@ -1,2 +1,3 @@
 window.TEXT_FILES=["texts-a.js","texts-b.js","texts-c.js"];
+window.DICT_FILES=["dict-a.js"];
 window.AUDIO_BASE="https://endikafac.github.io/jakinmina-audio-e3/e3/irakurmena/";

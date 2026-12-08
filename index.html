@@ -24,6 +24,6 @@ main{max-width:900px;margin:0 auto;padding:22px clamp(12px,3vw,28px) 60px}
 <script>
 const card=y=>`<a class="c" href="${y.h}"><span class="em">${y.e}</span><b>${y.t}</b><small>${jmBi(y.y==="5"?{eu:"Ingelesa, irakurmena, gorputz hezkuntza...",es:"Inglés, lectura, educación física..."}:y.y==="2"?{eu:"Ingelesa, irakurmena, matematika, taula periodikoa",es:"Inglés, lectura, matemáticas, tabla periódica"}:{eu:"Irakurmena",es:"Lectura"})}</small></a>`;
 const sec=(id,eu,es,f)=>`<h2 id="${id}" style="margin:22px 4px 10px;font-size:1.15rem;color:#334155">${jmBi({eu,es})}</h2><div class="g">${SITE_YEARS.filter(f).map(card).join("")}</div>`;
-document.querySelector("main").innerHTML=sec("lh","Lehen Hezkuntza","Primaria",y=>!y.y.startsWith("e"))+sec("eso","DBH","ESO",y=>y.y.startsWith("e"));
+document.querySelector("main").innerHTML=sec("lh","Lehen Hezkuntza","Primaria",y=>/^[0-9]$/.test(y.y))+sec("eso","DBH","ESO",y=>y.y.startsWith("e"))+sec("bach","Batxilergoa","Bachillerato",y=>y.y.startsWith("b"));
 </script>
 </body></html>

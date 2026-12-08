@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bach 1 · Jakin-mina</title>
+<link rel="icon" type="image/png" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-192.png">
+<style>
+body{margin:0;background:#f6f8fb;color:#17202e;font:17px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+.hero{padding:26px 16px;background:linear-gradient(120deg,#0891b2,#7b3fe4);color:#fff}.hero h1{margin:0;font-size:1.8rem}.hero p{margin:6px 0 0;opacity:.95}
+main{max-width:900px;margin:0 auto;padding:18px clamp(12px,3vw,28px) 60px;font:17px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.c{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #dde3ec;border-top:6px solid var(--c);border-radius:16px;padding:16px}
+.c:hover{box-shadow:0 6px 18px #0002}.c .em{font-size:2.4rem}.c b{display:block;font-size:1.15rem}.c small{color:#5a6678}
+.c.soon{opacity:.6}
+@media (prefers-color-scheme:dark){body{background:#10151d;color:#e8edf4}.c{background:#18202b;border-color:#2a3544}.c small{color:#9aa7b8}}
+</style><meta name="description" content="Ingelesa, irakurmena, matematika eta taula periodikoa. Inglés, lectura, matemáticas y tabla periódica.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Jakin-mina">
+<meta property="og:title" content="Bach 1 · Jakin-mina"><meta property="og:description" content="Ingelesa, irakurmena, matematika eta taula periodikoa. Inglés, lectura, matemáticas y tabla periódica.">
+<meta property="og:url" content="https://endikafac.github.io/jakinmina/b1/"><meta property="og:image" content="https://endikafac.github.io/jakinmina/assets/og-2.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Bach 1 · Jakin-mina">
+<meta property="og:locale" content="eu_ES"><meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Bach 1 · Jakin-mina"><meta name="twitter:description" content="Ingelesa, irakurmena, matematika eta taula periodikoa. Inglés, lectura, matemáticas y tabla periódica."><meta name="twitter:image" content="https://endikafac.github.io/jakinmina/assets/og-2.jpg">
+</head>
+<body>
+<div class="hero"><h1>🧠 Bach 1</h1><p><span class="eu">Ikasi, praktikatu eta buruz ikasi.</span><span class="es">Estudia, practica y memoriza.</span></p></div>
+<main><div class="g" id="g"></div>
+</main>
+<script src="../assets/shell.js" data-year="b1"></script>
+<script>
+const INFO={ingles:{eu:"Animaliak, koloreak eta zenbakiak: ikusi, entzun eta jolastu.",es:"Animales, colores y números: mira, escucha y juega."},lectura:{eu:"Testu laburrak, ahotsarekin eta galderekin.",es:"Textos cortos con voz y preguntas."},mates:{eu:"Batuketak, kenketak, taulak, erlojua eta gehiago.",es:"Sumas, restas, tablas, reloj y más."},tabla:{eu:"Elementuak ezagutu: taula, jokoak eta fitxak (euskaraz eta gaztelaniaz).",es:"Conoce los elementos: tabla, juegos y fichas (en euskera y castellano)."}};
+document.getElementById("g").innerHTML=SITE_YEAR_SUBJ("b1").map(s=>`<a class="c ${s.k==="inguru"?"soon":""}" style="--c:${s.c}" href="${s.h}"><span class="em">${s.e}</span><b>${jmBi({eu:s.t,es:s.es})}</b><small>${jmBi(INFO[s.k])}</small></a>`).join("");
+</script>
+</body></html>

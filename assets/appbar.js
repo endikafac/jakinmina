@@ -109,7 +109,7 @@
   /* tabs follow the context: on the home page the courses, inside a course its subjects */
   const TABS = [{ id: "home", i: "🏠", eu: "Hasiera", es: "Inicio", href: base, c: "#1d5fd1" }].concat(
     y ? ysub().slice(0, 3).map((s) => ({ id: s.k, i: s.e, eu: s.t.split(" ")[0], es: s.es.length > 11 ? s.es.split(" ")[0] : s.es, href: yr + s.h, c: s.c }))
-      : [{ id: "lh", i: "🎒", eu: "LH 1-6", es: "Primaria", href: base + "#lh", c: "#475569" }, { id: "eso", i: "🎓", eu: "DBH 1-4", es: "ESO", href: base + "#eso", c: "#475569" }]);
+      : [{ id: "lh", i: "🎒", eu: "LH 1-6", es: "Primaria", href: base + "#lh", c: "#475569" }, { id: "eso", i: "🎓", eu: "DBH 1-4", es: "ESO", href: base + "#eso", c: "#475569" }, { id: "bach", i: "🏛️", eu: "Batx", es: "Bach", href: base + "#bach", c: "#475569" }]);
   const bar = document.createElement("div"); bar.id = "jmtabs"; document.body.append(bar);
   function render() {
     const l = g();
