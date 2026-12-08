@@ -97,7 +97,6 @@ function home(){redraw=home;stop();window.jmSetTab&&jmSetTab("home");const n=TEX
  ${TEXTS.some(x=>x.len==="long")?`<div class="seg" style="margin-top:10px"><b style="flex:1 1 100%">${both({eu:"Luzera:",es:"Longitud:"})}</b>${[["auto",{eu:"Laburrak lehenik",es:"Primero cortos"}],["short",{eu:"Laburrak",es:"Cortos"}],["long",{eu:"Luzeak",es:"Largos"}],["all",{eu:"Denak",es:"Todos"}]].map(([k,o])=>`<button class="b ${k===LEN?"main":""}" data-len="${k}">${both(o)}</button>`).join("")}</div>`:""}
  <div class="tools"><button class="b main" id="go">&#127922; ${t("rand")}</button><button class="b main" id="dk">&#9997;&#65039; ${both({eu:"Diktaketa",es:"Dictado"})}</button></div>
  <p class="note">${both({eu:"Testua ausaz ateratzen da, ez dakizu zein den. Irakurri, ulertu eta erantzun.",es:"El texto sale al azar, no sabes cuál será. Lee, comprende y responde."})}</p></div>
- <p class="note">${both({eu:"Euskarazko ahotsa: Aholab (UPV/EHU) sintesia.",es:"Voz en euskera: síntesis de Aholab (UPV/EHU)."})}</p>
  <p><button class="b" id="rs">${t("reset")}</button></p>`;
  $$("[data-tl]").forEach(b=>b.onclick=()=>{L=b.dataset.tl;S.lang=L;save();home()});
  $$("[data-len]").forEach(b=>b.onclick=()=>{LEN=b.dataset.len;S.len=LEN;save();home()});$("#go").onclick=pick;$("#dk").onclick=pickDict;$("#rs").onclick=()=>{if(confirm("Reset?")){localStorage.removeItem("irak3-v1");location.reload()}}}

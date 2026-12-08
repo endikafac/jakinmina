@@ -42,7 +42,7 @@ Subject colours: English blue, Reading purple, PE green, Inguru orange, Maths pi
 - New reading texts: new `texts-x.js` (shape of `texts-a.js`, 5-6 questions, same options order in all languages) and add it to `texts-manifest.js`. Short texts have no `len`, long ones `len:"long"`.
 - Audio: `node tools/audio/gen-new.mjs ingles|texts` (Edge neural voices if the network allows WebSocket, otherwise Google TTS). Pages fall back to the browser voice when an mp3 is missing.
 - Releases: `node tools/build-sw.mjs` then commit and push to `main`. The version hash changes, installed apps show "Update".
-- Basque audio of reading texts: Aholab (UPV/EHU) DNN synthesiser (https://aholab.ehu.eus/DNN/TTS/), generated slowly with `tools/audio/gen-aholab.mjs`; credit shown on the reading page. Contact: Aholab (see their site) if usage terms are needed.
+- Basque audio of reading texts: Google TTS. Tried the Aholab (UPV/EHU) DNN demo (aholab.ehu.eus/DNN/TTS) in bulk on 2026-12-08: it returned the same few recordings for different texts, so it is NOT used. Always check generated audio for duplicates (md5) before publishing.
 - Images: public domain / CC0 only (credits in `5/ingelesa/unit-2/img/CREDITS.md`).
 
 ## 4. Data and privacy (current)
