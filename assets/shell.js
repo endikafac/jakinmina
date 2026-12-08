@@ -31,7 +31,7 @@
   .sitebar a.brand{font-weight:800;border:0;padding-left:4px}
   .sitebar a.on{background:var(--c);border-color:var(--c);font-weight:700}
   .sitebar a.soon{opacity:.55}
-  .sitebar .row{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1}
+  .sitebar .row{display:flex;gap:6px;flex-wrap:wrap;flex:1}
   .sitebar .row::-webkit-scrollbar{display:none}
   .jmlang{display:flex;margin-left:auto}.jmlang button{border:1px solid #ffffff55;background:transparent;color:#fff;padding:5px 11px;cursor:pointer;font:inherit;font-size:13px;font-weight:700}.jmlang button:first-child{border-radius:99px 0 0 99px}.jmlang button:last-child{border-radius:0 99px 99px 0}.jmlang button.on{background:#fff;color:#17202e}
   .bar .lang,#lang{display:none!important}

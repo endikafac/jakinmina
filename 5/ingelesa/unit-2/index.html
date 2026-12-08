@@ -14,7 +14,7 @@ header h1{margin:0;font-size:1.45rem}
 header p{margin:4px 0 0;opacity:.92;font-size:.95rem}
 header a{color:#fff}
 .bar{position:sticky;top:0;z-index:10;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:6px;align-items:center;padding:6px 10px;flex-wrap:wrap}
-.bar nav{display:flex;gap:4px;flex:1 1 100%;order:3;overflow-x:auto;scrollbar-width:none}
+.bar nav{display:flex;gap:4px;flex:1 1 100%;order:3;flex-wrap:wrap}
 .bar nav::-webkit-scrollbar{display:none}
 .bar nav button{white-space:nowrap;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 14px;border-radius:99px;font:inherit;font-size:.9rem;cursor:pointer}
 .bar nav button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
@@ -28,7 +28,7 @@ main{max-width:1400px;margin:0 auto;padding:16px clamp(12px,3vw,40px) 70px}
 h2{color:var(--pri);margin:.2em 0 .5em;font-size:1.3rem}
 h3{margin:.8em 0 .3em;font-size:1.05rem}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:12px 0}
-.tools{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;align-items:center}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;align-items:center}.tools .b{white-space:normal;text-align:center}
 button.b,.tools button{border:1px solid var(--pri);background:var(--card);color:var(--pri);border-radius:99px;padding:7px 15px;font:inherit;font-size:.92rem;cursor:pointer;min-height:40px}
 button.b.main{background:var(--pri);color:#fff}
 button.b:disabled{opacity:.45;cursor:default}
@@ -87,6 +87,7 @@ input.t:focus{outline:0;border-color:var(--pri)}
 .tile.used{opacity:.25;pointer-events:none}
 .ans{border-bottom:2px dashed var(--line);padding-bottom:8px}
 .stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+@media(max-width:480px){.stat{grid-template-columns:1fr 1fr}.stat>div{padding:6px 4px}.stat b{font-size:1.4rem}}
 .stat>div{background:var(--pri2);border-radius:12px;padding:8px;text-align:center}
 .stat b{display:block;font-size:1.6rem;color:var(--pri)}
 .stat span{font-size:.8rem;color:var(--mut)}
@@ -356,20 +357,22 @@ R.home=()=>{const a=all(),td=todayS();const seen=a.filter(i=>D.box[i.en]),due=du
  const tick=k=>ms[k]?"&#9989;":"&#11036;";
  $("#p-home").innerHTML=`<h2>Unit 2 · At the safari park</h2>
  <div class="card"><div class="stat"><div><b>${a.length}</b><span>words<span class="sup"><span class="eu">hitzak</span><span class="es">palabras</span></span></span></div><div><b>${mastered}</b><span>learned<span class="sup"><span class="eu">ikasita</span><span class="es">aprendidas</span></span></span></div><div><b>${due.length}</b><span>review today<span class="sup"><span class="eu">gaurko errepasoa</span><span class="es">repaso de hoy</span></span></span></div><div><b>${IDV().length}</b><span>idioms</span></div></div>
- <div class="prog"><i style="width:${a.length?mastered*100/a.length:0}%"></i></div></div>
+ ${mastered?`<div class="prog"><i style="width:${mastered*100/a.length}%"></i></div>`:""}</div>
  <div class="card"><h3>&#127919; <span class="eu">Gaurko misioa (15 minutu)</span><span class="es">Misión de hoy (15 minutos)</span></h3>
  <p class="note"><span class="eu">Egunero apur bat ikasten da hobeto: ez da ordubete batera behar.</span><span class="es">Se aprende mejor un poco cada día que una hora de golpe.</span></p>
  <div class="tools" style="flex-direction:column;align-items:stretch">
-  <button class="b main" data-go="review">${tick("rev")} 1. <span class="eu">Errepasoa</span><span class="es">Repaso</span> (${Math.min(due.length,10)})</button>
-  <button class="b main" data-go="cards">${tick("new")} 2. <span class="eu">Hitz berriak</span><span class="es">Palabras nuevas</span> (${fresh.length})</button>
-  <button class="b main" data-go="paper">${tick("paper")} 3. <span class="eu">Paperezko dictatua</span><span class="es">Dictado en papel</span></button></div></div>
+  <button class="b main" data-go="review">${tick("rev")} 1. <span class="eu">Errepasoa</span><span class="es">Repaso</span> (${due.length?Math.min(due.length,10):"∞"})</button>
+  <button class="b main" data-go="${fresh.length?"cards":"practice"}">${tick("new")} 2. ${fresh.length?'<span class="eu">Hitz berriak</span><span class="es">Palabras nuevas</span> ('+fresh.length+')':'<span class="eu">Praktika librea</span><span class="es">Práctica libre</span>'}</button>
+  <button class="b main" data-go="paper">${tick("paper")} 3. <span class="eu">Paperezko dictatua</span><span class="es">Dictado en papel</span></button>
+  <button class="b" data-go="extra">${ms.rev&&ms.new&&ms.paper?"&#127881; ":""}&#127922; <span class="eu">Jolas gehiago (ausaz)</span><span class="es">Más práctica (juego al azar)</span></button></div>
+  ${ms.rev&&ms.paper?'<p class="note">&#127881; <span class="eu">Eguneko misioa eginda! Nahi baduzu, jarraitu: beti dago zer praktikatu.</span><span class="es">¡Misión de hoy hecha! Si quieres, sigue: siempre hay algo que practicar.</span></p>':""}</div>
  <div class="card"><h3>&#129517; <span class="eu">Ikasteko bidea</span><span class="es">Ruta para aprender</span></h3>
  <p class="note"><span class="eu">4 urrats, bakoitza 5 minutu inguru. Ordena honetan egiten bada, hobeto gogoratzen da.</span><span class="es">4 pasos de unos 5 minutos. En este orden se recuerda mejor.</span></p>
  <div class="path">${STAGES.map(st=>'<button class="step" data-go="'+st.k+'"><span class="ai">'+st.i+'</span><b>'+st.n+' · '+bi2(st)+'</b><span>'+bi2(st.sub)+'</span></button>').join("")}</div>
  <p class="note">&#128161; <span class="eu">Txapeldunen trikimailua: begiratu gabe gogoratu + bihar errepasatu = ez da ahazten.</span><span class="es">Truco de campeones: recordar sin mirar + repasar mañana = no se olvida.</span></p>
  <div class="tools"><button class="b" id="rst"><span class="eu">Aurrerapena ezabatu</span><span class="es">Borrar progreso</span></button></div></div>
  <p class="note"><span class="eu">Oharra: ahotsa grabatuta dago; huts egiten badu, zure gailuaren ahotsa erabiltzen da.</span><span class="es">Nota: el audio está grabado; si falla, se usa la voz de tu dispositivo.</span></p>`;
- $$("[data-go]","#p-home").forEach(b=>b.onclick=()=>{if(b.dataset.go==="review"){go("prac");const r=$('[data-m="rev"]',"#p-prac");if(r)r.click()}else go(b.dataset.go)});
+ $$("[data-go]","#p-home").forEach(b=>b.onclick=()=>{if(b.dataset.go==="extra"){gameKind=shuffle(["listen","memory","hangman","idmean","idfill","gramx"])[0];go("game")}else if(b.dataset.go==="review"){go("prac");const r=$('[data-m="rev"]',"#p-prac");if(r)r.click()}else go(b.dataset.go)});
  $("#rst").onclick=()=>{if(confirm("Reset?")){localStorage.removeItem("ing-v1");location.reload()}}};
 /* ---- VOCAB ---- */
 R.vocab=()=>{

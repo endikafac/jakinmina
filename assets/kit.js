@@ -16,7 +16,7 @@
   const NOTE = { goal: [20, 30] };
 
   const css = `
-  .jmchip{display:flex;gap:8px;align-items:center;background:#ffffff1f;border:1px solid #ffffff44;color:#fff;border-radius:99px;padding:4px 12px;font:600 13px system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+  .jmchip{flex-shrink:1;min-width:0;max-width:100%;display:flex;gap:8px;align-items:center;background:#ffffff1f;border:1px solid #ffffff44;color:#fff;border-radius:99px;padding:4px 12px;font:600 13px system-ui,sans-serif;cursor:pointer;white-space:nowrap}@media(max-width:420px){.jmchip{gap:5px;padding:3px 8px;font-size:12px}}@media(max-width:340px){.jmchip{gap:3px;padding:3px 6px;font-size:11px}}
   .jmtoast{position:fixed;left:14px;bottom:14px;z-index:9999;background:#17202e;color:#fff;padding:10px 16px;border-radius:14px;font:700 15px system-ui,sans-serif;box-shadow:0 6px 20px #0005;animation:jmin .25s ease-out;max-width:80vw}
   @keyframes jmin{from{transform:translateY(20px);opacity:0}to{transform:none;opacity:1}}
   .jmbanner{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:9998;width:min(560px,94vw);background:#fff7e6;color:#5c3b00;border:2px solid #f59e0b;border-radius:16px;padding:14px 16px;font:16px/1.4 system-ui,sans-serif;box-shadow:0 10px 30px #0004}
