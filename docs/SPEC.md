@@ -18,7 +18,7 @@ index.html                year picker (5., 2. maila ...)
 5/                        5th grade
   index.html              subjects of the year
   ingelesa/               landing by evaluation  ->  unit-2/ (the English app)
-  irakurmena/             reading comprehension (60 texts x EU/ES/EN, texts-*.js + texts-manifest.js)
+  irakurmena/             reading comprehension (135 texts x EU/ES/EN, plus short dictations (d-<id>.mp3), texts-*.js + texts-manifest.js)
   gorputza/ atletismoa/   PE landing and the athletics app
   inguru/                 environment (placeholder)
 2/                        2nd grade
