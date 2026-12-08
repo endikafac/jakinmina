@@ -7,7 +7,7 @@
   const cur = me.dataset.subject || "";
   const year = me.dataset.year || "";
   const yroot = year ? base + year + "/" : base;
-  const YEARS = [{ y: "5", t: "5. maila", e: "🎒", h: base + "5/", subj: ["ingles", "lectura", "ef", "inguru"] }, { y: "2", t: "2. maila", e: "🧸", h: base + "2/", subj: ["ingles", "lectura", "mates", "tabla"] }];
+  const YEARS = [{ y: "2", t: "2. maila", e: "🧸", h: base + "2/", subj: ["ingles", "lectura", "mates", "tabla"] }, { y: "3", t: "3. maila", e: "🧩", h: base + "3/", subj: ["lectura"] }, { y: "5", t: "5. maila", e: "🎒", h: base + "5/", subj: ["ingles", "lectura", "ef", "inguru"] }];
   const bi = (o) => (typeof o === "string" ? o : `<span class="eu">${o.eu}</span><span class="es">${o.es}</span>`);
   window.jmBi = bi;
   const bl = (o) => (typeof o === "string" ? o : `<span class="bl">${bi(o)}</span>`);

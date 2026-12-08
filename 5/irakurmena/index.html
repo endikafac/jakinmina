@@ -57,7 +57,8 @@ const UI={
  es:{pick:"Elige idioma",rand:"Texto al azar",read:"Lee con atención. Puedes leerlo todas las veces que necesites.",done:"Ya lo he leído: preguntas",again:"Leer otra vez",listen:"Escuchar",stop:"Parar",next:"Siguiente",q:"Pregunta",why:"Por qué",finish:"Terminar",score:"Aciertos",help:"Has vuelto a leer el texto",nextText:"Otro texto (al azar)",home:"Inicio",texts:"textos",read_:"leídos",avg:"media",reset:"Borrar progreso",first:"¡Lo entendiste a la primera!",hide:"Ocultar texto",back:"Volver a las preguntas"},
  en:{pick:"Choose language",rand:"Random text",read:"Read carefully. You can read it as many times as you need.",done:"I have read it: questions",again:"Read again",listen:"Listen",stop:"Stop",next:"Next",q:"Question",why:"Why",finish:"Finish",score:"Correct",help:"You read the text again",nextText:"Another text (random)",home:"Home",texts:"texts",read_:"read",avg:"average",reset:"Reset progress",first:"You understood it the first time!",hide:"Hide text",back:"Back to questions"}};
 const VL={eu:"Euskara",es:"Castellano",en:"English (simple)"};
-const AB=window.AUDIO_BASE||""; // audio can live in another repo/site: set window.AUDIO_BASE="https://.../" before this script
+// Audio can live in other repos/sites. window.AUDIO_BASE (set in texts-manifest.js) is "" (local), a URL prefix, or a list [[idRegex, urlPrefix], ...] so several repos can share the load.
+const abf=id=>{const b=window.AUDIO_BASE;if(!b)return"";if(typeof b==="string")return b;for(const [re,u] of b)if(new RegExp(re).test(id))return u;return""};
 const TTSL={eu:"eu-ES",es:"es-ES",en:"en-GB"};
 let L=["eu","es","en"].includes(S.lang)?S.lang:"eu";let LEN=S.len||"auto";
 const G=()=>(window.jmLang?window.jmLang():"both");
@@ -74,12 +75,12 @@ let cur=null;
 function ttsP(text,slow,lang){return new Promise(res=>{if(!("speechSynthesis"in window))return res();speechSynthesis.cancel();const vs=speechSynthesis.getVoices();const code=TTSL[lang];let v=vs.find(x=>x.lang.replace("_","-")===code)||vs.find(x=>x.lang.toLowerCase().startsWith(code.slice(0,2)));if(!v&&lang==="eu")v=vs.find(x=>x.lang.toLowerCase().startsWith("es"));const u=new SpeechSynthesisUtterance(text);u.lang=v?v.lang:code;if(v)u.voice=v;u.rate=slow?.6:(lang==="en"?.85:.9);u.onend=res;u.onerror=res;speechSynthesis.speak(u)})}
 const stop=()=>{if(cur){cur.onerror=null;cur.pause();cur=null}if("speechSynthesis"in window)speechSynthesis.cancel()};
 // recorded audio first (audio/<lang>/<id>.mp3), browser voice as fallback
-function play(x,title,text){stop();const a=new Audio(AB+"audio/"+L+"/"+x.id+".mp3");cur=a;a.onerror=()=>speak(title+". "+text,L);a.play().catch(()=>speak(title+". "+text,L))}
+function play(x,title,text){stop();const a=new Audio(abf(x.id)+"audio/"+L+"/"+x.id+".mp3");cur=a;a.onerror=()=>speak(title+". "+text,L);a.play().catch(()=>speak(title+". "+text,L))}
 /* ---------- dictation: listen to a short passage and write it on paper ---------- */
 function dtext(x,l){const ss=(x[l].text.split("\n").join(" ").match(/[^.!?]+[.!?]+/g)||[x[l].text]).map(s=>s.trim());const out=[];let w=0;for(const s of ss){out.push(s);w+=s.split(" ").length;if(w>=32||out.length>=4)break}return out}
 function pickDict(){const seen=S.dseen=S.dseen||{};seen[L]=seen[L]||{};let pool=TEXTS.filter(x=>x[L]&&x.len!=="long"&&!seen[L][x.id]);if(!pool.length){seen[L]={};pool=TEXTS.filter(x=>x[L]&&x.len!=="long")}if(!pool.length)return;dictation(pool[Math.random()*pool.length|0])}
 function dictation(x){redraw=()=>dictation(x);window.jmSetTab&&jmSetTab("dict");stop();const ss=dtext(x,L),full=ss.join(" ");
- const run=rate=>{stop();const au=new Audio(AB+"audio/"+L+"/d-"+x.id+".mp3");au.playbackRate=rate;au.preservesPitch=true;cur=au;au.onerror=()=>ttsP(full,rate<1,L);au.play().catch(()=>ttsP(full,rate<1,L))};
+ const run=rate=>{stop();const au=new Audio(abf(x.id)+"audio/"+L+"/d-"+x.id+".mp3");au.playbackRate=rate;au.preservesPitch=true;cur=au;au.onerror=()=>ttsP(full,rate<1,L);au.play().catch(()=>ttsP(full,rate<1,L))};
  $("#app").innerHTML=`<div class="card"><span class="tag">&#9997;&#65039; ${both({eu:"Diktaketa",es:"Dictado"})}</span><h2>${both({eu:"Entzun eta idatzi koadernoan",es:"Escucha y escribe en tu cuaderno"})}</h2>
  <p class="note">${both({eu:"Entzun testua nahi adina aldiz. Idatzi koadernoan, puntuazioarekin. Gero ikusi testua eta zuzendu.",es:"Escucha el texto las veces que quieras. Escríbelo en el cuaderno, con puntuación. Luego mira el texto y corrígelo."})}</p>
  <div class="tools"><button class="b main" id="d1">&#128266; ${t("listen")}</button><button class="b" id="d2">&#128034; ${both({eu:"Poliki",es:"Despacio"})}</button><button class="b" id="d3">&#9209; ${t("stop")}</button></div>

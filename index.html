@@ -22,6 +22,6 @@ main{max-width:900px;margin:0 auto;padding:22px clamp(12px,3vw,28px) 60px}
 <main><div class="g" id="g"></div></main>
 <script src="assets/shell.js"></script>
 <script>
-document.getElementById("g").innerHTML=SITE_YEARS.map(y=>`<a class="c ${y.h?"":"soon"}" href="${y.h||"#"}"><span class="em">${y.e}</span><b>${y.t}</b><small>${jmBi(y.y==="5"?{eu:"Ingelesa, irakurmena, gorputz hezkuntza...",es:"Inglés, lectura, educación física..."}:{eu:"Taula periodikoa",es:"Tabla periódica"})}</small></a>`).join("");
+document.getElementById("g").innerHTML=SITE_YEARS.map(y=>`<a class="c ${y.h?"":"soon"}" href="${y.h||"#"}"><span class="em">${y.e}</span><b>${y.t}</b><small>${jmBi(y.y==="5"?{eu:"Ingelesa, irakurmena, gorputz hezkuntza...",es:"Inglés, lectura, educación física..."}:y.y==="2"?{eu:"Ingelesa, irakurmena, matematika, taula periodikoa",es:"Inglés, lectura, matemáticas, tabla periódica"}:{eu:"Irakurmena",es:"Lectura"})}</small></a>`).join("");
 </script>
 </body></html>
