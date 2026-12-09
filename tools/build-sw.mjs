@@ -27,6 +27,7 @@ const VERSION = "${version}";
 const CORE = "jm-core-" + VERSION, RT = "jm-rt";
 const PRECACHE = ${JSON.stringify(list)};
 self.addEventListener("install", (e) => {
+  self.skipWaiting();
   e.waitUntil(caches.open(CORE).then((c) => Promise.all(PRECACHE.map((u) => c.add(new Request(u, { cache: "reload" })).catch(() => {})))));
 });
 self.addEventListener("message", (e) => { if (e.data === "SKIP_WAITING") self.skipWaiting(); else if (e.data === "VERSION") e.source && e.source.postMessage({ version: VERSION }); });

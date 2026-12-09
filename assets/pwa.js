@@ -19,7 +19,8 @@
   if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
     let reloading = false; const had = !!navigator.serviceWorker.controller;
     navigator.serviceWorker.addEventListener("controllerchange", () => { if (!had || reloading) return; reloading = true; location.reload(); });
-    navigator.serviceWorker.register(base + "sw.js").then((reg) => {
+    navigator.serviceWorker.register(base + "sw.js", { updateViaCache: "none" }).then((reg) => {
+      reg.update().catch(() => {});
       const askUpdate = (w) => {
         if (document.querySelector(".jmpwa.upd")) return;
         const b = document.createElement("div"); b.className = "jmpwa upd";
