@@ -230,7 +230,7 @@ function bank(){
 }
 
 /* ---------- views ---------- */
-var cur="plan",V=$("#view"),TABS=[["plan","📅","Plana","Plan","Plan"],["time","🕰️","Kronologia","Cronología","Timeline"],["line","🧩","Lerroa","La línea","The line"],["words","🔤","Hitzak","Palabras","Words"],["tricks","🧠","Trikimailuak","Trucos","Tricks"],["games","🔗","Lotu","Emparejar","Match"],["quiz","❓","Galderak","Preguntas","Quiz"],["exam","📝","Azterketa","Examen","Exam"]];
+var cur="plan",V=$("#view"),TABS=[["plan","📅","Plana","Plan","Plan"],["time","🕰️","Kronologia","Cronología","Timeline"],["line","🧩","Lerroa","La línea","The line"],["words","🔤","Hitzak","Palabras","Words"],["games","🔗","Lotu","Emparejar","Match"],["quiz","❓","Galderak","Preguntas","Quiz"],["exam","📝","Azterketa","Examen","Exam"],["tricks","🧠","Trikimailuak","Trucos","Tricks"]];
 try{var hh=(location.hash||"").slice(1);if(TABS.some(function(t){return t[0]===hh}))cur=hh}catch(e){}
 function drawChrome(){
  sel=base().concat(EN?["en"]:[]);
@@ -249,11 +249,11 @@ var tmr=null,left=1800;
 var STEPS=[
  [5,"time",{eu:"Kronologia irakurri eta argazkiak begiratu",es:"Leer la cronología y mirar las fotos",en:"Read the timeline and look at the photos"}],
  [4,"words",{eu:"Hitz gakoak: txartelak irauli",es:"Palabras clave: dar la vuelta a las tarjetas",en:"Key words: flip the cards"}],
- [5,"tricks",{eu:"Trikimailuak eta istorioa: ozen esan",es:"Trucos y cuento: decirlo en voz alta",en:"Tricks and story: say it out loud"}],
  [8,"line",{eu:"Lerroa: jarri gertaerak bere urtean",es:"La línea: poner los hechos en su año",en:"The line: put the events in their year"}],
  [3,"games",{eu:"Lotu urtea eta gertaera",es:"Emparejar año y hecho",en:"Match year and event"}],
  [3,"quiz",{eu:"Galderak (azalpenekin)",es:"Preguntas (con explicación)",en:"Quiz (with explanations)"}],
- [2,"exam",{eu:"Azterketa txikia: ezer begiratu gabe",es:"Mini examen: sin mirar nada",en:"Mini exam: without looking"}]];
+ [2,"exam",{eu:"Azterketa txikia: ezer begiratu gabe",es:"Mini examen: sin mirar nada",en:"Mini exam: without looking"}],
+ [5,"tricks",{eu:"Azkenik: trikimailu errazak",es:"Al final: trucos sencillos",en:"At the end: simple tricks"}]];
 function fmt(s){var m=Math.floor(s/60),x=s%60;return (m<10?"0":"")+m+":"+(x<10?"0":"")+x}
 function vPlan(){
  var done=Object.keys(S.steps).length;
@@ -274,7 +274,7 @@ function vPlan(){
 var hideYears=false,shown={};
 function evCard(e,opt){
  return '<div class="evc"><div class="ph"><img src="'+e.img+'" alt="'+e.ic+" "+e.s.es+'" loading="lazy"><div class="big" style="display:none">'+e.ic+'</div><div class="cap">'+e.ic+" "+e.cr+" · public domain</div></div>"+
- '<div class="in">'+T(e.t)+'<div class="hook"><span>💡</span><div>'+T(e.hook)+'</div></div><div class="fun">'+T(e.fun)+"</div></div></div>";
+ '<div class="in">'+T(e.t)+'<div class="fun">'+T(e.fun)+"</div></div></div>";
 }
 function vTime(){
  var h='<div class="card"><div class="bar"><button class="chip'+(hideYears?" on":"")+'" id="hy">'+(hideYears?"👁 ":"🙈 ")+(sel[0]==="es"?"Esconder años":"Urteak ezkutatu")+'</button></div>'+
@@ -306,17 +306,15 @@ function vWords(){
  var a=$("#again");if(a)a.onclick=function(){fdeck=[];fi=0;fback=false;draw()};
 }
 
-/* tricks */
+/* tricks (only the simple ones, at the end) */
 function vTricks(){
  var gaps=[];for(var i=1;i<EV.length;i++)gaps.push(EV[i].y-EV[i-1].y);
  var h='<div class="card"><h2>1. '+T({eu:"Hiru multzo",es:"Tres bloques",en:"Three blocks"})+'</h2>'+
  '<div>🔭 <b>1610</b> · '+T({eu:"Orain dela asko",es:"Hace mucho",en:"A long time ago"})+'</div>'+
  '<div>🛰️ <b>1957 · 1961 · 1963 · 1969</b> · '+T({eu:"Lehenengoak: satelitea, gizona, emakumea, Ilargia",es:"Los primeros: satélite, hombre, mujer, Luna",en:"The firsts: satellite, man, woman, Moon"})+'</div>'+
  '<div>🏠 <b>1977 · 1981 · 1986 · 1998</b> · '+T({eu:"Zundak, transbordadorea eta estazioak",es:"Sondas, transbordador y estaciones",en:"Probes, shuttle and stations"})+'</div></div>'+
- '<div class="card"><h2>2. '+T({eu:"Azken bi zifrak bakarrik",es:"Solo las dos últimas cifras",en:"Only the last two digits"})+'</h2><p>'+T({eu:"Guztiak 19xx dira (1610 izan ezik). Ikasi: 57, 61, 63, 69, 77, 81, 86, 98.",es:"Todos son 19xx (menos 1610). Aprende: 57, 61, 63, 69, 77, 81, 86, 98.",en:"All are 19xx (except 1610). Learn: 57, 61, 63, 69, 77, 81, 86, 98."})+'</p><div class="gaps">'+EV.slice(1).map(function(e,i){return (i?'<em>+'+gaps[i]+"</em>":"")+"<span>"+String(e.y).slice(2)+"</span>"}).join("")+'</div><p style="font-size:.9rem;color:var(--mut)">'+T({eu:"Tarteak: 4, 2, 6, 8, 4, 5, 12.",es:"Saltos: 4, 2, 6, 8, 4, 5, 12.",en:"Gaps: 4, 2, 6, 8, 4, 5, 12."})+'</p></div>'+
- '<div class="card"><h2>3. '+T({eu:"Urte bakoitza, irudi bat",es:"Cada año, una imagen",en:"Each year, one picture"})+'</h2><table>'+EV.map(function(e){return "<tr><td style='font-size:1.6rem'>"+e.ic+"</td><td><b>"+e.y+"</b></td><td>"+T(e.hook)+"</td></tr>"}).join("")+'</table></div>'+
- '<div class="card"><h2>4. '+T({eu:"Istorioa (ibilbidea buruan)",es:"El cuento (el recorrido en la cabeza)",en:"The story (a walk through your head)"})+'</h2>'+T(STORY)+'</div>'+
- '<div class="card"><h2>5. '+T({eu:"Egin ezazu",es:"Hazlo",en:"Do it"})+'</h2><ol><li>'+T({eu:"Marraztu 9 marrazki txiki lerro batean (ez da ederra izan behar).",es:"Dibuja 9 dibujitos en una línea (no hace falta que sean bonitos).",en:"Draw 9 tiny pictures in one line (they do not need to be pretty)."})+'</li><li>'+T({eu:"Estali orria eta esan ozen: urtea, zer gertatu zen, hitz gakoa.",es:"Tapa la hoja y di en voz alta: año, qué pasó, palabra clave.",en:"Cover the page and say out loud: year, what happened, key word."})+'</li><li>'+T({eu:"Zer ahaztu zaizu? Horra berriro bakarrik.",es:"¿Qué se te ha olvidado? Vuelve solo a eso.",en:"What did you forget? Go back to only that."})+'</li><li>'+T({eu:"Lo egin aurretik, errepasatu 2 minutu.",es:"Antes de dormir, repasa 2 minutos.",en:"Before sleeping, review for 2 minutes."})+"</li></ol></div>";
+ '<div class="card"><h2>2. '+T({eu:"Azken bi zifrak bakarrik",es:"Solo las dos últimas cifras",en:"Only the last two digits"})+'</h2><p>'+T({eu:"Guztiak 19xx dira (1610 izan ezik). Ikasi: 57, 61, 63, 69, 77, 81, 86, 98.",es:"Todos son 19xx (menos 1610). Aprende: 57, 61, 63, 69, 77, 81, 86, 98.",en:"All are 19xx (except 1610). Learn: 57, 61, 63, 69, 77, 81, 86, 98."})+'</p><div class="gaps">'+EV.slice(1).map(function(e,i){return (i?'<em>+'+gaps[i]+"</em>":"")+"<span>"+String(e.y).slice(2)+"</span>"}).join("")+'</div></div>'+
+ '<div class="card"><h2>3. '+T({eu:"Estali eta esan",es:"Tapa y di",en:"Cover and say"})+'</h2>'+T({eu:"Estali orria eta esan ozen: urtea, zer gertatu zen eta hitz gakoa. Ahaztu zaizuna bakarrik errepasatu.",es:"Tapa la hoja y di en voz alta: año, qué pasó y palabra clave. Repasa solo lo que se te haya olvidado.",en:"Cover the page and say out loud: year, what happened and the key word. Review only what you forgot."})+'</div>';
  V.innerHTML=h;
 }
 
