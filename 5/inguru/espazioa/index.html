@@ -96,6 +96,8 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}td{border-top:1px soli
 @media (prefers-color-scheme:dark){.selbar{color:#1a0e05}}
 @media (max-width:700px){.mtitle{display:block}.ptabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.tab{flex-direction:column;gap:0;padding:4px 2px;font-size:.72rem;border-radius:12px;min-height:50px;line-height:1.15;text-align:center}.tab .ti{font-size:1.2rem}main{padding-bottom:110px}.card{padding:12px}.chip{padding:5px 10px;font-size:.85rem}}
 .sl.flashko .sb{border-color:var(--ko);background:var(--ko2);animation:sh .35s}.sl.flashok .sb{animation:pop .4s}@keyframes pop{50%{transform:scale(1.03)}}.exp.okm{background:var(--ok2);border:1px solid var(--ok)}.exp.kom{background:var(--ko2);border:1px solid var(--ko);color:var(--ko);font-weight:700}.pc{user-select:none;-webkit-user-select:none}.pc.sel{box-shadow:0 0 0 3px var(--pri)}
+.grid2.mt{grid-template-columns:84px 1fr}.gcard{min-height:56px}.mrow{display:flex;gap:8px;align-items:center}.mi{display:block;flex:none;width:84px;height:60px;object-fit:contain;background:#0b1220;border-radius:8px;margin:0}.qimg{display:block;max-width:100%;max-height:200px;margin:8px auto;object-fit:contain;background:#0b1220;border-radius:10px}.qimg.sm{max-height:110px;margin:6px 0}
+.mi{width:64px;height:48px}.mrow .ln{font-size:.84rem;line-height:1.3}.grid2.mt{grid-template-columns:76px 1fr}
 </style></head>
 <body>
 <header><h1>🚀 Espazioko gertakari garrantzitsuak</h1><p>Eguna, gertaera eta hitz gakoak · Fechas, hechos y palabras clave · Dates, events and key words</p></header>
@@ -200,7 +202,7 @@ function Y(n){return {eu:""+n,es:""+n,en:""+n}}
 function shortO(e){return e.s}
 function build(opts,ai){var idx=shuffle(opts.map(function(_,i){return i}));return {o:idx.map(function(i){return opts[i]}),a:idx.indexOf(ai)}}
 function wOf(e){return {eu:e.y+": "+plain(e.t.eu),es:e.y+": "+plain(e.t.es),en:e.y+": "+plain(e.t.en)}}
-function bank(){
+function bankOld(){
  var out=[];
  EV.forEach(function(e){
   var d=pick(EV.filter(function(x){return x!==e}),2),b=build([shortO(e),shortO(d[0]),shortO(d[1])],0);
@@ -229,6 +231,61 @@ function bank(){
  C(O("Noiz espero da ISS jubilatzea?","¿Cuándo se espera que se jubile la ISS?","When is the ISS expected to retire?"),[O("2030ean","En 2030","In 2030"),O("2010ean","En 2010","In 2010"),O("2050ean","En 2050","In 2050")],0,O("ISS 1998an hasi zen eta 2030ean jubilatzea espero da.","La ISS empezó en 1998 y se espera que se jubile en 2030.","The ISS started in 1998 and is expected to retire in 2030."));
  C(O("Zer da orbita?","¿Qué es una órbita?","What is an orbit?"),[O("Lurraren inguruko bidea","El camino alrededor de la Tierra","The path around the Earth"),O("Teleskopio mota bat","Un tipo de telescopio","A type of telescope"),O("Astronauta baten jantzia","El traje de un astronauta","An astronaut's suit")],0,O("ISS orbitan dago: Lurraren inguruan ematen ditu itzuliak.","La ISS está en órbita: da vueltas alrededor de la Tierra.","The ISS is in orbit: it goes around the Earth."));
  return out;
+}
+
+function O3(eu,es,en){return {eu:eu,es:es,en:en}}
+var CZ=[
+ [0,O3("Galileo Galileik teleskopioa ___ zuen.","Galileo Galilei ___ el telescopio.","Galileo Galilei ___ the telescope."),[O3("hobetu","mejoró","improved"),O3("jaurti","lanzó","launched"),O3("erosi","compró","bought")]],
+ [1,O3("Sobiet Batasunak Sputnik-1 ___ zuen.","La Unión Soviética ___ el Sputnik 1.","The Soviet Union ___ Sputnik 1."),[O3("jaurti","lanzó","launched"),O3("hobetu","mejoró","improved"),O3("aztertu","estudió","studied")]],
+ [2,O3("Gagarinek ___ minutu behar izan zituen Lurrari itzulia emateko.","Gagarin tardó ___ minutos en dar la vuelta a la Tierra.","Gagarin needed ___ minutes to go around the Earth."),[O3("108","108","108"),O3("180","180","180"),O3("80","80","80")]],
+ [4,O3("Apolo 11 lehenengo aldiz ___ heldu zen.","El Apolo 11 llegó por primera vez a ___.","Apollo 11 reached ___ for the first time."),[O3("Ilargira","la Luna","the Moon"),O3("Martera","Marte","Mars"),O3("Eguzkira","el Sol","the Sun")]],
+ [5,O3("Voyager ___ bat da: robot esploratzailea.","La Voyager es una ___ espacial: un robot explorador.","Voyager is a space ___: a robot explorer."),[O3("espazio-zunda","sonda","probe"),O3("espazio-estazioa","estación","station"),O3("transbordadorea","transbordador","shuttle")]],
+ [6,O3("Columbia ___ berrerabilgarria izan zen.","El Columbia fue un ___ que se podía usar varias veces.","Columbia was a reusable space ___."),[O3("transbordadorea","transbordador","shuttle"),O3("satelitea","satélite","satellite"),O3("teleskopioa","telescopio","telescope")]],
+ [7,O3("MIR ___ izan zen.","La MIR fue una ___.","MIR was a ___."),[O3("espazio-estazioa","estación espacial","space station"),O3("espazio-zunda","sonda espacial","space probe"),O3("teleskopioa","telescopio","telescope")]],
+ [8,O3("ISS 2030ean ___ espero da.","Se espera que la ISS se ___ en 2030.","The ISS is expected to ___ in 2030."),[O3("jubilatzea","jubile","retire"),O3("jaurtitzea","lance","launch"),O3("hobetzea","mejore","improve")]]
+];
+function bank(){
+ var out=bankOld(),n=EV.length;
+ // different phrasing of year -> event and event -> year
+ EV.forEach(function(e,i){
+  var d=pick(EV.filter(function(x){return x!==e}),2),b=build([e.s,d[0].s,d[1].s],0);
+  out.push({k:"y2e",e:e,q:{eu:"Zein gertaera dagokio "+e.y+" urteari?",es:"¿Qué hecho corresponde al año "+e.y+"?",en:"Which event belongs to the year "+e.y+"?"},o:b.o,a:b.a,w:wOf(e)});
+  var near=EV.filter(function(x){return x!==e}).sort(function(p,q){return Math.abs(p.y-e.y)-Math.abs(q.y-e.y)}).slice(0,5),d2=pick(near,2),b2=build([Y(e.y),Y(d2[0].y),Y(d2[1].y)],0);
+  out.push({k:"e2y",e:e,q:{eu:"Zein urtetan gertatu zen: "+e.s.eu+"?",es:"¿En qué año: "+e.s.es+"?",en:"In which year: "+e.s.en+"?"},o:b2.o,a:b2.a,w:wOf(e)});
+  // photo questions
+  var d3=pick(EV.filter(function(x){return x!==e}),2),b3=build([e.s,d3[0].s,d3[1].s],0);
+  out.push({k:"img2e",e:e,img:e.img,q:{eu:"Zein gertaera ageri da argazkian?",es:"¿Qué hecho aparece en la foto?",en:"Which event is in the photo?"},o:b3.o,a:b3.a,w:wOf(e)});
+  var d4=pick(near,2),b4=build([Y(e.y),Y(d4[0].y),Y(d4[1].y)],0);
+  out.push({k:"img2y",e:e,img:e.img,q:{eu:"Zein urtekoa da argazkiko gertaera?",es:"¿De qué año es el hecho de la foto?",en:"Which year is the event in the photo?"},o:b4.o,a:b4.a,w:wOf(e)});
+  // next and before
+  if(i<n-1){var nx=EV[i+1],ot=pick(EV.filter(function(x){return x!==nx&&x!==e}),2),bn=build([nx.s,ot[0].s,ot[1].s],0);
+   out.push({k:"next",e:e,q:{eu:"«"+e.s.eu+"» ondoren, zer gertatu zen hurrena?",es:"Después de «"+e.s.es+"», ¿qué pasó a continuación?",en:"After «"+e.s.en+"», what happened next?"},o:bn.o,a:bn.a,w:{eu:e.y+" → "+nx.y+": "+nx.s.eu,es:e.y+" → "+nx.y+": "+nx.s.es,en:e.y+" → "+nx.y+": "+nx.s.en}})}
+  if(i>0){var pv=EV[i-1],ot2=pick(EV.filter(function(x){return x!==pv&&x!==e}),2),bp=build([pv.s,ot2[0].s,ot2[1].s],0);
+   out.push({k:"prev",e:e,q:{eu:"«"+e.s.eu+"» baino lehen, zer gertatu zen?",es:"Justo antes de «"+e.s.es+"», ¿qué pasó?",en:"Just before «"+e.s.en+"», what happened?"},o:bp.o,a:bp.a,w:{eu:pv.y+" → "+e.y+": "+pv.s.eu,es:pv.y+" → "+e.y+": "+pv.s.es,en:pv.y+" → "+e.y+": "+pv.s.en}})}
+ });
+ // years between two events
+ var prs=[];for(var i=0;i<n-1;i++)prs.push([i,i+1]);for(var j=0;j<5;j++){var a=Math.floor(Math.random()*(n-2)),c=a+2+Math.floor(Math.random()*(n-a-2));prs.push([a,c])}
+ prs.forEach(function(p){var A=EV[p[0]],B=EV[p[1]],g=B.y-A.y,c=shuffle([g+2,g-2,g+5,g-1,g+1,g+4,g+10,g-4]).filter(function(x){return x>0&&x!==g}).slice(0,2),bb=build([Y(g),Y(c[0]),Y(c[1])],0);
+  out.push({k:"gap",e:A,q:{eu:"Zenbat urte igaro ziren «"+A.s.eu+"» eta «"+B.s.eu+"» artean?",es:"¿Cuántos años pasaron entre «"+A.s.es+"» y «"+B.s.es+"»?",en:"How many years passed between «"+A.s.en+"» and «"+B.s.en+"»?"},o:bb.o,a:bb.a,w:{eu:B.y+" − "+A.y+" = "+g,es:B.y+" − "+A.y+" = "+g,en:B.y+" − "+A.y+" = "+g}})});
+ // fill the gap with the key word
+ CZ.forEach(function(z){var b=build(z[2],0),e=EV[z[0]];out.push({k:"cloze",e:e,q:z[1],o:b.o,a:b.a,w:wOf(e)})});
+ // more first / last
+ for(var r=0;r<6;r++){var tr=pick(EV,3),so=tr.slice().sort(function(p,q){return p.y-q.y}),fst=r%2===0,tg=fst?so[0]:so[2],bt=build(tr.map(function(x){return x.s}),tr.indexOf(tg));
+  out.push({k:"ord",q:fst?{eu:"Hiru hauetatik, zein gertatu zen lehenengo?",es:"De estos tres, ¿cuál pasó primero?",en:"Of these three, which happened first?"}:{eu:"Hiru hauetatik, zein gertatu zen azkena?",es:"De estos tres, ¿cuál pasó el último?",en:"Of these three, which happened last?"},o:bt.o,a:bt.a,
+   w:{eu:so.map(function(x){return x.y+" "+x.s.eu}).join(" → "),es:so.map(function(x){return x.y+" "+x.s.es}).join(" → "),en:so.map(function(x){return x.y+" "+x.s.en}).join(" → ")}})}
+ return out;
+}
+function diverse(b,n){
+ var g={};shuffle(b).forEach(function(x){(g[x.k]=g[x.k]||[]).push(x)});
+ var ks=shuffle(Object.keys(g)),out=[],cnt={},seen={},rest=[],guard=0;
+ while(out.length<n&&guard++<200){var any=false;
+  for(var i=0;i<ks.length&&out.length<n;i++){var arr=g[ks[i]];
+   while(arr.length){var x=arr.shift(),ek=x.e?EV.indexOf(x.e):-1;
+    if(seen[x.q.es]||(ek>=0&&(cnt[ek]||0)>=2)){rest.push(x);continue}
+    seen[x.q.es]=1;if(ek>=0)cnt[ek]=(cnt[ek]||0)+1;out.push(x);any=true;break}}
+  if(!any)break}
+ for(var r=0;out.length<n&&r<rest.length;r++)if(!seen[rest[r].q.es]){seen[rest[r].q.es]=1;out.push(rest[r])}
+ return shuffle(out);
 }
 
 /* ---------- views ---------- */
@@ -378,12 +435,12 @@ function startDrag(ev,ci,src){
 /* match year and event */
 var MT=null;
 function gMatch(){
- if(!MT){var ev=pick(EV,6);MT={ev:ev,ys:shuffle(ev),ss:shuffle(ev),y:null,s:null,done:{},err:0}}
- var all=Object.keys(MT.done).length===6;
- var h='<div class="card"><h2>'+T({eu:"Lotu urtea eta gertaera",es:"Une el año con el hecho",en:"Match the year with the event"})+'</h2><div class="grid2"><div style="display:grid;gap:6px;align-content:start">'+MT.ys.map(function(e){return '<button class="gcard'+(MT.done[e.y]?" ok":MT.y===e?" sel":"")+'" data-y="'+EV.indexOf(e)+'"><b style="font-size:1.3rem">'+e.y+"</b></button>"}).join("")+'</div><div style="display:grid;gap:6px">'+MT.ss.map(function(e){return '<button class="gcard'+(MT.done[e.y]?" ok":MT.s===e?" sel":"")+'" data-s="'+EV.indexOf(e)+'"><img class="mi" src="'+e.img+'" alt="">'+e.ic+" "+T(e.s)+"</button>"}).join("")+"</div></div>"+
+ if(!MT){var ev=EV.slice();MT={ev:ev,ys:shuffle(ev),ss:shuffle(ev),y:null,s:null,done:{},err:0}}
+ var all=Object.keys(MT.done).length===EV.length;
+ var h='<div class="card"><h2>'+T({eu:"Lotu urtea eta gertaera",es:"Une el año con el hecho",en:"Match the year with the event"})+'</h2><div class="grid2 mt"><div style="display:grid;gap:6px;align-content:start">'+MT.ys.map(function(e){return '<button class="gcard'+(MT.done[e.y]?" ok":MT.y===e?" sel":"")+'" data-y="'+EV.indexOf(e)+'"><b style="font-size:1.3rem">'+e.y+"</b></button>"}).join("")+'</div><div style="display:grid;gap:6px">'+MT.ss.map(function(e){return '<button class="gcard'+(MT.done[e.y]?" ok":MT.s===e?" sel":"")+'" data-s="'+EV.indexOf(e)+'"><span class="mrow"><img class="mi" src="'+e.img+'" alt=""><span>'+T(e.s)+"</span></span></button>"}).join("")+"</div></div>"+
  '<div class="exp">'+(sel[0]==="es"?"Fallos":"Akatsak")+": <b>"+MT.err+"</b></div>"+(all?'<button class="b main" id="mn">↺</button>':"")+"</div>";
  V.innerHTML=h;
- function test(){if(MT.y&&MT.s){if(MT.y===MT.s){MT.done[MT.y.y]=1;xp(2);if(Object.keys(MT.done).length===6){if(S.best.match==null||MT.err<S.best.match)S.best.match=MT.err;save();party()}}else MT.err++;MT.y=null;MT.s=null}gMatch()}
+ function test(){if(MT.y&&MT.s){if(MT.y===MT.s){MT.done[MT.y.y]=1;xp(2);if(Object.keys(MT.done).length===EV.length){if(S.best.match==null||MT.err<S.best.match)S.best.match=MT.err;save();party()}}else MT.err++;MT.y=null;MT.s=null}gMatch()}
  V.querySelectorAll("[data-y]").forEach(function(b){b.onclick=function(){var e=EV[+b.dataset.y];if(MT.done[e.y])return;MT.y=e;test()}});
  V.querySelectorAll("[data-s]").forEach(function(b){b.onclick=function(){var e=EV[+b.dataset.s];if(MT.done[e.y])return;MT.s=e;test()}});
  var m=$("#mn");if(m)m.onclick=function(){MT=null;draw()};
@@ -393,14 +450,14 @@ function gMatch(){
 var Q={};
 function vQuiz(mode){
  var st=Q[mode];
- if(!st){var b=bank(),n=mode==="exam"?12:10;st=Q[mode]={items:pick(b,n),i:0,sc:0,ans:[],picked:null}}
+ if(!st){var b=bank(),n=mode==="exam"?12:10;st=Q[mode]={items:diverse(b,n),i:0,sc:0,ans:[],picked:null}}
  var it=st.items[st.i];
  if(!it){var pct=Math.round(st.sc/st.items.length*100),bad=st.items.filter(function(x,i){return st.ans[i]!==x.a});
   if(S.best[mode]==null||st.sc>parseInt(S.best[mode]))S.best[mode]=st.sc+"/"+st.items.length;save();xp(st.sc*2);if(pct>=80)party();
   var h='<div class="card"><h2>'+st.sc+" / "+st.items.length+" ("+pct+"%)</h2><p>"+(pct>=80?T({eu:"Oso ondo! Prest zaude.",es:"¡Muy bien! Estás listo.",en:"Very good! You are ready."}):pct>=50?T({eu:"Ondo doa. Errepasatu akatsak.",es:"Va bien. Repasa los fallos.",en:"Going well. Review the mistakes."}):T({eu:"Berriz ikusi kronologia eta saiatu berriro.",es:"Vuelve a ver la cronología y reinténtalo.",en:"Look at the timeline again and try again."}))+"</p>"+
-  bad.map(function(x){return '<div class="exp"><b>'+T(x.q)+"</b>"+T(x.w)+"</div>"}).join("")+'<div class="prow"><button class="b main" id="rt">↺</button><button class="b" id="tl2">🕰️</button></div></div>';
+  bad.map(function(x){return '<div class="exp"><b>'+T(x.q)+"</b>"+(x.img?'<img class="qimg sm" src="'+x.img+'" alt="">':"")+T(x.w)+"</div>"}).join("")+'<div class="prow"><button class="b main" id="rt">↺</button><button class="b" id="tl2">🕰️</button></div></div>';
   V.innerHTML=h;$("#rt").onclick=function(){Q[mode]=null;draw()};$("#tl2").onclick=function(){go("time")};return}
- var h='<div class="card"><div style="font-size:.85rem;color:var(--mut)">'+(st.i+1)+" / "+st.items.length+'</div><div class="prog"><i style="width:'+Math.round(st.i/st.items.length*100)+'%"></i></div><h3>'+T(it.q)+'</h3><div class="opts">'+
+ var h='<div class="card"><div style="font-size:.85rem;color:var(--mut)">'+(st.i+1)+" / "+st.items.length+'</div><div class="prog"><i style="width:'+Math.round(st.i/st.items.length*100)+'%"></i></div><h3>'+T(it.q)+'</h3>'+(it.img?'<img class="qimg" src="'+it.img+'" alt="">':"")+'<div class="opts">'+
  it.o.map(function(o,i){var c="";if(mode==="quiz"&&st.picked!=null){c=i===it.a?" ok":i===st.picked?" ko":""}else if(mode==="exam"&&st.picked===i)c=" ok";return '<button class="opt'+c+'" data-i="'+i+'">'+T(o)+"</button>"}).join("")+"</div>"+
  (mode==="quiz"&&st.picked!=null?'<div class="exp">'+(st.picked===it.a?"✅ ":"❌ ")+T(it.w)+'</div><button class="b main" id="nx">→</button>':"")+(mode==="exam"&&st.picked!=null?'<button class="b main" id="nx">→</button>':"")+"</div>";
  V.innerHTML=h;
