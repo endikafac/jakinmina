@@ -98,6 +98,7 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}td{border-top:1px soli
 .sl.flashko .sb{border-color:var(--ko);background:var(--ko2);animation:sh .35s}.sl.flashok .sb{animation:pop .4s}@keyframes pop{50%{transform:scale(1.03)}}.exp.okm{background:var(--ok2);border:1px solid var(--ok)}.exp.kom{background:var(--ko2);border:1px solid var(--ko);color:var(--ko);font-weight:700}.pc{user-select:none;-webkit-user-select:none}.pc.sel{box-shadow:0 0 0 3px var(--pri)}
 .grid2.mt{grid-template-columns:84px 1fr}.gcard{min-height:56px}.mrow{display:flex;gap:8px;align-items:center}.mi{display:block;flex:none;width:84px;height:60px;object-fit:contain;background:#0b1220;border-radius:8px;margin:0}.qimg{display:block;max-width:100%;max-height:200px;margin:8px auto;object-fit:contain;background:#0b1220;border-radius:10px}.qimg.sm{max-height:110px;margin:6px 0}
 .mi{width:64px;height:48px}.mrow .ln{font-size:.84rem;line-height:1.3}.grid2.mt{grid-template-columns:76px 1fr}
+.yrs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0}@media (min-width:700px){.yrs{grid-template-columns:repeat(9,1fr)}}.ychip{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;font:inherit;font-weight:800;font-size:1.1rem;padding:10px 4px;cursor:pointer;min-height:46px}.ychip.sel{border-color:var(--pri);background:var(--pri2);box-shadow:0 0 0 3px var(--pri)}.ychip.ok{border-color:var(--ok);background:var(--ok2);opacity:.65}.evl{display:grid;gap:8px;margin:10px 0;grid-template-columns:1fr}@media (min-width:900px){.evl{grid-template-columns:1fr 1fr 1fr}}.evl .gcard{width:100%}.yb{background:var(--ok);color:#fff;border-radius:6px;padding:0 6px;margin-right:4px}
 </style></head>
 <body>
 <header><h1>🚀 Espazioko gertakari garrantzitsuak</h1><p>Eguna, gertaera eta hitz gakoak · Fechas, hechos y palabras clave · Dates, events and key words</p></header>
@@ -273,6 +274,32 @@ function bank(){
  for(var r=0;r<6;r++){var tr=pick(EV,3),so=tr.slice().sort(function(p,q){return p.y-q.y}),fst=r%2===0,tg=fst?so[0]:so[2],bt=build(tr.map(function(x){return x.s}),tr.indexOf(tg));
   out.push({k:"ord",q:fst?{eu:"Hiru hauetatik, zein gertatu zen lehenengo?",es:"De estos tres, ¿cuál pasó primero?",en:"Of these three, which happened first?"}:{eu:"Hiru hauetatik, zein gertatu zen azkena?",es:"De estos tres, ¿cuál pasó el último?",en:"Of these three, which happened last?"},o:bt.o,a:bt.a,
    w:{eu:so.map(function(x){return x.y+" "+x.s.eu}).join(" → "),es:so.map(function(x){return x.y+" "+x.s.es}).join(" → "),en:so.map(function(x){return x.y+" "+x.s.en}).join(" → ")}})}
+ // true / false
+ var TFO=[O3("Egia","Verdadero","True"),O3("Gezurra","Falso","False")];
+ function TF(st,truth,w){out.push({k:"tf",q:{eu:"Egia ala gezurra? "+st.eu,es:"¿Verdadero o falso? "+st.es,en:"True or false? "+st.en},o:TFO,a:truth?0:1,w:w})}
+ EV.forEach(function(e){
+  var wr=pick(EV.filter(function(x){return Math.abs(x.y-e.y)<=15&&x!==e}).concat(EV.filter(function(x){return x!==e})).slice(0,3),1)[0];
+  var tr=Math.random()<.5,use=tr?e:wr;
+  TF({eu:use.yeu+": «"+e.s.eu+"»",es:"En "+use.y+": «"+e.s.es+"»",en:"In "+use.y+": «"+e.s.en+"»"},tr,wOf(e));
+ });
+ for(var q=0;q<10;q++){var pp=pick(EV,2),A=pp[0],B=pp[1],tru=A.y<B.y;
+  TF({eu:"«"+A.s.eu+"» gertatu zen «"+B.s.eu+"» baino lehen.",es:"«"+A.s.es+"» pasó antes que «"+B.s.es+"».",en:"«"+A.s.en+"» happened before «"+B.s.en+"»."},tru,{eu:A.y+" "+A.s.eu+" · "+B.y+" "+B.s.eu,es:A.y+" "+A.s.es+" · "+B.y+" "+B.s.es,en:A.y+" "+A.s.en+" · "+B.y+" "+B.s.en})}
+ [
+  [O3("Gagarinek 108 minutu behar izan zituen Lurrari itzulia emateko.","Gagarin tardó 108 minutos en dar la vuelta a la Tierra.","Gagarin took 108 minutes to go around the Earth."),1,O3("108 minutu = ordu 1 eta 48 minutu.","108 minutos = 1 hora y 48 minutos.","108 minutes = 1 hour and 48 minutes.")],
+  [O3("Valentina Tereshkova lehen emakume astronauta izan zen.","Valentina Tereshkova fue la primera mujer astronauta.","Valentina Tereshkova was the first woman astronaut."),1,O3("Egia: 1963an.","Verdadero: en 1963.","True: in 1963.")],
+  [O3("Voyager astronautekin joan zen espaziora.","La Voyager fue al espacio con astronautas.","Voyager went to space with astronauts."),0,O3("Gezurra: Voyager zunda bat da, robot bat.","Falso: la Voyager es una sonda, un robot.","False: Voyager is a probe, a robot.")],
+  [O3("ISS jada jubilatu da.","La ISS ya se ha jubilado.","The ISS has already retired."),0,O3("Gezurra: 2030ean jubilatzea espero da.","Falso: se espera que se jubile en 2030.","False: it is expected to retire in 2030.")],
+  [O3("Columbia transbordadorea da.","El Columbia es un transbordador.","Columbia is a space shuttle."),1,O3("Egia: 1981ean.","Verdadero: de 1981.","True: from 1981.")],
+  [O3("MIR espazio-zunda bat da.","La MIR es una sonda espacial.","MIR is a space probe."),0,O3("Gezurra: MIR espazio-estazioa da.","Falso: la MIR es una estación espacial.","False: MIR is a space station.")],
+  [O3("Galileok lehenengo satelitea jaurti zuen.","Galileo lanzó el primer satélite.","Galileo launched the first satellite."),0,O3("Gezurra: Galileok teleskopioa hobetu zuen; Sputnik-1 1957an jaurti zen.","Falso: Galileo mejoró el telescopio; el Sputnik 1 se lanzó en 1957.","False: Galileo improved the telescope; Sputnik 1 was launched in 1957.")],
+  [O3("ISSn Txina eta Brasil parte hartzen dute.","En la ISS participan China y Brasil.","China and Brazil take part in the ISS."),0,O3("Gezurra: AEB, Errusia, Japonia, Kanada eta Europa.","Falso: EE. UU., Rusia, Japón, Canadá y Europa.","False: USA, Russia, Japan, Canada and Europe.")],
+  [O3("Apolo 11 Martera heldu zen.","El Apolo 11 llegó a Marte.","Apollo 11 reached Mars."),0,O3("Gezurra: Ilargira heldu zen.","Falso: llegó a la Luna.","False: it reached the Moon.")],
+  [O3("Sputnik-1 Estatu Batuek jaurti zuten.","El Sputnik 1 lo lanzó Estados Unidos.","The USA launched Sputnik 1."),0,O3("Gezurra: Sobiet Batasunak jaurti zuen.","Falso: lo lanzó la Unión Soviética.","False: the Soviet Union launched it.")],
+  [O3("Sputnik-1 lehenengo satelite artifiziala izan zen.","El Sputnik 1 fue el primer satélite artificial.","Sputnik 1 was the first artificial satellite."),1,O3("Egia: 1957an.","Verdadero: en 1957.","True: in 1957.")],
+  [O3("Apolo 11 Gagarinen hegaldia baino lehenagokoa da.","El Apolo 11 fue antes que el vuelo de Gagarin.","Apollo 11 was before Gagarin's flight."),0,O3("Gezurra: Gagarin 1961ean, Apolo 11 1969an.","Falso: Gagarin en 1961, el Apolo 11 en 1969.","False: Gagarin in 1961, Apollo 11 in 1969.")],
+  [O3("Armstrong, Aldrin eta Collins Apolo 11ko astronautak izan ziren.","Armstrong, Aldrin y Collins fueron los astronautas del Apolo 11.","Armstrong, Aldrin and Collins were the Apollo 11 astronauts."),1,O3("Egia.","Verdadero.","True.")],
+  [O3("Galileok teleskopioa hobetu zuen.","Galileo mejoró el telescopio.","Galileo improved the telescope."),1,O3("Egia: 1610ean.","Verdadero: en 1610.","True: in 1610.")]
+ ].forEach(function(x){TF(x[0],x[1]===1,x[2])});
  return out;
 }
 function diverse(b,n){
@@ -432,17 +459,20 @@ function startDrag(ev,ci,src){
  addEventListener("pointermove",mv);addEventListener("pointerup",up);addEventListener("pointercancel",up);
 }
 
-/* match year and event */
+/* match year and event: pick a year chip, then the event it belongs to */
 var MT=null;
 function gMatch(){
- if(!MT){var ev=EV.slice();MT={ev:ev,ys:shuffle(ev),ss:shuffle(ev),y:null,s:null,done:{},err:0}}
+ if(!MT){var ev=EV.slice();MT={ev:ev,ys:shuffle(ev),ss:shuffle(ev),y:null,s:null,done:{},err:0,msg:null}}
  var all=Object.keys(MT.done).length===EV.length;
- var h='<div class="card"><h2>'+T({eu:"Lotu urtea eta gertaera",es:"Une el año con el hecho",en:"Match the year with the event"})+'</h2><div class="grid2 mt"><div style="display:grid;gap:6px;align-content:start">'+MT.ys.map(function(e){return '<button class="gcard'+(MT.done[e.y]?" ok":MT.y===e?" sel":"")+'" data-y="'+EV.indexOf(e)+'"><b style="font-size:1.3rem">'+e.y+"</b></button>"}).join("")+'</div><div style="display:grid;gap:6px">'+MT.ss.map(function(e){return '<button class="gcard'+(MT.done[e.y]?" ok":MT.s===e?" sel":"")+'" data-s="'+EV.indexOf(e)+'"><span class="mrow"><img class="mi" src="'+e.img+'" alt=""><span>'+T(e.s)+"</span></span></button>"}).join("")+"</div></div>"+
- '<div class="exp">'+(sel[0]==="es"?"Fallos":"Akatsak")+": <b>"+MT.err+"</b></div>"+(all?'<button class="b main" id="mn">↺</button>':"")+"</div>";
+ var h='<div class="card"><h2>'+T({eu:"Lotu urtea eta gertaera",es:"Une el año con el hecho",en:"Match the year with the event"})+"</h2><p>"+T({eu:"1) Sakatu urte bat. 2) Sakatu dagokion gertaera.",es:"1) Toca un año. 2) Toca el hecho que le corresponde.",en:"1) Tap a year. 2) Tap its event."})+"</p>"+
+ '<div class="yrs">'+MT.ys.map(function(e){return '<button class="ychip'+(MT.done[e.y]?" ok":MT.y===e?" sel":"")+'" data-y="'+EV.indexOf(e)+'">'+e.y+"</button>"}).join("")+"</div>"+
+ (MT.msg?'<div class="exp '+(MT.msg==="ok"?"okm":"kom")+'">'+(MT.msg==="ok"?"✅ "+(sel[0]==="es"?"¡Bien!":"Ondo!"):"❌ "+(sel[0]==="es"?"No es ese. Prueba otra vez.":"Ez da hori. Saiatu berriro."))+"</div>":"")+
+ '<div id="evTop"></div>'+(MT.y?'<div class="selbar">'+(sel[0]==="es"?"Año elegido":"Aukeratutako urtea")+": <b>"+MT.y.y+"</b> → "+(sel[0]==="es"?"toca su hecho":"sakatu bere gertaera")+"</div>":"")+'<div class="evl">'+MT.ss.map(function(e){var d=MT.done[e.y];return '<button class="gcard'+(d?" ok":MT.s===e?" sel":"")+'" data-s="'+EV.indexOf(e)+'"><span class="mrow"><img class="mi" src="'+e.img+'" alt=""><span>'+(d?'<b class="yb">'+e.y+"</b> ":"")+T(e.s)+"</span></span></button>"}).join("")+"</div>"+
+ '<div class="exp">'+(sel[0]==="es"?"Fallos":"Akatsak")+": <b>"+MT.err+"</b> · "+Object.keys(MT.done).length+" / "+EV.length+"</div>"+(all?'<button class="b main" id="mn">↺</button>':"")+"</div>";
  V.innerHTML=h;
- function test(){if(MT.y&&MT.s){if(MT.y===MT.s){MT.done[MT.y.y]=1;xp(2);if(Object.keys(MT.done).length===EV.length){if(S.best.match==null||MT.err<S.best.match)S.best.match=MT.err;save();party()}}else MT.err++;MT.y=null;MT.s=null}gMatch()}
- V.querySelectorAll("[data-y]").forEach(function(b){b.onclick=function(){var e=EV[+b.dataset.y];if(MT.done[e.y])return;MT.y=e;test()}});
- V.querySelectorAll("[data-s]").forEach(function(b){b.onclick=function(){var e=EV[+b.dataset.s];if(MT.done[e.y])return;MT.s=e;test()}});
+ function test(){MT.msg=null;if(MT.y&&MT.s){if(MT.y===MT.s){MT.done[MT.y.y]=1;MT.msg="ok";xp(2);if(Object.keys(MT.done).length===EV.length){if(S.best.match==null||MT.err<S.best.match)S.best.match=MT.err;save();party()}}else{MT.err++;MT.msg="ko"}MT.y=null;MT.s=null}gMatch()}
+ V.querySelectorAll("[data-y]").forEach(function(b){b.onclick=function(){var e=EV[+b.dataset.y];if(MT.done[e.y])return;MT.y=MT.y===e?null:e;test();if(MT.y){var el=$("#evTop");if(el&&el.scrollIntoView)el.scrollIntoView()}}});
+ V.querySelectorAll("[data-s]").forEach(function(b){b.onclick=function(){var e=EV[+b.dataset.s];if(MT.done[e.y])return;MT.s=MT.s===e?null:e;test()}});
  var m=$("#mn");if(m)m.onclick=function(){MT=null;draw()};
 }
 
