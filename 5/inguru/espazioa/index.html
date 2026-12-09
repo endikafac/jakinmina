@@ -100,7 +100,6 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}td{border-top:1px soli
 <body>
 <header><h1>🚀 Espazioko gertakari garrantzitsuak</h1><p>Eguna, gertaera eta hitz gakoak · Fechas, hechos y palabras clave · Dates, events and key words</p></header>
 <main>
-<div class="prow" id="langs" aria-label="Hizkuntzak / Idiomas / Languages"></div>
 <div class="mtitle">🚀 Espazioko gertakari garrantzitsuak</div>
 <div class="ptabs" id="ptabs"></div>
 <div id="view"></div>
@@ -124,10 +123,10 @@ function today(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-
 if(S.day!==today()){S.day=today();S.steps={}}
 if(!S.first)S.first=today();
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
-var EN=false;try{EN=localStorage.getItem("ing-en")==="1"}catch(e){}
-function base(){var g=window.jmLang?window.jmLang():"both";return g==="eu"?["eu"]:g==="es"?["es"]:["eu","es"]}
-var sel=base().concat(EN?["en"]:[]);
-function setEN(v){EN=v;try{localStorage.setItem("ing-en",v?"1":"0")}catch(e){}sel=base().concat(EN?["en"]:[])}
+function base(){var g=window.jmLang?window.jmLang():"both";var a=g==="eu"?["eu"]:g==="es"?["es"]:["eu","es"];return a.filter(function(l){return ENABLED.indexOf(l)>=0})}
+/* Languages shown: the EU / ES / EU+ES switch in the top bar. To add English or French later, add strings with the same keys (en:, fr:) and add the code to ENABLED. */
+var ENABLED=["eu","es"];
+var sel=base();
 function T(o){return LANGS.filter(function(l){return sel.indexOf(l)>=0&&o[l]}).map(function(l){return '<span class="ln x-'+l+'">'+hl(o[l])+"</span>"}).join("")}
 function xp(n){if(window.JM&&JM.xp)JM.xp(n)}
 function party(){if(window.JM&&JM.celebrate)JM.celebrate()}
@@ -236,9 +235,7 @@ function bank(){
 var cur="plan",V=$("#view"),TABS=[["plan","📅","Plana","Plan","Plan"],["time","🕰️","Kronologia","Cronología","Timeline"],["line","🧩","Lerroa","La línea","The line"],["words","🔤","Hitzak","Palabras","Words"],["games","🔗","Lotu","Emparejar","Match"],["quiz","❓","Galderak","Preguntas","Quiz"],["exam","📝","Azterketa","Examen","Exam"],["tricks","🧠","Trikimailuak","Trucos","Tricks"]];
 try{var hh=(location.hash||"").slice(1);if(TABS.some(function(t){return t[0]===hh}))cur=hh}catch(e){}
 function drawChrome(){
- sel=base().concat(EN?["en"]:[]);
- $("#langs").innerHTML='<span class="lnote">🌐 <b>EU / ES / EU+ES</b>: '+"goiko menuan · en el menú de arriba"+'</span><button class="chip'+(EN?" on":"")+'" id="en">🇬🇧 English '+(EN?"ON":"OFF")+"</button>";
- $("#en").onclick=function(){setEN(!EN);draw()};
+ sel=base();
  $("#ptabs").innerHTML=TABS.map(function(t){return '<button class="tab'+(cur===t[0]?" on":"")+'" data-t="'+t[0]+'"><span class="ti">'+t[1]+"</span><span>"+t[sel[0]==="es"?3:2]+"</span></button>"}).join("");
  $("#ptabs").querySelectorAll("button").forEach(function(b){b.onclick=function(){go(b.dataset.t)}});
 }
@@ -276,7 +273,7 @@ function vPlan(){
 /* timeline */
 var hideYears=false,shown={};
 function evCard(e,opt){
- return '<div class="evc"><div class="ph"><img src="'+e.img+'" alt="'+e.ic+" "+e.s.es+'" loading="lazy"><div class="big" style="display:none">'+e.ic+'</div><div class="cap">'+e.ic+" "+e.cr+" · public domain</div></div>"+
+ return '<div class="evc"><div class="ph"><img src="'+e.img+'" alt="'+e.ic+" "+e.s.es+'" loading="lazy"><div class="big" style="display:none">'+e.ic+'</div><div class="cap">'+e.ic+" "+e.cr+" · dominio público</div></div>"+
  '<div class="in">'+T(e.t)+'<div class="fun">'+T(e.fun)+"</div></div></div>";
 }
 function vTime(){
@@ -298,9 +295,9 @@ function vWords(){
  var known=Object.keys(S.kw).length;
  var h='<div class="card"><h2>'+T({eu:"Hitz gakoak",es:"Palabras clave",en:"Key words"})+'</h2><div class="prog"><i style="width:'+Math.round(known/KW.length*100)+'%"></i></div><div style="font-size:.85rem;color:var(--mut)">'+known+" / "+KW.length+" ✓</div>";
  if(fi>=fdeck.length){h+='<p>'+T({eu:"Txartel guztiak ikusi dituzu!",es:"¡Has visto todas las tarjetas!",en:"You have seen all the cards!"})+'</p><button class="b main" id="again">↺</button>'}
- else{var k=KW[fdeck[fi]];h+='<button class="flash" id="fl"><span class="ic">'+k.ic+'</span><b>'+k.eu+"</b>"+(fback?'<span class="ln x-es">'+k.es+'</span><span class="ln x-en">'+k.en+"</span>":'<small style="color:var(--mut)">'+(sel[0]==="es"?"toca para ver":"sakatu ikusteko")+"</small>")+"</button>"+
+ else{var k=KW[fdeck[fi]];h+='<button class="flash" id="fl"><span class="ic">'+k.ic+'</span><b>'+k.eu+"</b>"+(fback?'<span class="ln x-es">'+k.es+"</span>":'<small style="color:var(--mut)">'+(sel[0]==="es"?"toca para ver":"sakatu ikusteko")+"</small>")+"</button>"+
  (fback?'<div class="grid2" style="margin-top:8px"><button class="b" id="no">🔁 '+(sel[0]==="es"?"Aún no":"Oraindik ez")+'</button><button class="b main" id="yes">✓ '+(sel[0]==="es"?"Lo sé":"Badakit")+"</button></div>":"")}
- h+="</div><div class=\"card\"><table>"+KW.map(function(k,i){return "<tr><td>"+k.ic+"</td><td><b>"+k.eu+"</b></td><td>"+k.es+"</td><td>"+k.en+"</td></tr>"}).join("")+"</table></div>";
+ h+="</div><div class=\"card\"><table>"+KW.map(function(k,i){return "<tr><td>"+k.ic+"</td><td><b>"+k.eu+"</b></td><td>"+k.es+"</td></tr>"}).join("")+"</table></div>";
  V.innerHTML=h;
  var fl=$("#fl");if(fl)fl.onclick=function(){fback=true;draw()};
  var y=$("#yes"),n=$("#no");
