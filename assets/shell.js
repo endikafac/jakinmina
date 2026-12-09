@@ -88,6 +88,18 @@
   const lb = document.createElement("div"); lb.className = "jmlang";
   lb.innerHTML = '<button data-l="eu">EU</button><button data-l="es">ES</button><button data-l="both">EU+ES</button>';
   nav.append(lb);
+  // Refresh button: drops the service worker and its caches, then reloads (progress in localStorage is kept)
+  const rf = document.createElement("button"); rf.className = "jmref"; rf.type = "button"; rf.textContent = "🔄"; rf.title = "Eguneratu / Actualizar"; rf.setAttribute("aria-label", "Eguneratu / Actualizar");
+  const rst = document.createElement("style"); rst.textContent = ".jmref{border:1px solid #ffffff55;background:transparent;color:#fff;border-radius:99px;padding:4px 9px;margin-left:6px;cursor:pointer;font-size:14px;line-height:1.2}"; document.head.append(rst);
+  rf.onclick = async () => {
+    rf.textContent = "…";
+    try {
+      if (navigator.serviceWorker) { const rs = await navigator.serviceWorker.getRegistrations(); await Promise.all(rs.map((r) => r.unregister())); }
+      if (window.caches) { const ks = await caches.keys(); await Promise.all(ks.map((k) => caches.delete(k))); }
+    } catch (e) {}
+    const u = new URL(location.href); u.searchParams.set("_r", Date.now()); location.replace(u.toString());
+  };
+  nav.append(rf);
   window.jmLang = () => lang;
   function applyLang(l, user) {
     lang = l; document.body.dataset.lang = l; document.body.dataset.l = l;
