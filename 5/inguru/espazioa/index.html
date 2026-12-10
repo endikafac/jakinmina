@@ -316,7 +316,7 @@ function diverse(b,n){
 }
 
 /* ---------- views ---------- */
-var cur="plan",V=$("#view"),TABS=[["plan","📅","Plana","Plan","Plan"],["time","🕰️","Kronologia","Cronología","Timeline"],["line","🧩","Lerroa","La línea","The line"],["words","🔤","Hitzak","Palabras","Words"],["games","🔗","Lotu","Emparejar","Match"],["quiz","❓","Galderak","Preguntas","Quiz"],["exam","📝","Azterketa","Examen","Exam"],["tricks","🧠","Trikimailuak","Trucos","Tricks"]];
+var cur="plan",V=$("#view"),TABS=[["plan","📅","Plana","Plan","Plan"],["time","🕰️","Kronologia","Cronología","Timeline"],["words","🔤","Hitzak","Palabras","Words"],["games","🔗","Lotu","Emparejar","Match"],["line","🧩","Lerroa","La línea","The line"],["quiz","❓","Galderak","Preguntas","Quiz"],["exam","📝","Azterketa","Examen","Exam"],["tricks","🧠","Trikimailuak","Trucos","Tricks"]];
 try{var hh=(location.hash||"").slice(1);if(TABS.some(function(t){return t[0]===hh}))cur=hh}catch(e){}
 function drawChrome(){
  sel=base();
@@ -333,8 +333,8 @@ var tmr=null,left=1800;
 var STEPS=[
  [5,"time",{eu:"Kronologia irakurri eta argazkiak begiratu",es:"Leer la cronología y mirar las fotos",en:"Read the timeline and look at the photos"}],
  [4,"words",{eu:"Hitz gakoak: txartelak irauli",es:"Palabras clave: dar la vuelta a las tarjetas",en:"Key words: flip the cards"}],
- [8,"line",{eu:"Lerroa: jarri gertaerak bere urtean",es:"La línea: poner los hechos en su año",en:"The line: put the events in their year"}],
- [3,"games",{eu:"Lotu urtea eta gertaera",es:"Emparejar año y hecho",en:"Match year and event"}],
+ [4,"games",{eu:"Lotu urtea eta gertaera",es:"Emparejar año y hecho",en:"Match year and event"}],
+ [7,"line",{eu:"Lerroa: jarri gertaerak bere urtean",es:"La línea: poner los hechos en su año",en:"The line: put the events in their year"}],
  [3,"quiz",{eu:"Galderak (azalpenekin)",es:"Preguntas (con explicación)",en:"Quiz (with explanations)"}],
  [2,"exam",{eu:"Azterketa txikia: ezer begiratu gabe",es:"Mini examen: sin mirar nada",en:"Mini exam: without looking"}],
  [5,"tricks",{eu:"Azkenik: trikimailu errazak",es:"Al final: trucos sencillos",en:"At the end: simple tricks"}]];
