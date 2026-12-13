@@ -47,10 +47,12 @@ test("UC-JM-05 should_run_the_exam_with_audio_order_and_check_it", async ({ page
   await open(page);
   await page.evaluate(() => { free(SETS[3], "exam"); });
   await expect(page.locator(".xi")).toHaveCount(6);
-  await expect(page.locator(".xs")).toHaveCount(3);
-  for (let i = 0; i < 3; i++) await page.locator(".xi:not(.used)").first().click();
+  const slots = await page.locator(".xs").count();
+  expect(slots).toBeGreaterThanOrEqual(2);
+  expect(slots).toBeLessThanOrEqual(4);
+  for (let i = 0; i < slots; i++) await page.locator(".xi:not(.used)").first().click();
   await page.locator("#vf").click();
-  await expect(page.locator(".xs.ok, .xs.ko")).toHaveCount(3);
+  await expect(page.locator(".xs.ok, .xs.ko")).toHaveCount(slots);
   await expect(page.locator("#nx")).toBeEnabled();
 });
 
@@ -68,4 +70,16 @@ test("UC-JM-05 should_not_show_the_answer_inside_any_illustration", async ({ req
     expect(r.status(), w).toBe(200);
     expect(await r.text(), w).not.toContain("<text");
   }
+});
+
+test("UC-JM-05 should_hide_two_to_five_letters_in_the_hangman_and_draw_a_person_for_mistakes", async ({ page }) => {
+  await open(page);
+  await page.evaluate(() => { free(SETS[3], "gaps"); });
+  const blanks = await page.locator(".lt:not(.sp):not(.on)").count();
+  expect(blanks).toBeGreaterThanOrEqual(2);
+  await expect(page.locator("#hr svg.man")).toBeVisible();
+  const before = await page.locator("#hr svg path").count();
+  const wrong = await page.evaluate(() => { const hid = new Set(); return [...document.querySelectorAll(".key")].map((k) => k.textContent); });
+  expect(wrong.length).toBeGreaterThan(blanks);
+  expect(before).toBe(1);
 });

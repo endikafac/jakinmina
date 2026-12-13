@@ -5,8 +5,8 @@ Actor: child, 7 years, on a phone, tablet or computer. Page: `2/ingelesa/`, topi
 ## Main flow
 1. Open the topic. Three levels (easy, medium, hard); only the first is open. The level path has 11 steps and only the first is open.
 2. Step "Read and listen": one word per screen with picture, sound (normal and slow), Basque and Spanish meaning, a random clue sentence of the level and a random example sentence.
-3. Steps in order, each ~5 minutes, 60 % to open the next: flashcards, listen and choose, meaning, pairs, "where am I?", order the letters (check, red slots, hint), hangman (complete the word), order the sentence, write alone, exam.
-4. Exam: 3 rounds. Words are heard in an order (easy 3, medium 4, hard 5); the child taps the pictures in that order among 6, 8 or 10 random pictures, checks, and sees green or red slots.
+3. Steps in order, each ~5 minutes, 60 % to open the next: flashcards, listen and choose, meaning, pairs, "where am I?", order the letters (check, red slots, hint), hangman (complete the word: 2 to 5 hidden letters by word size and level, a little person is drawn for each mistake), order the sentence, write alone, exam.
+4. Exam: 5, 6 or 8 rounds (easy, medium, hard), always random, words may repeat across rounds. In each round 2 to 5 words are heard in an order (about 3, 4 or 5 by level, plus or minus one); the child taps the pictures in that order among 6, 8 or 10 random pictures, checks, and sees green or red slots.
 5. Finishing the path opens the next level. Harder levels hide the translation behind a button, give fewer letters and use longer sentences.
 
 ## Alternative flows
