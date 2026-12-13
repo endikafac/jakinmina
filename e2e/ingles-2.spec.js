@@ -83,3 +83,13 @@ test("UC-JM-05 should_hide_two_to_five_letters_in_the_hangman_and_draw_a_person_
   expect(wrong.length).toBeGreaterThan(blanks);
   expect(before).toBe(1);
 });
+
+test("UC-JM-05 should_never_run_out_of_questions_in_endless_mode_and_stop_on_request", async ({ page }) => {
+  await open(page);
+  await page.evaluate(() => { freeE(SETS[3], "listen"); });
+  for (let i = 0; i < 14; i++) { await page.locator(".opt").first().click(); await page.locator("#nx").click(); }
+  await expect(page.locator("#stopE")).toBeVisible();
+  await expect(page.locator("h1")).toHaveCount(0);
+  await page.locator("#stopE").click();
+  await expect(page.locator("h1")).toContainText("/14");
+});
