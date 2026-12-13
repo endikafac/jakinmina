@@ -46,7 +46,32 @@ h1{font-size:1.6rem;margin:6px 0}.card{background:var(--card);border:1px solid v
 .say{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.say .b{min-height:48px;font-size:1.05rem}
 .tools .b,.b{min-height:44px}
 .mg{max-width:min(100%,640px)}.opts{max-width:100%}
+
+.big{font-size:1.15rem}.b.big{font-size:1.2rem;min-height:56px;padding:12px 22px}.bigw{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;line-height:1.1}.bigstars{font-size:2.6rem;margin:0 0 8px}
+.b.sm{min-height:36px;padding:4px 12px;font-size:.9rem}.tx{display:block;padding:12px 6px;font-size:1.15rem}
+.lvls{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}.lvl{font:inherit;display:inline-flex;gap:8px;align-items:center;min-height:48px;padding:6px 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:inherit;cursor:pointer}.lvl.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--card));box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}.lvl[data-lock]{opacity:.55;cursor:not-allowed}
+.slot{width:48px;height:58px;border:2px dashed var(--line);border-bottom:4px solid var(--c);border-radius:12px;background:var(--card);font:inherit;font-size:1.7rem;font-weight:800;color:inherit;cursor:pointer;padding:0}
+.slot.wd{width:auto;min-width:72px;padding:0 10px;font-size:1.15rem}.slot.gp{margin-right:18px}
+.slot.ok{background:#dcfce7;border-color:#16a34a;color:#14532d}.slot.ko{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}.slot.hint{background:#fef9c3;border-color:#ca8a04}
+.key{width:54px;height:58px;font-size:1.5rem}.key.wd{width:auto;min-width:64px;padding:0 12px;font-size:1.1rem}.key.used{opacity:.2;pointer-events:none}
+.key.okk{background:#dcfce7;border-color:#16a34a;opacity:1}.key.koo{background:#fee2e2;border-color:#dc2626;opacity:.6}
+.word{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:14px 0}.lt{width:44px;height:56px;display:grid;place-items:center;border-bottom:4px solid var(--c);font-size:1.8rem;font-weight:800}.lt.sp{border:0;width:20px}.hearts{font-size:1.3rem;letter-spacing:2px}
+.pat{font:700 1.7rem/1.2 ui-monospace,Consolas,monospace;letter-spacing:.12em;text-align:center;margin:10px 0}
+#in{font:inherit;font-size:1.4rem;padding:12px;border-radius:14px;border:3px solid var(--line);background:var(--card);color:inherit;min-width:0;width:min(100%,280px);text-align:center}#in.good{border-color:#16a34a;background:#dcfce7;color:#14532d}#in.bad{border-color:#dc2626;background:#fee2e2;color:#7f1d1d}
+.pics{display:flex;gap:12px;justify-content:center;align-items:center;max-width:520px;margin:auto}.pics>div,.pics>img{flex:1;min-width:0}.plus{font-size:1.6rem;font-weight:800}
+.exs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}.xs{position:relative;width:96px;height:80px;border:3px dashed var(--line);border-radius:14px;background:var(--card);padding:0;cursor:pointer;overflow:hidden}.xs b{position:absolute;left:6px;top:2px;z-index:2;background:var(--c);color:#fff;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:.8rem}.xs .im,.xs .sw,.xs .nm{width:100%;height:100%;aspect-ratio:auto;border-radius:0}.xs.ok{border:3px solid #16a34a}.xs.ko{border:3px solid #dc2626}
+.exg{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin:10px 0}.xi{border:3px solid var(--line);border-radius:14px;background:var(--card);padding:4px;cursor:pointer}.xi.used{opacity:.25;pointer-events:none}.xi .nm{aspect-ratio:4/3}
+.ex{font-size:1.15rem;margin:8px 0}
+.shake{animation:shake .4s}@keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+.pop{animation:pop .35s}@keyframes pop{0%{transform:scale(.8);opacity:.3}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.shake,.pop{animation:none}}
+.mg{display:grid;grid-template-columns:repeat(var(--cols,4),1fr);gap:8px;width:100%;max-width:none}
+.mg.n8{--cols:4}.mg.n12{--cols:3}.mg.n16{--cols:4}.mg.n12 .mc{aspect-ratio:5/4}.mg.n8 .mc{aspect-ratio:1}
+.mc{display:grid;place-items:center;text-align:center;width:100%;min-width:0;aspect-ratio:1;max-width:none;border-radius:14px}.mc .im,.mc .sw,.mc .nm{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}.mc .nm{font-size:clamp(1.6rem,8vw,3rem)}
+.mc .tx{font-size:clamp(.78rem,3.4vw,1.1rem);padding:2px;line-height:1.15;overflow-wrap:anywhere}.mc.back{font-size:clamp(1.4rem,6vw,2.4rem)}
+@media(min-width:760px){.mg{gap:14px;max-width:1200px;margin:0 auto}.mg.n8,.mg.n12,.mg.n16{--cols:4}.mg.n8 .mc{aspect-ratio:1}.mg.n12 .mc{aspect-ratio:4/3}.mg.n16 .mc{aspect-ratio:16/9}.mc .tx{font-size:clamp(1rem,1.8vw,1.8rem)}.mc.back{font-size:clamp(1.8rem,3vw,3rem)}}
 </style></head><body><main id="m"></main>
+<script src="data-places.js"></script>
 <script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const bi=o=>`<span class="eu">${o.eu}</span><span class="es">${o.es}</span>`;
@@ -58,132 +83,197 @@ const SETS=[
  {k:"animals",e:"🦁",eu:"Animaliak",es:"Animales",items:[["a bear","hartza","oso"],["a camel","gamelua","camello"],["a lion","lehoia","león"],["a monkey","tximinoa","mono"],["an elephant","elefantea","elefante"],["a snake","sugea","serpiente"],["a giraffe","jirafa","jirafa"],["a zebra","zebra","cebra"],["a kangaroo","kanguroa","canguro"],["a crocodile","krokodiloa","cocodrilo"]].map(([en,eu,es])=>({en,eu,es,img:IMG+slug(en)+".jpg",au:AU}))},
  {k:"colours",e:"🎨",eu:"Koloreak",es:"Colores",items:[["red","gorria","rojo","#e11d48"],["blue","urdina","azul","#2563eb"],["green","berdea","verde","#16a34a"],["yellow","horia","amarillo","#facc15"],["orange","laranja","naranja","#f97316"],["pink","arrosa","rosa","#ec4899"],["purple","morea","morado","#7c3aed"],["black","beltza","negro","#111827"],["white","zuria","blanco","#ffffff"],["brown","marroia","marrón","#92400e"]].map(([en,eu,es,col])=>({en,eu,es,col,au:"audio/en/"}))},
  {k:"numbers",e:"🔢",eu:"Zenbakiak",es:"Números",items:[["one","bat","uno",1],["two","bi","dos",2],["three","hiru","tres",3],["four","lau","cuatro",4],["five","bost","cinco",5],["six","sei","seis",6],["seven","zazpi","siete",7],["eight","zortzi","ocho",8],["nine","bederatzi","nueve",9],["ten","hamar","diez",10]].map(([en,eu,es,num])=>({en,eu,es,num,au:"audio/en/"}))},
- {k:"places",e:"🏙️",eu:"Hiriko lekuak",es:"Lugares de la ciudad",items:[["castle","gaztelua","castillo","🏰","A king and a queen live here.","Errege eta erregina hemen bizi dira.","Un rey y una reina viven aquí."],["cinema","zinema","cine","🎬","We watch films here.","Hemen filmak ikusten ditugu.","Aquí vemos películas."],["museum","museoa","museo","🏛️","We see old things here.","Hemen gauza zaharrak ikusten ditugu.","Aquí vemos cosas antiguas."],["station","geltokia","estación","🚉","Trains stop here.","Trenak hemen gelditzen dira.","Los trenes paran aquí."],["hospital","ospitalea","hospital","🏥","Doctors and nurses work here.","Mediku eta erizainak hemen lan egiten dute.","Médicos y enfermeras trabajan aquí."],["park","parkea","parque","🌳","We play on the swings here.","Hemen kulunketan jolasten gara.","Aquí jugamos en los columpios."],["library","liburutegia","biblioteca","📚","We read books here.","Hemen liburuak irakurtzen ditugu.","Aquí leemos libros."],["shop","denda","tienda","🛍️","We buy things here.","Hemen gauzak erosten ditugu.","Aquí compramos cosas."],["restaurant","jatetxea","restaurante","🍽️","We eat lunch here.","Hemen bazkaltzen dugu.","Aquí comemos."],["swimming pool","igerilekua","piscina","🏊","We swim here.","Hemen igeri egiten dugu.","Aquí nadamos."]].map(([en,eu,es,em,clue,ceu,ces])=>({en,eu,es,em,img:"img/"+slug(en)+".svg",clue,ceu,ces,sent:"Is there a "+en+"?",au:"audio/en/"}))}
+ {k:"places",e:"🏙️",eu:"Hiriko lekuak",es:"Lugares de la ciudad",items:[["castle","gaztelua","castillo"],["cinema","zinema","cine"],["museum","museoa","museo"],["station","geltokia","estación"],["hospital","ospitalea","hospital"],["park","parkea","parque"],["library","liburutegia","biblioteca"],["shop","denda","tienda"],["restaurant","jatetxea","restaurante"],["swimming pool","igerilekua","piscina"]].map(([en,eu,es])=>({en,eu,es,img:"img/"+slug(en)+".svg",cl:window.PLACES_CL[en],au:"audio/en/"}))}
 ];
-let cur=null,au=null;
-function say(w,slow){if(au){au.pause()}au=new Audio(w.au+slug(w.en)+(slow?"-slow":"")+".mp3");au.play().catch(()=>{try{const u=new SpeechSynthesisUtterance(w.en);u.lang="en-GB";u.rate=slow?.5:.85;speechSynthesis.speak(u)}catch(e){}})}
-const vis=w=>w.img?`<img class="im" src="${w.img}" alt="${w.em?w.en:""}">`:w.col?`<div class="sw" style="background:${w.col}"></div>`:`<div class="nm">${w.num}</div>`;
+SETS[3].items.forEach((w,k,a)=>w.nb=a[(k+1)%a.length]);
+let cur=null,au=null,lv=1,curStep=null,seqTok=0,back=null;
 const kb={};
-let back=null;
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const SFX=(()=>{let AC,on=true;try{on=localStorage.getItem("jm2en:sfx")!=="0"}catch(e){}
+ const beep=(f,d,t,v,dl)=>{if(!on)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain(),T=AC.currentTime+(dl||0);o.type=t||"sine";o.frequency.value=f;g.gain.setValueAtTime(v||.1,T);g.gain.exponentialRampToValueAtTime(.001,T+d);o.connect(g);g.connect(AC.destination);o.start(T);o.stop(T+d)}catch(e){}};
+ return{ok:()=>{beep(660,.14);beep(880,.2,"sine",.1,.12)},ko:()=>beep(200,.25,"triangle",.09),win:()=>[523,659,784,1047].forEach((f,i)=>beep(f,.22,"sine",.1,i*.13)),toggle:()=>{on=!on;try{localStorage.setItem("jm2en:sfx",on?"1":"0")}catch(e){}return on},get on(){return on}}})();
+const PRAISE=["Great!","Super!","Well done!","Fantastic!","Excellent!","Brilliant!","Perfect!"],OOPS=["Try again!","Nearly!","Look again!","Not yet!"];
+const LP=()=>({1:{n:6,opts:3,decoy:0,gap:.35,hearts:6,pairs:4,exI:6,exW:3},2:{n:8,opts:4,decoy:2,gap:.6,hearts:5,pairs:6,exI:8,exW:4},3:{n:10,opts:4,decoy:4,gap:.85,hearts:4,pairs:8,exI:10,exW:5}})[lv];
+const KEY=(s,l)=>"jm2en:"+s.k+":L"+(l||lv);
+const getDone=(s,l)=>{try{return JSON.parse(localStorage.getItem(KEY(s,l))||"[]")}catch(e){return[]}};
+const markDone=(s,id)=>{try{const d=getDone(s);if(!d.includes(id)){d.push(id);localStorage.setItem(KEY(s),JSON.stringify(d))}}catch(e){}};
+const unlocked=(s,l)=>l===1||stepsOf(s).every(t=>getDone(s,l-1).includes(t.id));
+const LVNAME=[null,{eu:"Erraza",es:"Fácil"},{eu:"Ertaina",es:"Medio"},{eu:"Zaila",es:"Difícil"}];
+const stars=n=>"⭐".repeat(n);
+const sayT=(t,slow)=>say({en:t,au:"audio/en/"},slow);
+const norm=t=>t.toLowerCase().replace(/^(a|an) /,"").replace(/[^a-z]/g,"");
+const word=w=>w.en.replace(/^(a|an) /,"").toLowerCase();
+const trw=w=>lv===1?`<span class="note tr">${bi(w)}</span>`:`<button type="button" class="b sm trb" data-h="${encodeURIComponent(bi(w))}">👁️ ${bi({eu:"Itzulpena",es:"Traducción"})}</button>`;
+const trx=h=>lv===1?`<span class="note tr">${h}</span>`:`<button type="button" class="b sm trb" data-h="${encodeURIComponent(h)}">👁️ ${bi({eu:"Itzulpena",es:"Traducción"})}</button>`;
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".trb");if(b)b.outerHTML=`<span class="note tr">${decodeURIComponent(b.dataset.h)}</span>`});
+const clueOf=w=>{const L=w.cl[lv-1],c=L.filter(x=>x!==w._lc),r=pick(c.length?c:L);w._lc=r;return r};
+const sentOf=w=>{const a=w.en,b=w.nb.en;return pick({1:[`Is there a ${a}?`,`There is a ${a}.`],2:[`Is there a ${a} in the town?`,`There is a ${a} in the town.`],3:[`Is there a ${a} next to the ${b}?`,`The ${a} is next to the ${b}.`]}[lv])};
+function playSeq(ws,done){const tok=++seqTok;let i=0;const next=()=>{if(tok!==seqTok)return;if(i>=ws.length){done&&done();return}const w=ws[i++];if(au)au.pause();const a=au=new Audio(w.au+slug(w.en)+".mp3");let fin=false;const go=()=>{if(fin)return;fin=true;setTimeout(next,650)};a.onended=go;a.onerror=()=>{try{const u=new SpeechSynthesisUtterance(w.en);u.lang="en-GB";u.rate=.85;u.onend=go;speechSynthesis.speak(u)}catch(e){go()}};a.play().catch(()=>a.onerror())};next()}
+function say(w,slow){seqTok++;if(au){au.pause()}au=new Audio(w.au+slug(w.en)+(slow?"-slow":"")+".mp3");au.play().catch(()=>{try{const u=new SpeechSynthesisUtterance(w.en);u.lang="en-GB";u.rate=slow?.5:.85;speechSynthesis.speak(u)}catch(e){}})}
+const vis=w=>w.img?`<img class="im" src="${w.img}" alt="">`:w.col?`<div class="sw" style="background:${w.col}"></div>`:`<div class="nm">${w.num}</div>`;
 const backBtn=()=>back?`<button class="back" id="bkb" aria-label="${back.label}"><i aria-hidden="true">&larr;</i>${back.html}</button>`:"";
-const view=h=>{kb.type=kb.undo=null;$("#m").innerHTML=backBtn()+h;back&&$("#bkb").addEventListener("click",back.fn);scrollTo(0,0)};
-const STEP_KEY=s=>"jm2en:"+s.k;
-const getDone=s=>{try{return JSON.parse(localStorage.getItem(STEP_KEY(s))||"[]")}catch(e){return[]}};
-const markDone=(s,id)=>{try{const d=getDone(s);if(!d.includes(id)){d.push(id);localStorage.setItem(STEP_KEY(s),JSON.stringify(d))}}catch(e){}};
-let curStep=null;
-const up=()=>{location.href=window.APP_BACK||"../"};
+const view=h=>{kb.type=kb.undo=null;seqTok++;$("#m").innerHTML=backBtn()+h;back&&$("#bkb").addEventListener("click",back.fn);scrollTo(0,0)};
+const bar=(i,n)=>`<p class="note">${Math.min(i+1,n)}/${n} · ${stars(lv)}</p><div class="prog"><i style="width:${i*100/n}%"></i></div>`;
+const fbox=(ok,html)=>{const f=$("#fb");f.className="fb "+(ok?"ok pop":"ko");f.innerHTML=(ok?"✓ "+pick(PRAISE)+" ":"✗ "+pick(OOPS)+" ")+(html||"");ok?SFX.ok():SFX.ko()};
 const STEPS=[
  {id:"learn",ic:"📖",eu:"Irakurri eta entzun",es:"Lee y escucha",run:s=>learn(s)},
+ {id:"flash",ic:"🃏",eu:"Flashcard-ak",es:"Flashcards",run:s=>flash(s)},
  {id:"listen",ic:"🔊",eu:"Entzun eta aukeratu",es:"Escucha y elige",run:s=>listen(s)},
  {id:"meaning",ic:"🇬🇧",eu:"Zer esan nahi du?",es:"¿Qué significa?",run:s=>meaning(s)},
  {id:"pairs",ic:"🧩",eu:"Bikoteak",es:"Parejas",run:s=>pairs(s)},
- {id:"clues",ic:"❓",eu:"Non gaude?",es:"¿Dónde estoy?",run:s=>clues(s),need:s=>!!s.items[0].clue},
- {id:"spell",ic:"🔤",eu:"Idatzi letrekin",es:"Escribe con letras",run:s=>spell(s)},
- {id:"order",ic:"💬",eu:"Ordenatu esaldia",es:"Ordena la frase",run:s=>order(s),need:s=>!!s.items[0].clue},
+ {id:"clues",ic:"❓",eu:"Non gaude?",es:"¿Dónde estoy?",run:s=>clues(s),need:s=>!!s.items[0].cl},
+ {id:"spell",ic:"🔤",eu:"Ordenatu letrak",es:"Ordena las letras",run:s=>spell(s)},
+ {id:"gaps",ic:"🪢",eu:"Ahorkatua: osatu hitza",es:"Ahorcado: completa",run:s=>gaps(s)},
+ {id:"order",ic:"💬",eu:"Ordenatu esaldia",es:"Ordena la frase",run:s=>order(s),need:s=>!!s.items[0].cl},
  {id:"typed",ic:"⌨️",eu:"Idatzi bakarrik",es:"Escribe tú solo",run:s=>typed(s)},
- {id:"flash",ic:"🃏",eu:"Azterketa: flashcard-ak",es:"Examen: flashcards",run:s=>flash(s)}
+ {id:"exam",ic:"📝",eu:"Azterketa",es:"Examen",run:s=>exam(s)}
 ];
 const stepsOf=s=>STEPS.filter(t=>!t.need||t.need(s));
 const start=(s,id)=>{curStep=id;STEPS.find(t=>t.id===id).run(s)};
 const free=(s,id)=>{curStep=null;STEPS.find(t=>t.id===id).run(s)};
-function home(){curStep=null;back={fn:up,label:"Back",html:bi({eu:"Atzera",es:"Volver"})};view(`<h1>🦁 ${bi({eu:"Ingelesa",es:"Inglés"})}</h1><p class="note">${bi({eu:"Aukeratu gai bat: ikusi, entzun eta jolastu.",es:"Elige un tema: mira, escucha y juega."})}</p><div class="g">${SETS.map((s,i)=>{const n=stepsOf(s).length,d=getDone(s).filter(x=>stepsOf(s).some(t=>t.id===x)).length;return `<button class="t" data-i="${i}"><span class="em">${s.e}</span><b>${bi(s)}</b><small>${s.items.length} words · ${d}/${n} ✓</small></button>`}).join("")}</div>`);
+const up=()=>{location.href=window.APP_BACK||"../"};
+const levelOf=s=>{try{const v=+localStorage.getItem("jm2en:lv:"+s.k)||1;return unlocked(s,v)?v:1}catch(e){return 1}};
+function home(){curStep=null;back={fn:up,label:"Back",html:bi({eu:"Atzera",es:"Volver"})};
+ view(`<h1>🦁 ${bi({eu:"Ingelesa",es:"Inglés"})}</h1><p class="note">${bi({eu:"Aukeratu gai bat: ikusi, entzun eta jolastu.",es:"Elige un tema: mira, escucha y juega."})}</p><div class="g">${SETS.map((s,i)=>{const L=stepsOf(s),st=[1,2,3].filter(l=>L.every(t=>getDone(s,l).includes(t.id))).length,d=getDone(s,1).filter(x=>L.some(t=>t.id===x)).length;return `<button class="t" data-i="${i}"><span class="em">${s.e}</span><b>${bi(s)}</b><small>${s.items.length} words · ${d}/${L.length} ✓ · ${st?stars(st):"☆☆☆"}</small></button>`}).join("")}</div>`);
  $$(".t").forEach(b=>b.onclick=()=>menu(SETS[+b.dataset.i]))}
-function menu(s){cur=s;curStep=null;back={fn:home,label:"Topics",html:bi({eu:"Gaiak",es:"Temas"})};
+function menu(s){cur=s;curStep=null;lv=levelOf(s);back={fn:home,label:"Topics",html:bi({eu:"Gaiak",es:"Temas"})};
  const L=stepsOf(s),done=getDone(s),nowIdx=L.findIndex(t=>!done.includes(t.id)),nd=L.filter(t=>done.includes(t.id)).length;
  view(`<h1>${s.e} ${bi(s)}</h1>
- <h2 class="sec">🧭 ${bi({eu:"Ikasteko bidea: pausoz pauso",es:"Ruta de aprendizaje: paso a paso"})}</h2><div class="prog"><i style="width:${nd*100/L.length}%"></i></div><p class="note">${nd}/${L.length} ✓ · ${bi({eu:"Pauso bakoitza 5 minutukoa da. Gutxienez %60 lortu hurrengoa irekitzeko.",es:"Cada paso dura unos 5 minutos. Saca al menos el 60 % para abrir el siguiente."})}</p>
+ <div class="lvls" role="group" aria-label="Level">${[1,2,3].map(l=>`<button class="lvl ${l===lv?"on":""}" data-l="${l}" ${unlocked(s,l)?"":'aria-disabled="true" data-lock="1"'}>${unlocked(s,l)?stars(l):"🔒"} <b>${bi(LVNAME[l])}</b></button>`).join("")}</div>
+ <p class="note">${bi({eu:"Maila zailagoa ireki nahi baduzu, osatu oraingo bide osoa.",es:"Para abrir el siguiente nivel, completa todo el camino de este."})}</p>
+ <h2 class="sec">🧭 ${bi({eu:"Ikasteko bidea: pausoz pauso",es:"Ruta de aprendizaje: paso a paso"})}</h2><div class="prog"><i style="width:${nd*100/L.length}%"></i></div><p class="note">${nd}/${L.length} ✓ · ${bi({eu:"Gutxienez %60 lortu hurrengoa irekitzeko.",es:"Saca al menos el 60 % para abrir el siguiente."})}</p>
  <div class="path">${L.map((t,i)=>{const dn=done.includes(t.id),lk=!dn&&i>nowIdx&&nowIdx>=0;return `<button class="st ${dn?"done":""} ${i===nowIdx?"now":""} ${lk?"lock":""}" data-id="${t.id}" ${lk?'aria-disabled="true"':""}><span class="n">${dn?"✓":lk?"🔒":i+1}</span><span><b>${t.ic} ${bi(t)}</b><small>${i===nowIdx?bi({eu:"Hemen zaude",es:"Estás aquí"}):dn?bi({eu:"Eginda",es:"Hecho"}):""}</small></span></button>`}).join("")}</div>
  <h2 class="sec">🎮 ${bi({eu:"Joko librea",es:"Juego libre"})}</h2><div class="tools">${L.map(t=>`<button class="b fr" data-id="${t.id}">${t.ic} ${bi(t)}</button>`).join("")}</div>
- <h2 class="sec">🗂️ ${bi({eu:"Hitzak",es:"Las palabras"})}</h2><div class="items">${s.items.map((w,i)=>`<div class="it" data-i="${i}">${vis(w)}<div class="w">${w.en}</div><div class="note">${bi(w)}</div></div>`).join("")}</div><p class="note">${bi({eu:"Sakatu txartel bat hitza entzuteko.",es:"Toca una tarjeta para oír la palabra."})}</p><p class="note">⌨️ Enter = next · 1-4 = choose · a-z = letters · Backspace = undo · Esc = back</p>`);
+ <h2 class="sec">🗂️ ${bi({eu:"Hitzak",es:"Las palabras"})}</h2><div class="items">${s.items.map((w,i)=>`<div class="it" data-i="${i}">${vis(w)}<div class="w">${w.en}</div><div class="note">${bi(w)}</div></div>`).join("")}</div><p class="note">${bi({eu:"Sakatu txartel bat hitza entzuteko.",es:"Toca una tarjeta para oír la palabra."})}</p>
+ <p class="note"><button class="b sm" id="sfx">${SFX.on?"🔔":"🔕"} ${bi({eu:"Soinuak",es:"Sonidos"})}</button> ⌨️ Enter = next/check · 1-4 = choose · a-z = letters · Backspace = undo · Esc = back</p>`);
  back={fn:()=>menu(s),label:"Back",html:bi({eu:"Atzera",es:"Volver"})+" · "+s.e};
  $$(".it").forEach(c=>c.onclick=()=>say(s.items[+c.dataset.i]));
- $$(".st").forEach(b=>b.onclick=()=>{if(b.classList.contains("lock")){return}start(s,b.dataset.id)});
- $$(".fr").forEach(b=>b.onclick=()=>free(s,b.dataset.id))}
-function end(s,ok,n,again){const pct=ok/n,pass=pct>=.6;if(window.JM&&pct>=.8){JM.xp(8);JM.celebrate&&JM.celebrate()}
- let nxt="",L=stepsOf(s);
- if(curStep){if(pass)markDone(s,curStep);const i=L.findIndex(t=>t.id===curStep),n2=L[i+1];
-  nxt=pass?(n2?`<button class="b main" id="nxs">${n2.ic} ${bi({eu:"Hurrengo pausoa",es:"Siguiente paso"})}: ${bi(n2)} &rarr;</button>`:`<p class="fb ok">🏆 ${bi({eu:"Bide osoa eginda!",es:"¡Ruta completada!"})}</p>`):`<p class="fb ko">${bi({eu:"Saiatu berriro: %60 behar da hurrengoa irekitzeko.",es:"Inténtalo otra vez: hace falta el 60 % para abrir el siguiente."})}</p>`;
-  var go=n2}
- view(`<h1>${pct>=.8?"🎉":"💪"} ${ok}/${n}</h1>${nxt}<div class="tools"><button class="b main" id="ag">${bi({eu:"Berriro",es:"Otra vez"})}</button><button class="b" id="bk">&lsaquo; ${bi(s)}</button></div>`);
- $("#ag").onclick=again;$("#bk").onclick=()=>menu(s);const nb=$("#nxs");if(nb)nb.onclick=()=>start(s,go.id)}
-function learn(s){let i=0;const seen=new Set();
- const show=()=>{const w=s.items[i];seen.add(i);const last=i===s.items.length-1;
-  view(`<div class="dots" aria-hidden="true">${s.items.map((_,k)=>`<i class="${seen.has(k)?"on":""} ${k===i?"cur":""}"></i>`).join("")}</div><p class="note" style="text-align:center">${i+1}/${s.items.length}</p>
-  <div class="card learn"><div>${vis(w)}</div><div><div class="big">${w.en}</div><div class="note" style="font-size:1.2rem;margin-top:6px">${bi(w)}</div>
+ $$(".st").forEach(b=>b.onclick=()=>{if(b.classList.contains("lock"))return;start(s,b.dataset.id)});
+ $$(".fr").forEach(b=>b.onclick=()=>free(s,b.dataset.id));
+ $$(".lvl").forEach(b=>b.onclick=()=>{if(b.dataset.lock)return;try{localStorage.setItem("jm2en:lv:"+s.k,b.dataset.l)}catch(e){}menu(s)});
+ $("#sfx").onclick=()=>{const o=SFX.toggle();$("#sfx").firstChild.textContent=o?"🔔":"🔕";o&&SFX.ok()}}
+function end(s,ok,n,again){const pct=ok/n,pass=pct>=.6,st=pct>=.9?3:pct>=.75?2:pass?1:0;if(window.JM&&pct>=.8){JM.xp(8);JM.celebrate&&JM.celebrate()}pass?SFX.win():SFX.ko();
+ let nxt="",go=null;const L=stepsOf(s);
+ if(curStep){if(pass)markDone(s,curStep);const i=L.findIndex(t=>t.id===curStep),n2=L[i+1];go=n2;
+  nxt=pass?(n2?`<button class="b main big" id="nxs">${n2.ic} ${bi({eu:"Hurrengo pausoa",es:"Siguiente paso"})}: ${bi(n2)} &rarr;</button>`:(lv<3?`<p class="fb ok">🏆 ${bi({eu:"Maila osatu duzu!",es:"¡Nivel completado!"})}</p><button class="b main big" id="lvup">⬆️ ${bi({eu:"Maila zailagoa",es:"Siguiente nivel"})} ${stars(lv+1)}</button>`:`<p class="fb ok">🏆 ${bi({eu:"Maila guztiak osatu dituzu!",es:"¡Has completado todos los niveles!"})}</p>`)):`<p class="fb ko">${bi({eu:"Saiatu berriro: %60 behar da hurrengoa irekitzeko.",es:"Inténtalo otra vez: hace falta el 60 % para abrir el siguiente."})}</p>`}
+ view(`<h1 class="pop">${pct>=.8?"🎉":"💪"} ${Math.round(ok*10)/10}/${n}</h1><p class="bigstars" aria-label="${st} stars">${st?stars(st):"☆☆☆"}</p>${nxt}<div class="tools"><button class="b main" id="ag">↻ ${bi({eu:"Berriro",es:"Otra vez"})}</button><button class="b" id="bk">&lsaquo; ${bi(s)}</button></div>`);
+ $("#ag").onclick=again;$("#bk").onclick=()=>menu(s);const nb=$("#nxs");if(nb)nb.onclick=()=>start(s,go.id);
+ const lu=$("#lvup");if(lu)lu.onclick=()=>{try{localStorage.setItem("jm2en:lv:"+s.k,lv+1)}catch(e){}menu(s)}}
+function learn(s){let i=0;const seen=new Set(),items=s.items;
+ const show=()=>{const w=items[i];seen.add(i);const last=i===items.length-1,c=w.cl?clueOf(w):null,q=w.cl?sentOf(w):null;
+  view(`<div class="dots" aria-hidden="true">${items.map((_,k)=>`<i class="${seen.has(k)?"on":""} ${k===i?"cur":""}"></i>`).join("")}</div><p class="note" style="text-align:center">${i+1}/${items.length} · ${stars(lv)}</p>
+  <div class="card learn"><div>${vis(w)}</div><div><div class="bigw">${w.en}</div><div class="note" style="font-size:1.2rem;margin-top:6px">${bi(w)}</div>
   <div class="say"><button class="b main" id="p1">🔊 ${bi({eu:"Entzun",es:"Escuchar"})}</button><button class="b" id="p2">🐢 ${bi({eu:"astiro",es:"despacio"})}</button></div>
-  ${w.clue?`<p style="font-size:1.15rem;margin:8px 0"><button class="b" id="p3" aria-label="Listen to the sentence">🔊</button> <b>${w.clue}</b><br><span class="note">${bi({eu:w.ceu,es:w.ces})}</span></p><p style="font-size:1.15rem;margin:8px 0"><button class="b" id="p4" aria-label="Listen to the question">🔊</button> <b>${w.sent}</b> <span class="note">&middot; Yes, there is.</span></p>`:""}
+  ${c?`<p class="ex"><button class="b" id="p3" aria-label="Listen">🔊</button> <b>${c[0]}</b><br><span class="note">${bi({eu:c[1],es:c[2]})}</span></p><p class="ex"><button class="b" id="p4" aria-label="Listen">🔊</button> <b>${q}</b></p><button class="b sm" id="mc">🔄 ${bi({eu:"Beste esaldi bat",es:"Otra frase"})}</button>`:""}
   <div class="tools"><button class="b" id="pv" ${i?"":"disabled"}>&larr; ${bi({eu:"Atzera",es:"Anterior"})}</button><button class="b main" id="nx">${last?"✓ "+bi({eu:"Bukatu",es:"Terminar"}):bi({eu:"Hurrengoa",es:"Siguiente"})+" &rarr;"}</button></div></div></div>`);
   say(w);$("#p1").onclick=()=>say(w);$("#p2").onclick=()=>say(w,1);
-  if(w.clue){$("#p3").onclick=()=>say({en:w.clue,au:"audio/en/"});$("#p4").onclick=()=>say({en:w.sent,au:"audio/en/"})}
+  if(c){$("#p3").onclick=()=>sayT(c[0]);$("#p4").onclick=()=>sayT(q);$("#mc").onclick=show}
   $("#pv").onclick=()=>{i--;show()};
   $("#nx").onclick=()=>{if(!last){i++;show();return}
-   if(curStep)markDone(s,"learn");window.JM&&JM.xp(3);
+   if(curStep)markDone(s,"learn");window.JM&&JM.xp(3);SFX.win();
    const L=stepsOf(s),n2=L[L.findIndex(t=>t.id==="learn")+1];
-   view(`<h1>🎉 ${bi({eu:"Hitz guztiak irakurri dituzu!",es:"¡Has leído todas las palabras!"})}</h1><p>${bi({eu:"Orain jolastu pausoz pauso.",es:"Ahora juega paso a paso."})}</p><div class="tools">${curStep&&n2?`<button class="b main" id="nxs">${n2.ic} ${bi({eu:"Hurrengo pausoa",es:"Siguiente paso"})}: ${bi(n2)} &rarr;</button>`:""}<button class="b" id="again">${bi({eu:"Berriro irakurri",es:"Leer otra vez"})}</button><button class="b" id="bk">&lsaquo; ${bi(s)}</button></div>`);
-   const nb=$("#nxs");if(nb)nb.onclick=()=>start(s,n2.id);$("#again").onclick=()=>learn(s);$("#bk").onclick=()=>menu(s)}};show()}
-function listen(s){const items=shuffle(s.items).slice(0,8);let i=0,ok=0;
- const ask=()=>{if(i>=items.length)return end(s,ok,items.length,()=>listen(s));const w=items[i],opts=shuffle([w,...shuffle(s.items.filter(x=>x!==w)).slice(0,3)]);let done=false;
-  view(`<p class="note">${i+1}/${items.length}</p><div class="prog"><i style="width:${i*100/items.length}%"></i></div><div class="card"><div class="tools"><button class="b main" id="p1">🔊 Listen</button><button class="b" id="p2">🐢 Slow</button></div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${vis(o)}</button>`).join("")}</div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
-  $("#p1").onclick=()=>say(w);$("#p2").onclick=()=>say(w,1);setTimeout(()=>say(w),200);
-  $$(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=true;const o=opts[+b.dataset.k],g=o===w;b.classList.add(g?"ok":"ko");if(!g)$$(".opt")[opts.indexOf(w)].classList.add("ok");if(g){ok++;window.JM&&JM.xp(1)}$("#fb").className="fb "+(g?"ok":"ko");$("#fb").innerHTML=(g?"✓ ":"✗ ")+`<b>${w.en}</b> · ${bi(w)}`;$("#nx").disabled=false});
-  $("#nx").onclick=()=>{i++;ask()}};ask()}
-function spell(s){const items=shuffle(s.items).slice(0,6);let i=0,ok=0;
- const ask=()=>{if(i>=items.length)return end(s,ok,items.length,()=>spell(s));const w=items[i],t=w.en.replace(/^(a|an) /,"").replace(/ /g,"").toLowerCase(),L=[...t];let got=[],done=false;
-  view(`<p class="note">${i+1}/${items.length}</p><div class="prog"><i style="width:${i*100/items.length}%"></i></div><div class="card"><div style="max-width:220px;margin:auto">${vis(w)}</div><div class="tools" style="justify-content:center"><button class="b" id="p1">🔊</button><span class="note" style="align-self:center">${bi(w)}</span></div><div class="slots" id="sl" style="justify-content:center">${L.map(()=>'<span class="slot"></span>').join("")}</div><div class="keys" style="justify-content:center">${shuffle(L.map((c,k)=>({c,k}))).map(x=>`<button class="key" data-k="${x.k}">${x.c}</button>`).join("")}</div><div class="tools"><button class="b" id="rs">↺</button></div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
-  $("#p1").onclick=()=>say(w);
-  const draw=()=>{$$(".slot").forEach((e,k)=>e.textContent=got[k]?got[k].c:"")};
-  $$(".key").forEach(b=>b.onclick=()=>{if(done||b.classList.contains("used"))return;b.classList.add("used");got.push({c:b.textContent,b});draw();if(got.length===L.length){done=true;const g=got.map(x=>x.c).join("")===t;if(g){ok++;window.JM&&JM.xp(2)}$("#fb").className="fb "+(g?"ok":"ko");$("#fb").innerHTML=(g?"✓ ":"✗ ")+`<b>${w.en}</b>`;say(w);$("#nx").disabled=false}});
-  $("#rs").onclick=()=>{if(done)return;got.forEach(x=>x.b.classList.remove("used"));got=[];draw()};
-  kb.type=ch=>{const b=$$(".key").find(k=>!k.classList.contains("used")&&k.textContent===ch);b&&b.click()};
-  kb.undo=()=>{if(done||!got.length)return;const x=got.pop();x.b.classList.remove("used");draw()};
-  $("#nx").onclick=()=>{i++;ask()}};ask()}
-function pairs(s){const ch=shuffle(s.items).slice(0,6),cards=shuffle(ch.flatMap(w=>[{w,t:"w"},{w,t:"p"}]));let first=null,lock=false,found=0;
- view(`<h1>🧩 ${bi({eu:"Bikoteak",es:"Parejas"})}</h1><p class="note">${bi({eu:"Bilatu hitza eta bere irudia.",es:"Busca la palabra y su imagen."})}</p><div class="mg">${cards.map((c,k)=>`<button class="mc back" data-k="${k}">?</button>`).join("")}</div>`);
- $$(".mc").forEach(b=>b.onclick=()=>{if(lock||!b.classList.contains("back")||b.classList.contains("done"))return;const c=cards[+b.dataset.k];b.classList.remove("back");b.innerHTML=c.t==="w"?c.w.en:vis(c.w);if(c.t==="w")say(c.w);
-  if(!first){first=b;return}const a=cards[+first.dataset.k];
-  if(a.w===c.w){first.classList.add("done");b.classList.add("done");first=null;found++;window.JM&&JM.xp(1);if(found===ch.length)setTimeout(()=>end(s,found,ch.length,()=>pairs(s)),600)}
-  else{lock=true;const f=first;setTimeout(()=>{[f,b].forEach(x=>{x.classList.add("back");x.textContent="?"});first=null;lock=false},900)}})}
-const norm=t=>t.toLowerCase().replace(/^(a|an) /,"").replace(/[^a-z]/g,"");
-const bar=(i,n)=>`<p class="note">${Math.min(i+1,n)}/${n}</p><div class="prog"><i style="width:${i*100/n}%"></i></div>`;
+   view(`<h1 class="pop">🎉 ${bi({eu:"Hitz guztiak irakurri dituzu!",es:"¡Has leído todas las palabras!"})}</h1><p>${bi({eu:"Orain jolastu pausoz pauso.",es:"Ahora juega paso a paso."})}</p><div class="tools">${curStep&&n2?`<button class="b main big" id="nxs">${n2.ic} ${bi({eu:"Hurrengo pausoa",es:"Siguiente paso"})}: ${bi(n2)} &rarr;</button>`:""}<button class="b" id="again">${bi({eu:"Berriro irakurri",es:"Leer otra vez"})}</button><button class="b" id="bk">&lsaquo; ${bi(s)}</button></div>`);
+   const nb=$("#nxs");if(nb)nb.onclick=()=>start(s,n2.id);$("#again").onclick=()=>learn(s);$("#bk").onclick=()=>menu(s)}};
+ show()}
 function flash(s){let q=shuffle(s.items),first=0,total=q.length,seen=new Set(),flip=false;
  const show=()=>{if(!q.length)return end(s,first,total,()=>flash(s));const w=q[0];flip=false;
-  view(`<p class="note">${bi({eu:"Falta dira",es:"Quedan"})}: ${q.length}</p><div class="prog"><i style="width:${(total-q.length)*100/total}%"></i></div><button class="card fc" id="fc" style="width:100%;text-align:center;font:inherit;color:inherit;cursor:pointer;min-height:240px"><div style="max-width:200px;margin:auto">${vis(w)}</div><div class="w" style="font-size:1.6rem">${w.en}</div><div id="bk2" class="note" style="min-height:3em">${bi({eu:"Sakatu buelta emateko",es:"Toca para dar la vuelta"})}</div></button><div class="tools" style="justify-content:center"><button class="b" id="p1">🔊</button><button class="b" id="p2">🐢</button></div><div class="tools" id="ch" style="justify-content:center;visibility:hidden"><button class="b" id="ag">↺ ${bi({eu:"Berriro",es:"Otra vez"})}</button><button class="b main" id="kn">✓ ${bi({eu:"Badakit",es:"Lo sé"})}</button></div>`);
+  view(`<p class="note">${bi({eu:"Falta dira",es:"Quedan"})}: ${q.length}</p><div class="prog"><i style="width:${(total-q.length)*100/total}%"></i></div><button class="card fc" id="fc" style="width:100%;text-align:center;font:inherit;color:inherit;cursor:pointer;min-height:240px"><div style="max-width:240px;margin:auto">${vis(w)}</div><div class="w" style="font-size:1.8rem">${w.en}</div><div id="bk2" class="note" style="min-height:3em">${bi({eu:"Sakatu buelta emateko",es:"Toca para dar la vuelta"})}</div></button><div class="tools" style="justify-content:center"><button class="b" id="p1">🔊</button><button class="b" id="p2">🐢</button></div><div class="tools" id="ch" style="justify-content:center;visibility:hidden"><button class="b" id="ag">↺ ${bi({eu:"Berriro",es:"Otra vez"})}</button><button class="b main" id="kn">✓ ${bi({eu:"Badakit",es:"Lo sé"})}</button></div>`);
   say(w);$("#p1").onclick=()=>say(w);$("#p2").onclick=()=>say(w,1);
-  $("#fc").onclick=()=>{flip=!flip;$("#bk2").innerHTML=flip?`<b style="font-size:1.2rem;color:var(--ink)">${bi(w)}</b>`:bi({eu:"Sakatu buelta emateko",es:"Toca para dar la vuelta"});$("#ch").style.visibility=flip?"visible":"hidden"};
-  $("#kn").onclick=()=>{if(!seen.has(w)){first++;window.JM&&JM.xp(1)}seen.add(w);q.shift();show()};
+  $("#fc").onclick=()=>{flip=!flip;$("#bk2").innerHTML=flip?`<b style="font-size:1.3rem;color:var(--ink)">${bi(w)}</b>`:bi({eu:"Sakatu buelta emateko",es:"Toca para dar la vuelta"});$("#ch").style.visibility=flip?"visible":"hidden"};
+  $("#kn").onclick=()=>{if(!seen.has(w)){first++;window.JM&&JM.xp(1)}seen.add(w);SFX.ok();q.shift();show()};
   $("#ag").onclick=()=>{seen.add(w);q.push(q.shift());show()}};show()}
-function quiz(s,n,ask1){const items=shuffle(s.items).slice(0,n);let i=0,ok=0;
- const go=()=>{if(i>=items.length)return end(s,ok,items.length,()=>quiz(s,n,ask1));const w=items[i],o=ask1(w),opts=shuffle([w,...shuffle(s.items.filter(x=>x!==w)).slice(0,3)]);let done=false;
+function quiz(s,ask1){const P=LP(),items=shuffle(s.items).slice(0,Math.min(P.n,s.items.length));let i=0,ok=0;
+ const go=()=>{if(i>=items.length)return end(s,ok,items.length,()=>quiz(s,ask1));const w=items[i],o=ask1(w),opts=shuffle([w,...shuffle(s.items.filter(x=>x!==w)).slice(0,P.opts-1)]);let done=false;
   view(`${bar(i,items.length)}<div class="card">${o.q}<div class="opts">${opts.map((x,k)=>`<button class="opt" data-k="${k}">${o.opt(x)}</button>`).join("")}</div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
   o.init&&o.init();
-  $$(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=true;const g=opts[+b.dataset.k]===w;b.classList.add(g?"ok":"ko");if(!g)$$(".opt")[opts.indexOf(w)].classList.add("ok");if(g){ok++;window.JM&&JM.xp(1)}$("#fb").className="fb "+(g?"ok":"ko");$("#fb").innerHTML=(g?"✓ ":"✗ ")+`<b>${w.en}</b> · ${bi(w)}`+(w.clue?`<div class="note">${w.clue}<br>${bi({eu:w.ceu,es:w.ces})}</div>`:"");say(w);$("#nx").disabled=false});
+  $$(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=true;const g=opts[+b.dataset.k]===w;b.classList.add(g?"ok":"ko");if(!g){$$(".opt")[opts.indexOf(w)].classList.add("ok");b.classList.add("shake")}if(g){ok++;window.JM&&JM.xp(1)}fbox(g,`<b>${w.en}</b> · ${bi(w)}`+(o.after?o.after(w):""));say(w);$("#nx").disabled=false;$("#nx").focus()});
   $("#nx").onclick=()=>{i++;go()}};go()}
-const meaning=s=>quiz(s,8,w=>({q:`<div class="tools"><button class="b main" id="p1">🔊</button><span class="w" style="font-size:1.6rem">${w.en}</span></div>`,opt:x=>`<span style="display:block;padding:10px 4px">${bi(x)}</span>`,init:()=>{$("#p1").onclick=()=>say(w);say(w)}}));
-const clues=s=>quiz(s,8,w=>({q:`<div class="tools"><button class="b main" id="p1">🔊</button><span class="w" style="font-size:1.3rem">${w.clue}</span></div>`,opt:x=>vis(x),init:()=>{$("#p1").onclick=()=>say({en:w.clue,au:"audio/en/"});say({en:w.clue,au:"audio/en/"})}}));
-function typed(s){const items=shuffle(s.items).slice(0,6);let i=0,ok=0;
- const go=()=>{if(i>=items.length)return end(s,ok,items.length,()=>typed(s));const w=items[i];let done=false;
-  view(`${bar(i,items.length)}<div class="card"><div style="max-width:220px;margin:auto">${vis(w)}</div><div class="tools" style="justify-content:center"><button class="b" id="p1">🔊</button><span class="note" style="align-self:center">${bi(w)}</span></div><form id="f" class="tools" style="justify-content:center"><input id="in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="English word" style="font:inherit;font-size:1.3rem;padding:10px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:inherit;min-width:0;width:min(100%,260px)"><button class="b main" id="ck">Check</button></form><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
+const listen=s=>quiz(s,w=>({q:`<div class="tools"><button class="b main big" id="p1">🔊 Listen</button><button class="b" id="p2">🐢 Slow</button></div>`,opt:x=>vis(x),init:()=>{$("#p1").onclick=()=>say(w);$("#p2").onclick=()=>say(w,1);setTimeout(()=>say(w),250)}}));
+const meaning=s=>quiz(s,w=>{const rev=Math.random()<[0,0,.5,.7][lv];return rev?{q:`<div class="tools"><span class="bigw">${bi(w)}</span></div><p class="note">${bi({eu:"Zein da ingelesez?",es:"¿Cómo se dice en inglés?"})}</p>`,opt:x=>`<span class="tx">${x.en}</span>`}:{q:`<div class="tools"><button class="b main" id="p1">🔊</button><span class="bigw">${w.en}</span></div><p class="note">${bi({eu:"Zer esan nahi du?",es:"¿Qué significa?"})}</p>`,opt:x=>`<span class="tx">${bi(x)}</span>`,init:()=>{$("#p1").onclick=()=>say(w);say(w)}}});
+const clues=s=>quiz(s,w=>{const c=clueOf(w);return{q:`<div class="tools"><button class="b main big" id="p1">🔊 Listen</button>${lv===1?`<span class="w" style="font-size:1.3rem">${c[0]}</span>`:`<button type="button" class="b sm trb" data-h="${encodeURIComponent("<b>"+c[0]+"</b>")}">👁️ ${bi({eu:"Testua",es:"Texto"})}</button>`}</div>${trx(bi({eu:c[1],es:c[2]}))}`,opt:x=>vis(x),after:()=>`<div class="note">${c[0]}<br>${bi({eu:c[1],es:c[2]})}</div>`,init:()=>{$("#p1").onclick=()=>sayT(c[0]);sayT(c[0])}}});
+function pairs(s){const P=LP(),ch=shuffle(s.items).slice(0,P.pairs),cards=shuffle(ch.flatMap(w=>[{w,t:"w"},{w,t:"p"}]));let first=null,lock=false,found=0,miss=0;
+ view(`<h1>🧩 ${bi({eu:"Bikoteak",es:"Parejas"})} ${stars(lv)}</h1><p class="note">${bi({eu:"Bilatu hitza eta bere irudia.",es:"Busca la palabra y su imagen."})}</p><div class="mg n${cards.length}">${cards.map((c,k)=>`<button class="mc back" data-k="${k}" aria-label="card">?</button>`).join("")}</div>`);
+ $$(".mc").forEach(b=>b.onclick=()=>{if(lock||!b.classList.contains("back")||b.classList.contains("done"))return;const c=cards[+b.dataset.k];b.classList.remove("back");b.innerHTML=c.t==="w"?`<span class="tx">${c.w.en}</span>`:vis(c.w);if(c.t==="w")say(c.w);
+  if(!first){first=b;return}const a=cards[+first.dataset.k];
+  if(a.w===c.w&&a.t!==c.t){first.classList.add("done");b.classList.add("done");first=null;found++;SFX.ok();window.JM&&JM.xp(1);if(found===ch.length)setTimeout(()=>end(s,Math.max(0,ch.length-Math.floor(miss/2)),ch.length,()=>pairs(s)),600)}
+  else{miss++;lock=true;SFX.ko();const f=first;f.classList.add("shake");b.classList.add("shake");setTimeout(()=>{[f,b].forEach(x=>{x.classList.add("back");x.classList.remove("shake");x.textContent="?"});first=null;lock=false},900)}})}
+/* Generic builder: slots + pool. Tap a piece to place it, tap a filled slot to take it back, Check marks wrong slots red, Hint places one correct piece. */
+function builder(cfg){const T=cfg.target,pool=cfg.pool.map((t,k)=>({t,k,slot:-1})),slots=T.map(()=>-1),fixed=T.map(()=>false);let solved=false,tries=0,hints=0;
+ const sl=$("#sl"),pl=$("#pl"),vf=$("#vf");
+ const draw=st=>{sl.innerHTML=T.map((_,i)=>`<button type="button" class="slot ${cfg.word?"wd":""} ${cfg.gaps&&cfg.gaps.has(i)?"gp":""} ${st?st[i]:""} ${fixed[i]?"hint":""}" data-i="${i}" aria-label="slot ${i+1}">${slots[i]>=0?pool[slots[i]].t:""}</button>`).join("");
+  pl.innerHTML=pool.map(p=>`<button type="button" class="key ${cfg.word?"wd":""} ${p.slot>=0?"used":""}" data-k="${p.k}">${p.t}</button>`).join("");
+  vf.disabled=solved||slots.some(x=>x<0);
+  $$(".slot",sl).forEach(b=>b.onclick=()=>take(+b.dataset.i));$$(".key",pl).forEach(b=>b.onclick=()=>put(+b.dataset.k))};
+ const put=k=>{if(solved||pool[k].slot>=0)return;const i=slots.indexOf(-1);if(i<0)return;slots[i]=k;pool[k].slot=i;draw()};
+ const take=i=>{if(solved||fixed[i]||slots[i]<0)return;pool[slots[i]].slot=-1;slots[i]=-1;draw()};
+ const check=()=>{if(solved||slots.some(x=>x<0))return;tries++;const st=slots.map((k,i)=>pool[k].t===T[i]?"ok":"ko");draw(st);
+  if(st.every(x=>x==="ok")){solved=true;vf.disabled=true;cfg.solved(tries,hints)}else{SFX.ko();$("#fb").className="fb ko";$("#fb").innerHTML="✗ "+pick(OOPS)+" "+bi({eu:"Ukitu casilla gorri bat aldatzeko.",es:"Toca una casilla roja para cambiarla."});sl.classList.remove("shake");void sl.offsetWidth;sl.classList.add("shake")}};
+ const hint=()=>{if(solved)return;const i=slots.findIndex((k,j)=>k<0||pool[k].t!==T[j]);if(i<0){check();return}
+  if(slots[i]>=0){pool[slots[i]].slot=-1;slots[i]=-1}
+  let k=pool.findIndex(p=>p.slot<0&&p.t===T[i]);
+  if(k<0){const j=slots.findIndex((x,jj)=>x>=0&&pool[x].t===T[i]&&T[jj]!==T[i]&&!fixed[jj]);if(j<0)return;k=slots[j];pool[k].slot=-1;slots[j]=-1}
+  slots[i]=k;pool[k].slot=i;fixed[i]=true;hints++;draw();if(slots.every((x,j)=>x>=0&&pool[x].t===T[j]))check()};
+ vf.onclick=check;$("#hn").onclick=hint;draw();
+ kb.type=cfg.word?null:(ch=>{const p=pool.find(p=>p.slot<0&&p.t===ch);p&&put(p.k)});
+ kb.undo=()=>{if(solved)return;for(let i=slots.length-1;i>=0;i--)if(slots[i]>=0&&!fixed[i]){take(i);return}}}
+const decoys=(t,n)=>shuffle("abcdefghijklmnopqrstuvwxyz".split("").filter(c=>!t.includes(c))).slice(0,n);
+function spell(s){const P=LP(),items=shuffle(s.items).slice(0,Math.min(P.n,s.items.length));let i=0,ok=0;
+ const go=()=>{if(i>=items.length)return end(s,ok,items.length,()=>spell(s));const w=items[i],full=word(w),t=norm(w.en),L=[...t],gaps=new Set();let c=0;full.split(" ").forEach((p,k,a)=>{c+=p.replace(/[^a-z]/g,"").length;if(k<a.length-1)gaps.add(c-1)});
+  view(`${bar(i,items.length)}<div class="card"><div style="max-width:260px;margin:auto">${vis(w)}</div><div class="tools" style="justify-content:center"><button class="b" id="p1">🔊</button>${trw(w)}</div><div class="slots" id="sl" style="justify-content:center"></div><div class="keys" id="pl" style="justify-content:center"></div><div class="tools" style="justify-content:center"><button class="b main" id="vf" disabled>✓ ${bi({eu:"Egiaztatu",es:"Comprobar"})}</button><button class="b" id="hn">💡 Pista</button></div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
+  $("#p1").onclick=()=>say(w);
+  builder({target:L,pool:shuffle([...L,...decoys(t,P.decoy)]),gaps,solved:(tr,h)=>{const g=tr===1&&!h;if(g){ok++;window.JM&&JM.xp(2)}fbox(true,`<b>${w.en}</b> `+(g?"":bi({eu:"(laguntzarekin edo saiakera gehiagorekin)",es:"(con ayuda o más intentos)"})));say(w);$("#nx").disabled=false;$("#nx").focus()}});
+  $("#nx").onclick=()=>{i++;go()}};go()}
+function gaps(s){const P=LP(),items=shuffle(s.items).slice(0,Math.min(P.n,s.items.length));let i=0,ok=0;
+ const go=()=>{if(i>=items.length)return end(s,ok,items.length,()=>gaps(s));const w=items[i],full=word(w),t=norm(w.en),uniq=[...new Set(t)],nh=Math.max(1,Math.min(uniq.length-1,Math.round(uniq.length*P.gap))),hid=new Set(shuffle(uniq).slice(0,nh)),shown=new Set(uniq.filter(c=>!hid.has(c)));
+  const pool=lv===3?"abcdefghijklmnopqrstuvwxyz".split(""):shuffle([...hid,...decoys(t,lv===1?3:Math.max(2,10-hid.size))]).sort();let hearts=P.hearts,mist=0,hints=0,fin=false;
+  const draw=()=>{$("#wd").innerHTML=[...full].map(ch=>ch===" "?'<span class="lt sp"></span>':`<span class="lt ${shown.has(ch)?"on":""}">${shown.has(ch)?ch:""}</span>`).join("");$("#hr").textContent="❤️".repeat(hearts)+"🤍".repeat(P.hearts-hearts)};
+  const win=()=>{fin=true;if(mist<=2&&!hints){ok++;window.JM&&JM.xp(2)}fbox(true,`<b>${w.en}</b> · ${bi(w)}`);say(w);$("#nx").disabled=false;$("#nx").focus()};
+  const lose=()=>{fin=true;uniq.forEach(c=>shown.add(c));draw();fbox(false,bi({eu:"Hitza:",es:"La palabra es:"})+` <b>${w.en}</b>`);say(w);$("#nx").disabled=false;$("#nx").focus()};
+  const tap=ch=>{if(fin)return;const b=$$(".key").find(k=>k.textContent===ch&&!k.disabled);if(!b)return;b.disabled=true;
+   if(hid.has(ch)&&!shown.has(ch)){shown.add(ch);b.classList.add("okk");SFX.ok();draw();if(uniq.every(c=>shown.has(c)))win()}
+   else{b.classList.add("koo");hearts--;mist++;SFX.ko();draw();$("#wd").classList.remove("shake");void $("#wd").offsetWidth;$("#wd").classList.add("shake");if(hearts<=0)lose()}};
+  view(`${bar(i,items.length)}<div class="card"><div style="max-width:240px;margin:auto">${vis(w)}</div><div class="tools" style="justify-content:center"><button class="b" id="p1">🔊</button>${trw(w)}<span id="hr" class="hearts" aria-label="lives"></span></div><div class="word" id="wd"></div><p class="note" style="text-align:center">${bi({eu:"Sakatu falta diren letrak.",es:"Toca las letras que faltan."})}</p><div class="keys" style="justify-content:center">${pool.map(c=>`<button type="button" class="key" data-c="${c}">${c}</button>`).join("")}</div><div class="tools" style="justify-content:center"><button class="b" id="hn">💡 Pista</button></div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
+  draw();$("#p1").onclick=()=>say(w);setTimeout(()=>say(w),250);
+  $$(".key").forEach(b=>b.onclick=()=>tap(b.textContent));kb.type=ch=>tap(ch);
+  $("#hn").onclick=()=>{if(fin)return;const r=[...hid].filter(c=>!shown.has(c));if(r.length){hints++;tap(r[0])}};
+  $("#nx").onclick=()=>{i++;go()}};go()}
+function order(s){const P=LP(),items=shuffle(s.items).slice(0,Math.min(P.n,s.items.length));let i=0,ok=0;
+ const go=()=>{if(i>=items.length)return end(s,ok,items.length,()=>order(s));const w=items[i],sent=sentOf(w),T=sent.split(" ");
+  view(`${bar(i,items.length)}<div class="card"><div class="pics">${vis(w)}${lv===3?`<span class="plus">&amp;</span>${vis(w.nb)}`:""}</div><div class="tools" style="justify-content:center"><button class="b main" id="p1">🔊 ${bi({eu:"Entzun esaldia",es:"Oír la frase"})}</button></div><p class="note" style="text-align:center">${bi({eu:"Ordenatu hitzak esaldi bat egiteko.",es:"Ordena las palabras para hacer una frase."})}</p><div class="slots" id="sl" style="justify-content:center"></div><div class="keys" id="pl" style="justify-content:center"></div><div class="tools" style="justify-content:center"><button class="b main" id="vf" disabled>✓ ${bi({eu:"Egiaztatu",es:"Comprobar"})}</button><button class="b" id="hn">💡 Pista</button></div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
+  $("#p1").onclick=()=>sayT(sent);if(lv===1)setTimeout(()=>sayT(sent),300);
+  builder({word:true,target:T,pool:shuffle(T),solved:(tr,h)=>{if(tr===1&&!h){ok++;window.JM&&JM.xp(2)}fbox(true,`<b>${sent}</b>`);sayT(sent);$("#nx").disabled=false;$("#nx").focus()}});
+  $("#nx").onclick=()=>{i++;go()}};go()}
+function typed(s){const P=LP(),items=shuffle(s.items).slice(0,Math.min(P.n,s.items.length));let i=0,ok=0;
+ const go=()=>{if(i>=items.length)return end(s,ok,items.length,()=>typed(s));const w=items[i],full=word(w);let done=false,wrong=0,k=lv===1?1:0,hints=0;
+  const pat=()=>{let c=0;return [...full].map(ch=>ch===" "?"&nbsp;&nbsp;":(c++<k?ch:"_")).join(" ")};
+  view(`${bar(i,items.length)}<div class="card"><div style="max-width:260px;margin:auto">${vis(w)}</div><div class="tools" style="justify-content:center"><button class="b" id="p1">🔊</button>${trw(w)}</div><div class="pat" id="pt" ${lv===3?"hidden":""}>${pat()}</div><form id="f" class="tools" style="justify-content:center"><input id="in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="English word"><button class="b main" id="ck">✓ ${bi({eu:"Egiaztatu",es:"Comprobar"})}</button><button type="button" class="b" id="hn">💡 Pista</button></form><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
   $("#p1").onclick=()=>say(w);$("#in").focus();
-  $("#f").onsubmit=e=>{e.preventDefault();if(done)return;const v=$("#in").value;if(!v.trim())return;done=true;const g=norm(v)===norm(w.en);if(g){ok++;window.JM&&JM.xp(2)}$("#fb").className="fb "+(g?"ok":"ko");$("#fb").innerHTML=(g?"✓ ":"✗ ")+`<b>${w.en}</b>`;say(w);$("#ck").disabled=true;$("#nx").disabled=false};
+  const hintUp=()=>{if(k<full.replace(/ /g,"").length){k++;hints++}$("#pt").hidden=false;$("#pt").innerHTML=pat()};
+  $("#hn").onclick=()=>{if(!done)hintUp()};
+  $("#f").onsubmit=e=>{e.preventDefault();if(done)return;const v=$("#in").value;if(!v.trim())return;
+   if(norm(v)===norm(w.en)){done=true;if(!wrong&&!hints){ok++;window.JM&&JM.xp(2)}$("#in").classList.remove("bad");$("#in").classList.add("good");fbox(true,`<b>${w.en}</b>`);say(w);$("#ck").disabled=true;$("#nx").disabled=false;$("#nx").focus()}
+   else{wrong++;$("#in").classList.add("bad");$("#in").classList.remove("shake");void $("#in").offsetWidth;$("#in").classList.add("shake");fbox(false,bi({eu:"Begiratu letrak. Pista bat erabil dezakezu.",es:"Revisa las letras. Puedes usar una pista."}));if(wrong>=2)hintUp()}};
+  $("#in").oninput=()=>$("#in").classList.remove("bad");
   $("#nx").onclick=()=>{i++;go()}};go()}
-function order(s){const items=shuffle(s.items).slice(0,6);let i=0,ok=0;
- const go=()=>{if(i>=items.length)return end(s,ok,items.length,()=>order(s));const w=items[i],T=w.sent.replace("?","").split(" ").concat(["?"]).map((t,k)=>({t,k}));let got=[],done=false;
-  const body=T.slice(0,-1),sh=shuffle(body);
-  view(`${bar(i,items.length)}<div class="card"><div style="max-width:200px;margin:auto">${vis(w)}</div><div class="tools" style="justify-content:center"><button class="b" id="p1">🔊</button><span class="note" style="align-self:center">${bi({eu:"Ordenatu hitzak galdera egiteko.",es:"Ordena las palabras para hacer la pregunta."})}</span></div><div class="slots" id="sl" style="justify-content:center;min-height:56px;font-size:1.4rem;font-weight:700"></div><div class="keys" style="justify-content:center">${sh.map(x=>`<button class="key" style="width:auto;padding:0 12px;font-size:1.1rem" data-k="${x.k}">${x.t}</button>`).join("")}</div><div class="tools"><button class="b" id="rs">↺</button></div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
-  $("#p1").onclick=()=>say({en:w.sent,au:"audio/en/"});
-  const draw=()=>{$("#sl").textContent=got.map(x=>x.t).join(" ")};
-  $$(".key").forEach(b=>b.onclick=()=>{if(done||b.classList.contains("used"))return;b.classList.add("used");got.push({t:b.textContent,b});draw();if(got.length===body.length){done=true;const ans=got.map(x=>x.t).join(" ")+"?";const gg=ans===w.sent;if(gg){ok++;window.JM&&JM.xp(2)}$("#fb").className="fb "+(gg?"ok":"ko");$("#fb").innerHTML=(gg?"✓ ":"✗ ")+`<b>${w.sent}</b>`;say({en:w.sent,au:"audio/en/"});$("#nx").disabled=false}});
-  $("#rs").onclick=()=>{if(done)return;got.forEach(x=>x.b.classList.remove("used"));got=[];draw()};
-  kb.undo=()=>{if(done||!got.length)return;const x=got.pop();x.b.classList.remove("used");draw()};
-  $("#nx").onclick=()=>{i++;go()}};go()}
+function exam(s){const P=LP(),R=3,W=Math.min(P.exW,s.items.length);let r=0,pts=0;
+ const round=()=>{if(r>=R)return end(s,pts,R*W,()=>exam(s));
+  const imgs=shuffle(s.items).slice(0,Math.min(P.exI,s.items.length)),tg=shuffle(imgs).slice(0,W),sl=Array(W).fill(-1);let ver=false;
+  view(`<p class="note">${bi({eu:"Itzulia",es:"Ronda"})} ${r+1}/${R} · ${stars(lv)}</p><div class="prog"><i style="width:${r*100/R}%"></i></div><div class="card"><p class="note">${bi({eu:"Entzun hitzak eta sakatu irudiak entzun duzun ordenan.",es:"Escucha las palabras y toca las imágenes en el mismo orden."})}</p><div class="tools" style="justify-content:center"><button class="b main big" id="p1">▶ ${bi({eu:"Entzun",es:"Escuchar"})} (${W})</button></div><div class="exs" id="xs"></div><div class="exg" id="xg">${imgs.map((w,k)=>`<button type="button" class="xi" data-k="${k}" aria-label="picture ${k+1}">${vis(w)}</button>`).join("")}</div><div class="tools" style="justify-content:center"><button class="b main" id="vf" disabled>✓ ${bi({eu:"Egiaztatu",es:"Comprobar"})}</button></div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
+  const draw=st=>{$("#xs").innerHTML=sl.map((k,i)=>`<button type="button" class="xs ${st?st[i]:""}" data-i="${i}" aria-label="answer ${i+1}"><b>${i+1}</b>${k>=0?vis(imgs[k]):""}</button>`).join("");$$(".xi").forEach((b,k)=>b.classList.toggle("used",sl.includes(k)));$("#vf").disabled=ver||sl.some(x=>x<0);$$(".xs").forEach(b=>b.onclick=()=>{if(ver)return;sl[+b.dataset.i]=-1;draw()})};
+  const play=()=>playSeq(tg);$("#p1").onclick=play;setTimeout(play,350);
+  $$(".xi").forEach(b=>b.onclick=()=>{if(ver)return;const k=+b.dataset.k;if(sl.includes(k))return;const i=sl.indexOf(-1);if(i<0)return;sl[i]=k;draw()});
+  $("#vf").onclick=()=>{if(ver||sl.some(x=>x<0))return;ver=true;const st=sl.map((k,i)=>imgs[k]===tg[i]?"ok":"ko"),c=st.filter(x=>x==="ok").length;pts+=c;draw(st);window.JM&&JM.xp(c);
+   $("#fb").className="fb "+(c===W?"ok pop":"ko");$("#fb").innerHTML=(c===W?"✓ "+pick(PRAISE):"✗ "+c+"/"+W)+` · <b>${tg.map(w=>w.en).join(" → ")}</b>`;c===W?SFX.ok():SFX.ko();$("#nx").disabled=false;$("#nx").focus()};
+  $("#nx").onclick=()=>{r++;round()};draw()};round()}
 document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key,typing=e.target.tagName==="INPUT";
  if(k==="Escape"&&$("#bkb")){e.preventDefault();$("#bkb").click();return}
  if($("#fc")){const f=()=>{e.preventDefault();e.target.blur&&e.target.blur()};
   if(k===" "||k==="Enter"||k==="ArrowUp"||k==="ArrowDown"){f();$("#fc").click();return}
   if(k==="ArrowRight"&&$("#ch").style.visibility==="visible"){f();$("#kn").click();return}
   if(k==="ArrowLeft"&&$("#ch").style.visibility==="visible"){f();$("#ag").click();return}return}
- if(k==="Enter"){const nx=$("#nx");if(nx&&!nx.disabled){e.preventDefault();nx.click();return}
-  if(!nx&&($("#nxs")||$("#ag"))&&!$(".mc")){e.preventDefault();($("#nxs")||$("#ag")).click()}return}
+ if(k==="Enter"){const nx=$("#nx"),vf=$("#vf");if(nx&&!nx.disabled){e.preventDefault();nx.click();return}
+  if(vf&&!vf.disabled){e.preventDefault();vf.click();return}
+  if(!nx&&($("#nxs")||$("#lvup")||$("#ag"))&&!$(".mc")){e.preventDefault();($("#nxs")||$("#lvup")||$("#ag")).click()}return}
  if(typing)return;
  if(/^[1-4]$/.test(k)){const o=$$(".opt")[+k-1];if(o){e.preventDefault();o.click()}return}
  if(k==="Backspace"&&kb.undo){e.preventDefault();kb.undo();return}
