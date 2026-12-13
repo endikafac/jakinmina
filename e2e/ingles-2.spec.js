@@ -12,9 +12,9 @@ test("UC-JM-05 should_offer_three_levels_and_a_path_with_only_the_first_step_ope
   await open(page);
   await expect(page.locator(".lvl")).toHaveCount(3);
   await expect(page.locator(".lvl[data-lock]")).toHaveCount(2);
-  await expect(page.locator(".st")).toHaveCount(11);
+  await expect(page.locator(".st")).toHaveCount(12);
   await expect(page.locator(".st.now")).toHaveCount(1);
-  await expect(page.locator(".st.lock")).toHaveCount(10);
+  await expect(page.locator(".st.lock")).toHaveCount(11);
 });
 
 test("UC-JM-05 should_read_all_ten_words_with_the_keyboard_and_unlock_the_next_step", async ({ page }) => {
@@ -58,7 +58,7 @@ test("UC-JM-05 should_run_the_exam_with_audio_order_and_check_it", async ({ page
 
 test("UC-JM-05 should_show_a_back_button_in_every_view", async ({ page }) => {
   await open(page);
-  for (const g of ["learn", "flash", "listen", "meaning", "pairs", "clues", "spell", "gaps", "order", "typed", "exam"]) {
+  for (const g of ["learn", "flash", "listen", "meaning", "pairs", "clues", "spell", "gaps", "order", "typed", "mix", "exam"]) {
     await page.evaluate((id) => { free(SETS[3], id); }, g);
     await expect(page.locator("#bkb"), g).toBeVisible();
   }

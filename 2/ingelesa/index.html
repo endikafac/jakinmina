@@ -128,6 +128,7 @@ const STEPS=[
  {id:"gaps",ic:"🪢",eu:"Ahorkatua: osatu hitza",es:"Ahorcado: completa",run:s=>gaps(s)},
  {id:"order",ic:"💬",eu:"Ordenatu esaldia",es:"Ordena la frase",run:s=>order(s),need:s=>!!s.items[0].cl},
  {id:"typed",ic:"⌨️",eu:"Idatzi bakarrik",es:"Escribe tú solo",run:s=>typed(s)},
+ {id:"mix",ic:"🎲",eu:"Nahasketa: sorpresa",es:"Mezcla sorpresa",run:s=>mix(s)},
  {id:"exam",ic:"📝",eu:"Azterketa",es:"Examen",run:s=>exam(s)}
 ];
 const stepsOf=s=>STEPS.filter(t=>!t.need||t.need(s));
@@ -192,9 +193,18 @@ function quiz(s,ask1){const P=LP(),items=deal(s,P.n);let i=0,ok=0;
   o.init&&o.init();
   $$(".opt").forEach(b=>b.onclick=()=>{if(done)return;done=true;const g=opts[+b.dataset.k]===w;b.classList.add(g?"ok":"ko");if(!g){$$(".opt")[opts.indexOf(w)].classList.add("ok");b.classList.add("shake")}if(g){ok++;window.JM&&JM.xp(1)}fbox(g,`<b>${w.en}</b> · ${bi(w)}`+(o.after?o.after(w):""));say(w);$("#nx").disabled=false;$("#nx").focus()});
   $("#nx").onclick=()=>{i++;go()}};go()}
-const listen=s=>quiz(s,w=>({q:`<div class="tools"><button class="b main big" id="p1">🔊 Listen</button><button class="b" id="p2">🐢 Slow</button></div>`,opt:x=>vis(x),init:()=>{$("#p1").onclick=()=>say(w);$("#p2").onclick=()=>say(w,1);setTimeout(()=>say(w),250)}}));
-const meaning=s=>quiz(s,w=>{const rev=Math.random()<[0,0,.5,.7][lv];return rev?{q:`<div class="tools"><span class="bigw">${bi(w)}</span></div><p class="note">${bi({eu:"Zein da ingelesez?",es:"¿Cómo se dice en inglés?"})}</p>`,opt:x=>`<span class="tx">${x.en}</span>`}:{q:`<div class="tools"><button class="b main" id="p1">🔊</button><span class="bigw">${w.en}</span></div><p class="note">${bi({eu:"Zer esan nahi du?",es:"¿Qué significa?"})}</p>`,opt:x=>`<span class="tx">${bi(x)}</span>`,init:()=>{$("#p1").onclick=()=>say(w);say(w)}}});
-const clues=s=>quiz(s,w=>{const c=clueOf(w);return{q:`<div class="tools"><button class="b main big" id="p1">🔊 Listen</button>${lv===1?`<span class="w" style="font-size:1.3rem">${c[0]}</span>`:`<button type="button" class="b sm trb" data-h="${encodeURIComponent("<b>"+c[0]+"</b>")}">👁️ ${bi({eu:"Testua",es:"Texto"})}</button>`}</div>${trx(bi({eu:c[1],es:c[2]}))}`,opt:x=>vis(x),after:()=>`<div class="note">${c[0]}<br>${bi({eu:c[1],es:c[2]})}</div>`,init:()=>{$("#p1").onclick=()=>sayT(c[0]);sayT(c[0])}}});
+const sayInit=w=>()=>{$("#p1").onclick=()=>say(w);$("#p2")&&($("#p2").onclick=()=>say(w,1));setTimeout(()=>say(w),250)};
+const askA=w=>({q:`<div class="tools"><button class="b main big" id="p1">🔊 Listen</button><button class="b" id="p2">🐢 Slow</button></div>`,opt:x=>vis(x),init:sayInit(w)});
+const askB=w=>({q:`<div style="max-width:260px;margin:auto">${vis(w)}</div><p class="note" style="text-align:center">${bi({eu:"Zein da hitza?",es:"¿Cuál es la palabra?"})}</p>`,opt:x=>`<span class="tx">${x.en}</span>`});
+const askC=w=>({q:`<div class="tools"><button class="b main big" id="p1">🔊 Listen</button><button class="b" id="p2">🐢 Slow</button></div><p class="note">${bi({eu:"Zein hitz entzun duzu?",es:"¿Qué palabra has oído?"})}</p>`,opt:x=>`<span class="tx">${x.en}</span>`,init:sayInit(w)});
+const askT=w=>({q:`<div class="tools"><span class="bigw">${bi(w)}</span></div><p class="note">${bi({eu:"Aukeratu irudia.",es:"Elige la imagen."})}</p>`,opt:x=>vis(x)});
+const askM=w=>{const rev=Math.random()<[0,0,.5,.7][lv];return rev?{q:`<div class="tools"><span class="bigw">${bi(w)}</span></div><p class="note">${bi({eu:"Zein da ingelesez?",es:"¿Cómo se dice en inglés?"})}</p>`,opt:x=>`<span class="tx">${x.en}</span>`}:{q:`<div class="tools"><button class="b main" id="p1">🔊</button><span class="bigw">${w.en}</span></div><p class="note">${bi({eu:"Zer esan nahi du?",es:"¿Qué significa?"})}</p>`,opt:x=>`<span class="tx">${bi(x)}</span>`,init:()=>{$("#p1").onclick=()=>say(w);say(w)}}};
+const askK=w=>{const c=clueOf(w);return{q:`<div class="tools"><button class="b main big" id="p1">🔊 Listen</button>${lv===1?`<span class="w" style="font-size:1.3rem">${c[0]}</span>`:`<button type="button" class="b sm trb" data-h="${encodeURIComponent("<b>"+c[0]+"</b>")}">👁️ ${bi({eu:"Testua",es:"Texto"})}</button>`}</div>${trx(bi({eu:c[1],es:c[2]}))}`,opt:x=>vis(x),after:()=>`<div class="note">${c[0]}<br>${bi({eu:c[1],es:c[2]})}</div>`,init:()=>{$("#p1").onclick=()=>sayT(c[0]);sayT(c[0])}}};
+/* Every game mixes several question types at random, so no two runs look the same. */
+const listen=s=>quiz(s,w=>pick([askA,askA,askB,...(lv>1?[askC]:[]),...(lv>2?[askT]:[])])(w));
+const meaning=s=>quiz(s,askM);
+const clues=s=>quiz(s,askK);
+const mix=s=>quiz(s,w=>pick([askA,askB,askC,askT,askM,...(w.cl?[askK,askK]:[])])(w));
 function pairs(s){const P=LP(),ch=shuffle(s.items).slice(0,P.pairs),cards=shuffle(ch.flatMap(w=>[{w,t:"w"},{w,t:"p"}]));let first=null,lock=false,found=0,miss=0;
  view(`<h1>🧩 ${bi({eu:"Bikoteak",es:"Parejas"})} ${stars(lv)}</h1><p class="note">${bi({eu:"Bilatu hitza eta bere irudia.",es:"Busca la palabra y su imagen."})}</p><div class="mg n${cards.length}">${cards.map((c,k)=>`<button class="mc back" data-k="${k}" aria-label="card">?</button>`).join("")}</div>`);
  $$(".mc").forEach(b=>b.onclick=()=>{if(lock||!b.classList.contains("back")||b.classList.contains("done"))return;const c=cards[+b.dataset.k];b.classList.remove("back");b.innerHTML=c.t==="w"?`<span class="tx">${c.w.en}</span>`:vis(c.w);if(c.t==="w")say(c.w);
