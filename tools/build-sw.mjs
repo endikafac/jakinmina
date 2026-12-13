@@ -18,7 +18,9 @@ const files = [];
 })(ROOT);
 files.sort();
 const h = crypto.createHash("sha1");
-for (const f of files) { h.update(f); h.update(fs.readFileSync(path.join(ROOT, f))); }
+// Text files are hashed with LF line endings so the version is the same on Windows (CRLF checkout) and in CI (LF).
+const TEXT = /\.(html|js|mjs|css|json|svg|webmanifest|txt)$/i;
+for (const f of files) { h.update(f); const b = fs.readFileSync(path.join(ROOT, f)); h.update(TEXT.test(f) ? Buffer.from(b.toString("utf8").replace(/\r\n/g, "\n")) : b); }
 const version = h.digest("hex").slice(0, 10);
 const list = ["./"];
 for (const f of files) { list.push(f); if (f.endsWith("/index.html")) list.push(f.slice(0, -"index.html".length)); }
