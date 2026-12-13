@@ -24,7 +24,7 @@ main{max-width:900px;margin:0 auto;padding:18px clamp(12px,3vw,28px) 60px;font:1
 </main>
 <script src="../assets/shell.js" data-year="e1"></script>
 <script>
-const INFO={ingles:{eu:"Animaliak, koloreak eta zenbakiak: ikusi, entzun eta jolastu.",es:"Animales, colores y números: mira, escucha y juega."},lectura:{eu:"Testu laburrak, ahotsarekin eta galderekin.",es:"Textos cortos con voz y preguntas."},mates:{eu:"Batuketak, kenketak, taulak, erlojua eta gehiago.",es:"Sumas, restas, tablas, reloj y más."},tabla:{eu:"Elementuak ezagutu: taula, jokoak eta fitxak (euskaraz eta gaztelaniaz).",es:"Conoce los elementos: tabla, juegos y fichas (en euskera y castellano)."}};
+const INFO={orto:{eu:"Azentuak, ortografia eta diktaketak: galdera amaigabeak.",es:"Tildes, ortografía y dictados: preguntas sin fin."},ingles:{eu:"Animaliak, koloreak eta zenbakiak: ikusi, entzun eta jolastu.",es:"Animales, colores y números: mira, escucha y juega."},lectura:{eu:"Testu laburrak, ahotsarekin eta galderekin.",es:"Textos cortos con voz y preguntas."},mates:{eu:"Batuketak, kenketak, taulak, erlojua eta gehiago.",es:"Sumas, restas, tablas, reloj y más."},tabla:{eu:"Elementuak ezagutu: taula, jokoak eta fitxak (euskaraz eta gaztelaniaz).",es:"Conoce los elementos: tabla, juegos y fichas (en euskera y castellano)."}};
 document.getElementById("g").innerHTML=SITE_YEAR_SUBJ("e1").map(s=>`<a class="c ${s.k==="inguru"?"soon":""}" style="--c:${s.c}" href="${s.h}"><span class="em">${s.e}</span><b>${jmBi({eu:s.t,es:s.es})}</b><small>${jmBi(INFO[s.k])}</small></a>`).join("");
 </script>
 </body></html>
