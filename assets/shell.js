@@ -90,7 +90,7 @@
   nav.append(lb);
   // Refresh button: drops the service worker and its caches, then reloads (progress in localStorage is kept)
   const rf = document.createElement("button"); rf.className = "jmref"; rf.type = "button"; rf.textContent = "🔄"; rf.title = "Eguneratu / Actualizar"; rf.setAttribute("aria-label", "Eguneratu / Actualizar");
-  const rst = document.createElement("style"); rst.textContent = ".jmref{border:1px solid #ffffff55;background:transparent;color:#fff;border-radius:99px;padding:4px 9px;margin-left:6px;cursor:pointer;font-size:14px;line-height:1.2}"; document.head.append(rst);
+  const rst = document.createElement("style"); rst.textContent = ".jmref{border:1px solid #ffffff55;background:transparent;color:#fff;border-radius:99px;padding:4px 9px;margin-left:6px;cursor:pointer;font-size:14px;line-height:1.2;min-width:44px;min-height:44px}"; document.head.append(rst);
   rf.onclick = async () => {
     rf.textContent = "…";
     try {

@@ -35,7 +35,7 @@
    body{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
    .sitebar{background:var(--sc,#17202e)!important;gap:8px;padding:max(8px,env(safe-area-inset-top)) 10px 8px!important;min-height:54px;flex-wrap:nowrap}
    .sitebar a.brand,.sitebar .row,.sitebar .jmlang{display:none}
-   .sitebar .back{display:flex;align-items:center;justify-content:center;width:40px;height:40px;font-size:30px;line-height:1;border:0;padding:0 0 4px}
+   .sitebar .back{display:flex;align-items:center;justify-content:center;width:44px;height:44px;font-size:30px;line-height:1;border:0;padding:0 0 4px}
    .sitebar .ptitle{display:block;font-weight:800;font-size:1.1rem;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
    [data-l=both] .sitebar .ptitle .es{display:none}
    .sitebar .jmchip{margin-left:0!important;font-size:12px;padding:4px 9px}
@@ -52,7 +52,7 @@
    #tabs{display:none!important}
    #jmtabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9990;background:var(--card,#fff);border-top:1px solid var(--line,#dde3ec);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 18px #0002}
    #jmtabs button{flex:1;border:0;background:none;color:var(--mut,#5a6678);font:inherit;font-size:.72rem;padding:7px 2px 6px;display:flex;flex-direction:column;align-items:center;gap:1px;min-height:60px;cursor:pointer;line-height:1.15;border-top:3px solid transparent}
-   #jmtabs button .i{font-size:1.45rem;line-height:1.2}#jmtabs button small{font-size:.62rem;opacity:.75}
+   #jmtabs button .i{font-size:1.45rem;line-height:1.2}#jmtabs button small{font-size:.7rem;opacity:1}
    #jmtabs button.on{color:var(--c,#1d5fd1);font-weight:700;border-top-color:var(--c,#1d5fd1)}#jmtabs button.on .i{transform:scale(1.12)}
    .jmtoast{bottom:84px}.jmbanner{bottom:84px}
    #stop{bottom:84px!important}
