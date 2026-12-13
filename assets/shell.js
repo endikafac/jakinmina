@@ -49,7 +49,7 @@
   @media (prefers-color-scheme:dark){.ls-main{background:#10151d;color:#e8edf4}.ls-card{background:#18202b;border-color:#2a3544}}
   `;
   const st = document.createElement("style"); st.textContent = css + `
-  .bl .eu,.bl .es{display:block}.eu+.es:before{content:" · ";color:inherit;opacity:.6}.bl .eu+.es:before{content:""}.bl .es{opacity:.85;font-size:.95em}
+  .bl .eu,.bl .es{display:block}.eu+.es:before{content:" · ";color:inherit;opacity:.6}.bl .eu+.es:before{content:""}.bl .es{opacity:1;font-size:.95em}
   [data-l=eu] .es,[data-l=es] .eu{display:none!important}
   [data-l=eu] .eu+.es:before,[data-l=es] .eu+.es:before{content:""}`; document.head.append(st);
   const nav = document.createElement("nav"); nav.className = "sitebar";
