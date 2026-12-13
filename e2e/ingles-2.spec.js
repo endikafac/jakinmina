@@ -1,0 +1,71 @@
+import { test, expect } from "@playwright/test";
+
+// UC-JM-05: a 2nd year child learns the 10 "places in town" words along a guided path (see docs/use-cases/ingles-2-lugares.md).
+const open = async (page) => {
+  await page.goto("/2/ingelesa/");
+  await page.evaluate(() => localStorage.clear());
+  await page.goto("/2/ingelesa/");
+  await page.locator(".t").nth(3).click();
+};
+
+test("UC-JM-05 should_offer_three_levels_and_a_path_with_only_the_first_step_open", async ({ page }) => {
+  await open(page);
+  await expect(page.locator(".lvl")).toHaveCount(3);
+  await expect(page.locator(".lvl[data-lock]")).toHaveCount(2);
+  await expect(page.locator(".st")).toHaveCount(11);
+  await expect(page.locator(".st.now")).toHaveCount(1);
+  await expect(page.locator(".st.lock")).toHaveCount(10);
+});
+
+test("UC-JM-05 should_read_all_ten_words_with_the_keyboard_and_unlock_the_next_step", async ({ page }) => {
+  await open(page);
+  await page.locator(".st.now").click();
+  for (let i = 0; i < 10; i++) { await expect(page.locator("#nx")).toBeVisible(); await page.keyboard.press("Enter"); }
+  await expect(page.locator("#nxs")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(page.locator(".st.done")).toHaveCount(1);
+});
+
+test("UC-JM-05 should_mark_wrong_letters_red_and_let_the_child_fix_them", async ({ page }) => {
+  await open(page);
+  await page.evaluate(() => { free(SETS[3], "spell"); });
+  const word = await page.evaluate(() => { const src = document.querySelector(".card img").getAttribute("src"); return SETS[3].items.find((x) => x.img === src).en.replace(/ /g, ""); });
+  for (const c of [...word].reverse()) await page.keyboard.press(c);
+  const wrongOrder = [...word].reverse().join("") !== word;
+  await page.keyboard.press("Enter");
+  if (wrongOrder) {
+    await expect(page.locator(".slot.ko").first()).toBeVisible();
+    await expect(page.locator("#nx")).toBeDisabled();
+    await page.locator(".slot.ko").first().click();
+    await expect(page.locator(".slot:empty")).toHaveCount(1);
+  }
+  for (let i = 0; i < word.length + 2; i++) { if (await page.locator("#nx").isEnabled()) break; await page.locator("#hn").click(); }
+  await expect(page.locator("#nx")).toBeEnabled();
+});
+
+test("UC-JM-05 should_run_the_exam_with_audio_order_and_check_it", async ({ page }) => {
+  await open(page);
+  await page.evaluate(() => { free(SETS[3], "exam"); });
+  await expect(page.locator(".xi")).toHaveCount(6);
+  await expect(page.locator(".xs")).toHaveCount(3);
+  for (let i = 0; i < 3; i++) await page.locator(".xi:not(.used)").first().click();
+  await page.locator("#vf").click();
+  await expect(page.locator(".xs.ok, .xs.ko")).toHaveCount(3);
+  await expect(page.locator("#nx")).toBeEnabled();
+});
+
+test("UC-JM-05 should_show_a_back_button_in_every_view", async ({ page }) => {
+  await open(page);
+  for (const g of ["learn", "flash", "listen", "meaning", "pairs", "clues", "spell", "gaps", "order", "typed", "exam"]) {
+    await page.evaluate((id) => { free(SETS[3], id); }, g);
+    await expect(page.locator("#bkb"), g).toBeVisible();
+  }
+});
+
+test("UC-JM-05 should_not_show_the_answer_inside_any_illustration", async ({ request }) => {
+  for (const w of ["castle", "cinema", "museum", "station", "hospital", "park", "library", "shop", "restaurant", "swimming-pool"]) {
+    const r = await request.get(`/2/ingelesa/img/${w}.svg`);
+    expect(r.status(), w).toBe(200);
+    expect(await r.text(), w).not.toContain("<text");
+  }
+});

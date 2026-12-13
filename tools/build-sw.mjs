@@ -6,8 +6,8 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 const ROOT = path.resolve(import.meta.dirname, "..");
-const SKIP_DIRS = new Set([".git", "node_modules", "tools", "audio", "descargas"]);
-const SKIP_FILES = new Set(["sw.js", "README.md", "LAST_SESSION.md", ".gitignore"]);
+const SKIP_DIRS = new Set([".git", ".github", "node_modules", "tools", "audio", "descargas", "e2e", "test-results", "playwright-report"]);
+const SKIP_FILES = new Set(["sw.js", "README.md", "LAST_SESSION.md", ".gitignore", "package.json", "package-lock.json", "playwright.config.js"]);
 const files = [];
 (function walk(d) {
   for (const e of fs.readdirSync(d, { withFileTypes: true })) {

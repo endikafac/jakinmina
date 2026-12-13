@@ -1,0 +1,19 @@
+{
+  "name": "jakinmina",
+  "private": true,
+  "description": "Jakin-mina static PWA: content checks and browser tests",
+  "type": "module",
+  "scripts": {
+    "check:content": "node tools/check-content.mjs",
+    "test": "node --test tools/check-content.test.mjs tools/check-ingles2.test.mjs",
+    "build:sw": "node tools/build-sw.mjs",
+    "test:e2e": "playwright test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2"
+  }
+}

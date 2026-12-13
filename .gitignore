@@ -2,3 +2,7 @@ LAST_SESSION.md
 
 # audio lives in the jakinmina-audio-<year> repos (see docs/SPEC.md)
 */irakurmena/audio/
+
+node_modules/
+test-results/
+playwright-report/

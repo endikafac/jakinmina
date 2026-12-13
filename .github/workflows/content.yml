@@ -1,0 +1,52 @@
+name: Content and PWA checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Validate vocabulary content (EU/ES/EN, photos, credits, duplicates)
+        run: node tools/check-content.mjs
+      - name: Unit tests of the checker
+        run: node --test tools/check-content.test.mjs
+      - name: Rebuild the service worker
+        run: node tools/build-sw.mjs
+      - name: Fail when sw.js is out of date
+        run: |
+          if ! git diff --exit-code -- sw.js; then
+            echo "::error::sw.js is stale. Run 'node tools/build-sw.mjs' and commit the result."
+            exit 1
+          fi
+
+  e2e:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    needs: content
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Phone smoke tests (320 px, axe, 44 px targets)
+        run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: playwright-report/
+          retention-days: 7
