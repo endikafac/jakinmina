@@ -7,7 +7,7 @@
 :root{--c:#1d5fd1;--bg:#f6f8fb;--card:#fff;--ink:#17202e;--mut:#5a6678;--line:#dde3ec}
 @media (prefers-color-scheme:dark){:root{--bg:#10151d;--card:#18202b;--ink:#e8edf4;--mut:#9aa7b8;--line:#2a3544}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
-main{max-width:760px;margin:0 auto;padding:16px clamp(12px,3vw,24px) 120px}
+main{width:100%;max-width:1400px;margin:0 auto;padding:14px clamp(12px,3vw,40px) 120px}
 h1{font-size:1.6rem;margin:6px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0}
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 .t{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:14px;padding:12px 14px;font:inherit;color:inherit;cursor:pointer}
@@ -27,6 +27,25 @@ h1{font-size:1.6rem;margin:6px 0}.card{background:var(--card);border:1px solid v
 .slots,.keys{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.slot{width:40px;height:48px;border-bottom:3px solid var(--c);text-align:center;font-size:1.6rem;font-weight:800}
 .key{font:inherit;font-size:1.4rem;font-weight:700;width:46px;height:50px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:inherit;cursor:pointer}.key.used{opacity:.25}
 .mg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:420px}.mc{aspect-ratio:1;border-radius:12px;border:2px solid var(--line);background:var(--card);font:inherit;font-weight:800;color:inherit;cursor:pointer;padding:3px;overflow:hidden}.mc.back{background:var(--c);color:#fff;font-size:1.6rem}.mc.done{opacity:.45}.mc .im,.mc .sw{height:100%;aspect-ratio:auto}
+
+.back{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:700;color:var(--c);background:var(--card);border:2px solid var(--c);border-radius:999px;padding:6px 18px 6px 6px;cursor:pointer;margin:2px 0 10px;box-shadow:0 2px 0 var(--c);transition:transform .12s,box-shadow .12s;min-height:44px}
+.back i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--c);color:#fff;font-style:normal;font-size:1.2rem}
+.back:hover,.back:focus-visible{transform:translateY(-2px);box-shadow:0 4px 0 var(--c)}.back:active{transform:translateY(1px);box-shadow:0 1px 0 var(--c)}
+.path{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin:12px 0}
+.st{display:flex;align-items:center;gap:12px;text-align:left;font:inherit;color:inherit;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:12px 14px;cursor:pointer;min-height:64px}
+.st .n{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--line);font-weight:800}
+.st b{display:block}.st small{color:var(--mut)}
+.st.done{border-color:#16a34a}.st.done .n{background:#16a34a;color:#fff}
+.st.now{border-color:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 22%,transparent)}.st.now .n{background:var(--c);color:#fff}
+.st.lock{opacity:.5;cursor:not-allowed}
+.sec{font-size:1.15rem;margin:22px 0 6px}
+.learn{display:grid;grid-template-columns:1fr;gap:16px;align-items:center}
+@media(min-width:760px){.learn{grid-template-columns:1.2fr 1fr}.items{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}.opts{max-width:760px;grid-template-columns:repeat(4,1fr)}.opt .im,.opt .sw,.opt .nm{max-height:150px}}
+.learn .im{border-radius:16px}.big{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;line-height:1.1}
+.dots{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:10px 0}.dots i{width:12px;height:12px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--c)}.dots i.cur{outline:3px solid var(--c);outline-offset:2px}
+.say{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.say .b{min-height:48px;font-size:1.05rem}
+.tools .b,.b{min-height:44px}
+.mg{max-width:min(100%,640px)}.opts{max-width:100%}
 </style></head><body><main id="m"></main>
 <script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -45,16 +64,63 @@ let cur=null,au=null;
 function say(w,slow){if(au){au.pause()}au=new Audio(w.au+slug(w.en)+(slow?"-slow":"")+".mp3");au.play().catch(()=>{try{const u=new SpeechSynthesisUtterance(w.en);u.lang="en-GB";u.rate=slow?.5:.85;speechSynthesis.speak(u)}catch(e){}})}
 const vis=w=>w.img?`<img class="im" src="${w.img}" alt="${w.em?w.en:""}">`:w.col?`<div class="sw" style="background:${w.col}"></div>`:`<div class="nm">${w.num}</div>`;
 const kb={};
-const view=h=>{kb.type=kb.undo=null;$("#m").innerHTML=h;scrollTo(0,0)};
-function home(){view(`<h1>🦁 ${bi({eu:"Ingelesa",es:"Inglés"})}</h1><p class="note">${bi({eu:"Aukeratu gai bat: ikusi, entzun eta jolastu.",es:"Elige un tema: mira, escucha y juega."})}</p><div class="g">${SETS.map((s,i)=>`<button class="t" data-i="${i}"><span class="em">${s.e}</span><b>${bi(s)}</b><small>${s.items.length} words</small></button>`).join("")}</div>`);
+let back=null;
+const backBtn=()=>back?`<button class="back" id="bkb" aria-label="${back.label}"><i aria-hidden="true">&larr;</i>${back.html}</button>`:"";
+const view=h=>{kb.type=kb.undo=null;$("#m").innerHTML=backBtn()+h;back&&$("#bkb").addEventListener("click",back.fn);scrollTo(0,0)};
+const STEP_KEY=s=>"jm2en:"+s.k;
+const getDone=s=>{try{return JSON.parse(localStorage.getItem(STEP_KEY(s))||"[]")}catch(e){return[]}};
+const markDone=(s,id)=>{try{const d=getDone(s);if(!d.includes(id)){d.push(id);localStorage.setItem(STEP_KEY(s),JSON.stringify(d))}}catch(e){}};
+let curStep=null;
+const up=()=>{location.href=window.APP_BACK||"../"};
+const STEPS=[
+ {id:"learn",ic:"📖",eu:"Irakurri eta entzun",es:"Lee y escucha",run:s=>learn(s)},
+ {id:"listen",ic:"🔊",eu:"Entzun eta aukeratu",es:"Escucha y elige",run:s=>listen(s)},
+ {id:"meaning",ic:"🇬🇧",eu:"Zer esan nahi du?",es:"¿Qué significa?",run:s=>meaning(s)},
+ {id:"pairs",ic:"🧩",eu:"Bikoteak",es:"Parejas",run:s=>pairs(s)},
+ {id:"clues",ic:"❓",eu:"Non gaude?",es:"¿Dónde estoy?",run:s=>clues(s),need:s=>!!s.items[0].clue},
+ {id:"spell",ic:"🔤",eu:"Idatzi letrekin",es:"Escribe con letras",run:s=>spell(s)},
+ {id:"order",ic:"💬",eu:"Ordenatu esaldia",es:"Ordena la frase",run:s=>order(s),need:s=>!!s.items[0].clue},
+ {id:"typed",ic:"⌨️",eu:"Idatzi bakarrik",es:"Escribe tú solo",run:s=>typed(s)},
+ {id:"flash",ic:"🃏",eu:"Azterketa: flashcard-ak",es:"Examen: flashcards",run:s=>flash(s)}
+];
+const stepsOf=s=>STEPS.filter(t=>!t.need||t.need(s));
+const start=(s,id)=>{curStep=id;STEPS.find(t=>t.id===id).run(s)};
+const free=(s,id)=>{curStep=null;STEPS.find(t=>t.id===id).run(s)};
+function home(){curStep=null;back={fn:up,label:"Back",html:bi({eu:"Atzera",es:"Volver"})};view(`<h1>🦁 ${bi({eu:"Ingelesa",es:"Inglés"})}</h1><p class="note">${bi({eu:"Aukeratu gai bat: ikusi, entzun eta jolastu.",es:"Elige un tema: mira, escucha y juega."})}</p><div class="g">${SETS.map((s,i)=>{const n=stepsOf(s).length,d=getDone(s).filter(x=>stepsOf(s).some(t=>t.id===x)).length;return `<button class="t" data-i="${i}"><span class="em">${s.e}</span><b>${bi(s)}</b><small>${s.items.length} words · ${d}/${n} ✓</small></button>`}).join("")}</div>`);
  $$(".t").forEach(b=>b.onclick=()=>menu(SETS[+b.dataset.i]))}
-function menu(s){cur=s;view(`<p class="note"><a href="#" id="bk">&lsaquo; ${bi({eu:"Gaiak",es:"Temas"})}</a></p><h1>${s.e} ${bi(s)}</h1>
- <div class="tools"><button class="b main" id="a0">🃏 ${bi({eu:"Flashcard-ak",es:"Tarjetas (flashcards)"})}</button><button class="b main" id="a2">🔊 ${bi({eu:"Entzun eta aukeratu",es:"Escucha y elige"})}</button><button class="b main" id="a5">🇬🇧 ${bi({eu:"Zer esan nahi du?",es:"¿Qué significa?"})}</button><button class="b main" id="a3">🔤 ${bi({eu:"Idatzi letrekin",es:"Escribe con letras"})}</button><button class="b main" id="a6">⌨️ ${bi({eu:"Idatzi bakarrik",es:"Escribe tú solo"})}</button><button class="b main" id="a4">🧩 ${bi({eu:"Bikoteak",es:"Parejas"})}</button>${s.items[0].clue?`<button class="b main" id="a7">❓ ${bi({eu:"Non gaude?",es:"¿Dónde estoy?"})}</button><button class="b main" id="a8">💬 ${bi({eu:"Ordenatu esaldia",es:"Ordena la frase"})}</button>`:""}<button class="b" id="a1">👀 ${bi({eu:"Ikasi",es:"Aprende"})}</button></div>
- <div class="items">${s.items.map((w,i)=>`<div class="it" data-i="${i}">${vis(w)}<div class="w">${w.en}</div><div class="note">${bi(w)}</div></div>`).join("")}</div><p class="note">${bi({eu:"Sakatu txartel bat hitza entzuteko.",es:"Toca una tarjeta para oír la palabra."})}</p><p class="note">⌨️ Enter = next · 1-4 = choose · a-z = letters · Backspace = undo</p>`);
- $("#bk").onclick=e=>{e.preventDefault();home()};$$(".it").forEach(c=>c.onclick=()=>say(s.items[+c.dataset.i]));
- $("#a1").onclick=()=>$(".items").scrollIntoView({behavior:"smooth"});$("#a0").onclick=()=>flash(s);$("#a2").onclick=()=>listen(s);$("#a3").onclick=()=>spell(s);$("#a4").onclick=()=>pairs(s);$("#a5").onclick=()=>meaning(s);$("#a6").onclick=()=>typed(s);
- if(s.items[0].clue){$("#a7").onclick=()=>clues(s);$("#a8").onclick=()=>order(s)}}
-function end(s,ok,n,again){const pct=ok/n;if(window.JM&&pct>=.8){JM.xp(8);JM.celebrate&&JM.celebrate()}view(`<h1>${pct>=.8?"🎉":"💪"} ${ok}/${n}</h1><div class="tools"><button class="b main" id="ag">${bi({eu:"Berriro",es:"Otra vez"})}</button><button class="b" id="bk">&lsaquo; ${bi(s)}</button></div>`);$("#ag").onclick=again;$("#bk").onclick=()=>menu(s)}
+function menu(s){cur=s;curStep=null;back={fn:home,label:"Topics",html:bi({eu:"Gaiak",es:"Temas"})};
+ const L=stepsOf(s),done=getDone(s),nowIdx=L.findIndex(t=>!done.includes(t.id)),nd=L.filter(t=>done.includes(t.id)).length;
+ view(`<h1>${s.e} ${bi(s)}</h1>
+ <h2 class="sec">🧭 ${bi({eu:"Ikasteko bidea: pausoz pauso",es:"Ruta de aprendizaje: paso a paso"})}</h2><div class="prog"><i style="width:${nd*100/L.length}%"></i></div><p class="note">${nd}/${L.length} ✓ · ${bi({eu:"Pauso bakoitza 5 minutukoa da. Gutxienez %60 lortu hurrengoa irekitzeko.",es:"Cada paso dura unos 5 minutos. Saca al menos el 60 % para abrir el siguiente."})}</p>
+ <div class="path">${L.map((t,i)=>{const dn=done.includes(t.id),lk=!dn&&i>nowIdx&&nowIdx>=0;return `<button class="st ${dn?"done":""} ${i===nowIdx?"now":""} ${lk?"lock":""}" data-id="${t.id}" ${lk?'aria-disabled="true"':""}><span class="n">${dn?"✓":lk?"🔒":i+1}</span><span><b>${t.ic} ${bi(t)}</b><small>${i===nowIdx?bi({eu:"Hemen zaude",es:"Estás aquí"}):dn?bi({eu:"Eginda",es:"Hecho"}):""}</small></span></button>`}).join("")}</div>
+ <h2 class="sec">🎮 ${bi({eu:"Joko librea",es:"Juego libre"})}</h2><div class="tools">${L.map(t=>`<button class="b fr" data-id="${t.id}">${t.ic} ${bi(t)}</button>`).join("")}</div>
+ <h2 class="sec">🗂️ ${bi({eu:"Hitzak",es:"Las palabras"})}</h2><div class="items">${s.items.map((w,i)=>`<div class="it" data-i="${i}">${vis(w)}<div class="w">${w.en}</div><div class="note">${bi(w)}</div></div>`).join("")}</div><p class="note">${bi({eu:"Sakatu txartel bat hitza entzuteko.",es:"Toca una tarjeta para oír la palabra."})}</p><p class="note">⌨️ Enter = next · 1-4 = choose · a-z = letters · Backspace = undo · Esc = back</p>`);
+ back={fn:()=>menu(s),label:"Back",html:bi({eu:"Atzera",es:"Volver"})+" · "+s.e};
+ $$(".it").forEach(c=>c.onclick=()=>say(s.items[+c.dataset.i]));
+ $$(".st").forEach(b=>b.onclick=()=>{if(b.classList.contains("lock")){return}start(s,b.dataset.id)});
+ $$(".fr").forEach(b=>b.onclick=()=>free(s,b.dataset.id))}
+function end(s,ok,n,again){const pct=ok/n,pass=pct>=.6;if(window.JM&&pct>=.8){JM.xp(8);JM.celebrate&&JM.celebrate()}
+ let nxt="",L=stepsOf(s);
+ if(curStep){if(pass)markDone(s,curStep);const i=L.findIndex(t=>t.id===curStep),n2=L[i+1];
+  nxt=pass?(n2?`<button class="b main" id="nxs">${n2.ic} ${bi({eu:"Hurrengo pausoa",es:"Siguiente paso"})}: ${bi(n2)} &rarr;</button>`:`<p class="fb ok">🏆 ${bi({eu:"Bide osoa eginda!",es:"¡Ruta completada!"})}</p>`):`<p class="fb ko">${bi({eu:"Saiatu berriro: %60 behar da hurrengoa irekitzeko.",es:"Inténtalo otra vez: hace falta el 60 % para abrir el siguiente."})}</p>`;
+  var go=n2}
+ view(`<h1>${pct>=.8?"🎉":"💪"} ${ok}/${n}</h1>${nxt}<div class="tools"><button class="b main" id="ag">${bi({eu:"Berriro",es:"Otra vez"})}</button><button class="b" id="bk">&lsaquo; ${bi(s)}</button></div>`);
+ $("#ag").onclick=again;$("#bk").onclick=()=>menu(s);const nb=$("#nxs");if(nb)nb.onclick=()=>start(s,go.id)}
+function learn(s){let i=0;const seen=new Set();
+ const show=()=>{const w=s.items[i];seen.add(i);const last=i===s.items.length-1;
+  view(`<div class="dots" aria-hidden="true">${s.items.map((_,k)=>`<i class="${seen.has(k)?"on":""} ${k===i?"cur":""}"></i>`).join("")}</div><p class="note" style="text-align:center">${i+1}/${s.items.length}</p>
+  <div class="card learn"><div>${vis(w)}</div><div><div class="big">${w.en}</div><div class="note" style="font-size:1.2rem;margin-top:6px">${bi(w)}</div>
+  <div class="say"><button class="b main" id="p1">🔊 ${bi({eu:"Entzun",es:"Escuchar"})}</button><button class="b" id="p2">🐢 ${bi({eu:"astiro",es:"despacio"})}</button></div>
+  ${w.clue?`<p style="font-size:1.15rem;margin:8px 0"><button class="b" id="p3" aria-label="Listen to the sentence">🔊</button> <b>${w.clue}</b><br><span class="note">${bi({eu:w.ceu,es:w.ces})}</span></p><p style="font-size:1.15rem;margin:8px 0"><button class="b" id="p4" aria-label="Listen to the question">🔊</button> <b>${w.sent}</b> <span class="note">&middot; Yes, there is.</span></p>`:""}
+  <div class="tools"><button class="b" id="pv" ${i?"":"disabled"}>&larr; ${bi({eu:"Atzera",es:"Anterior"})}</button><button class="b main" id="nx">${last?"✓ "+bi({eu:"Bukatu",es:"Terminar"}):bi({eu:"Hurrengoa",es:"Siguiente"})+" &rarr;"}</button></div></div></div>`);
+  say(w);$("#p1").onclick=()=>say(w);$("#p2").onclick=()=>say(w,1);
+  if(w.clue){$("#p3").onclick=()=>say({en:w.clue,au:"audio/en/"});$("#p4").onclick=()=>say({en:w.sent,au:"audio/en/"})}
+  $("#pv").onclick=()=>{i--;show()};
+  $("#nx").onclick=()=>{if(!last){i++;show();return}
+   if(curStep)markDone(s,"learn");window.JM&&JM.xp(3);
+   const L=stepsOf(s),n2=L[L.findIndex(t=>t.id==="learn")+1];
+   view(`<h1>🎉 ${bi({eu:"Hitz guztiak irakurri dituzu!",es:"¡Has leído todas las palabras!"})}</h1><p>${bi({eu:"Orain jolastu pausoz pauso.",es:"Ahora juega paso a paso."})}</p><div class="tools">${curStep&&n2?`<button class="b main" id="nxs">${n2.ic} ${bi({eu:"Hurrengo pausoa",es:"Siguiente paso"})}: ${bi(n2)} &rarr;</button>`:""}<button class="b" id="again">${bi({eu:"Berriro irakurri",es:"Leer otra vez"})}</button><button class="b" id="bk">&lsaquo; ${bi(s)}</button></div>`);
+   const nb=$("#nxs");if(nb)nb.onclick=()=>start(s,n2.id);$("#again").onclick=()=>learn(s);$("#bk").onclick=()=>menu(s)}};show()}
 function listen(s){const items=shuffle(s.items).slice(0,8);let i=0,ok=0;
  const ask=()=>{if(i>=items.length)return end(s,ok,items.length,()=>listen(s));const w=items[i],opts=shuffle([w,...shuffle(s.items.filter(x=>x!==w)).slice(0,3)]);let done=false;
   view(`<p class="note">${i+1}/${items.length}</p><div class="prog"><i style="width:${i*100/items.length}%"></i></div><div class="card"><div class="tools"><button class="b main" id="p1">🔊 Listen</button><button class="b" id="p2">🐢 Slow</button></div><div class="opts">${opts.map((o,k)=>`<button class="opt" data-k="${k}">${vis(o)}</button>`).join("")}</div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
@@ -111,12 +177,13 @@ function order(s){const items=shuffle(s.items).slice(0,6);let i=0,ok=0;
   kb.undo=()=>{if(done||!got.length)return;const x=got.pop();x.b.classList.remove("used");draw()};
   $("#nx").onclick=()=>{i++;go()}};go()}
 document.addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key,typing=e.target.tagName==="INPUT";
+ if(k==="Escape"&&$("#bkb")){e.preventDefault();$("#bkb").click();return}
  if($("#fc")){const f=()=>{e.preventDefault();e.target.blur&&e.target.blur()};
   if(k===" "||k==="Enter"||k==="ArrowUp"||k==="ArrowDown"){f();$("#fc").click();return}
   if(k==="ArrowRight"&&$("#ch").style.visibility==="visible"){f();$("#kn").click();return}
   if(k==="ArrowLeft"&&$("#ch").style.visibility==="visible"){f();$("#ag").click();return}return}
  if(k==="Enter"){const nx=$("#nx");if(nx&&!nx.disabled){e.preventDefault();nx.click();return}
-  if(!nx&&$("#ag")&&!$(".mc")){e.preventDefault();$("#ag").click()}return}
+  if(!nx&&($("#nxs")||$("#ag"))&&!$(".mc")){e.preventDefault();($("#nxs")||$("#ag")).click()}return}
  if(typing)return;
  if(/^[1-4]$/.test(k)){const o=$$(".opt")[+k-1];if(o){e.preventDefault();o.click()}return}
  if(k==="Backspace"&&kb.undo){e.preventDefault();kb.undo();return}
