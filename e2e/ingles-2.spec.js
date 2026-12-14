@@ -93,3 +93,17 @@ test("UC-JM-05 should_never_run_out_of_questions_in_endless_mode_and_stop_on_req
   await page.locator("#stopE").click();
   await expect(page.locator("h1")).toContainText("/14");
 });
+
+test("UC-JM-05 should_play_every_topic_set_with_mixed_questions_and_no_errors", async ({ page }) => {
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await open(page);
+  const n = await page.evaluate(() => SETS.length);
+  expect(n).toBeGreaterThanOrEqual(12);
+  for (let k = 0; k < n; k++) {
+    await page.evaluate((i) => { free(SETS[i], "mix"); }, k);
+    for (let q = 0; q < 6; q++) { await page.locator(".opt").first().click(); await page.locator("#nx").click(); }
+    await expect(page.locator("h1")).toContainText("/");
+  }
+  expect(errors).toEqual([]);
+});

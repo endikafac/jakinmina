@@ -70,8 +70,10 @@ h1{font-size:1.6rem;margin:6px 0}.card{background:var(--card);border:1px solid v
 .mc{display:grid;place-items:center;text-align:center;width:100%;min-width:0;aspect-ratio:1;max-width:none;border-radius:14px}.mc .im,.mc .sw,.mc .nm{width:100%;height:100%;aspect-ratio:auto;object-fit:cover}.mc .nm{font-size:clamp(1.6rem,8vw,3rem)}
 .mc .tx{font-size:clamp(.78rem,3.4vw,1.1rem);padding:2px;line-height:1.15;overflow-wrap:anywhere}.mc.back{font-size:clamp(1.4rem,6vw,2.4rem)}
 @media(min-width:760px){.mg{gap:14px;max-width:1200px;margin:0 auto}.mg.n8,.mg.n12,.mg.n16{--cols:4}.mg.n8 .mc{aspect-ratio:1}.mg.n12 .mc{aspect-ratio:4/3}.mg.n16 .mc{aspect-ratio:16/9}.mc .tx{font-size:clamp(1rem,1.8vw,1.8rem)}.mc.back{font-size:clamp(1.8rem,3vw,3rem)}}
+.emo{font-size:clamp(4rem,22vw,8rem);line-height:1}.opt .emo,.xi .emo{font-size:2.8rem}.it .emo{font-size:3.4rem}.mc .emo,.xs .emo{font-size:2.2rem}.pics .emo{font-size:clamp(3rem,14vw,5rem)}
 </style></head><body><main id="m"></main>
 <script src="data-places.js"></script>
+<script src="data-units.js"></script>
 <script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const bi=o=>`<span class="eu">${o.eu}</span><span class="es">${o.es}</span>`;
@@ -86,6 +88,7 @@ const SETS=[
  {k:"places",e:"🏙️",eu:"Hiriko lekuak",es:"Lugares de la ciudad",items:[["castle","gaztelua","castillo"],["cinema","zinema","cine"],["museum","museoa","museo"],["station","geltokia","estación"],["hospital","ospitalea","hospital"],["park","parkea","parque"],["library","liburutegia","biblioteca"],["shop","denda","tienda"],["restaurant","jatetxea","restaurante"],["swimming pool","igerilekua","piscina"]].map(([en,eu,es])=>({en,eu,es,img:"img/"+slug(en)+".svg",cl:window.PLACES_CL[en],au:"audio/en/"}))}
 ];
 SETS[3].items.forEach((w,k,a)=>w.nb=a[(k+1)%a.length]);
+(window.UNIT_SETS||[]).forEach(u=>SETS.push({k:u.k,e:u.e,eu:u.eu,es:u.es,items:u.items.map(([en,eu,es,p])=>({en,eu,es,au:"audio/en/",...(/^\d+$/.test(p)?{num:+p}:{em:p})}))}));
 let cur=null,au=null,lv=1,curStep=null,seqTok=0,back=null,endless=false,stopFn=null;
 const deal=(s,n)=>{const k=endless?40:1;let a=[];for(let j=0;j<k;j++)a=a.concat(shuffle(s.items).slice(0,Math.min(n,s.items.length)));return a};
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#stopE")&&stopFn)stopFn()});
@@ -112,7 +115,7 @@ const clueOf=w=>{const L=w.cl[lv-1],c=L.filter(x=>x!==w._lc),r=pick(c.length?c:L
 const sentOf=w=>{const a=w.en,b=w.nb.en;return pick({1:[`Is there a ${a}?`,`There is a ${a}.`],2:[`Is there a ${a} in the town?`,`There is a ${a} in the town.`],3:[`Is there a ${a} next to the ${b}?`,`The ${a} is next to the ${b}.`]}[lv])};
 function playSeq(ws,done){const tok=++seqTok;let i=0;const next=()=>{if(tok!==seqTok)return;if(i>=ws.length){done&&done();return}const w=ws[i++];if(au)au.pause();const a=au=new Audio(w.au+slug(w.en)+".mp3");let fin=false;const go=()=>{if(fin)return;fin=true;setTimeout(next,650)};a.onended=go;a.onerror=()=>{try{const u=new SpeechSynthesisUtterance(w.en);u.lang="en-GB";u.rate=.85;u.onend=go;speechSynthesis.speak(u)}catch(e){go()}};a.play().catch(()=>a.onerror())};next()}
 function say(w,slow){seqTok++;if(au){au.pause()}au=new Audio(w.au+slug(w.en)+(slow?"-slow":"")+".mp3");au.play().catch(()=>{try{const u=new SpeechSynthesisUtterance(w.en);u.lang="en-GB";u.rate=slow?.5:.85;speechSynthesis.speak(u)}catch(e){}})}
-const vis=w=>w.img?`<img class="im" src="${w.img}" alt="">`:w.col?`<div class="sw" style="background:${w.col}"></div>`:`<div class="nm">${w.num}</div>`;
+const vis=w=>w.img?`<img class="im" src="${w.img}" alt="">`:w.col?`<div class="sw" style="background:${w.col}"></div>`:w.em?`<div class="nm emo" role="img" aria-label="${w.en}">${w.em}</div>`:`<div class="nm">${w.num}</div>`;
 const backBtn=()=>back?`<button class="back" id="bkb" aria-label="${back.label}"><i aria-hidden="true">&larr;</i>${back.html}</button>`:"";
 const view=h=>{kb.type=kb.undo=null;seqTok++;$("#m").innerHTML=backBtn()+h;back&&$("#bkb").addEventListener("click",back.fn);scrollTo(0,0)};
 const bar=(i,n)=>endless?`<p class="note">♾️ ${i+1} · ${stars(lv)} <button type="button" class="b sm" id="stopE">⏹ ${bi({eu:"Amaitu",es:"Terminar"})}</button></p>`:`<p class="note">${Math.min(i+1,n)}/${n} · ${stars(lv)}</p><div class="prog"><i style="width:${i*100/n}%"></i></div>`;
