@@ -9,6 +9,7 @@ Short list of what the site must keep doing. Ids appear in test names.
 | UC-JM-03 | Every word has Basque, Spanish and English, a photo when concrete, and audio | `tools/check-content.mjs`, `tools/check-content.test.mjs` |
 | UC-JM-04 | Installed app updates when content changes | `tools/build-sw.mjs`, CI fails when `sw.js` is stale |
 | UC-JM-05 | A 2nd year child learns the places in town along a guided path with levels, games and an audio exam (see ingles-2-lugares.md) | `e2e/ingles-2.spec.js`, `tools/check-ingles2.test.mjs` |
+| UC-JM-06 | Optional: a user saves their progress with their own Games Hub account (explicit click, popup bridge, nothing sent before) (see gh-sync.md) | `e2e/gh-sync.spec.js`, `tools/gh-sync.test.mjs` |
 
 ## UC-JM-01 Learn and practise
 Actor: child (7 or 10-11 years). Main flow: open the unit, learn the words (photo, word, sound), practise (choose, letters, write), dictate, test. Alternative: no audio yet, the browser voice speaks. Error states: no photo shows an emoji or nothing, never a wrong picture; the page never shows "nothing to do", it falls back to free review.

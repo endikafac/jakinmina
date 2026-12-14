@@ -19,7 +19,7 @@ Every page shares the same top menu (`assets/shell.js`); each subject has its ow
 - **Reading texts:** new `5/irakurmena/texts-x.js` (same shape as `texts-a.js`) and a `<script>` line in `5/irakurmena/index.html`.
 - **Audio:** `node tools/audio/gen-new.mjs ingles|texts` (Edge neural voices if the network allows it, otherwise Google TTS).
 
-Images are public domain / CC0 (credits in `5/ingelesa/unit-2/img/CREDITS.md`). Progress is stored in each student's browser only.
+Images are public domain / CC0 (credits in `5/ingelesa/unit-2/img/CREDITS.md`). Progress is stored in each student's browser only. Optionally, a user can save it with their own Games Hub account (explicit button, nothing is sent before; see `docs/use-cases/gh-sync.md`).
 
 ## Adding a new year
 

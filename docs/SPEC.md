@@ -9,7 +9,7 @@ Live: https://endikafac.github.io/jakinmina/ . Repo: `endikafac/jakinmina`. Host
 - Learn to remember: spaced repetition, paper dictation, look-cover-write-check, writing prompts.
 - Bilingual support language: every text exists in Basque (EU) and Spanish (ES); a global switch EU / ES / EU+ES (default EU+ES). English content stays English.
 - Works on phones first, installable, usable offline.
-- No accounts, no personal data, nothing sent to any server.
+- No accounts, no personal data. By default nothing is sent to any server. The only exception is the optional, explicit "save my progress with a Games Hub account" (section 4, UC-JM-06).
 
 ## 2. Structure
 
@@ -49,7 +49,8 @@ Subject colours: English blue, Reading purple, PE green, Inguru orange, Maths pi
 
 - Everything is stored in the browser (`localStorage`): `jm-prof` (points, streak, minutes per day), `jm-lang`, `jm-year`, `ing-v1` (English: Leitner boxes, known/weak), `irak-v1` (reading history), and athletics keys.
 - Pupils can only see what they have done (tap the ⭐🔥⏱ chip): points, level, streak, minutes, words learned, texts read. There is no export/import screen on purpose (too much hassle for a child).
-- Limits: no sync across devices, no profiles per child on one device, iOS Safari may clear data of web pages unused for a week (installed app is safer). The browser is asked to keep the data (`storage.persist`).
+- **Optional sync (UC-JM-06, `assets/gh-sync.js`)**: Jakin-mina still has no accounts and no sync by default. Only if the user presses "Gorde aurrerapena / Guardar progreso" and then the Games Hub button, a popup to the Games Hub origin opens and the page sends the whitelisted study keys (`jm-prof`, `ing-v1`, `irak*-v1`) to that popup with `postMessage`, and receives a merged copy back. Nothing is requested from Games Hub before that click; language and sound settings are never shared; local data is never lowered or deleted by a merge. The data belongs to the user's own Games Hub account. This implements, in a smaller form, the sync described in section 7 (no family codes or teacher views).
+- Limits: no automatic sync across devices, no profiles per child on one device, iOS Safari may clear data of web pages unused for a week (installed app is safer). The browser is asked to keep the data (`storage.persist`).
 
 ## 4b. Duplicated project: periodic table
 
