@@ -112,6 +112,7 @@
   lb.onclick = (e) => { const b = e.target.closest("button"); if (b) applyLang(b.dataset.l, true); };
   applyLang(lang, false);
   const kit = document.createElement("script"); kit.src = base + "assets/kit.js"; document.head.append(kit);
+  const gs = document.createElement("script"); gs.src = base + "assets/gh-sync.js"; document.head.append(gs); // optional Games Hub sync, inert until the user clicks
   const ab = document.createElement("script"); ab.src = base + "assets/appbar.js"; document.head.append(ab);
   const theme = document.createElement("meta"); theme.name = "theme-color"; theme.content = S ? S.c : "#17202e"; document.head.append(theme);
   const pw = document.createElement("script"); pw.src = base + "assets/pwa.js"; document.head.append(pw);

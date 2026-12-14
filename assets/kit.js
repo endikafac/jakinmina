@@ -16,7 +16,7 @@
   const NOTE = { goal: [20, 30] };
 
   const css = `
-  .jmchip{flex-shrink:1;min-width:0;max-width:100%;display:flex;gap:8px;align-items:center;background:#00000030;border:1px solid #ffffff44;color:#fff;border-radius:99px;padding:4px 12px;font:600 13px system-ui,sans-serif;cursor:pointer;white-space:nowrap}@media(max-width:420px){.jmchip{gap:5px;padding:3px 8px;font-size:12px}}@media(max-width:340px){.jmchip{gap:3px;padding:3px 6px;font-size:11px}}
+  .jmchip{min-height:44px;flex-shrink:1;min-width:0;max-width:100%;display:flex;gap:8px;align-items:center;background:#00000030;border:1px solid #ffffff44;color:#fff;border-radius:99px;padding:4px 12px;font:600 13px system-ui,sans-serif;cursor:pointer;white-space:nowrap}@media(max-width:420px){.jmchip{gap:5px;padding:3px 8px;font-size:12px}}@media(max-width:340px){.jmchip{gap:3px;padding:3px 6px;font-size:11px}}
   .jmtoast{position:fixed;left:14px;bottom:14px;z-index:9999;background:#17202e;color:#fff;padding:10px 16px;border-radius:14px;font:700 15px system-ui,sans-serif;box-shadow:0 6px 20px #0005;animation:jmin .25s ease-out;max-width:80vw}
   @keyframes jmin{from{transform:translateY(20px);opacity:0}to{transform:none;opacity:1}}
   .jmbanner{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:9998;width:min(560px,94vw);background:#fff7e6;color:#5c3b00;border:2px solid #f59e0b;border-radius:16px;padding:14px 16px;font:16px/1.4 system-ui,sans-serif;box-shadow:0 10px 30px #0004}
@@ -53,13 +53,15 @@
       <p>⭐ ${P.xp} ${t("puntu", "puntos")}${next ? " &middot; " + t("hurrengora", "siguiente nivel") + ": " + next[0] : ""}<br>🔥 ${P.streak.n || 0} ${t("egun jarraian", "días seguidos")}<br>⏱ ${Math.round(day().min)} ${t("minutu gaur", "minutos hoy")}<br>🦁 ${learned} ${t("hitz ikasi dituzu", "palabras aprendidas")}<br>📖 ${texts} ${t("testu irakurri dituzu", "textos leídos")}</p>
       <p><b>${t("Gomendioa", "Consejo")}:</b> ${t("egunero 15-30 minutu, hobe egunero apur bat ordu bat batean baino. Ikasi ondoren, atseden hartu.", "15-30 minutos cada día; mejor un poco cada día que una hora de golpe. Descansa entre sesiones.")}</p>
       <p>✍️ ${t("Idatzi paperean eta egin dictado bat, ikasgelan bezala.", "Escribe en papel y haz un dictado, como en clase.")}</p>
+      ${window.JMSync ? `<p><small>${window.JMSync.syncedLine()}</small></p><button type="button" class="jmsyncbtn" data-jmsync="1">${window.jmBi({ eu: "Gorde aurrerapena", es: "Guardar progreso" })}</button>` : ""}
       <button>${t("Ados", "Vale")}</button></div>`;
-    m.onclick = (e) => { if (e.target === m || e.target.tagName === "BUTTON") m.remove(); };
+    m.onclick = (e) => { const sb = e.target.closest && e.target.closest("[data-jmsync]"); if (sb) { m.remove(); window.JMSync.openDialog(); return; } if (e.target === m || e.target.tagName === "BUTTON") m.remove(); };
     document.body.append(m);
   }
   function mountChip() {
     const nav = document.querySelector(".sitebar"); if (!nav || chip) return;
     chip = document.createElement("div"); chip.className = "jmchip"; chip.title = "Jakin-mina"; chip.onclick = openModal;
+    chip.setAttribute("role", "button"); chip.tabIndex = 0; chip.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openModal(); } };
     const lb = nav.querySelector(".jmlang"); nav.insertBefore(chip, lb || null); drawChip();
   }
   const iv = setInterval(() => { if (document.querySelector(".sitebar")) { mountChip(); clearInterval(iv); } }, 100);
@@ -145,5 +147,7 @@
     intro();
     return { stop: () => { stop = true; } };
   }
-  window.JM = { xp, celebrate, t, toast, paperDictation, level, getProf: () => P };
+  // re-read the profile after the optional sync wrote jm-prof (see gh-sync.js)
+  function reloadProf() { try { P = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { P = {}; } P.xp = P.xp || 0; P.days = P.days || {}; P.streak = P.streak || { last: "", n: 0 }; drawChip(); }
+  window.JM = { reloadProf, xp, celebrate, t, toast, paperDictation, level, getProf: () => P };
 })();

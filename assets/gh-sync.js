@@ -233,7 +233,11 @@
       popup = p; show("wait"); go.disabled = true;
       onMsg = (ev) => {
         if (done || !isTrustedEvent(ev, popup, origin)) return;
-        const m = validateMessage(ev.data); if (!m) return;
+        const m = validateMessage(ev.data);
+        if (!m) { // the trusted popup answered with an unusable result: say so, change nothing
+          if (ready && isObj(ev.data) && ev.data.type === "gh-sync:merged") { done = true; clearInterval(closedTimer); show("invalid", "bad"); go.disabled = false; try { popup.close(); } catch (e) { /* ignore */ } }
+          return;
+        }
         if (m.type === "ready") {
           if (ready) return; ready = true;
           try { popup.postMessage({ type: "jm:state", v: V, keys: collectState(root.localStorage) }, origin); } catch (e) { show("error", "bad"); go.disabled = false; }
