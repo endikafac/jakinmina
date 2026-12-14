@@ -10,7 +10,7 @@ for (const arg of process.argv.slice(2)) {
   const [c, letter] = arg.split(":");
   const dir = path.join(root, c, "irakurmena");
   const sb = { window: {} }; vm.createContext(sb);
-  const files = fs.readdirSync(dir).filter((f) => /^texts-[a-z]\.js$/.test(f)).sort();
+  const files = fs.readdirSync(dir).filter((f) => /^texts-[a-z]{1,2}\.js$/.test(f)).sort();
   for (const f of files) vm.runInContext(fs.readFileSync(path.join(dir, f), "utf8"), sb);
   const T = sb.window.TEXTS, mine = T.filter((t) => t.id.startsWith(letter));
   const bad = [];

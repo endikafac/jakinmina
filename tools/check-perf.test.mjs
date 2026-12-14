@@ -27,7 +27,7 @@ test("should_keep_each_audio_clip_under_3_MB_and_report_total", () => {
 for (const c of COURSES) {
   test(`should_load_the_reading_corpus_of_course_${c}_within_budget`, () => {
     const dir = path.join(root, c, "irakurmena");
-    const bytes = fs.readdirSync(dir).filter((f) => /^texts-[a-z]\.js$/.test(f)).reduce((a, f) => a + size(path.join(dir, f)), 0);
+    const bytes = fs.readdirSync(dir).filter((f) => /^texts-[a-z]{1,2}\.js$/.test(f)).reduce((a, f) => a + size(path.join(dir, f)), 0);
     assert.ok(bytes < 3 * 1024 * 1024, `${c}: ${bytes} bytes of text scripts (budget 3 MB; split or lazy-load above it)`);
     const t0 = performance.now(); loadTexts(c); const ms = performance.now() - t0;
     assert.ok(ms < 1500, `${c}: parsing took ${ms.toFixed(0)} ms`);
