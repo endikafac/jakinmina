@@ -44,7 +44,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - name: Phone smoke tests (320 px, axe, 44 px targets)
         run: npm run test:e2e
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: failure()
         with:
           name: playwright-report
