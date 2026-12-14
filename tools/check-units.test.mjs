@@ -28,3 +28,38 @@ test("should_have_audio_for_every_word_when_checking_files", () => {
   for (const u of U) for (const it of u.items) for (const sl of ["", "-slow"]) { const f = path.join(root, "audio/en", slug(it[0]) + sl + ".mp3"); if (!fs.existsSync(f) || fs.statSync(f).size < 500) missing.push(path.basename(f)); }
   assert.deepEqual(missing, []);
 });
+
+test("should_have_an_own_illustration_per_word_without_written_words", () => {
+  const bad = [];
+  for (const u of U) for (const it of u.items) {
+    const f = path.join(root, "img", slug(it[0]) + ".svg");
+    if (!fs.existsSync(f)) { bad.push("missing " + slug(it[0])); continue; }
+    const s = fs.readFileSync(f, "utf8");
+    if (/<svg[^>]*viewBox="0 0 400 300"/.test(s) === false) bad.push("viewBox " + slug(it[0]));
+    const texts = [...s.matchAll(/<text[^>]*>([^<]*)<\/text>/g)];
+    if (u.k === "months") { if (texts.length !== 1 || !/^\d+$/.test(texts[0][1])) bad.push("months text " + slug(it[0])); }
+    else if (texts.length) bad.push("text in " + slug(it[0]));
+    if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(s)) bad.push("emoji in " + slug(it[0]));
+  }
+  assert.deepEqual(bad, []);
+});
+
+test("should_have_clues_and_sentences_for_every_word_of_every_set", async () => {
+  const vm = await import("node:vm");
+  const win = { UNIT_CL: {} };
+  for (const f of fs.readdirSync(path.join(root, "clues")).filter(n => /^c\d\.js$/.test(n)))
+    vm.runInNewContext(fs.readFileSync(path.join(root, "clues", f), "utf8"), { window: win });
+  const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+  const words = [...U.flatMap(u => u.items.map(i => i[0]))];
+  const bad = [];
+  for (const w of words) {
+    const c = win.UNIT_CL[w];
+    if (!c) { bad.push("missing " + w); continue; }
+    if (c.cl.length !== 3 || c.cl.some(l => l.length !== 2 || l.some(t => t.length !== 3 || t.some(x => !x)))) bad.push("cl " + w);
+    if (c.s.length !== 3 || c.s.some(l => l.length !== 2 || l.some(x => !x))) bad.push("s " + w);
+    const bare = w.replace(/^(a|an) /, "").toLowerCase();
+    for (const l of c.cl) for (const t of l) if (new RegExp("\\b" + bare + "\\b", "i").test(t[0])) bad.push("clue contains " + w);
+    for (const l of c.s) for (const x of l) if (!x.toLowerCase().includes(bare)) bad.push("sentence lacks " + w);
+  }
+  assert.deepEqual(bad, []);
+});

@@ -74,6 +74,7 @@ h1{font-size:1.6rem;margin:6px 0}.card{background:var(--card);border:1px solid v
 </style></head><body><main id="m"></main>
 <script src="data-places.js"></script>
 <script src="data-units.js"></script>
+<script src="clues/c1.js" onerror="void 0"></script><script src="clues/c2.js" onerror="void 0"></script><script src="clues/c3.js" onerror="void 0"></script><script src="clues/c4.js" onerror="void 0"></script><script src="clues/c5.js" onerror="void 0"></script>
 <script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const bi=o=>`<span class="eu">${o.eu}</span><span class="es">${o.es}</span>`;
@@ -88,7 +89,8 @@ const SETS=[
  {k:"places",e:"🏙️",eu:"Hiriko lekuak",es:"Lugares de la ciudad",items:[["castle","gaztelua","castillo"],["cinema","zinema","cine"],["museum","museoa","museo"],["station","geltokia","estación"],["hospital","ospitalea","hospital"],["park","parkea","parque"],["library","liburutegia","biblioteca"],["shop","denda","tienda"],["restaurant","jatetxea","restaurante"],["swimming pool","igerilekua","piscina"]].map(([en,eu,es])=>({en,eu,es,img:"img/"+slug(en)+".svg",cl:window.PLACES_CL[en],au:"audio/en/"}))}
 ];
 SETS[3].items.forEach((w,k,a)=>w.nb=a[(k+1)%a.length]);
-(window.UNIT_SETS||[]).forEach(u=>SETS.push({k:u.k,e:u.e,eu:u.eu,es:u.es,items:u.items.map(([en,eu,es,p])=>({en,eu,es,au:"audio/en/",...(/^\d+$/.test(p)?{num:+p}:{em:p})}))}));
+(window.UNIT_SETS||[]).forEach(u=>SETS.push({k:u.k,e:u.e,eu:u.eu,es:u.es,items:u.items.map(([en,eu,es,p])=>({en,eu,es,au:"audio/en/",img:"img/"+slug(en)+".svg",em:p}))}));
+SETS.forEach(st=>st.items.forEach(w=>{const c=(window.UNIT_CL||{})[w.en];if(c&&!w.cl){w.cl=c.cl;w.sents=c.s}}));
 let cur=null,au=null,lv=1,curStep=null,seqTok=0,back=null,endless=false,stopFn=null;
 const deal=(s,n)=>{const k=endless?40:1;let a=[];for(let j=0;j<k;j++)a=a.concat(shuffle(s.items).slice(0,Math.min(n,s.items.length)));return a};
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#stopE")&&stopFn)stopFn()});
@@ -112,7 +114,7 @@ const trw=w=>lv===1?`<span class="note tr">${bi(w)}</span>`:`<button type="butto
 const trx=h=>lv===1?`<span class="note tr">${h}</span>`:`<button type="button" class="b sm trb" data-h="${encodeURIComponent(h)}">👁️ ${bi({eu:"Itzulpena",es:"Traducción"})}</button>`;
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".trb");if(b)b.outerHTML=`<span class="note tr">${decodeURIComponent(b.dataset.h)}</span>`});
 const clueOf=w=>{const L=w.cl[lv-1],c=L.filter(x=>x!==w._lc),r=pick(c.length?c:L);w._lc=r;return r};
-const sentOf=w=>{const a=w.en,b=w.nb.en;return pick({1:[`Is there a ${a}?`,`There is a ${a}.`],2:[`Is there a ${a} in the town?`,`There is a ${a} in the town.`],3:[`Is there a ${a} next to the ${b}?`,`The ${a} is next to the ${b}.`]}[lv])};
+const sentOf=w=>{if(w.sents){const L=w.sents[lv-1],c=L.filter(x=>x!==w._ls),r=pick(c.length?c:L);w._ls=r;return r}const a=w.en,b=w.nb.en;return pick({1:[`Is there a ${a}?`,`There is a ${a}.`],2:[`Is there a ${a} in the town?`,`There is a ${a} in the town.`],3:[`Is there a ${a} next to the ${b}?`,`The ${a} is next to the ${b}.`]}[lv])};
 function playSeq(ws,done){const tok=++seqTok;let i=0;const next=()=>{if(tok!==seqTok)return;if(i>=ws.length){done&&done();return}const w=ws[i++];if(au)au.pause();const a=au=new Audio(w.au+slug(w.en)+".mp3");let fin=false;const go=()=>{if(fin)return;fin=true;setTimeout(next,650)};a.onended=go;a.onerror=()=>{try{const u=new SpeechSynthesisUtterance(w.en);u.lang="en-GB";u.rate=.85;u.onend=go;speechSynthesis.speak(u)}catch(e){go()}};a.play().catch(()=>a.onerror())};next()}
 function say(w,slow){seqTok++;if(au){au.pause()}au=new Audio(w.au+slug(w.en)+(slow?"-slow":"")+".mp3");au.play().catch(()=>{try{const u=new SpeechSynthesisUtterance(w.en);u.lang="en-GB";u.rate=slow?.5:.85;speechSynthesis.speak(u)}catch(e){}})}
 const vis=w=>w.img?`<img class="im" src="${w.img}" alt="">`:w.col?`<div class="sw" style="background:${w.col}"></div>`:w.em?`<div class="nm emo" role="img" aria-label="${w.en}">${w.em}</div>`:`<div class="nm">${w.num}</div>`;
@@ -126,7 +128,7 @@ const STEPS=[
  {id:"listen",ic:"🔊",eu:"Entzun eta aukeratu",es:"Escucha y elige",run:s=>listen(s)},
  {id:"meaning",ic:"🇬🇧",eu:"Zer esan nahi du?",es:"¿Qué significa?",run:s=>meaning(s)},
  {id:"pairs",ic:"🧩",eu:"Bikoteak",es:"Parejas",run:s=>pairs(s)},
- {id:"clues",ic:"❓",eu:"Non gaude?",es:"¿Dónde estoy?",run:s=>clues(s),need:s=>!!s.items[0].cl},
+ {id:"clues",ic:"❓",eu:"Asmatu: zer da?",es:"Adivina: ¿qué es?",run:s=>clues(s),need:s=>!!s.items[0].cl},
  {id:"spell",ic:"🔤",eu:"Ordenatu letrak",es:"Ordena las letras",run:s=>spell(s)},
  {id:"gaps",ic:"🪢",eu:"Ahorkatua: osatu hitza",es:"Ahorcado: completa",run:s=>gaps(s)},
  {id:"order",ic:"💬",eu:"Ordenatu esaldia",es:"Ordena la frase",run:s=>order(s),need:s=>!!s.items[0].cl},
@@ -258,7 +260,7 @@ function gaps(s){const P=LP(),items=deal(s,P.n);let i=0,ok=0;
   $("#nx").onclick=()=>{i++;go()}};go()}
 function order(s){const P=LP(),items=deal(s,P.n);let i=0,ok=0;
  const go=()=>{if(i>=items.length)return end(s,ok,items.length,()=>order(s));stopFn=()=>end(s,ok,Math.max(i,1),()=>order(s));const w=items[i],sent=sentOf(w),T=sent.split(" ");
-  view(`${bar(i,items.length)}<div class="card"><div class="pics">${vis(w)}${lv===3?`<span class="plus">&amp;</span>${vis(w.nb)}`:""}</div><div class="tools" style="justify-content:center"><button class="b main" id="p1">🔊 ${bi({eu:"Entzun esaldia",es:"Oír la frase"})}</button></div><p class="note" style="text-align:center">${bi({eu:"Ordenatu hitzak esaldi bat egiteko.",es:"Ordena las palabras para hacer una frase."})}</p><div class="slots" id="sl" style="justify-content:center"></div><div class="keys" id="pl" style="justify-content:center"></div><div class="tools" style="justify-content:center"><button class="b main" id="vf" disabled>✓ ${bi({eu:"Egiaztatu",es:"Comprobar"})}</button><button class="b" id="hn">💡 Pista</button></div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
+  view(`${bar(i,items.length)}<div class="card"><div class="pics">${vis(w)}${lv===3&&w.nb?`<span class="plus">&amp;</span>${vis(w.nb)}`:""}</div><div class="tools" style="justify-content:center"><button class="b main" id="p1">🔊 ${bi({eu:"Entzun esaldia",es:"Oír la frase"})}</button></div><p class="note" style="text-align:center">${bi({eu:"Ordenatu hitzak esaldi bat egiteko.",es:"Ordena las palabras para hacer una frase."})}</p><div class="slots" id="sl" style="justify-content:center"></div><div class="keys" id="pl" style="justify-content:center"></div><div class="tools" style="justify-content:center"><button class="b main" id="vf" disabled>✓ ${bi({eu:"Egiaztatu",es:"Comprobar"})}</button><button class="b" id="hn">💡 Pista</button></div><div class="fb" id="fb"></div><div class="tools"><button class="b" id="nx" disabled>Next &rarr;</button></div></div>`);
   $("#p1").onclick=()=>sayT(sent);if(lv===1)setTimeout(()=>sayT(sent),300);
   builder({word:true,target:T,pool:shuffle(T),solved:(tr,h)=>{if(tr===1&&!h){ok++;window.JM&&JM.xp(2)}fbox(true,`<b>${sent}</b>`);sayT(sent);$("#nx").disabled=false;$("#nx").focus()}});
   $("#nx").onclick=()=>{i++;go()}};go()}

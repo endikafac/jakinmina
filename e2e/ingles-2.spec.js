@@ -107,3 +107,19 @@ test("UC-JM-05 should_play_every_topic_set_with_mixed_questions_and_no_errors", 
   }
   expect(errors).toEqual([]);
 });
+
+test("UC-JM-05 should_offer_clues_and_sentence_order_in_every_set_without_errors", async ({ page }) => {
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await open(page);
+  const n = await page.evaluate(() => SETS.length);
+  const missing = await page.evaluate(() => SETS.filter((s) => !(s.items[0].cl && s.items.every((w) => w.cl && w.sents || s.k === "places"))).map((s) => s.k || s.id));
+  expect(missing).toEqual([]);
+  for (let k = 0; k < n; k++) {
+    for (const step of ["clues", "order"]) {
+      await page.evaluate(([i, st]) => { free(SETS[i], st); }, [k, step]);
+      await expect(page.locator("main").getByText("1/")).toBeVisible();
+    }
+  }
+  expect(errors).toEqual([]);
+});

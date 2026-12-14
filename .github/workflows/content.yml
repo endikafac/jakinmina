@@ -19,8 +19,8 @@ jobs:
           node-version: 24
       - name: Validate vocabulary content (EU/ES/EN, photos, credits, duplicates)
         run: node tools/check-content.mjs
-      - name: Unit tests of the checker
-        run: node --test tools/check-content.test.mjs
+      - name: Unit, integration, mutation, performance, load and security tests
+        run: node --test tools/*.test.mjs
       - name: Rebuild the service worker
         run: node tools/build-sw.mjs
       - name: Fail when sw.js is out of date
