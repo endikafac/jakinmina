@@ -1,3 +1,3 @@
-window.TEXT_FILES=["texts-a.js","texts-b.js","texts-c.js","texts-d.js","texts-e.js","texts-f.js","texts-g.js","texts-h.js","texts-i.js","texts-j.js"];
+window.TEXT_FILES=["texts-a.js","texts-b.js","texts-c.js","texts-d.js","texts-e.js","texts-f.js","texts-g.js","texts-h.js","texts-i.js","texts-j.js","texts-k.js"];
 window.DICT_FILES=["dict-a.js"];
 window.AUDIO_BASE="https://endikafac.github.io/jakinmina-audio-e4/e4/irakurmena/";
