@@ -44,10 +44,12 @@ button.b.main{background:var(--pri);color:#fff}button.b.on{background:var(--pri)
 <main id="app"></main>
 <script src="texts-manifest.js"></script>
 <script>if(window.DICT_FILES)for(const f of window.DICT_FILES)document.write('<script src="'+f+'"></'+'script>')</script>
-<script>for(const f of window.TEXT_FILES)document.write('<script src="'+f+'"><\/script>')</script>
+<script>/* The first two text files load now; the rest load in the background after the page is painted (jmLoadRest). */
+(function(){var F=window.TEXT_FILES||[],E=2;for(var i=0;i<Math.min(E,F.length);i++)document.write('<script src="'+F[i]+'"><\/script>');
+window.jmLoadRest=function(){var i=E;(function nx(){if(i>=F.length)return;var s=document.createElement("script");s.src=F[i++];s.onload=s.onerror=function(){window.jmSyncTexts&&window.jmSyncTexts();nx()};document.head.appendChild(s)})()}})()</script>
 <script>
 "use strict";
-const TEXTS=window.TEXTS||[];
+let TEXTS=window.TEXTS||[];window.jmSyncTexts=()=>{TEXTS=window.TEXTS||TEXTS};addEventListener("load",()=>setTimeout(()=>window.jmLoadRest&&window.jmLoadRest(),400));
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -105,7 +107,7 @@ function dictHard(){redraw=dictHard;stop();window.jmSetTab&&jmSetTab("dict");
  $("#hm").onclick=()=>{stop();home()};
  JM.paperDictation($("#dhbox"),{title:both({eu:"Diktaketa zailak",es:"Dictado difícil"}),items:pool.map(x=>({say:x.s,show:esc(x.s),mean:x.f?"("+esc(x.f)+")":""})),speak:say,pause:12});scrollTo(0,0)}
 /* ---------- screens ---------- */
-function home(){redraw=home;stop();window.jmSetTab&&jmSetTab("home");const n=TEXTS.length,seen=Object.keys(S.seen[L]||{}).length;const r=S.res.filter(x=>x.l===L);const avg=r.length?Math.round(r.reduce((a,x)=>a+x.s/x.n,0)*100/r.length):0;
+function home(){redraw=home;stop();window.jmSetTab&&jmSetTab("home");const n=Math.max(TEXTS.length,window.TEXT_TOTAL||0),seen=Object.keys(S.seen[L]||{}).length;const r=S.res.filter(x=>x.l===L);const avg=r.length?Math.round(r.reduce((a,x)=>a+x.s/x.n,0)*100/r.length):0;
  $("#app").innerHTML=`<div class="card"><h2>${t("pick")}: <span class="note">${both({eu:"testuaren hizkuntza",es:"idioma del texto"})}</span></h2><div class="seg">${Object.keys(VL).map(k=>`<button class="b ${k===L?"main":""}" data-tl="${k}">${VL[k]}</button>`).join("")}</div>
  <div class="stat"><div><b>${n}</b><span>${t("texts")}</span></div><div><b>${seen}/${n}</b><span>${t("read_")}</span></div><div><b>${avg}%</b><span>${t("avg")}</span></div></div>
  <div class="seg" style="margin-top:10px"><b style="flex:1 1 100%">${both({eu:"Luzera:",es:"Longitud:"})}</b>${[["auto",{eu:"Laburrak lehenik",es:"Primero cortos"}],["short",{eu:"Laburrak",es:"Cortos"}],["long",{eu:"Luzeak",es:"Largos"}],["all",{eu:"Denak",es:"Todos"}]].map(([k,o])=>`<button class="b ${k===LEN?"main":""}" data-len="${k}">${both(o)}</button>`).join("")}</div>

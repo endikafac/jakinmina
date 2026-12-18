@@ -5,7 +5,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
+import { syncTextTotals } from "./sync-text-totals.mjs";
 const ROOT = path.resolve(import.meta.dirname, "..");
+syncTextTotals();
 const SKIP_DIRS = new Set([".git", ".github", "node_modules", "tools", "audio", "descargas", "e2e", "test-results", "playwright-report"]);
 const SKIP_FILES = new Set(["sw.js", "README.md", "LAST_SESSION.md", ".gitignore", "package.json", "package-lock.json", "playwright.config.js"]);
 const files = [];

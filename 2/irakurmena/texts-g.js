@@ -117,17 +117,17 @@ en:{title:"The black cherries of Itxassou",text:"Itxassou is a village in Lapurd
 {q:"How are they picked?",o:["One by one","With a big machine","By shaking the tree"],a:0,w:"When the good weather comes, they are picked one by one, with great care."},
 {q:"What is the jam used for?",o:["To make bread","To fill the Basque cake","To make soup"],a:1,w:"That jam goes into the Basque cake."}]}},
 {id:"g10",emoji:"🍫",tag:{eu:"Gastronomia",es:"Gastronomía",en:"Gastronomy"},
-eu:{title:"Baionako txokolatea",text:"Baiona Lapurdiko hiri bat da, itsasoaren ondoan. Txokolateagatik da ospetsua. Dendetan tabletak, bonboiak eta txokolate beroa ikusten dira.\n\nJende askok oparitzat erosten du familiarentzat. Txokolate beroa egun hotzetarako ona da. Usain ona du eta denei gustatzen zaie.",qs:[
+eu:{title:"Baionako txokolatea",text:"Baiona Lapurdiko hiri bat da, itsasotik hurbil. Txokolateagatik da ospetsua. Dendetan tabletak, bonboiak eta txokolate beroa ikusten dira.\n\nJende askok oparitzat erosten du familiarentzat. Txokolate beroa egun hotzetarako ona da. Usain ona du eta denei gustatzen zaie.",qs:[
 {q:"Zerengatik da ospetsua Baiona?",o:["Txokolateagatik","Gaztagatik","Mendiengatik"],a:0,w:"Txokolateagatik da ospetsua."},
-{q:"Non dago Baiona?",o:["Mendi gailur batean","Basoaren erdian","Itsasoaren ondoan"],a:2,w:"Baiona Lapurdiko hiri bat da, itsasoaren ondoan."},
+{q:"Non dago Baiona?",o:["Mendi gailur batean","Basoaren erdian","Itsasotik hurbil"],a:2,w:"Baiona Lapurdiko hiri bat da, itsasotik hurbil."},
 {q:"Zertarako erosten dute askok?",o:["Jolasteko","Oparitzat","Eskolara eramateko"],a:1,w:"Jende askok oparitzat erosten du familiarentzat."}]},
-es:{title:"El chocolate de Bayona",text:"Bayona es una ciudad de Lapurdi, junto al mar. Es famosa por su chocolate. En las tiendas se ven tabletas, bombones y chocolate caliente.\n\nMucha gente lo compra de regalo para la familia. El chocolate caliente es bueno para los días fríos. Huele bien y a todos les gusta.",qs:[
+es:{title:"El chocolate de Bayona",text:"Bayona es una ciudad de Lapurdi, cerca del mar. Es famosa por su chocolate. En las tiendas se ven tabletas, bombones y chocolate caliente.\n\nMucha gente lo compra de regalo para la familia. El chocolate caliente es bueno para los días fríos. Huele bien y a todos les gusta.",qs:[
 {q:"¿Por qué es famosa Bayona?",o:["Por su chocolate","Por su queso","Por sus montañas"],a:0,w:"Es famosa por su chocolate."},
-{q:"¿Dónde está Bayona?",o:["En una cima","En medio del bosque","Junto al mar"],a:2,w:"Bayona es una ciudad de Lapurdi, junto al mar."},
+{q:"¿Dónde está Bayona?",o:["En una cima","En medio del bosque","Cerca del mar"],a:2,w:"Bayona es una ciudad de Lapurdi, cerca del mar."},
 {q:"¿Para qué lo compra mucha gente?",o:["Para jugar","De regalo","Para llevar al colegio"],a:1,w:"Mucha gente lo compra de regalo para la familia."}]},
-en:{title:"Bayonne chocolate",text:"Bayonne is a city in Lapurdi, next to the sea. It is famous for its chocolate. In the shops you can see bars, sweets and hot chocolate.\n\nMany people buy it as a gift for the family. Hot chocolate is good for cold days. It smells nice and everybody likes it.",qs:[
+en:{title:"Bayonne chocolate",text:"Bayonne is a city in Lapurdi, near the sea. It is famous for its chocolate. In the shops you can see bars, sweets and hot chocolate.\n\nMany people buy it as a gift for the family. Hot chocolate is good for cold days. It smells nice and everybody likes it.",qs:[
 {q:"What is Bayonne famous for?",o:["Its chocolate","Its cheese","Its mountains"],a:0,w:"It is famous for its chocolate."},
-{q:"Where is Bayonne?",o:["On a mountain top","In the middle of a forest","Next to the sea"],a:2,w:"Bayonne is a city in Lapurdi, next to the sea."},
+{q:"Where is Bayonne?",o:["On a mountain top","In the middle of a forest","Near the sea"],a:2,w:"Bayonne is a city in Lapurdi, near the sea."},
 {q:"What do many people buy it for?",o:["To play with","As a gift","To take to school"],a:1,w:"Many people buy it as a gift for the family."}]}},
 {id:"g11",emoji:"🌭",tag:{eu:"Gastronomia",es:"Gastronomía",en:"Gastronomy"},
 eu:{title:"Txistorra",text:"Txistorra lukainka fin eta luze bat da, txerrikiarekin egina. Gorria da eta usain oso ona du. Zartaginean erre eta talo beroan jaten da.\n\nJai-egunetan eta azoketan asko saltzen da. Nafarroan eta Euskal Herrian oso ohikoa da.",qs:[
