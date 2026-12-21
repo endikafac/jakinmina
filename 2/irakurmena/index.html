@@ -43,6 +43,7 @@ button.b.main{background:var(--pri);color:#fff}button.b.on{background:var(--pri)
 <header><h1><span class="eu">Irakurmena</span><span class="es">Comprensión lectora</span></h1><p><span class="eu">Irakurri, ulertu eta erantzun.</span><span class="es">Lee, comprende y responde.</span></p></header>
 <main id="app"></main>
 <script src="texts-manifest.js"></script>
+<script src="../../assets/dictword.js"></script>
 <script>if(window.DICT_FILES)for(const f of window.DICT_FILES)document.write('<script src="'+f+'"></'+'script>')</script>
 <script>/* The first two text files load now; the rest load in the background after the page is painted (jmLoadRest). */
 (function(){var F=window.TEXT_FILES||[],E=2;for(var i=0;i<Math.min(E,F.length);i++)document.write('<script src="'+F[i]+'"><\/script>');
@@ -76,6 +77,7 @@ function speak(text,lang){if(!("speechSynthesis"in window))return;speechSynthesi
  for(const p of parts){const u=new SpeechSynthesisUtterance(p.trim());u.lang=v?v.lang:code;if(v)u.voice=v;u.rate=lang==="en"?.88:.95;speechSynthesis.speak(u)}}
 let cur=null;
 function ttsP(text,slow,lang){return new Promise(res=>{if(!("speechSynthesis"in window))return res();speechSynthesis.cancel();const vs=speechSynthesis.getVoices();const code=TTSL[lang];let v=vs.find(x=>x.lang.replace("_","-")===code)||vs.find(x=>x.lang.toLowerCase().startsWith(code.slice(0,2)));if(!v&&lang==="eu")v=vs.find(x=>x.lang.toLowerCase().startsWith("es"));const u=new SpeechSynthesisUtterance(text);u.lang=v?v.lang:code;if(v)u.voice=v;u.rate=slow?.6:(lang==="en"?.85:.9);u.onend=res;u.onerror=res;speechSynthesis.speak(u)})}
+function ttsRate(text,rate,lang){return new Promise(res=>{if(!("speechSynthesis"in window))return res();speechSynthesis.cancel();const vs=speechSynthesis.getVoices();const code=TTSL[lang];let v=vs.find(x=>x.lang.replace("_","-")===code)||vs.find(x=>x.lang.toLowerCase().startsWith(code.slice(0,2)));if(!v&&lang==="eu")v=vs.find(x=>x.lang.toLowerCase().startsWith("es"));const u=new SpeechSynthesisUtterance(text);u.lang=v?v.lang:code;if(v)u.voice=v;u.rate=rate;u.onend=res;u.onerror=res;speechSynthesis.speak(u)})}
 const stop=()=>{if(cur){cur.onerror=null;cur.pause();cur=null}if("speechSynthesis"in window)speechSynthesis.cancel()};
 // recorded audio first (audio/<lang>/<id>.mp3), browser voice as fallback
 function play(x,title,text){stop();const a=new Audio(abf(x.id)+"audio/"+L+"/"+x.id+".mp3");cur=a;a.onerror=()=>speak(title+". "+text,L);a.play().catch(()=>speak(title+". "+text,L))}
@@ -87,11 +89,12 @@ function dictation(x){redraw=()=>dictation(x);window.jmSetTab&&jmSetTab("dict");
  const run=rate=>{stop();const au=new Audio(abf(x.id)+"audio/"+L+"/d-"+x.id+".mp3");au.playbackRate=rate;au.preservesPitch=true;cur=au;au.onerror=()=>ttsP(full,rate<1,L);au.play().catch(()=>ttsP(full,rate<1,L))};
  $("#app").innerHTML=`<div class="card"><span class="tag">&#9997;&#65039; ${both({eu:"Diktaketa",es:"Dictado"})}</span><h2>${both({eu:"Entzun eta idatzi koadernoan",es:"Escucha y escribe en tu cuaderno"})}</h2>
  <p class="note">${both({eu:"Entzun testua nahi adina aldiz. Idatzi koadernoan, puntuazioarekin. Gero ikusi testua eta zuzendu.",es:"Escucha el texto las veces que quieras. Escríbelo en el cuaderno, con puntuación. Luego mira el texto y corrígelo."})}</p>
- <div class="tools"><button class="b main" id="d1">&#128266; ${t("listen")}</button><button class="b" id="d2">&#128034; ${both({eu:"Poliki",es:"Despacio"})}</button><button class="b" id="d3">&#9209; ${t("stop")}</button></div>
+ <div class="tools"><button class="b main" id="d1">&#128266; ${t("listen")}</button><button class="b" id="d2">&#128034; ${both({eu:"Poliki",es:"Despacio"})}</button><button class="b" id="d4">&#128012; ${both({eu:"Oso poliki",es:"Muy despacio"})}</button><button class="b" id="d3">&#9209; ${t("stop")}</button>${(YR==="1"||YR==="2")?`<button class="b main" id="dw">&#128034; ${both({eu:"Hitzez hitz",es:"Palabra por palabra"})}</button>`:""}</div><div id="dwbox"></div>
  <div id="dres"></div><div class="tools"><button class="b main" id="dsee">${both({eu:"Idatzi dut: testua ikusi",es:"Ya lo he escrito: ver el texto"})}</button></div></div>
  <p><button class="b" id="hm">${t("home")}</button></p>`;
- $("#d1").onclick=()=>run(1);$("#d2").onclick=()=>run(.7);$("#d3").onclick=stop;$("#hm").onclick=home;
- $("#dsee").onclick=()=>{stop();const n=ss.length;$("#dres").innerHTML=`<hr><div class="txt">${ss.map(s=>"<span>"+esc(s)+"</span>").join(" ")}</div><p><b>${both({eu:"Zenbat esaldi dituzu ondo idatzita?",es:"¿Cuántas frases tienes bien escritas?"})}</b></p><div class="tools">${Array.from({length:n+1},(_,i)=>`<button class="b" data-n="${i}">${i}/${n}</button>`).join("")}</div>`;$("#dsee").style.display="none";
+ $("#d1").onclick=()=>run(1);$("#d2").onclick=()=>run(.7);$("#d4").onclick=()=>run(.5);let wb=null;$("#d3").onclick=()=>{stop();if(wb)wb.destroy()};$("#hm").onclick=()=>{if(wb)wb.destroy();home()};
+ if($("#dw"))$("#dw").onclick=()=>{stop();if(window.JMDW){if(wb)wb.destroy();wb=JMDW.mount($("#dwbox"),{sentences:ss,lang:L,speak:(tx,r)=>ttsRate(tx,r,L),t:(eu,es)=>both({eu,es})});$("#dw").style.display="none"}};
+ $("#dsee").onclick=()=>{stop();if(wb)wb.destroy();const n=ss.length;$("#dres").innerHTML=`<hr><div class="txt">${ss.map(s=>"<span>"+esc(s)+"</span>").join(" ")}</div><p><b>${both({eu:"Zenbat esaldi dituzu ondo idatzita?",es:"¿Cuántas frases tienes bien escritas?"})}</b></p><div class="tools">${Array.from({length:n+1},(_,i)=>`<button class="b" data-n="${i}">${i}/${n}</button>`).join("")}</div>`;$("#dsee").style.display="none";
   $$("[data-n]").forEach(b=>b.onclick=()=>{const g=+b.dataset.n;(S.dseen[L]=S.dseen[L]||{})[x.id]=1;save();if(window.JM){JM.xp(g*2);if(g===n)JM.celebrate()}
    $("#dres").innerHTML=`<p class="stars">${g===n?"&#11088;&#11088;&#11088;":g>=n/2?"&#11088;":"&#128170;"}</p><p>${both(g===n?{eu:"Bikain! Akatsik gabe.",es:"¡Genial! Sin fallos."}:{eu:"Ondo ari zara. Akatsak berrikusi eta berriro saiatu!",es:"Vas bien. ¡Revisa los fallos y repite!"})}</p><div class="tools"><button class="b main" id="dnx">&#9997;&#65039; ${both({eu:"Beste diktaketa bat",es:"Otro dictado"})}</button><button class="b" id="dh">${t("home")}</button></div>`;$("#dnx").onclick=pickDict;$("#dh").onclick=home})};scrollTo(0,0)}
 /* ---------- hard sentences dictation (dict-*.js, window.DICT = [{id,l,s,f}]) ---------- */
