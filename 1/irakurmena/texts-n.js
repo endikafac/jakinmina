@@ -741,15 +741,15 @@ en:{title:"Orange juice",text:"To make juice, we cut the orange in half. We sque
 {q:"What do we do next?",o:["Peel it","Throw it away","Squeeze it"],a:2,w:"We squeeze it."},
 {q:"When is it best to drink it?",o:["Straight away","Next week","Never"],a:0,w:"It is best to drink it straight away."}]}},
 {id:"n58",emoji:"🍫",tag:{"eu":"Janaria","es":"Comida","en":"Food"},
-eu:{title:"Askaria",text:"Bostetan, Jonek askaria hartzen du. Ogi puska bat txokolatearekin eta fruta bat jaten ditu. Esne baso bat edaten du. Gero parkera joaten da jolastera.",qs:[
+eu:{title:"Jonek askaria egiten du",text:"Bostetan, Jonek askaria hartzen du. Ogi puska bat txokolatearekin eta fruta bat jaten ditu. Esne baso bat edaten du. Gero parkera joaten da jolastera.",qs:[
 {q:"Zer ordutan hartzen du askaria?",o:["Bostetan","Zortzietan","Hamabietan"],a:0,w:"Bostetan, Jonek askaria hartzen du."},
 {q:"Zer edaten du?",o:["Zukua","Esne baso bat","Ura"],a:1,w:"Esne baso bat edaten du."},
 {q:"Nora joaten da gero?",o:["Ohera","Eskolara","Parkera"],a:2,w:"Gero parkera joaten da jolastera."}]},
-es:{title:"La merienda",text:"A las cinco, Jon merienda. Come un trozo de pan con chocolate y una fruta. Bebe un vaso de leche. Luego va al parque a jugar.",qs:[
+es:{title:"Jon merienda",text:"A las cinco, Jon merienda. Come un trozo de pan con chocolate y una fruta. Bebe un vaso de leche. Luego va al parque a jugar.",qs:[
 {q:"¿A qué hora merienda Jon?",o:["A las cinco","A las ocho","A las doce"],a:0,w:"A las cinco, Jon merienda."},
 {q:"¿Qué bebe?",o:["Zumo","Un vaso de leche","Agua"],a:1,w:"Bebe un vaso de leche."},
 {q:"¿Adónde va luego?",o:["A la cama","Al cole","Al parque"],a:2,w:"Luego va al parque a jugar."}]},
-en:{title:"Snack time",text:"At five o'clock, Jon has his snack. He eats a piece of bread with chocolate and a piece of fruit. He drinks a glass of milk. Then he goes to the park to play.",qs:[
+en:{title:"Jon has a snack",text:"At five o'clock, Jon has his snack. He eats a piece of bread with chocolate and a piece of fruit. He drinks a glass of milk. Then he goes to the park to play.",qs:[
 {q:"What time does Jon have his snack?",o:["At five","At eight","At twelve"],a:0,w:"At five o'clock, Jon has his snack."},
 {q:"What does he drink?",o:["Juice","A glass of milk","Water"],a:1,w:"He drinks a glass of milk."},
 {q:"Where does he go afterwards?",o:["To bed","To school","To the park"],a:2,w:"Then he goes to the park to play."}]}},
@@ -884,15 +884,15 @@ en:{title:"The brain",text:"The brain is inside the head. It sends orders to the
 {q:"What does it send to the body?",o:["Orders","Food","Water"],a:0,w:"It sends orders to the whole body."},
 {q:"What do we need to do to look after it?",o:["Sleep little","Sleep well","Not eat"],a:1,w:"To look after it, we need to sleep well."}]}},
 {id:"n69",emoji:"🤧",tag:{"eu":"Gorputza","es":"El cuerpo","en":"Body"},
-eu:{title:"Doministikua",text:"Atxu! Mikelek doministiku egiten du. Doministikuak sudurreko hautsa kanpora ateratzen du. Airea oso azkar ateratzen da. Horregatik ukondoarekin edo musu-zapiarekin estali behar da.",qs:[
+eu:{title:"Mikelek doministiku egiten du",text:"Atxu! Mikelek doministiku egiten du. Doministikuak sudurreko hautsa kanpora ateratzen du. Airea oso azkar ateratzen da. Horregatik ukondoarekin edo musu-zapiarekin estali behar da.",qs:[
 {q:"Zer ateratzen du doministikuak?",o:["Sudurreko hautsa","Hortzak","Esnea"],a:0,w:"Doministikuak sudurreko hautsa kanpora ateratzen du."},
 {q:"Nola ateratzen da airea?",o:["Oso poliki","Oso azkar","Ez da ateratzen"],a:1,w:"Airea oso azkar ateratzen da."},
 {q:"Zerekin estali behar da?",o:["Eskuarekin, ukitu gabe","Ezertan ez","Ukondoarekin edo musu-zapiarekin"],a:2,w:"Ukondoarekin edo musu-zapiarekin estali behar da."}]},
-es:{title:"Estornudar",text:"¡Achís! Mikel estornuda. El estornudo saca fuera el polvo de la nariz. El aire sale muy rápido. Por eso hay que taparse con el codo o con un pañuelo.",qs:[
+es:{title:"Mikel estornuda",text:"¡Achís! Mikel estornuda. El estornudo saca fuera el polvo de la nariz. El aire sale muy rápido. Por eso hay que taparse con el codo o con un pañuelo.",qs:[
 {q:"¿Qué saca fuera el estornudo?",o:["El polvo de la nariz","Los dientes","La leche"],a:0,w:"El estornudo saca fuera el polvo de la nariz."},
 {q:"¿Cómo sale el aire?",o:["Muy despacio","Muy rápido","No sale"],a:1,w:"El aire sale muy rápido."},
 {q:"¿Con qué hay que taparse?",o:["Con la mano, sin lavarla","Con nada","Con el codo o con un pañuelo"],a:2,w:"Hay que taparse con el codo o con un pañuelo."}]},
-en:{title:"Sneezing",text:"Atchoo! Mikel sneezes. A sneeze pushes the dust out of the nose. The air comes out very fast. That is why we cover it with our elbow or a tissue.",qs:[
+en:{title:"Mikel sneezes",text:"Atchoo! Mikel sneezes. A sneeze pushes the dust out of the nose. The air comes out very fast. That is why we cover it with our elbow or a tissue.",qs:[
 {q:"What does a sneeze push out?",o:["The dust from the nose","The teeth","The milk"],a:0,w:"A sneeze pushes the dust out of the nose."},
 {q:"How does the air come out?",o:["Very slowly","Very fast","It does not come out"],a:1,w:"The air comes out very fast."},
 {q:"What do we cover it with?",o:["Our hand, not washed","Nothing","Our elbow or a tissue"],a:2,w:"We cover it with our elbow or a tissue."}]}},
