@@ -14,7 +14,7 @@ async function openDictation(page, course) {
   await page.locator("#dk").click();
 }
 
-for (const course of ["1", "2"]) {
+for (const course of ["1", "2", "3"]) {
   test(`UC-JM-09 should_say_one_word_at_a_time_very_slowly_and_never_show_it_when_course_${course}`, async ({ page }) => {
     const errors = [];
     page.on("pageerror", (e) => errors.push(e.message));
@@ -51,11 +51,6 @@ test("UC-JM-09 should_go_on_by_itself_when_automatic_is_on", async ({ page }) =>
   const n = await page.evaluate(() => window.__said.length);
   await page.waitForTimeout(600);
   expect(await page.evaluate(() => window.__said.length)).toBe(n);
-});
-
-test("UC-JM-09 should_not_offer_it_in_course_3", async ({ page }) => {
-  await openDictation(page, "3");
-  await expect(page.locator("#dw")).toHaveCount(0);
 });
 
 test("UC-JM-09 should_stay_inside_320px_and_keep_44px_buttons", async ({ page }) => {
