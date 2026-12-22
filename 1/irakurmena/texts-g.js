@@ -307,20 +307,6 @@ en:{title:"The echo",text:"On the mountain we shout and our voice comes back.\n\
 {q:"What comes back?",o:["The sun","Our voice","The wind"],a:1,w:"Our voice comes back."},
 {q:"What is this called?",o:["Lightning","Wind","An echo"],a:2,w:"This is called an echo."}]}
 },
-{id:"g23",emoji:"🥖",tag:{eu:"Lanbideak",es:"Oficios",en:"Jobs"},
-eu:{title:"Okina",text:"Okina goizean goiz jaikitzen da. Ogia egiten du labean.\n\nOgiak usain ona du eta beroa dago. Jendea okindegira doa ogia erostera. Ogi freskoa oso goxoa da.",qs:[
-{q:"Noiz jaikitzen da okina?",o:["Arratsaldean","Goizean goiz","Eguerdian"],a:1,w:"Goizean goiz jaikitzen da."},
-{q:"Non egiten du ogia okinak?",o:["Hozkailuan","Ur azpian","Labean"],a:2,w:"Ogia egiten du labean."},
-{q:"Nora doa jendea ogia erostera?",o:["Okindegira","Liburutegira","Medikuarenera"],a:0,w:"Jendea okindegira doa."}]},
-es:{title:"El panadero",text:"El panadero se levanta muy temprano. Hace el pan en el horno.\n\nEl pan huele bien y está caliente. La gente va a la panadería a comprar pan. El pan fresco está muy rico.",qs:[
-{q:"¿Cuándo se levanta el panadero?",o:["Por la tarde","Muy temprano","A mediodía"],a:1,w:"Se levanta muy temprano."},
-{q:"¿Dónde hace el pan?",o:["En la nevera","Bajo el agua","En el horno"],a:2,w:"Hace el pan en el horno."},
-{q:"¿Adónde va la gente a comprar pan?",o:["A la panadería","A la biblioteca","Al médico"],a:0,w:"La gente va a la panadería."}]},
-en:{title:"The baker",text:"The baker gets up very early. He makes bread in the oven.\n\nThe bread smells good and is warm. People go to the bakery to buy bread. Fresh bread is very tasty.",qs:[
-{q:"When does the baker get up?",o:["In the afternoon","Very early","At noon"],a:1,w:"He gets up very early."},
-{q:"Where does he make the bread?",o:["In the fridge","Under water","In the oven"],a:2,w:"He makes bread in the oven."},
-{q:"Where do people go to buy bread?",o:["To the bakery","To the library","To the doctor"],a:0,w:"People go to the bakery."}]}
-},
 {id:"g24",emoji:"🏛️",tag:{eu:"Herria",es:"Pueblo",en:"Town"},
 eu:{title:"Plaza",text:"Herriko plazan jende asko elkartzen da. Haurrek korrika egiten dute eta jolasten dute.\n\nAdinekoak bankuan eserita hitz egiten ari dira. Batzuetan plazan jaiak egiten dira. Haurrak plazan pozik daude.",qs:[
 {q:"Non elkartzen da jende asko?",o:["Mendian","Itsasoan","Plazan"],a:2,w:"Herriko plazan elkartzen da."},
