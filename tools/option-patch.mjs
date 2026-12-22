@@ -54,12 +54,12 @@ function apply(course, files) {
   const manifest = fs.readFileSync(path.join(dir, "texts-manifest.js"), "utf8"), fl = [...manifest.matchAll(/"(texts-[a-z0-9]+\.js)"/g)].map((m) => m[1]);
   const src = new Map(fl.map((f) => [f, fs.readFileSync(path.join(dir, f), "utf8")])); let done = 0;
   for (const p of patch) {
-    const f = fl.find((x) => src.get(x).includes(`{id:"${p.id}",`)); if (!f) throw new Error("no source for " + p.id);
-    let s = src.get(f); const i = s.indexOf(`{id:"${p.id}",`), j = s.indexOf('\n{id:"', i + 5), end = j < 0 ? s.length : j; let block = s.slice(i, end);
+    const idm = [`{id:"${p.id}",`, `{"id":"${p.id}",`], f = fl.find((x) => idm.some((m) => src.get(x).includes(m))); if (!f) throw new Error("no source for " + p.id);
+    let s = src.get(f); const jq = !s.includes(idm[0]), i = s.indexOf(jq ? idm[1] : idm[0]), j = s.indexOf(jq ? '\n{"id":"' : '\n{id:"', i + 5), end = j < 0 ? s.length : j; let block = s.slice(i, end);
     for (const l of LANGS) {
-      const q = before.find((t) => t.id === p.id)[l].qs[p.qi], key = `{q:${JSON.stringify(q.q)},o:`;
+      const q = before.find((t) => t.id === p.id)[l].qs[p.qi], key = jq ? `{"q":${JSON.stringify(q.q)},"o":` : `{q:${JSON.stringify(q.q)},o:`;
       const k = block.indexOf(key); if (k < 0) throw new Error(`question not found ${p.id} ${l} q${p.qi}`);
-      const a = k + key.length, e = block.indexOf("],a:", a) + 1; if (e <= a) throw new Error("bad option array " + p.id);
+      const a = k + key.length, e = block.indexOf(jq ? '],"a":' : "],a:", a) + 1; if (e <= a) throw new Error("bad option array " + p.id);
       block = block.slice(0, a) + JSON.stringify(p[l]) + block.slice(e); done++;
     }
     src.set(f, s.slice(0, i) + block + s.slice(end));
