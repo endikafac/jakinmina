@@ -5,7 +5,7 @@ import fs from "node:fs";
 import vm from "node:vm";
 // the package is ESM, so load the browser script into a sandbox (as texts-lib.mjs does)
 const sb = {}; sb.self = sb; vm.createContext(sb);
-vm.runInContext(fs.readFileSync(new URL("../assets/dictword.js", import.meta.url), "utf8"), sb);
+vm.runInContext(fs.readFileSync(new URL("../assets/dictword.js", import.meta.url), "utf8"), sb, { filename: new URL("../assets/dictword.js", import.meta.url).href });
 const J = (x) => JSON.parse(JSON.stringify(x)); // plain objects of this realm for deepEqual
 const D = { ...sb.JMDW, tokens: (...a) => J(sb.JMDW.tokens(...a)), RATES: J(sb.JMDW.RATES), PAUSES: J(sb.JMDW.PAUSES) };
 

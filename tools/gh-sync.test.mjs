@@ -5,10 +5,11 @@ import assert from "node:assert"; // loose deepEqual: objects come from another 
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
+import { pathToFileURL } from "node:url";
 
 const file = path.resolve(import.meta.dirname, "../assets/gh-sync.js");
 const ctx = { module: { exports: {} }, URL };
-vm.runInNewContext(fs.readFileSync(file, "utf8"), ctx);
+vm.runInNewContext(fs.readFileSync(file, "utf8"), ctx, { filename: pathToFileURL(file).href });
 const S = ctx.module.exports;
 const mem = (init = {}) => { const m = new Map(Object.entries(init)); return { getItem: (k) => (m.has(k) ? m.get(k) : null), setItem: (k, v) => { m.set(k, String(v)); }, removeItem: (k) => m.delete(k), m }; };
 const merged = (keys, at = 1234) => ({ type: "gh-sync:merged", v: 1, keys, at });

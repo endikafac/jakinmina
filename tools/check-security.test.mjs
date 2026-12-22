@@ -35,3 +35,19 @@ test("should_not_evaluate_strings_as_code", () => {
   const bad = text.filter((f) => /[\s;(]eval\(|new Function\(/.test(fs.readFileSync(f, "utf8")) && !/tools[\\/]/.test(f)).map((f) => path.relative(root, f));
   assert.deepEqual(bad, []);
 });
+
+// GitHub Pages cannot send headers, so every page carries its policy in a <meta> (UC-JM-SEC-01, docs/security.md).
+test("should_set_a_content_security_policy_on_every_page_and_never_allow_eval_or_wildcards", () => {
+  const bad = [];
+  for (const f of all.filter((f) => f.endsWith(".html"))) {
+    const m = /<meta http-equiv="Content-Security-Policy" content="([^"]*)"/.exec(fs.readFileSync(f, "utf8"));
+    const rel = path.relative(root, f);
+    if (!m) { bad.push(rel + " has no CSP"); continue; }
+    const p = Object.fromEntries(m[1].split(";").map((x) => x.trim()).filter(Boolean).map((x) => { const [k, ...v] = x.split(/\s+/); return [k, v]; }));
+    if (!p["object-src"] || p["object-src"].join() !== "'none'") bad.push(rel + " object-src");
+    if (!p["base-uri"] || p["base-uri"].join() !== "'self'") bad.push(rel + " base-uri");
+    if (!p["default-src"] || p["default-src"].join() !== "'self'") bad.push(rel + " default-src");
+    for (const [k, v] of Object.entries(p)) if (v.includes("*") || v.includes("'unsafe-eval'") || v.includes("http:") ) bad.push(`${rel} ${k} too open`);
+  }
+  assert.deepEqual(bad, []);
+});
