@@ -5,7 +5,7 @@ Ids inside the per-course lists are approximate (search by topic or title). Writ
 
 ## General notes
 
-- Distractors of many questions were lengthened so that the correct option is not the longest. In `b2/texts-p.js` about half of the flagged questions were padded automatically with a short hedging phrase (ES "en la mayoría de los casos", "según algunos autores", "hoy en día", "con el paso del tiempo"; EU "kasu gehienetan", "zenbait egileren arabera", "gaur egun", "denborarekin"; EN "in most cases", "according to some authors", "these days", "over time"). Some of those wrong options read a little oddly and should be tidied by hand.
+- Distractors of many questions were lengthened so that the correct option is not the longest. In `b2/texts-p.js` the distractors were rewritten by hand with specific, plausible content (no recurring filler phrases).
 - Harder texts of b1 (q15..q20, about 275 to 335 Spanish words) and b2 (p13..p20, about 290 to 350) are below the top of their word band (450 / 500).
 - Basque numerals in dates and thousands use the dot (10.900); please confirm the style you want.
 
