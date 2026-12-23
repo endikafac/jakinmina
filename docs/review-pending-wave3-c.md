@@ -54,3 +54,36 @@ General: sentences were kept simple, but several long compound sentences and som
 - Option length: the correct option is the single longest in 20 % to 30 % and the single shortest in 20 % to 30 % of the questions, per language and course, measured by script; wrong options were written by hand.
 - The marked answers were checked by the repo test `check-keys` and by comparing every marked option with its evidence quote for e3 and e4 (spot checks) and for all of b1 and b2.
 - The "w" evidence quotes must appear literally in each language's text (checked by script, with " ... " joining fragments).
+
+## b1 bb7-bb20
+
+Basque doubts (euskara batua) to check by a speaker:
+- bb7: "itsu bikoitza" for "double blind" (alternative: "bi aldeko itsu"); "nozebo-efektua"; "baimen informatua".
+- bb8: "zibererasoa" (alternative "ziberjazarpena"); "protokoloak" in the school sense.
+- bb9: "Kessler sindromea"; "espazio-zaborra"; "kate-erreakzioan".
+- bb10: "gutxieneko zerbitzuak" (minimum services); "greba-eskubidea"; "izapide" in the option text of bb17 is separate.
+- bb11: "sistema maioritarioa / proportzionala", "barruti" for district, "eserleku" for seat; "D'Hondt izeneko formula".
+- bb12: "hesi bizi" for hedgerow; "baso-loreen ertzak" for margins of wild flowers; "varroa akaroa"; "polen-ale".
+- bb13: "zuritzea" for coral bleaching; "polipoak"; "sinbiosi"; "berotegi-efektuko gasen isuriak".
+- bb14: "borondate askea" (free will); "bateragarritasuna" for compatibilism; "determinismoa"; "behartze" for coercion; "kanpoko behartzea".
+- bb15: "plataformen ekonomia", "rider legea", "banatzaile" for courier, "kaleratze-kalte-ordainak" for severance pay, "autonomo" for self-employed, "lan prekarioak".
+- bb16: "egile-eskubideak"; "adimen artifizial sortzailea"; "testu- eta datu-meatzaritza"; "patroiak ikasi" for "learn patterns".
+- bb17: "gorputzaren dismorfia"; "edertasun-kanonak"; "baimen informatua ... ez da izapide hutsa"; "banalizatu".
+- bb18: "oinarrizko errenta unibertsala"; "kolpea leundu" (cushion the blow); "mendeko pertsonak" for dependent people.
+- bb19: "Espainia hustua"; "banda zabaleko internet"; "zirkulu zoro"; "desoreka" (imbalance).
+- bb20: "ikastola", "euskaltegi", "Gernikako Estatutua", "erabilera normalizatzeko lege bat", "berreskuratzea" vs "biziberritzea" (the second may sound more natural).
+
+Facts to double check (all stated in rounded or hedged form):
+- bb7: open-label placebo studies are presented as "some studies suggest ... still debated"; no figures given.
+- bb9: "millions of small pieces and tens of thousands of tracked objects", 7 to 8 km/s in low orbit, Kessler 1978 (Kessler and Cour-Palais), ISS has dodged debris several times.
+- bb10: Haymarket (Chicago) 1886 and 1 May; Spanish Constitution recognises the right to strike.
+- bb11: UK first-past-the-post, Spain proportional by province with D'Hondt.
+- bb12: "more than twenty thousand bee species"; varroa mite; "a part of the food depends to some degree on pollinators" (no percentage given).
+- bb13: reefs "less than one per cent of the seabed"; Great Barrier Reef "visible even from space" (commonly stated, hedged by "even").
+- bb14: Libet 1980s, brain signal "a few hundred milliseconds" before reported decision; the critique is stated as "many experts criticise".
+- bb15: Supreme Court ruling of 2020 on a delivery courier and the 2021 rider law (presumption of employment and information on algorithms).
+- bb16: EU text and data mining exception with opt-out; US Copyright Office refusing protection for images generated only with a prompt (2023 guidance and decisions); case law described only as "several cases".
+- bb17: general medical-ethics points, no statistics; "age of majority or parental consent in many countries".
+- bb18: Finland pilot (two years, unemployed group); results summarised in general terms (well-being up, no mass withdrawal from work).
+- bb19: mechanisation and migration to cities mid 20th century; no population figures given.
+- bb20: Statute of Gernika 1979, 1982 normalisation law, ikastolas from the 1960s, euskara batua proposed in the 1960s; "families contributed money and teachers were paid very little" is general and not sourced to a figure; Navarre and the French Basque Country only mentioned as "different scope".
