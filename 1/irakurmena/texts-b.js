@@ -42,15 +42,15 @@ en:{title:"At the market",text:"On Saturday I go to the market with my mum. At t
 eu:{title:"Ilargia",text:"Ilargia zeruan dago. Gauean ondo ikusten dugu. Ilargiak ez du argirik egiten. Eguzkiaren argia islatzen du, eta horregatik distiratzen du. Batzuetan borobila da eta beste batzuetan mehea.",qs:[
 {q:"Non dago ilargia?",o:["Itsasoan","Lurrean","Zeruan"],a:2,w:"Ilargia zeruan dago."},
 {q:"Zergatik distiratzen du ilargiak?",o:["Eguzkiaren argia islatzen duelako","Lanpara bat duelako","Hotz dagoelako"],a:0,w:"Eguzkiaren argia islatzen du, eta horregatik distiratzen du."},
-{q:"Nolakoa izan daiteke ilargia?",o:["Karratua","Borobila edo mehea","Berdea"],a:1,w:"Batzuetan borobila da eta beste batzuetan mehea."}]},
+{q:"Nolakoa izan daiteke ilargia?",o:["Karratua eta grisa","Borobila edo mehea","Berdea belarra bezala"],a:1,w:"Batzuetan borobila da eta beste batzuetan mehea."}]},
 es:{title:"La luna",text:"La luna está en el cielo. De noche la vemos bien. La luna no hace luz. Refleja la luz del Sol, y por eso brilla. A veces es redonda y otras veces es delgada.",qs:[
 {q:"¿Dónde está la luna?",o:["En el mar","En la tierra","En el cielo"],a:2,w:"La luna está en el cielo."},
 {q:"¿Por qué brilla la luna?",o:["Porque refleja la luz del Sol","Porque tiene una lámpara","Porque hace frío"],a:0,w:"Refleja la luz del Sol, y por eso brilla."},
-{q:"¿Cómo puede ser la luna?",o:["Cuadrada","Redonda o delgada","Verde"],a:1,w:"A veces es redonda y otras veces es delgada."}]},
+{q:"¿Cómo puede ser la luna?",o:["Cuadrada como una caja","Redonda o delgada","Verde como la hierba"],a:1,w:"A veces es redonda y otras veces es delgada."}]},
 en:{title:"The moon",text:"The moon is in the sky. We see it well at night. The moon does not make light. It reflects the light of the Sun, and that is why it shines. Sometimes it is round and sometimes it is thin.",qs:[
 {q:"Where is the moon?",o:["In the sea","On the ground","In the sky"],a:2,w:"The moon is in the sky."},
 {q:"Why does the moon shine?",o:["It reflects the light of the Sun","It has a lamp","It is cold"],a:0,w:"It reflects the light of the Sun, and that is why it shines."},
-{q:"What can the moon look like?",o:["Square","Round or thin","Green"],a:1,w:"Sometimes it is round and sometimes it is thin."}]}},
+{q:"What can the moon look like?",o:["Square and grey","Round or thin","Green like grass"],a:1,w:"Sometimes it is round and sometimes it is thin."}]}},
 {id:"b5",emoji:"🪁",tag:{eu:"Eguraldia",es:"El tiempo",en:"Weather"},
 eu:{title:"Haizea eta kometa",text:"Gaur haize handia dago. Jon kalera ateratzen da kometa batekin. Kometa zeruan gora doa. Oso altu doa! Jonek hariari tinko heltzen dio. Haizerik gabe kometak ezin du hegan egin.",qs:[
 {q:"Zer eguraldi dago gaur?",o:["Elurra","Haize handia","Eguzki handia"],a:1,w:"Gaur haize handia dago."},
@@ -185,15 +185,15 @@ en:{title:"Saint Agatha's Eve",text:"On 4 February it is Saint Agatha's Eve. Chi
 eu:{title:"Donostiako danborrada",text:"Urtarrilaren 20an Donostian danborrada egiten da. Jendeak danborrak jotzen ditu kalean. Jende askok sukaldari edo soldadu jantzita ateratzen da. Haurrek ere atera dezakete. Soinu handia da, baina oso ederra.",qs:[
 {q:"Zer jotzen du jendeak?",o:["Gitarrak","Danborrak","Pianoak"],a:1,w:"Jendeak danborrak jotzen ditu kalean."},
 {q:"Non egiten da danborrada?",o:["Donostian","Bilbon","Gasteizen"],a:0,w:"Urtarrilaren 20an Donostian danborrada egiten da."},
-{q:"Nola janzten dira askotan?",o:["Piratak bezala","Eskiatzaile bezala","Sukaldari edo soldadu bezala"],a:2,w:"Jende askok sukaldari edo soldadu jantzita ateratzen da."}]},
+{q:"Nola janzten dira askotan?",o:["Pirata edo suhiltzaile bezala","Eskiatzaile edo pailazo bezala","Sukaldari edo soldadu bezala"],a:2,w:"Jende askok sukaldari edo soldadu jantzita ateratzen da."}]},
 es:{title:"La tamborrada de San Sebastián",text:"El 20 de enero se celebra la tamborrada en San Sebastián. La gente toca tambores por la calle. Mucha gente sale vestida de cocinero o de soldado. Los niños también pueden salir. Es un sonido fuerte, pero muy bonito.",qs:[
 {q:"¿Qué toca la gente?",o:["Guitarras","Tambores","Pianos"],a:1,w:"La gente toca tambores por la calle."},
 {q:"¿Dónde se celebra la tamborrada?",o:["En San Sebastián","En Bilbao","En Vitoria"],a:0,w:"El 20 de enero se celebra la tamborrada en San Sebastián."},
-{q:"¿Cómo se visten muchas personas?",o:["De pirata","De esquiador","De cocinero o de soldado"],a:2,w:"Mucha gente sale vestida de cocinero o de soldado."}]},
+{q:"¿Cómo se visten muchas personas?",o:["De pirata o de bombero","De esquiador o de payaso","De cocinero o de soldado"],a:2,w:"Mucha gente sale vestida de cocinero o de soldado."}]},
 en:{title:"The drum festival in San Sebastian",text:"On 20 January the drum festival takes place in San Sebastian. People play drums in the street. Many people dress up as cooks or soldiers. Children can join in too. The sound is loud, but very beautiful.",qs:[
 {q:"What do people play?",o:["Guitars","Drums","Pianos"],a:1,w:"People play drums in the street."},
 {q:"Where is the drum festival?",o:["In San Sebastian","In Bilbao","In Vitoria"],a:0,w:"On 20 January the drum festival takes place in San Sebastian."},
-{q:"How do many people dress up?",o:["As pirates","As skiers","As cooks or soldiers"],a:2,w:"Many people dress up as cooks or soldiers."}]}},
+{q:"How do many people dress up?",o:["As pirates or firemen","As skiers or clowns","As cooks or soldiers"],a:2,w:"Many people dress up as cooks or soldiers."}]}},
 {id:"b16",emoji:"🧀",tag:{eu:"Baserria",es:"El campo",en:"Country life"},
 eu:{title:"Latxa ardia",text:"Euskal Herriko ardiari latxa esaten zaio. Mendian bizi da eta belarra jaten du. Esne ona ematen du. Esnearekin gazta egiten da, Idiazabalgo gazta bezala. Artzainak zaintzen ditu ardiak.",qs:[
 {q:"Nola deitzen zaio Euskal Herriko ardiari?",o:["Latxa","Pottoka","Txakurra"],a:0,w:"Euskal Herriko ardiari latxa esaten zaio."},
@@ -356,7 +356,7 @@ eu:{title:"Eguzkia",text:"Eguzkia izar bat da. Oso handia eta oso beroa da. Eguz
 {q:"Zer ematen digu Eguzkiak?",o:["Argia eta beroa","Euria eta elurra","Haizea"],a:0,w:"Eguzkiak argia eta beroa ematen digu."},
 {q:"Zergatik ez dugu eguzkira begiratu behar?",o:["Aspergarria delako","Begiak minduko ditu","Urruti dagoelako"],a:1,w:"Eguzkira begiratzeak begiak minduko ditu."}]},
 es:{title:"El Sol",text:"El Sol es una estrella. Es muy grande y muy caliente. El Sol nos da luz y calor. Sin el Sol no habría vida en la Tierra. No debemos mirar al Sol, nos hace daño en los ojos.",qs:[
-{q:"¿Qué es el Sol?",o:["Un planeta","Una estrella","Una nube"],a:1,w:"El Sol es una estrella."},
+{q:"¿Qué es el Sol?",o:["Un planeta","Una estrella","Una nube gris"],a:1,w:"El Sol es una estrella."},
 {q:"¿Qué nos da el Sol?",o:["Luz y calor","Lluvia y nieve","Viento"],a:0,w:"El Sol nos da luz y calor."},
 {q:"¿Por qué no debemos mirar al Sol?",o:["Es aburrido","Nos hace daño en los ojos","Está lejos"],a:1,w:"Mirar al Sol nos hace daño en los ojos."}]},
 en:{title:"The Sun",text:"The Sun is a star. It is very big and very hot. The Sun gives us light and heat. Without the Sun there would be no life on Earth. We must not look at the Sun, it hurts our eyes.",qs:[

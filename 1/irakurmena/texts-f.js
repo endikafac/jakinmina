@@ -113,11 +113,11 @@ en:{title:"Our feet",text:"We run, jump and walk with our feet. Each foot has fi
 },
 {id:"f9",emoji:"🟢",tag:{eu:"Koloreak",es:"Colores",en:"Colours"},
 eu:{title:"Kolore berdea",text:"Belarra berdea da. Hostoak ere berdeak dira udaberrian.\n\nHoria eta urdina nahasten baditugu, berdea lortzen dugu.",qs:[
-{q:"Zer da berdea?",o:["Belarra","Esnea","Ilargia"],a:0,w:"Belarra berdea da."},
+{q:"Zer da berdea?",o:["Belarra","Esne beroa","Ilargi betea"],a:0,w:"Belarra berdea da."},
 {q:"Noiz dira berdeak hostoak?",o:["Neguan","Udaberrian","Gauean"],a:1,w:"Hostoak ere berdeak dira udaberrian."},
 {q:"Zer nahasten dugu berdea lortzeko?",o:["Gorria eta zuria","Beltza eta marroia","Horia eta urdina"],a:2,w:"Horia eta urdina nahasten ditugu."}]},
 es:{title:"El color verde",text:"La hierba es verde. Las hojas también son verdes en primavera.\n\nSi mezclamos amarillo y azul, sale el verde.",qs:[
-{q:"¿Qué es verde?",o:["La hierba","La leche","La luna"],a:0,w:"La hierba es verde."},
+{q:"¿Qué es verde?",o:["La hierba","La sangre","La nieve fría"],a:0,w:"La hierba es verde."},
 {q:"¿Cuándo son verdes las hojas?",o:["En invierno","En primavera","De noche"],a:1,w:"Las hojas son verdes en primavera."},
 {q:"¿Qué mezclamos para hacer verde?",o:["Rojo y blanco","Negro y marrón","Amarillo y azul"],a:2,w:"Mezclamos amarillo y azul."}]},
 en:{title:"The colour green",text:"Grass is green. Leaves are also green in spring.\n\nIf we mix yellow and blue, we get green.",qs:[
@@ -202,7 +202,7 @@ eu:{title:"Traktorea",text:"Traktorea baserriko makina handia da. Gurpil handiak
 {q:"Zer ereiten du gero laborariak?",o:["Harriak","Ura","Hazia"],a:2,w:"Gero, hazia ereiten du."}]},
 es:{title:"El tractor",text:"El tractor es una máquina grande de la granja. Tiene ruedas grandes.\n\nEl agricultor trabaja la tierra con el tractor. Después, siembra la semilla.",qs:[
 {q:"¿Cómo son las ruedas del tractor?",o:["Pequeñas","Grandes","Cuadradas"],a:1,w:"Tiene ruedas grandes."},
-{q:"¿Quién usa el tractor?",o:["El agricultor","El cocinero","El médico"],a:0,w:"El agricultor trabaja la tierra con el tractor."},
+{q:"¿Quién usa el tractor?",o:["El agricultor","El electricista","El peluquero"],a:0,w:"El agricultor trabaja la tierra con el tractor."},
 {q:"¿Qué siembra después el agricultor?",o:["Piedras","Agua","La semilla"],a:2,w:"Después, siembra la semilla."}]},
 en:{title:"The tractor",text:"The tractor is a big farm machine. It has big wheels.\n\nThe farmer works the land with the tractor. Then, he sows the seed.",qs:[
 {q:"What are the tractor's wheels like?",o:["Small","Big","Square"],a:1,w:"It has big wheels."},
@@ -338,15 +338,15 @@ en:{title:"Seeds",text:"We put seeds in the soil. We water them and they need su
 {id:"f25",emoji:"🐒",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Tximinoa",text:"Tximinoa zuhaitzetan bizi da. Besoekin adarretatik zintzilik ibiltzen da.\n\nPlatanoak asko gustatzen zaizkio. Azala kendu eta barruko fruta jaten du.",qs:[
 {q:"Non bizi da tximinoa?",o:["Zuhaitzetan","Ur azpian","Lurpean"],a:0,w:"Tximinoa zuhaitzetan bizi da."},
-{q:"Zer gustatzen zaio tximinoari?",o:["Arraina","Platanoa","Ogia"],a:1,w:"Platanoak asko gustatzen zaizkio."},
+{q:"Zer gustatzen zaio tximinoari?",o:["Galletak","Platanoa","Patatak"],a:1,w:"Platanoak asko gustatzen zaizkio."},
 {q:"Zer kentzen dio platanoari jan aurretik?",o:["Hazia","Hostoa","Azala"],a:2,w:"Azala kendu eta barruko fruta jaten du."}]},
 es:{title:"El mono",text:"El mono vive en los árboles. Con los brazos se cuelga de las ramas.\n\nLe gustan mucho los plátanos. Quita la piel y se come la fruta de dentro.",qs:[
 {q:"¿Dónde vive el mono?",o:["En los árboles","Bajo el agua","Bajo tierra"],a:0,w:"El mono vive en los árboles."},
-{q:"¿Qué le gusta al mono?",o:["El pescado","Los plátanos","El pan"],a:1,w:"Le gustan mucho los plátanos."},
+{q:"¿Qué le gusta al mono?",o:["Las galletas","Los plátanos","Las patatas"],a:1,w:"Le gustan mucho los plátanos."},
 {q:"¿Qué quita al plátano antes de comerlo?",o:["La semilla","La hoja","La piel"],a:2,w:"Quita la piel y se come la fruta."}]},
 en:{title:"The monkey",text:"The monkey lives in trees. It hangs from the branches with its arms.\n\nIt likes bananas very much. It peels the banana and eats the fruit inside.",qs:[
 {q:"Where does the monkey live?",o:["In trees","Under water","Underground"],a:0,w:"The monkey lives in trees."},
-{q:"What does the monkey like?",o:["Fish","Bananas","Bread"],a:1,w:"It likes bananas very much."},
+{q:"What does the monkey like?",o:["Biscuits","Bananas","Potatoes"],a:1,w:"It likes bananas very much."},
 {q:"What does it take off the banana before eating?",o:["The seed","The leaf","The peel"],a:2,w:"It peels the banana and eats the fruit."}]}
 },
 {id:"f26",emoji:"🦢",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},

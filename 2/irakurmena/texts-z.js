@@ -81,15 +81,15 @@ en:{title:"Pintxos",text:"A pintxo is a small bite of food. It is usually a piec
 eu:{title:"Artzain txakurra",text:"Euskal artzain txakurrak ardiak zaintzen ditu mendian. Artzainak txistu egiten du edo hitz batzuk esaten ditu, eta txakurrak ardiak batera biltzen ditu.\n\nTxakur horiek azkarrak eta langileak dira. Ardiak ez dira galtzen, txakurrak ondo zaintzen dituelako. Artzainaren lagunik onena da.",qs:[
 {q:"Zer zaintzen du txakurrak?",o:["Behiak","Ardiak","Oiloak"],a:1,w:"Artzain txakurrak ardiak zaintzen ditu."},
 {q:"Non lan egiten du?",o:["Itsasoan","Hirian","Mendian"],a:2,w:"Mendian lan egiten du."},
-{q:"Nolakoa da txakurra?",o:["Azkarra eta langilea","Alferra","Beldurtia"],a:0,w:"Txakur horiek azkarrak eta langileak dira."}]},
+{q:"Nolakoa da txakurra?",o:["Azkarra eta langilea","Mantsoa eta alferra","Beldurtia eta nekatua"],a:0,w:"Txakur horiek azkarrak eta langileak dira."}]},
 es:{title:"El perro pastor",text:"El perro pastor vasco cuida las ovejas en el monte. El pastor silba o dice unas palabras, y el perro reúne a las ovejas.\n\nEstos perros son rápidos y trabajadores. Las ovejas no se pierden porque el perro las cuida bien. Es el mejor amigo del pastor.",qs:[
 {q:"¿Qué cuida el perro?",o:["Vacas","Ovejas","Gallinas"],a:1,w:"El perro pastor cuida las ovejas."},
 {q:"¿Dónde trabaja?",o:["En el mar","En la ciudad","En el monte"],a:2,w:"Trabaja en el monte."},
-{q:"¿Cómo es el perro?",o:["Rápido y trabajador","Perezoso","Miedoso"],a:0,w:"Estos perros son rápidos y trabajadores."}]},
+{q:"¿Cómo es el perro?",o:["Rápido y trabajador","Lento y muy perezoso","Miedoso y cansado"],a:0,w:"Estos perros son rápidos y trabajadores."}]},
 en:{title:"The shepherd dog",text:"The Basque shepherd dog looks after the sheep on the mountain. The shepherd whistles or says a few words, and the dog gathers the sheep together.\n\nThese dogs are fast and hard-working. The sheep do not get lost because the dog looks after them well. It is the shepherd's best friend.",qs:[
 {q:"What does the dog look after?",o:["Cows","Sheep","Hens"],a:1,w:"The shepherd dog looks after the sheep."},
 {q:"Where does it work?",o:["At sea","In the city","On the mountain"],a:2,w:"It works on the mountain."},
-{q:"What is the dog like?",o:["Fast and hard-working","Lazy","Scared"],a:0,w:"These dogs are fast and hard-working."}]}},
+{q:"What is the dog like?",o:["Fast and hard-working","Slow, lazy and sleepy","Scared and tired"],a:0,w:"These dogs are fast and hard-working."}]}},
 {id:"z8",emoji:"🐴",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Pottokak",text:"Pottokak zaldi txikiak dira. Euskal Herriko mendietan bizi dira, belardietan. Txikiak dira, baina oso indartsuak. Mendi malkartsuetan ondo ibiltzen dira.\n\nPottokak beltzak, marroiak edo kolore nahasikoak izan daitezke. Askotan taldeka ikus ditzakezu mendi-bideetan, belarra jaten.",qs:[
 {q:"Zer dira pottokak?",o:["Behi txikiak","Zaldi txikiak","Ardi handiak"],a:1,w:"Pottokak zaldi txikiak dira."},
@@ -119,15 +119,15 @@ en:{title:"Saint Thomas Day",text:"On 21 December, Saint Thomas Day is celebrate
 {id:"z10",emoji:"🪘",tag:{eu:"Jaiak",es:"Fiestas",en:"Festivals"},
 eu:{title:"Danborrada",text:"Urtarrilaren 20an Donostian San Sebastian eguna da, eta danborrada egiten da. Gauerdian, jende askok danborrak jotzen ditu kalean.\n\nHaur eta heldu askok sukaldari edo soldadu jantzia jartzen dute. Danborrek zarata handia egiten dute, baina giroa oso alaia da. Donostiako jende askok maite du jai hau.",qs:[
 {q:"Zer jotzen dute kalean?",o:["Danborrak","Gitarrak","Pianoak"],a:0,w:"Danborrak jotzen dituzte."},
-{q:"Zein hiritan da danborrada?",o:["Bilbon","Donostian","Gasteizen"],a:1,w:"Donostian egiten da."},
+{q:"Zein hiritan da danborrada?",o:["Bilbo hirian","Donostian","Gasteiz hirian"],a:1,w:"Donostian egiten da."},
 {q:"Nola janzten dira?",o:["Printze bezala","Arrantzale bezala","Sukaldari edo soldadu bezala"],a:2,w:"Sukaldari edo soldadu jantzia jartzen dute."}]},
 es:{title:"La tamborrada",text:"El 20 de enero es el día de San Sebastián en Donostia, y se hace la tamborrada. A medianoche, mucha gente toca tambores en la calle.\n\nMuchos niños y adultos se visten de cocineros o de soldados. Los tambores hacen mucho ruido, pero el ambiente es muy alegre. A mucha gente de Donostia le encanta esta fiesta.",qs:[
 {q:"¿Qué tocan en la calle?",o:["Tambores","Guitarras","Pianos"],a:0,w:"Tocan tambores."},
-{q:"¿En qué ciudad es la tamborrada?",o:["En Bilbao","En San Sebastián","En Vitoria"],a:1,w:"Se hace en San Sebastián."},
+{q:"¿En qué ciudad es la tamborrada?",o:["En la ciudad de Bilbao","En San Sebastián","En la ciudad de Vitoria"],a:1,w:"Se hace en San Sebastián."},
 {q:"¿De qué se visten?",o:["De príncipes","De pescadores","De cocineros o soldados"],a:2,w:"Se visten de cocineros o de soldados."}]},
 en:{title:"The tamborrada",text:"On 20 January it is Saint Sebastian's Day in San Sebastian, and the tamborrada takes place. At midnight, many people play drums in the street.\n\nMany children and adults dress as cooks or soldiers. The drums make a lot of noise, but the mood is very happy. Many people in San Sebastian love this festival.",qs:[
 {q:"What do they play in the street?",o:["Drums","Guitars","Pianos"],a:0,w:"They play drums."},
-{q:"In which city is the tamborrada?",o:["In Bilbao","In San Sebastian","In Vitoria"],a:1,w:"It takes place in San Sebastian."},
+{q:"In which city is the tamborrada?",o:["In the city of Bilbao","In San Sebastian","In the city of Vitoria"],a:1,w:"It takes place in San Sebastian."},
 {q:"How do they dress?",o:["As princes","As fishermen","As cooks or soldiers"],a:2,w:"They dress as cooks or soldiers."}]}},
 {id:"z11",emoji:"⛵",tag:{eu:"Historia",es:"Historia",en:"History"},
 eu:{title:"Juan Sebastian Elkano",text:"Gipuzkoan, Getaria herrian, Juan Sebastian Elkano jaio zen. Marinela zen. Duela bostehun urte baino gehiago, bidaia handi bat egin zuen itsasontzi batean.\n\nHaren taldea munduari buelta ematen lehena izan zen. Hiru urte inguru behar izan zituzten, eta 1522an itzuli ziren. Magallanes bidean hil zen, eta Elkanok itsasontzia gidatu zuen itzuleran.",qs:[
@@ -183,15 +183,15 @@ en:{title:"La Concha Bay",text:"In San Sebastian there is La Concha beach. The b
 {q:"In which city is La Concha?",o:["In Bilbao","In Vitoria","In San Sebastian"],a:2,w:"La Concha is in San Sebastian."}]}},
 {id:"z15",emoji:"🧢",tag:{eu:"Euskal kultura",es:"Cultura vasca",en:"Basque culture"},
 eu:{title:"Txapela",text:"Txapela buruan jartzen den kapela laua eta biribila da. Normalean beltza izaten da, baina beste koloreak ere badaude. Euskal Herrian denbora luzez asko erabili da.\n\nGaur egun, txapela sari bat ere bada. Bertsolari txapeldunari txapela ematen diote. Horregatik, txapeldun hitzak txapela du barruan.",qs:[
-{q:"Non jartzen da txapela?",o:["Oinetan","Buruan","Eskuan"],a:1,w:"Txapela buruan jartzen da."},
+{q:"Non jartzen da txapela?",o:["Oin bietan","Buruan","Esku batean"],a:1,w:"Txapela buruan jartzen da."},
 {q:"Zein kolore izaten du normalean?",o:["Beltza","Gorria","Berdea"],a:0,w:"Normalean beltza izaten da."},
 {q:"Nori ematen diote txapela sari bezala?",o:["Sukaldariari","Medikuari","Bertsolari txapeldunari"],a:2,w:"Bertsolari txapeldunari ematen diote."}]},
 es:{title:"La txapela",text:"La txapela es un gorro plano y redondo que se pone en la cabeza. Normalmente es negra, pero también hay de otros colores. En el País Vasco se ha usado mucho durante mucho tiempo.\n\nHoy la txapela también es un premio. Se la dan al bertsolari campeón. Por eso la palabra txapeldun (campeón) lleva dentro la palabra txapela.",qs:[
-{q:"¿Dónde se pone la txapela?",o:["En los pies","En la cabeza","En la mano"],a:1,w:"La txapela se pone en la cabeza."},
+{q:"¿Dónde se pone la txapela?",o:["En los dos pies","En la cabeza","En la mano derecha"],a:1,w:"La txapela se pone en la cabeza."},
 {q:"¿De qué color suele ser?",o:["Negra","Roja","Verde"],a:0,w:"Normalmente es negra."},
 {q:"¿A quién se la dan como premio?",o:["Al cocinero","Al médico","Al bertsolari campeón"],a:2,w:"Se la dan al bertsolari campeón."}]},
 en:{title:"The txapela",text:"The txapela is a flat, round hat that you wear on your head. It is usually black, but there are other colours too. In the Basque Country it has been worn a lot for a long time.\n\nToday the txapela is also a prize. It is given to the champion bertsolari. That is why the word txapeldun (champion) has the word txapela inside it.",qs:[
-{q:"Where do you wear a txapela?",o:["On your feet","On your head","In your hand"],a:1,w:"A txapela is worn on the head."},
+{q:"Where do you wear a txapela?",o:["On your feet","On your head","In your left hand"],a:1,w:"A txapela is worn on the head."},
 {q:"What colour is it usually?",o:["Black","Red","Green"],a:0,w:"It is usually black."},
 {q:"Who is given a txapela as a prize?",o:["The cook","The doctor","The champion bertsolari"],a:2,w:"It is given to the champion bertsolari."}]}},
 {id:"z16",emoji:"🧀",tag:{eu:"Gastronomia",es:"Gastronomía",en:"Food"},
@@ -237,15 +237,15 @@ en:{title:"The octopus",text:"The octopus has eight arms and no bones. That is w
 eu:{title:"Jirafa",text:"Jirafa munduko animalia altuena da. Lepo luzea du, eta horri esker zuhaitzen goiko hostoak jan ditzake. Mihia ere oso luzea du, eta kolore ilunekoa.\n\nJirafak Afrikan bizi dira. Larruan orban marroiak dituzte. Jirafa bakoitzak bere orban-eredua du, eta ez dago bi berdin.",qs:[
 {q:"Non bizi dira jirafak?",o:["Afrikan","Groenlandian","Euskal Herrian"],a:0,w:"Jirafak Afrikan bizi dira."},
 {q:"Zer jaten dute?",o:["Arrainak","Zuhaitzen hostoak","Harriak"],a:1,w:"Zuhaitzen goiko hostoak jaten dituzte."},
-{q:"Zer du jirafa bakoitzak berezia?",o:["Hegalak","Adarrak","Orban-eredua"],a:2,w:"Jirafa bakoitzak bere orban-eredua du."}]},
+{q:"Zer du jirafa bakoitzak berezia?",o:["Hegal handiak","Adar handiak","Orban-eredua"],a:2,w:"Jirafa bakoitzak bere orban-eredua du."}]},
 es:{title:"La jirafa",text:"La jirafa es el animal más alto del mundo. Tiene el cuello largo, y por eso puede comer las hojas de lo alto de los árboles. También tiene una lengua muy larga y de color oscuro.\n\nLas jirafas viven en África. Tienen manchas marrones en la piel. Cada jirafa tiene su propio dibujo de manchas, y no hay dos iguales.",qs:[
 {q:"¿Dónde viven las jirafas?",o:["En África","En Groenlandia","En el País Vasco"],a:0,w:"Las jirafas viven en África."},
 {q:"¿Qué comen?",o:["Pescado","Hojas de los árboles","Piedras"],a:1,w:"Comen las hojas de lo alto de los árboles."},
-{q:"¿Qué tiene de especial cada jirafa?",o:["Alas","Cuernos","Su dibujo de manchas"],a:2,w:"Cada jirafa tiene su propio dibujo de manchas."}]},
+{q:"¿Qué tiene de especial cada jirafa?",o:["Unas alas muy grandes","Unos cuernos muy largos","Su dibujo de manchas"],a:2,w:"Cada jirafa tiene su propio dibujo de manchas."}]},
 en:{title:"The giraffe",text:"The giraffe is the tallest animal in the world. It has a long neck, so it can eat the leaves at the top of the trees. It also has a very long tongue, which is dark in colour.\n\nGiraffes live in Africa. They have brown spots on their skin. Each giraffe has its own pattern of spots, and no two are the same.",qs:[
 {q:"Where do giraffes live?",o:["In Africa","In Greenland","In the Basque Country"],a:0,w:"Giraffes live in Africa."},
 {q:"What do they eat?",o:["Fish","Leaves from trees","Stones"],a:1,w:"They eat the leaves at the top of the trees."},
-{q:"What is special about each giraffe?",o:["Wings","Horns","Its pattern of spots"],a:2,w:"Each giraffe has its own pattern of spots."}]}},
+{q:"What is special about each giraffe?",o:["Very large white wings","Long curved horns","Its pattern of spots"],a:2,w:"Each giraffe has its own pattern of spots."}]}},
 {id:"z20",emoji:"🌕",tag:{eu:"Espazioa",es:"Espacio",en:"Space"},
 eu:{title:"Ilargian ibiltzen",text:"1969an, Neil Armstrong Ilargira iritsi zen lehen gizakia izan zen. Apollo 11 izeneko kohete batean joan zen, beste bi gizonekin.\n\nIlargian oinez ibili zen. Han ez dago airerik, ez haizerik eta ez euririk. Horregatik, haren oin-markak han daude oraindik.",qs:[
 {q:"Zein urtetan iritsi zen gizakia Ilargira?",o:["1969an","1800ean","2020an"],a:0,w:"1969an iritsi zen Neil Armstrong."},
@@ -302,15 +302,15 @@ en:{title:"The pyramids of Egypt",text:"In Egypt there are big pyramids. They we
 eu:{title:"Gepardoa",text:"Gepardoa lehorreko animalia azkarrena da. Oso azkar egiten du korrika, baina denbora gutxiz. Bide batean doan auto baten abiaduran ibil daiteke.\n\nAfrikan bizi da eta antilopeak ehizatzen ditu. Larruan orban beltzak ditu. Familia batean, ama gepardoak kumeak zaintzen ditu.",qs:[
 {q:"Zein da lehorreko animalia azkarrena?",o:["Gepardoa","Dortoka","Behia"],a:0,w:"Gepardoa lehorreko animalia azkarrena da."},
 {q:"Non bizi da gepardoa?",o:["Groenlandian","Afrikan","Euskal Herrian"],a:1,w:"Gepardoa Afrikan bizi da."},
-{q:"Zer du larruan?",o:["Marra urdinak","Lore gorriak","Orban beltzak"],a:2,w:"Larruan orban beltzak ditu."}]},
+{q:"Zer du larruan?",o:["Marra urdin argiak","Lore gorri handiak","Orban beltzak"],a:2,w:"Larruan orban beltzak ditu."}]},
 es:{title:"El guepardo",text:"El guepardo es el animal terrestre más rápido. Corre muy deprisa, pero solo durante poco tiempo. Puede ir a la velocidad de un coche en una carretera.\n\nVive en África y caza antílopes. Tiene manchas negras en la piel. En la familia, la madre guepardo cuida a las crías.",qs:[
 {q:"¿Cuál es el animal terrestre más rápido?",o:["El guepardo","La tortuga","La vaca"],a:0,w:"El guepardo es el animal terrestre más rápido."},
 {q:"¿Dónde vive el guepardo?",o:["En Groenlandia","En África","En el País Vasco"],a:1,w:"El guepardo vive en África."},
-{q:"¿Qué tiene en la piel?",o:["Rayas azules","Flores rojas","Manchas negras"],a:2,w:"Tiene manchas negras en la piel."}]},
+{q:"¿Qué tiene en la piel?",o:["Rayas azules claras","Flores rojas grandes","Manchas negras"],a:2,w:"Tiene manchas negras en la piel."}]},
 en:{title:"The cheetah",text:"The cheetah is the fastest land animal. It runs very fast, but only for a short time. It can go as fast as a car on a road.\n\nIt lives in Africa and hunts antelopes. It has black spots on its fur. In the family, the mother cheetah looks after the cubs.",qs:[
 {q:"Which is the fastest land animal?",o:["The cheetah","The tortoise","The cow"],a:0,w:"The cheetah is the fastest land animal."},
 {q:"Where does the cheetah live?",o:["In Greenland","In Africa","In the Basque Country"],a:1,w:"The cheetah lives in Africa."},
-{q:"What does it have on its fur?",o:["Blue stripes","Red flowers","Black spots"],a:2,w:"It has black spots on its fur."}]}},
+{q:"What does it have on its fur?",o:["Light blue stripes","Big red flowers","Black spots"],a:2,w:"It has black spots on its fur."}]}},
 {id:"z25",emoji:"🦘",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Kanguroa",text:"Kanguroa Australian bizi da. Jauzika mugitzen da, bi hanka handiekin. Buztan luzea du, eta horrek orekan laguntzen dio.\n\nEmeak poltsa bat du sabelean. Kumea hasieran poltsan bizi da, bero eta babestuta. Gero, poltsatik kanpora begiratzen hasten da.",qs:[
 {q:"Non bizi da kanguroa?",o:["Australian","Groenlandian","Mexikon"],a:0,w:"Kanguroa Australian bizi da."},
@@ -352,15 +352,15 @@ en:{title:"The camel",text:"The camel lives in the desert. It has one or two hum
 {q:"Why does it not sink in the sand?",o:["It has wide feet","It is very light","It flies"],a:0,w:"It has wide feet."}]}},
 {id:"z28",emoji:"🏯",tag:{eu:"Munduko kulturak",es:"Culturas del mundo",en:"World cultures"},
 eu:{title:"Txinako Harresi Handia",text:"Txinako Harresi Handia munduko eraikin luzeenetakoa da. Antzinan eraiki zuten etsaiengandik babesteko. Harriz eta adreiluz egina dago.\n\nHarresia mendien gainetik doa, kilometro askotan zehar. Gaur egun, turista asko joaten dira harresian oinez ibiltzera. Batzuek diote Ilargitik ikusten dela, baina hori ez da egia.",qs:[
-{q:"Zertarako eraiki zuten harresia?",o:["Jolasteko","Arrainak harrapatzeko","Etsaiengandik babesteko"],a:2,w:"Etsaiengandik babesteko eraiki zuten."},
+{q:"Zertarako eraiki zuten harresia?",o:["Haurrak jolasten jartzeko","Mendian arrainak hazteko","Etsaiengandik babesteko"],a:2,w:"Etsaiengandik babesteko eraiki zuten."},
 {q:"Zein herrialdetan dago?",o:["Txinan","Frantzian","Brasilen"],a:0,w:"Txinan dago."},
 {q:"Zerez dago eginda?",o:["Elurrez","Harriz eta adreiluz","Paperez"],a:1,w:"Harriz eta adreiluz dago eginda."}]},
 es:{title:"La Gran Muralla china",text:"La Gran Muralla china es una de las construcciones más largas del mundo. Se construyó hace mucho tiempo para defenderse de los enemigos. Está hecha de piedra y ladrillo.\n\nLa muralla recorre las montañas durante muchos kilómetros. Hoy muchos turistas van a caminar por la muralla. Algunos dicen que se ve desde la Luna, pero no es verdad.",qs:[
-{q:"¿Para qué se construyó la muralla?",o:["Para jugar","Para pescar","Para defenderse de los enemigos"],a:2,w:"Se construyó para defenderse de los enemigos."},
+{q:"¿Para qué se construyó la muralla?",o:["Para que los niños jugaran en ella","Para pescar peces en el mar azul","Para defenderse de los enemigos"],a:2,w:"Se construyó para defenderse de los enemigos."},
 {q:"¿En qué país está?",o:["En China","En Francia","En Brasil"],a:0,w:"Está en China."},
 {q:"¿De qué está hecha?",o:["De nieve","De piedra y ladrillo","De papel"],a:1,w:"Está hecha de piedra y ladrillo."}]},
 en:{title:"The Great Wall of China",text:"The Great Wall of China is one of the longest buildings in the world. It was built long ago to protect people from enemies. It is made of stone and brick.\n\nThe wall runs over the mountains for many kilometres. Today many tourists go to walk on the wall. Some people say you can see it from the Moon, but that is not true.",qs:[
-{q:"Why was the wall built?",o:["To play","To catch fish","To protect people from enemies"],a:2,w:"It was built to protect people from enemies."},
+{q:"Why was the wall built?",o:["To give children a place to play","To catch fish in the deep sea","To protect people from enemies"],a:2,w:"It was built to protect people from enemies."},
 {q:"In which country is it?",o:["In China","In France","In Brazil"],a:0,w:"It is in China."},
 {q:"What is it made of?",o:["Snow","Stone and brick","Paper"],a:1,w:"It is made of stone and brick."}]}},
 {id:"z29",emoji:"🐘",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},

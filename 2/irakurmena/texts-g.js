@@ -15,15 +15,15 @@ en:{title:"The milkmaid and the jug",text:"Ana carries a jug of milk on her head
 {id:"g2",emoji:"🌞",tag:{eu:"Alegiak",es:"Fábulas",en:"Fables"},
 eu:{title:"Haizea eta eguzkia",text:"Haizeak eta eguzkiak gizon bat ikusi zuten berokiarekin. «Nork kenduko dio berokia?», esan zuten. Haizeak oso indartsu putz egin zuen, baina gizonak berokia estutu zuen.\n\nOrduan eguzkiak distira egin zuen. Gizonak bero sentitu zuen eta berokia kendu zuen. Batzuetan, goxotasunak indarrak baino gehiago balio du.",qs:[
 {q:"Zer zeraman gizonak?",o:["Txapela","Berokia","Poltsa"],a:1,w:"Haizeak eta eguzkiak gizon bat ikusi zuten berokiarekin."},
-{q:"Zer egin zuen gizonak haizea zetorrenean?",o:["Etxera joan zen","Korrika hasi zen","Berokia estutu zuen"],a:2,w:"Haizeak oso indartsu putz egin zuen, baina gizonak berokia estutu zuen."},
+{q:"Zer egin zuen gizonak haizea zetorrenean?",o:["Etxera korrika joan zen","Mendira korrika hasi zen","Berokia estutu zuen"],a:2,w:"Haizeak oso indartsu putz egin zuen, baina gizonak berokia estutu zuen."},
 {q:"Nork lortu zuen berokia kentzea?",o:["Eguzkiak","Haizeak","Euriak"],a:0,w:"Gizonak bero sentitu zuen eta berokia kendu zuen."}]},
 es:{title:"El viento y el sol",text:"El viento y el sol vieron a un hombre con un abrigo. «¿Quién le quitará el abrigo?», dijeron. El viento sopló muy fuerte, pero el hombre se agarró el abrigo.\n\nEntonces el sol brilló con calor. El hombre sintió calor y se quitó el abrigo. A veces la suavidad vale más que la fuerza.",qs:[
 {q:"¿Qué llevaba el hombre?",o:["Un sombrero","Un abrigo","Una bolsa"],a:1,w:"El viento y el sol vieron a un hombre con un abrigo."},
-{q:"¿Qué hizo el hombre cuando sopló el viento?",o:["Se fue a casa","Echó a correr","Se agarró el abrigo"],a:2,w:"El viento sopló muy fuerte, pero el hombre se agarró el abrigo."},
+{q:"¿Qué hizo el hombre cuando sopló el viento?",o:["Se fue corriendo a casa","Echó a correr al monte","Se agarró el abrigo"],a:2,w:"El viento sopló muy fuerte, pero el hombre se agarró el abrigo."},
 {q:"¿Quién consiguió que se quitara el abrigo?",o:["El sol","El viento","La lluvia"],a:0,w:"El hombre sintió calor y se quitó el abrigo."}]},
 en:{title:"The wind and the sun",text:"The wind and the sun saw a man in a coat. «Who will take off his coat?», they said. The wind blew very hard, but the man held his coat tight.\n\nThen the sun shone with heat. The man felt hot and took off his coat. Sometimes being gentle is worth more than being strong.",qs:[
 {q:"What was the man wearing?",o:["A hat","A coat","A bag"],a:1,w:"The wind and the sun saw a man in a coat."},
-{q:"What did the man do when the wind blew?",o:["He went home","He started to run","He held his coat tight"],a:2,w:"The wind blew very hard, but the man held his coat tight."},
+{q:"What did the man do when the wind blew?",o:["He ran home very fast","He started to run uphill","He held his coat tight"],a:2,w:"The wind blew very hard, but the man held his coat tight."},
 {q:"Who made him take off his coat?",o:["The sun","The wind","The rain"],a:0,w:"The man felt hot and took off his coat."}]}},
 {id:"g3",emoji:"🦊",tag:{eu:"Alegiak",es:"Fábulas",en:"Fables"},
 eu:{title:"Azeria eta zikoina",text:"Azeriak zikoina bazkaltzera gonbidatu zuen. Zopa plater lau batean jarri zuen. Zikoinak moko luzearekin ezin izan zuen ezer jan.\n\nHurrengo egunean, zikoinak azeria gonbidatu zuen. Janaria pitxer luze eta estu batean jarri zuen. Orain azeriak ezin zuen jan. Besteak guri nahi dugun bezala tratatu behar ditugu.",qs:[
@@ -55,15 +55,15 @@ en:{title:"The dove and the ant",text:"An ant was drinking at the river and fell
 eu:{title:"Baserriko sagua eta hiriko sagua",text:"Baserriko sagu batek hiriko lehengusua gonbidatu zuen. Ogia, intxaurrak eta gazta eman zizkion. Lehengusuak esan zuen: «Hirian janari hobeak ditut».\n\nHaren etxera joan ziren, baina katu handi batek beldurtu zituen. Baserriko saguak etxera itzuli zen. «Nahiago dut gutxi jan eta lasai bizi», esan zuen.",qs:[
 {q:"Zer eman zion baserriko saguak?",o:["Esnea eta galletak","Ogia, intxaurrak eta gazta","Fruta eta zopa"],a:1,w:"Ogia, intxaurrak eta gazta eman zizkion."},
 {q:"Zerk beldurtu zituen hirian?",o:["Katu handi batek","Txakur batek","Zarata handi batek"],a:0,w:"Haren etxera joan ziren, baina katu handi batek beldurtu zituen."},
-{q:"Zer esan zuen baserriko saguak amaieran?",o:["Hirian bizi nahi duela","Etxe handi bat nahi duela","Nahiago duela gutxi jan eta lasai bizi"],a:2,w:"«Nahiago dut gutxi jan eta lasai bizi», esan zuen."}]},
+{q:"Zer esan zuen baserriko saguak amaieran?",o:["Hirian bizi nahi duela eta janari ona jan","Etxe handi eta eder bat nahi duela","Nahiago duela gutxi jan eta lasai bizi"],a:2,w:"«Nahiago dut gutxi jan eta lasai bizi», esan zuen."}]},
 es:{title:"El ratón de campo y el de ciudad",text:"Un ratón de campo invitó a su primo de la ciudad. Le dio pan, nueces y queso. El primo dijo: «En la ciudad tengo comidas mejores».\n\nFueron a su casa, pero un gato grande los asustó. El ratón de campo volvió a su casa. «Prefiero comer poco y vivir tranquilo», dijo.",qs:[
 {q:"¿Qué le dio el ratón de campo?",o:["Leche y galletas","Pan, nueces y queso","Fruta y sopa"],a:1,w:"Le dio pan, nueces y queso."},
 {q:"¿Qué los asustó en la ciudad?",o:["Un gato grande","Un perro","Un ruido fuerte"],a:0,w:"Fueron a su casa, pero un gato grande los asustó."},
-{q:"¿Qué dijo el ratón de campo al final?",o:["Que quiere vivir en la ciudad","Que quiere una casa grande","Que prefiere comer poco y vivir tranquilo"],a:2,w:"«Prefiero comer poco y vivir tranquilo», dijo."}]},
+{q:"¿Qué dijo el ratón de campo al final?",o:["Que quiere vivir en la ciudad y comer mejor","Que quiere una casa grande y un jardín","Que prefiere comer poco y vivir tranquilo"],a:2,w:"«Prefiero comer poco y vivir tranquilo», dijo."}]},
 en:{title:"The country mouse and the city mouse",text:"A country mouse invited his cousin from the city. He gave him bread, nuts and cheese. The cousin said: «In the city I have better food».\n\nThey went to his house, but a big cat scared them. The country mouse went back home. «I prefer to eat little and live in peace», he said.",qs:[
 {q:"What did the country mouse give his cousin?",o:["Milk and biscuits","Bread, nuts and cheese","Fruit and soup"],a:1,w:"He gave him bread, nuts and cheese."},
 {q:"What scared them in the city?",o:["A big cat","A dog","A loud noise"],a:0,w:"They went to his house, but a big cat scared them."},
-{q:"What did the country mouse say at the end?",o:["He wants to live in the city","He wants a big house","He prefers to eat little and live in peace"],a:2,w:"«I prefer to eat little and live in peace», he said."}]}},
+{q:"What did the country mouse say at the end?",o:["He wants to live in the city and eat better food","He wants a big house and a nice garden","He prefers to eat little and live in peace"],a:2,w:"«I prefer to eat little and live in peace», he said."}]}},
 {id:"g6",emoji:"🏃",tag:{eu:"Tradizioak",es:"Tradiciones",en:"Traditions"},
 eu:{title:"Korrika",text:"Korrika Euskal Herrian zehar egiten den lasterketa berezia da. Jende askok korrika egiten du euskara ospatzeko.\n\nEz du pertsona bakar batek korritzen: denek lekukoa eskutik eskura pasatzen dute. Egunez eta gauez korritzen da. Haurrek, helduek eta familiek zati bat korritzen dute.",qs:[
 {q:"Zer ospatzen da Korrikan?",o:["Neguaren hasiera","Futbol partida bat","Euskara"],a:2,w:"Jende askok korrika egiten du euskara ospatzeko."},
@@ -132,15 +132,15 @@ en:{title:"Bayonne chocolate",text:"Bayonne is a city in Lapurdi, near the sea. 
 {id:"g11",emoji:"🌭",tag:{eu:"Gastronomia",es:"Gastronomía",en:"Gastronomy"},
 eu:{title:"Txistorra",text:"Txistorra lukainka fin eta luze bat da, txerrikiarekin egina. Gorria da eta usain oso ona du. Zartaginean erre eta talo beroan jaten da.\n\nJai-egunetan eta azoketan asko saltzen da. Nafarroan eta Euskal Herrian oso ohikoa da.",qs:[
 {q:"Zerekin egiten da txistorra?",o:["Arrainarekin","Txerrikiarekin","Arrozarekin"],a:1,w:"Txistorra lukainka fin eta luze bat da, txerrikiarekin egina."},
-{q:"Zertan jaten da?",o:["Talo beroan","Zopan","Entsaladan"],a:0,w:"Zartaginean erre eta talo beroan jaten da."},
+{q:"Zertan jaten da?",o:["Talo beroan","Zopa bero batean","Entsalada hotzean"],a:0,w:"Zartaginean erre eta talo beroan jaten da."},
 {q:"Noiz saltzen da asko?",o:["Eskolan","Gauean bakarrik","Jai-egunetan eta azoketan"],a:2,w:"Jai-egunetan eta azoketan asko saltzen da."}]},
 es:{title:"La txistorra",text:"La txistorra es un embutido fino y largo, hecho con cerdo. Es roja y huele muy bien. Se asa en la sartén y se come en un talo caliente.\n\nSe vende mucha en días de fiesta y en ferias. Es muy típica de Navarra y de Euskal Herria.",qs:[
 {q:"¿Con qué se hace la txistorra?",o:["Con pescado","Con cerdo","Con arroz"],a:1,w:"La txistorra es un embutido fino y largo, hecho con cerdo."},
-{q:"¿En qué se come?",o:["En un talo caliente","En sopa","En ensalada"],a:0,w:"Se asa en la sartén y se come en un talo caliente."},
+{q:"¿En qué se come?",o:["En un talo caliente","En una sopa caliente","En una ensalada fría"],a:0,w:"Se asa en la sartén y se come en un talo caliente."},
 {q:"¿Cuándo se vende mucha?",o:["En el colegio","Solo de noche","En fiestas y ferias"],a:2,w:"Se vende mucha en días de fiesta y en ferias."}]},
 en:{title:"Txistorra",text:"Txistorra is a thin, long sausage made with pork. It is red and smells very good. It is fried in a pan and eaten in a warm talo.\n\nA lot is sold on festival days and at fairs. It is very typical of Navarre and Euskal Herria.",qs:[
 {q:"What is txistorra made with?",o:["Fish","Pork","Rice"],a:1,w:"Txistorra is a thin, long sausage made with pork."},
-{q:"What is it eaten in?",o:["A warm talo","Soup","A salad"],a:0,w:"It is fried in a pan and eaten in a warm talo."},
+{q:"What is it eaten in?",o:["A warm talo","A bowl of soup","A fresh green salad"],a:0,w:"It is fried in a pan and eaten in a warm talo."},
 {q:"When is a lot of it sold?",o:["At school","Only at night","At festivals and fairs"],a:2,w:"A lot is sold on festival days and at fairs."}]}},
 {id:"g12",emoji:"🌲",tag:{eu:"Euskal Herria",es:"Euskal Herria",en:"Euskal Herria"},
 eu:{title:"Omako basoa",text:"Bizkaian oso baso berezi bat dago, Omako basoa. Agustin Ibarrola artistak pinuen enborrak margotu zituen. Pinuetan koloreak, marrak eta formak daude.\n\nLeku zehatz batean jartzen bazara, formak elkartzen dira. Haur askok han paseatzen dute eta formak bilatzen dituzte.",qs:[
@@ -172,15 +172,15 @@ en:{title:"My goldfish",text:"Leire has a colourful fish called Bubble. It lives
 eu:{title:"Nire untxia",text:"Nire untxiak Txuri du izena, zuria delako. Kaiola handi batean bizi da, lasto bigunarekin. Azenarioak, letxuga eta belar lehorra jaten ditu.\n\nArratsaldetan lorategian salto egitera ateratzen da. Zarata egiten badut, belarriak mugitzen ditu. Egunero zaintzen dut.",qs:[
 {q:"Zergatik du Txuri izena?",o:["Handia delako","Zuria delako","Azkarra delako"],a:1,w:"Nire untxiak Txuri du izena, zuria delako."},
 {q:"Zer jaten du?",o:["Txokolatea","Haragia","Azenarioak"],a:2,w:"Azenarioak, letxuga eta belar lehorra jaten ditu."},
-{q:"Zer egiten du zarata egitean?",o:["Belarriak mugitzen ditu","Oihu egiten du","Lo hartzen du"],a:0,w:"Zarata egiten badut, belarriak mugitzen ditu."}]},
+{q:"Zer egiten du zarata egitean?",o:["Belarriak mugitzen ditu","Oihu egin eta ezkutatzen da","Lo hartzen du bat-batean"],a:0,w:"Zarata egiten badut, belarriak mugitzen ditu."}]},
 es:{title:"Mi conejo",text:"Mi conejo se llama Txuri porque es blanco. Vive en una jaula grande con paja suave. Come zanahorias, lechuga y heno.\n\nPor las tardes sale a saltar al jardín. Si hago ruido, mueve las orejas. Yo lo cuido todos los días.",qs:[
 {q:"¿Por qué se llama Txuri?",o:["Porque es grande","Porque es blanco","Porque es rápido"],a:1,w:"Mi conejo se llama Txuri porque es blanco."},
 {q:"¿Qué come?",o:["Chocolate","Carne","Zanahorias"],a:2,w:"Come zanahorias, lechuga y heno."},
-{q:"¿Qué hace cuando hay ruido?",o:["Mueve las orejas","Grita","Se duerme"],a:0,w:"Si hago ruido, mueve las orejas."}]},
+{q:"¿Qué hace cuando hay ruido?",o:["Mueve las orejas","Grita y se esconde","Se duerme enseguida"],a:0,w:"Si hago ruido, mueve las orejas."}]},
 en:{title:"My rabbit",text:"My rabbit is called Txuri because he is white. He lives in a big cage with soft straw. He eats carrots, lettuce and hay.\n\nIn the afternoons he goes out to hop in the garden. If I make a noise, he moves his ears. I take care of him every day.",qs:[
 {q:"Why is he called Txuri?",o:["Because he is big","Because he is white","Because he is fast"],a:1,w:"My rabbit is called Txuri because he is white."},
 {q:"What does he eat?",o:["Chocolate","Meat","Carrots"],a:2,w:"He eats carrots, lettuce and hay."},
-{q:"What does he do when there is a noise?",o:["He moves his ears","He shouts","He falls asleep"],a:0,w:"If I make a noise, he moves his ears."}]}},
+{q:"What does he do when there is a noise?",o:["He moves his ears","He shouts and hides","He falls asleep at once"],a:0,w:"If I make a noise, he moves his ears."}]}},
 {id:"g15",emoji:"🐕",tag:{eu:"Maskotak",es:"Mascotas",en:"Pets"},
 eu:{title:"Nuberen ibilaldia",text:"Arratsalde guztietan Jon Nube txakurrarekin ibiltzera ateratzen da. Nubek isatsa mugitzen du uhala ikusten duenean.\n\nParkean pilotaren atzetik korrika joaten da eta ekarri egiten du. Jonek txakurrak zikintzen duena jasotzen du beti. Gero Nubek ura edaten du eta Jonen ondoan etzaten da.",qs:[
 {q:"Zer egiten du Nubek uhala ikustean?",o:["Ezkutatzen da","Zaunka egiten du","Isatsa mugitzen du"],a:2,w:"Nubek isatsa mugitzen du uhala ikusten duenean."},
@@ -224,15 +224,15 @@ en:{title:"Nerea's morning",text:"Nerea wakes up at eight. First she washes her 
 eu:{title:"Gela jasotzen",text:"Egunaren amaieran, bigarren mailako gelak dena jasotzen du. Haur batzuek liburuak apalean gordetzen dituzte. Besteek aulkiak mahaien gainean jartzen dituzte.\n\nAnek arbela zapi bustiarekin garbitzen du. Denek laguntzen dute eta laster amaitzen dute. Irakasleak dio: «Denon artean errazagoa da».",qs:[
 {q:"Non gordetzen dituzte liburuak?",o:["Motxilan","Armairuan","Apalean"],a:2,w:"Haur batzuek liburuak apalean gordetzen dituzte."},
 {q:"Zer garbitzen du Anek?",o:["Leihoa","Arbela","Lurra"],a:1,w:"Anek arbela zapi bustiarekin garbitzen du."},
-{q:"Zer dio irakasleak?",o:["«Denon artean errazagoa da»","«Bakoitza bere aldetik»","«Nik egingo dut»"],a:0,w:"Irakasleak dio: «Denon artean errazagoa da»."}]},
+{q:"Zer dio irakasleak?",o:["«Denon artean errazagoa da»","«Bakoitza bere aldetik lan egin»","«Nik bakarrik egingo dut dena»"],a:0,w:"Irakasleak dio: «Denon artean errazagoa da»."}]},
 es:{title:"Recoger la clase",text:"Al final del día, la clase de segundo lo recoge todo. Unos niños guardan los libros en la estantería. Otros ponen las sillas sobre las mesas.\n\nAne limpia la pizarra con un paño mojado. Todos ayudan y acaban pronto. La profesora dice: «Entre todos es más fácil».",qs:[
 {q:"¿Dónde guardan los libros?",o:["En la mochila","En el armario","En la estantería"],a:2,w:"Unos niños guardan los libros en la estantería."},
 {q:"¿Qué limpia Ane?",o:["La ventana","La pizarra","El suelo"],a:1,w:"Ane limpia la pizarra con un paño mojado."},
-{q:"¿Qué dice la profesora?",o:["«Entre todos es más fácil»","«Cada uno por su lado»","«Lo haré yo»"],a:0,w:"La profesora dice: «Entre todos es más fácil»."}]},
+{q:"¿Qué dice la profesora?",o:["«Entre todos es más fácil»","«Cada uno que haga lo suyo»","«Lo haré yo sola esta tarde»"],a:0,w:"La profesora dice: «Entre todos es más fácil»."}]},
 en:{title:"Tidying the classroom",text:"At the end of the day, the second grade class tidies everything. Some children put the books on the shelf. Others put the chairs on the tables.\n\nAne cleans the board with a wet cloth. Everybody helps and they finish soon. The teacher says: «Together it is easier».",qs:[
 {q:"Where do they put the books?",o:["In the school bag","In the cupboard","On the shelf"],a:2,w:"Some children put the books on the shelf."},
 {q:"What does Ane clean?",o:["The window","The board","The floor"],a:1,w:"Ane cleans the board with a wet cloth."},
-{q:"What does the teacher say?",o:["«Together it is easier»","«Everyone on their own»","«I will do it»"],a:0,w:"The teacher says: «Together it is easier»."}]}},
+{q:"What does the teacher say?",o:["«Together it is easier»","«Everyone must work alone»","«I will do it all myself»"],a:0,w:"The teacher says: «Together it is easier»."}]}},
 {id:"g19",emoji:"👶",tag:{eu:"Familia",es:"Familia",en:"Family"},
 eu:{title:"Nire arreba txikia",text:"Arreba txiki bat dut, Uxue du izena. Bi urte ditu eta oraindik ez du ondo hitz egiten. Jostailuak lurrera botatzea eta barre egitea gustatzen zaio.\n\nNik jaso egiten dizkiot eta kantu bat kantatzen diot. Besarkatzen nauenean, oso pozik sentitzen naiz.",qs:[
 {q:"Zenbat urte ditu Uxuek?",o:["Bi","Bost","Zazpi"],a:0,w:"Bi urte ditu eta oraindik ez du ondo hitz egiten."},
@@ -274,15 +274,15 @@ en:{title:"The sad maths book",text:"One day, Mikel asks his class: «Why is the
 {q:"What does Ane forget?",o:["The book","The end of the joke","Her name"],a:1,w:"Then Ane tells another joke, but she forgets the end."}]}},
 {id:"g22",emoji:"📦",tag:{eu:"Asmakizunak",es:"Adivinanzas",en:"Riddles"},
 eu:{title:"Kutxa misteriotsua",text:"Iratik kutxa bat eramaten du gelara eta dio: «Asmatu zer dagoen barruan». Biribila da, salto egiten du eta patioan jolasteko erabiltzen da.\n\n«Sagar bat da?», galdetzen du Unaik. «Ez, ez da jaten», dio Iratik. «Orduan pilota bat da!», oihukatzen du Anek. Iratik kutxa irekitzen du: barruan pilota gorri bat dago.",qs:[
-{q:"Zer dago kutxan?",o:["Pilota gorri bat","Sagar bat","Liburu bat"],a:0,w:"Iratik kutxa irekitzen du: barruan pilota gorri bat dago."},
+{q:"Zer dago kutxan?",o:["Pilota gorri bat","Sagar gorri handi bat","Liburu berde handi bat"],a:0,w:"Iratik kutxa irekitzen du: barruan pilota gorri bat dago."},
 {q:"Zer galdetzen du Unaik?",o:["Pilota bat den","Liburu bat den","Sagar bat den"],a:2,w:"«Sagar bat da?», galdetzen du Unaik."},
 {q:"Nork asmatzen du?",o:["Unaik","Anek","Iratik"],a:1,w:"«Orduan pilota bat da!», oihukatzen du Anek."}]},
 es:{title:"La caja misteriosa",text:"Irati lleva una caja a clase y dice: «Adivinad qué hay dentro». Es redonda, da botes y se usa para jugar en el patio.\n\n«¿Es una manzana?», pregunta Unai. «No, no se come», dice Irati. «¡Entonces es una pelota!», grita Ane. Irati abre la caja: dentro hay una pelota roja.",qs:[
-{q:"¿Qué hay en la caja?",o:["Una pelota roja","Una manzana","Un libro"],a:0,w:"Irati abre la caja: dentro hay una pelota roja."},
+{q:"¿Qué hay en la caja?",o:["Una pelota roja","Una manzana roja","Un libro verde y grande"],a:0,w:"Irati abre la caja: dentro hay una pelota roja."},
 {q:"¿Qué pregunta Unai?",o:["Si es una pelota","Si es un libro","Si es una manzana"],a:2,w:"«¿Es una manzana?», pregunta Unai."},
 {q:"¿Quién lo adivina?",o:["Unai","Ane","Irati"],a:1,w:"«¡Entonces es una pelota!», grita Ane."}]},
 en:{title:"The mystery box",text:"Irati brings a box to class and says: «Guess what is inside». It is round, it bounces and it is used to play in the playground.\n\n«Is it an apple?», asks Unai. «No, you cannot eat it», says Irati. «Then it is a ball!», shouts Ane. Irati opens the box: inside there is a red ball.",qs:[
-{q:"What is in the box?",o:["A red ball","An apple","A book"],a:0,w:"Irati opens the box: inside there is a red ball."},
+{q:"What is in the box?",o:["A red ball","A red apple","A big green book"],a:0,w:"Irati opens the box: inside there is a red ball."},
 {q:"What does Unai ask?",o:["If it is a ball","If it is a book","If it is an apple"],a:2,w:"«Is it an apple?», asks Unai."},
 {q:"Who guesses it?",o:["Unai","Ane","Irati"],a:1,w:"«Then it is a ball!», shouts Ane."}]}},
 {id:"g23",emoji:"🔦",tag:{eu:"Abenturak",es:"Aventura",en:"Adventure"},
@@ -314,15 +314,15 @@ en:{title:"The paper boat",text:"Ander makes a paper boat from a sheet. He folds
 {id:"g25",emoji:"⛺",tag:{eu:"Abenturak",es:"Aventura",en:"Adventure"},
 eu:{title:"Gaua kanpinean",text:"Asteburu batean, Lurren familiak kanpin-denda bat jartzen du ibaiaren ondoan. Aitak eta amak denda jartzen dute eta Lurrek laguntzen die.\n\nGauean ogitartekoak afaltzen dituzte eta izarrak begiratzen dituzte. Dendaren barruan bero egiten du lo-zakuekin. Lur lokartzen da uraren soinua entzunez.",qs:[
 {q:"Non jartzen dute denda?",o:["Ibaiaren ondoan","Plazan","Hondartzan"],a:0,w:"Lurren familiak kanpin-denda bat jartzen du ibaiaren ondoan."},
-{q:"Zer afaltzen dute?",o:["Zopa","Ogitartekoak","Entsalada"],a:1,w:"Gauean ogitartekoak afaltzen dituzte eta izarrak begiratzen dituzte."},
+{q:"Zer afaltzen dute?",o:["Zopa bero-beroa","Ogitartekoak","Entsalada freskoa"],a:1,w:"Gauean ogitartekoak afaltzen dituzte eta izarrak begiratzen dituzte."},
 {q:"Zer entzuten du Lurrek lokartzean?",o:["Euria","Musika","Uraren soinua"],a:2,w:"Lur lokartzen da uraren soinua entzunez."}]},
 es:{title:"Una noche de acampada",text:"Un fin de semana, la familia de Lur monta una tienda de campaña junto al río. Papá y mamá montan la tienda y Lur les ayuda.\n\nPor la noche cenan bocadillos y miran las estrellas. Dentro de la tienda hace calor con los sacos de dormir. Lur se duerme escuchando el sonido del agua.",qs:[
 {q:"¿Dónde montan la tienda?",o:["Junto al río","En la plaza","En la playa"],a:0,w:"Un fin de semana, la familia de Lur monta una tienda de campaña junto al río."},
-{q:"¿Qué cenan?",o:["Sopa","Bocadillos","Ensalada"],a:1,w:"Por la noche cenan bocadillos y miran las estrellas."},
+{q:"¿Qué cenan?",o:["Sopa caliente","Bocadillos","Ensalada fresca"],a:1,w:"Por la noche cenan bocadillos y miran las estrellas."},
 {q:"¿Qué oye Lur al dormirse?",o:["La lluvia","Música","El sonido del agua"],a:2,w:"Lur se duerme escuchando el sonido del agua."}]},
 en:{title:"A night camping",text:"One weekend, Lur's family puts up a tent next to the river. Mum and Dad put up the tent and Lur helps them.\n\nAt night they eat sandwiches for dinner and look at the stars. Inside the tent it is warm in the sleeping bags. Lur falls asleep listening to the sound of the water.",qs:[
 {q:"Where do they put up the tent?",o:["Next to the river","In the square","On the beach"],a:0,w:"Lur's family puts up a tent next to the river."},
-{q:"What do they eat for dinner?",o:["Soup","Sandwiches","Salad"],a:1,w:"At night they eat sandwiches for dinner and look at the stars."},
+{q:"What do they eat for dinner?",o:["Hot vegetable soup","Sandwiches","A fresh salad"],a:1,w:"At night they eat sandwiches for dinner and look at the stars."},
 {q:"What does Lur hear as she falls asleep?",o:["The rain","Music","The sound of the water"],a:2,w:"Lur falls asleep listening to the sound of the water."}]}},
 {id:"g26",emoji:"🎈",tag:{eu:"Abenturak",es:"Aventura",en:"Adventure"},
 eu:{title:"Globo gorria",text:"Amaiak globo gorri bat du eskuan. Haizeak eraman egiten dio zeruan zehar. Amaiak pixka bat negar egiten du eta globoa nola doan begiratzen du.\n\nOrduan globoa zuhaitz batean trabatuta gelditzen dela ikusten du. Pello bizilagunak eskailera bat ekartzen du eta globoa jaisten du. Amaiak eskerrak ematen dizkio besarkada batekin.",qs:[
@@ -378,15 +378,15 @@ en:{title:"Helping the neighbour",text:"Nerea sees her neighbour Mari with lots 
 {q:"What does the neighbour give her?",o:["A sweet","Money","An apple"],a:2,w:"The neighbour smiles and gives her an apple."}]}},
 {id:"g30",emoji:"🚡",tag:{eu:"Euskal Herria",es:"Euskal Herria",en:"Euskal Herria"},
 eu:{title:"Artxandako funikularra",text:"Bilbon funikular berezi bat dago. Tren txiki bat da, Artxandako muinoa igotzen duena. Poliki igotzen da, aldapan gora, eta leihotik hiria ikusten da.\n\nGoian parke bat dago, Bilborako eta itsasadarrerako ikuspegiarekin. Haurrek han ogitartekoa jaten dute eta eraikin txikiak begiratzen dituzte.",qs:[
-{q:"Zer da funikularra?",o:["Autobus bat","Bizikleta bat","Tren txiki bat"],a:2,w:"Tren txiki bat da, Artxandako muinoa igotzen duena."},
+{q:"Zer da funikularra?",o:["Autobus handi bat","Bizikleta berri bat","Tren txiki bat"],a:2,w:"Tren txiki bat da, Artxandako muinoa igotzen duena."},
 {q:"Zer muino igotzen du?",o:["Gorbeiakoa","Artxandakoa","Larrunekoa"],a:1,w:"Tren txiki bat da, Artxandako muinoa igotzen duena."},
 {q:"Zer jaten dute haurrek goian?",o:["Ogitartekoa","Izozkia","Zopa"],a:0,w:"Haurrek han ogitartekoa jaten dute eta eraikin txikiak begiratzen dituzte."}]},
 es:{title:"El funicular de Artxanda",text:"En Bilbao hay un funicular muy especial. Es un tren pequeño que sube la colina de Artxanda. Sube despacio, cuesta arriba, y por la ventana se ve la ciudad.\n\nArriba hay un parque con vistas a Bilbao y a la ría. Los niños comen allí su bocadillo y miran los edificios pequeñitos.",qs:[
-{q:"¿Qué es el funicular?",o:["Un autobús","Una bicicleta","Un tren pequeño"],a:2,w:"Es un tren pequeño que sube la colina de Artxanda."},
+{q:"¿Qué es el funicular?",o:["Un autobús grande","Una bicicleta nueva","Un tren pequeño"],a:2,w:"Es un tren pequeño que sube la colina de Artxanda."},
 {q:"¿Qué colina sube?",o:["La del Gorbeia","La de Artxanda","La de Larrun"],a:1,w:"Es un tren pequeño que sube la colina de Artxanda."},
 {q:"¿Qué comen los niños arriba?",o:["Su bocadillo","Helado","Sopa"],a:0,w:"Los niños comen allí su bocadillo y miran los edificios pequeñitos."}]},
 en:{title:"The Artxanda funicular",text:"In Bilbao there is a very special funicular. It is a small train that goes up the hill of Artxanda. It goes up slowly, uphill, and you can see the city through the window.\n\nAt the top there is a park with views of Bilbao and the river. Children eat their sandwich there and look at the tiny buildings.",qs:[
-{q:"What is the funicular?",o:["A bus","A bicycle","A small train"],a:2,w:"It is a small train that goes up the hill of Artxanda."},
+{q:"What is the funicular?",o:["A big red bus","A new bicycle","A small train"],a:2,w:"It is a small train that goes up the hill of Artxanda."},
 {q:"Which hill does it climb?",o:["Gorbeia","Artxanda","Larrun"],a:1,w:"It is a small train that goes up the hill of Artxanda."},
 {q:"What do the children eat at the top?",o:["Their sandwich","Ice cream","Soup"],a:0,w:"Children eat their sandwich there and look at the tiny buildings."}]}}
 ]);

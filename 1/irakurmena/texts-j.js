@@ -18,11 +18,11 @@ eu:{title:"Elefantea dutxan",text:"Elefanteak sudurra oso luzea du. Sudurrarekin
 {q:"Zertarako botatzen du hautsa?",o:["Jolasteko","Eguzkitik babesteko","Lo egiteko"],a:1,w:"eguzkitik babesteko"},
 {q:"Zer jaten du?",o:["Arrainak","Ogia","Belarra eta fruituak"],a:2,w:"Belarra eta fruituak jaten ditu."}]},
 es:{title:"El elefante en la ducha",text:"El elefante tiene la trompa muy larga. Con la trompa coge agua y se la echa encima, como si fuera una ducha. Después se echa polvo para protegerse del sol. Come hierba y frutas. Un elefante bebe mucha agua cada día.",qs:[
-{q:"¿Qué tiene largo el elefante?",o:["La trompa","La cola","La oreja"],a:0,w:"la trompa muy larga"},
+{q:"¿Qué tiene largo el elefante?",o:["La trompa","La barriga","La cola"],a:0,w:"la trompa muy larga"},
 {q:"¿Para qué se echa polvo?",o:["Para jugar","Para protegerse del sol","Para dormir"],a:1,w:"para protegerse del sol"},
 {q:"¿Qué come?",o:["Pescado","Pan","Hierba y frutas"],a:2,w:"Come hierba y frutas."}]},
 en:{title:"The elephant in the shower",text:"The elephant has a very long trunk. With its trunk it takes water and sprays it over its body, like a shower. Then it throws dust on itself to protect itself from the sun. It eats grass and fruit. An elephant drinks a lot of water every day.",qs:[
-{q:"What is long on an elephant?",o:["The trunk","The tail","The ear"],a:0,w:"a very long trunk"},
+{q:"What is long on an elephant?",o:["The trunk","The tail","The stomach"],a:0,w:"a very long trunk"},
 {q:"Why does it throw dust on itself?",o:["To play","To protect itself from the sun","To sleep"],a:1,w:"to protect itself from the sun"},
 {q:"What does it eat?",o:["Fish","Bread","Grass and fruit"],a:2,w:"It eats grass and fruit."}]}},
 {id:"j3",emoji:"🐧",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
@@ -133,15 +133,15 @@ en:{title:"A butterfly is born",text:"A butterfly is not born as a butterfly. Fi
 eu:{title:"Bilboko metroa",text:"Bilbon metroa dago. Metroa lurpean doa, tunel luzeetan. Trenak bagoi asko ditu. Jende askok hartzen du metroa lanera edo eskolara joateko. Geltokian itxaron behar da trena iritsi arte. Metroan tren bat pasatzen da minutu gutxiro.",qs:[
 {q:"Nondik doa metroa?",o:["Lurpetik","Airetik","Uretik"],a:0,w:"Metroa lurpean doa"},
 {q:"Zertarako hartzen dute metroa jendeak?",o:["Hondartzara joateko","Lanera edo eskolara joateko","Arrantzara joateko"],a:1,w:"lanera edo eskolara joateko"},
-{q:"Zer egin behar da geltokian?",o:["Korrika egin","Jolastu","Trena iritsi arte itxaron"],a:2,w:"itxaron behar da"}]},
+{q:"Zer egin behar da geltokian?",o:["Trenbidean korrika egin","Pilotarekin jolastu geltokian","Trena iritsi arte itxaron"],a:2,w:"itxaron behar da"}]},
 es:{title:"El metro de Bilbao",text:"En Bilbao hay metro. El metro va bajo tierra, por túneles largos. El tren tiene muchos vagones. Mucha gente coge el metro para ir al trabajo o al colegio. En la estación hay que esperar hasta que llega el tren. En el metro pasa un tren cada pocos minutos.",qs:[
 {q:"¿Por dónde va el metro?",o:["Bajo tierra","Por el aire","Por el agua"],a:0,w:"va bajo tierra"},
 {q:"¿Para qué coge la gente el metro?",o:["Para ir a la playa","Para ir al trabajo o al colegio","Para ir a pescar"],a:1,w:"al trabajo o al colegio"},
-{q:"¿Qué hay que hacer en la estación?",o:["Correr","Jugar","Esperar al tren"],a:2,w:"hay que esperar"}]},
+{q:"¿Qué hay que hacer en la estación?",o:["Correr por el andén","Jugar con la pelota","Esperar al tren"],a:2,w:"hay que esperar"}]},
 en:{title:"The Bilbao metro",text:"Bilbao has a metro. The metro goes underground, through long tunnels. The train has many carriages. Many people take the metro to go to work or to school. At the station you have to wait until the train arrives. In the metro a train passes every few minutes.",qs:[
 {q:"Where does the metro go?",o:["Underground","Through the air","Through the water"],a:0,w:"goes underground"},
 {q:"Why do people take the metro?",o:["To go to the beach","To go to work or to school","To go fishing"],a:1,w:"to work or to school"},
-{q:"What do you have to do at the station?",o:["Run","Play","Wait for the train"],a:2,w:"you have to wait"}]}},
+{q:"What do you have to do at the station?",o:["Run along the tracks","Play with a ball","Wait for the train"],a:2,w:"you have to wait"}]}},
 {id:"j12",emoji:"🌊",tag:{eu:"Itsasoa",es:"Mar",en:"Sea"},
 eu:{title:"Olatuak hondartzara",text:"Itsasoan olatuak daude. Haizeak olatuak egiten ditu. Haize gehiago dagoenean, olatuak handiagoak dira. Olatuak hondartzara iristen dira eta hondarrean desagertzen dira. Surfistek olatuen gainean ibiltzen dira. Itsasoa lasai dagoenean, olatu txikiak bakarrik daude.",qs:[
 {q:"Zerk egiten ditu olatuak?",o:["Arrainek","Haizeak","Hondarrak"],a:1,w:"Haizeak olatuak egiten ditu."},

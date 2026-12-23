@@ -157,15 +157,15 @@ en:{title:"The ant",text:"Ants are small, but very strong. Many ants work togeth
 eu:{title:"Gaztainak",text:"Gaztainak udazkenean jaten dira. Gaztainak azal arantzaduna du. Euskal Herrian gaztainak erre egiten dira, eta beroak jaten dira. Gozoak dira.",qs:[
 {q:"Noiz jaten dira gaztainak?",o:["Udazkenean","Udan","Udaberrian"],a:0,w:"Gaztainak udazkenean jaten dira."},
 {q:"Nolako azala du gaztainak?",o:["Leuna","Arantzaduna","Urdina"],a:1,w:"Gaztainak azal arantzaduna du."},
-{q:"Nola jaten dira Euskal Herrian?",o:["Izotzarekin","Gordinik","Erreta eta beroak"],a:2,w:"Euskal Herrian gaztainak erre egiten dira, eta beroak jaten dira."}]},
+{q:"Nola jaten dira Euskal Herrian?",o:["Izoztuta eta hotzak","Gordinik eta gaziak","Erreta eta beroak"],a:2,w:"Euskal Herrian gaztainak erre egiten dira, eta beroak jaten dira."}]},
 es:{title:"Las castañas",text:"Las castañas se comen en otoño. La castaña tiene una cáscara con pinchos. En Euskal Herria las castañas se asan y se comen calientes. Son dulces.",qs:[
 {q:"¿Cuándo se comen las castañas?",o:["En otoño","En verano","En primavera"],a:0,w:"Las castañas se comen en otoño."},
 {q:"¿Cómo es la cáscara de la castaña?",o:["Lisa","Con pinchos","Azul"],a:1,w:"La castaña tiene una cáscara con pinchos."},
-{q:"¿Cómo se comen en Euskal Herria?",o:["Con hielo","Crudas","Asadas y calientes"],a:2,w:"Las castañas se asan y se comen calientes."}]},
+{q:"¿Cómo se comen en Euskal Herria?",o:["Congeladas y frías","Crudas y saladas","Asadas y calientes"],a:2,w:"Las castañas se asan y se comen calientes."}]},
 en:{title:"Chestnuts",text:"Chestnuts are eaten in autumn. A chestnut has a spiky shell. In the Basque Country, chestnuts are roasted and eaten hot. They are sweet.",qs:[
 {q:"When are chestnuts eaten?",o:["In autumn","In summer","In spring"],a:0,w:"Chestnuts are eaten in autumn."},
 {q:"What is the shell like?",o:["Smooth","Spiky","Blue"],a:1,w:"A chestnut has a spiky shell."},
-{q:"How are they eaten in the Basque Country?",o:["With ice","Raw","Roasted and hot"],a:2,w:"In the Basque Country, chestnuts are roasted and eaten hot."}]}},
+{q:"How are they eaten in the Basque Country?",o:["Frozen and cold","Raw and with salt","Roasted and hot"],a:2,w:"In the Basque Country, chestnuts are roasted and eaten hot."}]}},
 
 {id:"c13",emoji:"🐗",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Basurdea",text:"Basurdea basoan bizi da. Euskal Herriko basoetan ere bizi da. Gauean ateratzen da jatera. Sustraiak, ezkurrak eta fruituak jaten ditu. Kumeek marra argiak dituzte.",qs:[
@@ -287,11 +287,11 @@ eu:{title:"Txantxangorria",text:"Txantxangorria hegazti txikia da. Bularra laran
 es:{title:"El petirrojo",text:"El petirrojo es un ave pequeña. Tiene el pecho naranja. En invierno se ve en los jardines y en el borde del bosque. En Euskal Herria es muy conocido.",qs:[
 {q:"¿De qué color tiene el pecho?",o:["Naranja","Azul","Negro"],a:0,w:"El petirrojo tiene el pecho naranja."},
 {q:"¿Cómo es el petirrojo?",o:["Un ave grande","Un ave pequeña","Un pez pequeño"],a:1,w:"El petirrojo es un ave pequeña."},
-{q:"¿Cuándo se ve en los jardines?",o:["En verano","De noche","En invierno"],a:2,w:"En invierno se ve en los jardines."}]},
+{q:"¿Cuándo se ve en los jardines?",o:["En pleno verano","Por la noche","En invierno"],a:2,w:"En invierno se ve en los jardines."}]},
 en:{title:"The robin",text:"The robin is a small bird. It has an orange chest. In winter you can see it in gardens and at the edge of the forest. In the Basque Country it is well known.",qs:[
 {q:"What colour is its chest?",o:["Orange","Blue","Black"],a:0,w:"The robin has an orange chest."},
 {q:"What is the robin like?",o:["A big bird","A small bird","A small fish"],a:1,w:"The robin is a small bird."},
-{q:"When can you see it in gardens?",o:["In summer","At night","In winter"],a:2,w:"In winter you can see it in gardens."}]}},
+{q:"When can you see it in gardens?",o:["In the summer","At midnight","In winter"],a:2,w:"In winter you can see it in gardens."}]}},
 
 {id:"c22",emoji:"⛈️",tag:{eu:"Eguraldia",es:"Tiempo atmosférico",en:"Weather"},
 eu:{title:"Tximista eta trumoia",text:"Ekaitzean tximista ikusten dugu eta trumoia entzuten dugu. Tximista argia da. Trumoia soinua da. Argia soinua baino azkarragoa da, eta horregatik tximista lehenago ikusten dugu.",qs:[

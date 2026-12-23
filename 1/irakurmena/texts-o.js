@@ -45,7 +45,7 @@ eu:{title:"Marra zuriak lurrean",text:"Zebra-bideak marra zuriak ditu lurrean. Z
 {q:"Nola zeharkatzen du Unaik?",o:["Salto eginez","Korrika","Poliki"],a:2,w:"Unaik poliki zeharkatzen du."}]},
 es:{title:"Las rayas blancas del suelo",text:"El paso de cebra tiene rayas blancas en el suelo. Las rayas parecen las de una cebra. Los coches paran para dejar pasar a la gente. Unai cruza despacio. Nunca corre. Da las gracias al conductor con la mano.",qs:[
 {q:"¿De qué color son las rayas?",o:["Rojas","Blancas","Verdes"],a:1,w:"El paso de cebra tiene rayas blancas en el suelo."},
-{q:"¿A qué se parecen las rayas?",o:["A las de una cebra","A las de un tigre","A una escalera"],a:0,w:"Las rayas parecen las de una cebra."},
+{q:"¿A qué se parecen las rayas?",o:["A las de una cebra","A las de un tigre bravo","A las de una escalera"],a:0,w:"Las rayas parecen las de una cebra."},
 {q:"¿Cómo cruza Unai?",o:["Saltando","Corriendo","Despacio"],a:2,w:"Unai cruza despacio."}]},
 en:{title:"The white stripes on the ground",text:"A zebra crossing has white stripes on the ground. The stripes look like a zebra's. Cars stop to let people cross. Unai crosses slowly. He never runs. He thanks the driver with his hand.",qs:[
 {q:"What colour are the stripes?",o:["Red","White","Green"],a:1,w:"A zebra crossing has white stripes on the ground."},
@@ -170,15 +170,15 @@ en:{title:"The rubbish lorry",text:"Very early in the morning a big lorry comes 
 {q:"Where does Ane hear it?",o:["At school","On the beach","From her bed"],a:2,w:"Ane hears it from her bed."}]}},
 {id:"o14",emoji:"🪑",tag:{eu:"Herria",es:"El pueblo",en:"Town"},
 eu:{title:"Plazako bankua",text:"Plazan banku bat dago. Jonen aitona bertan esertzen da arratsalde guztietan. Han bere lagunekin hizketan aritzen da. Jonek ogia ekartzen die txolarreei. Txoriek salto egin eta jaten dute. Aitonak dio: Gaur gonbidatuak ditugu.",qs:[
-{q:"Nor esertzen da bankuan?",o:["Irakaslea","Jonen aitona","Okina"],a:1,w:"Jonen aitona bertan esertzen da arratsalde guztietan."},
+{q:"Nor esertzen da bankuan?",o:["Jonen irakaslea","Jonen aitona","Okina"],a:1,w:"Jonen aitona bertan esertzen da arratsalde guztietan."},
 {q:"Zer ekartzen du Jonek?",o:["Ogia txolarreentzat","Baloi bat","Liburu bat"],a:0,w:"Jonek ogia ekartzen die txolarreei."},
 {q:"Zer egiten dute txoriek?",o:["Lo egiten dute","Igeri egiten dute","Salto egin eta jaten dute"],a:2,w:"Txoriek salto egin eta jaten dute."}]},
 es:{title:"El banco de la plaza",text:"Hay un banco en la plaza. El abuelo de Jon se sienta allí cada tarde. Charla con sus amigos. Jon trae pan para los gorriones. Los pájaros saltan y picotean. El abuelo dice: Hoy tenemos invitados.",qs:[
-{q:"¿Quién se sienta en el banco?",o:["La maestra","El abuelo de Jon","El panadero"],a:1,w:"El abuelo de Jon se sienta allí cada tarde."},
+{q:"¿Quién se sienta en el banco?",o:["La maestra de Jon","El abuelo de Jon","El panadero"],a:1,w:"El abuelo de Jon se sienta allí cada tarde."},
 {q:"¿Qué trae Jon?",o:["Pan para los gorriones","Una pelota","Un libro"],a:0,w:"Jon trae pan para los gorriones."},
 {q:"¿Qué hacen los pájaros?",o:["Duermen","Nadan","Saltan y picotean"],a:2,w:"Los pájaros saltan y picotean."}]},
 en:{title:"The bench in the square",text:"There is a bench in the square. Jon's grandad sits there every afternoon. He chats with his friends. Jon brings bread for the sparrows. The birds hop and peck. Grandad says: Today we have guests.",qs:[
-{q:"Who sits on the bench?",o:["The teacher","Jon's grandad","The baker"],a:1,w:"Jon's grandad sits there every afternoon."},
+{q:"Who sits on the bench?",o:["Jon's teacher","Jon's grandad","The village baker"],a:1,w:"Jon's grandad sits there every afternoon."},
 {q:"What does Jon bring?",o:["Bread for the sparrows","A ball","A book"],a:0,w:"Jon brings bread for the sparrows."},
 {q:"What do the birds do?",o:["They sleep","They swim","They hop and peck"],a:2,w:"The birds hop and peck."}]}},
 {id:"o15",emoji:"🎣",tag:{eu:"Lanbideak",es:"Oficios",en:"Jobs"},
@@ -276,15 +276,15 @@ en:{title:"The painter",text:"A painter comes to Unai's house. He wants to paint
 eu:{title:"Erizaina eta tirita",text:"Nora patioan erortzen da eta belauna urratzen du. Erizainak gela txiki batera eramaten du. Zauria urarekin garbitzen du. Marrazkidun tirita bat jartzen dio. Norak ez du negarrik egiten. Esaten du: Eskerrik asko, ondo nago.",qs:[
 {q:"Non erortzen da Nora?",o:["Patioan","Hondartzan","Sukaldean"],a:0,w:"Nora patioan erortzen da eta belauna urratzen du."},
 {q:"Zerekin garbitzen du erizainak zauria?",o:["Pinturarekin","Urarekin","Esnearekin"],a:1,w:"Zauria urarekin garbitzen du."},
-{q:"Zer jartzen dio?",o:["Kasko bat","Eskularru bat","Marrazkidun tirita bat"],a:2,w:"Marrazkidun tirita bat jartzen dio."}]},
+{q:"Zer jartzen dio?",o:["Burua babesteko kasko bat","Artilezko eskularru bat","Marrazkidun tirita bat"],a:2,w:"Marrazkidun tirita bat jartzen dio."}]},
 es:{title:"La enfermera y la tirita",text:"Nora se cae en el patio y se araña la rodilla. La enfermera la lleva a una sala pequeña. Limpia la herida con agua. Le pone una tirita con dibujos. Nora no llora. Dice: Gracias, ya estoy bien.",qs:[
 {q:"¿Dónde se cae Nora?",o:["En el patio","En la playa","En la cocina"],a:0,w:"Nora se cae en el patio y se araña la rodilla."},
 {q:"¿Con qué limpia la herida la enfermera?",o:["Con pintura","Con agua","Con leche"],a:1,w:"Limpia la herida con agua."},
-{q:"¿Qué le pone?",o:["Un casco","Un guante","Una tirita con dibujos"],a:2,w:"Le pone una tirita con dibujos."}]},
+{q:"¿Qué le pone?",o:["Un casco para la cabeza","Un guante de lana","Una tirita con dibujos"],a:2,w:"Le pone una tirita con dibujos."}]},
 en:{title:"The nurse and the plaster",text:"Nora falls in the playground and scratches her knee. The nurse takes her to a small room. She cleans the cut with water. She puts on a plaster with drawings. Nora does not cry. She says: Thank you, I am fine now.",qs:[
 {q:"Where does Nora fall?",o:["In the playground","On the beach","In the kitchen"],a:0,w:"Nora falls in the playground and scratches her knee."},
 {q:"What does the nurse clean the cut with?",o:["Paint","Water","Milk"],a:1,w:"She cleans the cut with water."},
-{q:"What does she put on?",o:["A helmet","A glove","A plaster with drawings"],a:2,w:"She puts on a plaster with drawings."}]}},
+{q:"What does she put on?",o:["A big helmet for the head","A glove made of wool","A plaster with drawings"],a:2,w:"She puts on a plaster with drawings."}]}},
 {id:"o23",emoji:"👮",tag:{eu:"Lanbideak",es:"Oficios",en:"Jobs"},
 eu:{title:"Polizia atsegina",text:"Polizia bat eskolaren izkinan dago. Txaleko distiratsu bat darama. Haurrak irteten direnean, autoak gelditzen ditu. Eskua altxatzen du eta denak zeharkatzen dute. Gero bakoitzari agur egiten dio. Haurrek diote: Bihar arte!",qs:[
 {q:"Non dago polizia?",o:["Eskolaren izkinan","Hondartzan","Azokan"],a:0,w:"Polizia bat eskolaren izkinan dago."},
@@ -366,15 +366,15 @@ en:{title:"The giants",text:"At the fiestas the giants come out into the street.
 {id:"o29",emoji:"💌",tag:{eu:"Euskal kultura",es:"Cultura vasca",en:"Basque culture"},
 eu:{title:"Olentzerori gutuna",text:"Maitek gutun bat idazten dio Olentzerori. Liburu bat eta baloi bat eskatzen ditu. Olentzerok opariak ekartzen ditu abenduaren 24ko gauean. Maitek gutuna leihoan uzten du. Goizean sorpresa bat dago.",qs:[
 {q:"Nori idazten dio Maitek?",o:["Okinari","Irakasleari","Olentzerori"],a:2,w:"Maitek gutun bat idazten dio Olentzerori."},
-{q:"Zer eskatzen du?",o:["Liburu bat eta baloi bat","Zapatak","Txakur bat"],a:0,w:"Liburu bat eta baloi bat eskatzen ditu."},
+{q:"Zer eskatzen du?",o:["Liburu bat eta baloi bat","Zapata batzuk eta txano bat","Txakur bat eta katu bat"],a:0,w:"Liburu bat eta baloi bat eskatzen ditu."},
 {q:"Noiz ekartzen ditu Olentzerok opariak?",o:["Otsailaren 4ko gauean","Abenduaren 24ko gauean","Urtarrilaren 1eko gauean"],a:1,w:"Olentzerok opariak ekartzen ditu abenduaren 24ko gauean."}]},
 es:{title:"La carta a Olentzero",text:"Maite escribe una carta a Olentzero. Pide un libro y una pelota. Olentzero trae los regalos en la noche del veinticuatro de diciembre. Maite deja la carta en la ventana. Por la mañana hay una sorpresa.",qs:[
 {q:"¿A quién escribe Maite?",o:["Al panadero","A la maestra","A Olentzero"],a:2,w:"Maite escribe una carta a Olentzero."},
-{q:"¿Qué pide?",o:["Un libro y una pelota","Unos zapatos","Un perro"],a:0,w:"Pide un libro y una pelota."},
+{q:"¿Qué pide?",o:["Un libro y una pelota","Unos zapatos y una gorra","Un perro y un gato"],a:0,w:"Pide un libro y una pelota."},
 {q:"¿Cuándo trae Olentzero los regalos?",o:["La noche del 4 de febrero","La noche del 24 de diciembre","La noche del 1 de enero"],a:1,w:"Olentzero trae los regalos en la noche del veinticuatro de diciembre."}]},
 en:{title:"A letter to Olentzero",text:"Maite writes a letter to Olentzero. She asks for a book and a ball. Olentzero brings the presents on the night of the twenty-fourth of December. Maite leaves the letter on the window sill. In the morning there is a surprise.",qs:[
 {q:"Who does Maite write to?",o:["The baker","The teacher","Olentzero"],a:2,w:"Maite writes a letter to Olentzero."},
-{q:"What does she ask for?",o:["A book and a ball","Some shoes","A dog"],a:0,w:"She asks for a book and a ball."},
+{q:"What does she ask for?",o:["A book and a ball","Some shoes and a hat","A dog and a cat"],a:0,w:"She asks for a book and a ball."},
 {q:"When does Olentzero bring the presents?",o:["The night of 4 February","The night of 24 December","The night of 1 January"],a:1,w:"Olentzero brings the presents on the night of the twenty-fourth of December."}]}},
 {id:"o30",emoji:"🏟️",tag:{eu:"Euskal kultura",es:"Cultura vasca",en:"Basque culture"},
 eu:{title:"Herriko frontoia",text:"Nire herrian frontoia dago. Horma oso handi eta altua da. Jokalariek pilota hormaren kontra jotzen dute. Pilotak horman jo eta itzultzen da. Nire osabak eskuarekin jokatzen du. Esku-pilota deitzen zaio. Nik begiratu eta txalotzen dut.",qs:[
@@ -484,15 +484,15 @@ en:{title:"The hat in the tree",text:"Jon has a red hat. One windy day the hat f
 eu:{title:"Kili hodeia",text:"Kili hodeia txikia da eta handi izan nahi du, besteak bezala. Egunero haize pixka bat hartzen du eta hazten da. Egun batean handia eta grisa da. Orduan euria egiten du baratzearen gainean. Landareek edaten dute eta baratza berde jartzen da. Kili pozik dago.",qs:[
 {q:"Zer nahi du Kilik?",o:["Handia izan","Txikia izan","Lainoa izan"],a:0,w:"Kili hodeia txikia da eta handi izan nahi du, besteak bezala."},
 {q:"Zer egiten du egun batean?",o:["Elurra","Euria","Sua"],a:1,w:"Orduan euria egiten du baratzearen gainean."},
-{q:"Zer gertatzen da baratzean?",o:["Lehortzen da","Hotz egiten du","Berde jartzen da"],a:2,w:"Landareek edaten dute eta baratza berde jartzen da."}]},
+{q:"Zer gertatzen da baratzean?",o:["Guztiz lehortzen da","Hotz handia egiten du","Berde jartzen da"],a:2,w:"Landareek edaten dute eta baratza berde jartzen da."}]},
 es:{title:"La nube Kili",text:"La nube Kili es pequeña. Quiere ser grande como las demás nubes. Cada día toma un poco de viento y crece. Un día ya es grande y gris. Entonces llueve sobre el huerto. Las plantas beben y el huerto se pone verde. Kili está contenta.",qs:[
 {q:"¿Qué quiere Kili?",o:["Ser grande","Ser pequeña","Ser niebla"],a:0,w:"Quiere ser grande como las demás nubes."},
 {q:"¿Qué cae un día?",o:["Nieve","Lluvia","Fuego"],a:1,w:"Entonces llueve sobre el huerto."},
-{q:"¿Qué pasa en el huerto?",o:["Se seca","Hace frío","Se pone verde"],a:2,w:"Las plantas beben y el huerto se pone verde."}]},
+{q:"¿Qué pasa en el huerto?",o:["Se seca del todo","Hace mucho frío","Se pone verde"],a:2,w:"Las plantas beben y el huerto se pone verde."}]},
 en:{title:"The cloud Kili",text:"The cloud Kili is small. She wants to be big like the other clouds. Every day she takes a little wind and grows. One day she is big and grey. Then it rains on the vegetable garden. The plants drink and the garden turns green. Kili is happy.",qs:[
 {q:"What does Kili want?",o:["To be big","To be small","To be fog"],a:0,w:"She wants to be big like the other clouds."},
 {q:"What falls one day?",o:["Snow","Rain","Fire"],a:1,w:"Then it rains on the vegetable garden."},
-{q:"What happens in the garden?",o:["It dries up","It gets cold","It turns green"],a:2,w:"The plants drink and the garden turns green."}]}},
+{q:"What happens in the garden?",o:["It dries up quickly","It gets very cold","It turns green"],a:2,w:"The plants drink and the garden turns green."}]}},
 {id:"o39",emoji:"🦴",tag:{eu:"Ipuinak",es:"Cuentos",en:"Stories"},
 eu:{title:"Hezurra eta ibaia",text:"Txakur batek hezur bat darama ahoan. Zubi bat zeharkatzen du eta uretara begiratzen du. Beste txakur bat ikusten du beste hezur batekin. Bere islada da, baina berak ez daki. Ahoa irekitzen du hura kentzeko eta bere hezurra ibaira erortzen da. Ezer gabe geratzen da.",qs:[
 {q:"Zer darama txakurrak ahoan?",o:["Hezur bat","Ogi bat","Pilota bat"],a:0,w:"Txakur batek hezur bat darama ahoan."},
@@ -562,15 +562,15 @@ en:{title:"The bird who could not sing",text:"A little bird does not know how to
 eu:{title:"Hazi items bat",text:"Unaik hazi bat landatzen du loreontzi batean. Goiz guztietan lurrari begiratzen dio. Ez du ezer ikusten. Dio: Zein poliki! Amonak azaltzen dio itxaron behar dela. Hazia ur gutxirekin ureztatzen du. Egun batzuk geroago kimu berde bat ateratzen da.",qs:[
 {q:"Zer landatzen du Unaik?",o:["Hazi bat","Zuhaitz bat","Lore bat"],a:0,w:"Unaik hazi bat landatzen du loreontzi batean."},
 {q:"Zer esaten dio amonak?",o:["Itxaron behar dela","Korrika egin behar duela","Hazia jan behar duela"],a:0,w:"Amonak azaltzen dio itxaron behar dela."},
-{q:"Zer ateratzen da egun batzuk geroago?",o:["Arrain bat","Kimu berde bat","Harri bat"],a:1,w:"Egun batzuk geroago kimu berde bat ateratzen da."}]},
+{q:"Zer ateratzen da egun batzuk geroago?",o:["Arrain handi bat","Kimu berde bat","Harri txiki bat"],a:1,w:"Egun batzuk geroago kimu berde bat ateratzen da."}]},
 es:{title:"La semilla impaciente",text:"Unai planta una semilla en una maceta. Cada mañana mira la tierra. No ve nada. Dice: ¡Qué lenta! Su abuela le explica que hay que esperar. Riega la semilla con poca agua. Unos días después sale un brote verde.",qs:[
 {q:"¿Qué planta Unai?",o:["Una semilla","Un árbol","Una flor"],a:0,w:"Unai planta una semilla en una maceta."},
 {q:"¿Qué le explica su abuela?",o:["Que hay que esperar","Que hay que correr","Que hay que comer la semilla"],a:0,w:"Su abuela le explica que hay que esperar."},
-{q:"¿Qué sale unos días después?",o:["Un pez","Un brote verde","Una piedra"],a:1,w:"Unos días después sale un brote verde."}]},
+{q:"¿Qué sale unos días después?",o:["Un pez de colores","Un brote verde","Una piedra pequeña"],a:1,w:"Unos días después sale un brote verde."}]},
 en:{title:"The impatient seed",text:"Unai plants a seed in a pot. Every morning he looks at the soil. He sees nothing. He says: So slow! His grandma explains that we must wait. He gives the seed a little water. A few days later a small green shoot comes up.",qs:[
 {q:"What does Unai plant?",o:["A seed","A tree","A flower"],a:0,w:"Unai plants a seed in a pot."},
 {q:"What does his grandma explain?",o:["That we must wait","That we must run","That we must eat the seed"],a:0,w:"His grandma explains that we must wait."},
-{q:"What comes up a few days later?",o:["A fish","A small green shoot","A stone"],a:1,w:"A few days later a small green shoot comes up."}]}},
+{q:"What comes up a few days later?",o:["A little fish in a bowl","A small green shoot","A small grey stone"],a:1,w:"A few days later a small green shoot comes up."}]}},
 {id:"o45",emoji:"🎲",tag:{eu:"Ipuinak",es:"Cuentos",en:"Stories"},
 eu:{title:"Unai irabazi nahi du",text:"Unai eta Ane antzara-jokoan jolasten dute. Ane lehenengo iristen da. Unaik kopeta zimurtzen du. Gero hasperen bat egiten du eta dio: Berriro jolastuko dugu? Berriz jolasten dute. Oraingoan Unaik irabazten du. Garrantzitsuena elkarrekin jolastea da.",qs:[
 {q:"Nork irabazten du lehen partida?",o:["Unaik","Anek","Inork ez"],a:1,w:"Ane lehenengo iristen da."},
@@ -657,7 +657,7 @@ eu:{title:"Ilargiaren argia",text:"Ilargiak ez du argirik egiten. Distira egiten
 es:{title:"La luz de la Luna",text:"La Luna no hace luz. Brilla porque el Sol la ilumina. Es como un espejo grande. Por eso la vemos blanca en el cielo de noche.",qs:[
 {q:"¿Quién ilumina la Luna?",o:["Las estrellas","El Sol","Una lámpara"],a:1,w:"Brilla porque el Sol la ilumina."},
 {q:"¿A qué se parece la Luna?",o:["A un espejo grande","A una pelota","A una piedra negra"],a:0,w:"Es como un espejo grande."},
-{q:"¿De qué color la vemos?",o:["Roja","Verde","Blanca"],a:2,w:"Por eso la vemos blanca en el cielo de noche."}]},
+{q:"¿De qué color la vemos?",o:["Naranja","Morada","Blanca"],a:2,w:"Por eso la vemos blanca en el cielo de noche."}]},
 en:{title:"The light of the Moon",text:"The Moon does not make light. It shines because the Sun lights it up. It is like a big mirror. That is why we see it white in the night sky.",qs:[
 {q:"What lights up the Moon?",o:["The stars","The Sun","A lamp"],a:1,w:"It shines because the Sun lights it up."},
 {q:"What is the Moon like?",o:["A big mirror","A ball","A black stone"],a:0,w:"It is like a big mirror."},
@@ -850,7 +850,7 @@ eu:{title:"Gaua dendan",text:"Asteburu honetan denda batean lo egiten dugu. Aita
 {q:"Zer begiratzen dute afalondoren?",o:["Telebista","Izarrak","Liburuak"],a:1,w:"Ogitartekoak afaltzen ditugu eta izarrak begiratzen ditugu."},
 {q:"Zer entzuten da?",o:["Behi bat","Txakur bat","Kilker bat"],a:2,w:"Kilker bat entzuten da."}]},
 es:{title:"Una noche en la tienda",text:"Este fin de semana dormimos en una tienda de campaña. Papá la monta bajo un árbol. Cenamos bocadillos y miramos las estrellas. Dentro hace un poco de frío, pero tenemos sacos de dormir. Se oye un grillo. Me duermo enseguida.",qs:[
-{q:"¿Dónde duermen?",o:["En una tienda de campaña","En un hotel","En un barco"],a:0,w:"Este fin de semana dormimos en una tienda de campaña."},
+{q:"¿Dónde duermen?",o:["En una tienda de campaña","En un hotel de la ciudad","En un barco muy grande"],a:0,w:"Este fin de semana dormimos en una tienda de campaña."},
 {q:"¿Qué miran después de cenar?",o:["La tele","Las estrellas","Libros"],a:1,w:"Cenamos bocadillos y miramos las estrellas."},
 {q:"¿Qué se oye?",o:["Una vaca","Un perro","Un grillo"],a:2,w:"Se oye un grillo."}]},
 en:{title:"A night in the tent",text:"This weekend we sleep in a tent. Dad puts it up under a tree. We eat sandwiches and look at the stars. It is a bit cold inside, but we have sleeping bags. A cricket chirps. I fall asleep at once.",qs:[

@@ -40,15 +40,15 @@ en:{title:"The bike helmet",text:"When we ride a bike, we must wear a helmet. Th
 {q:"How must the helmet be?",o:["Very big","Fastened well","Loose"],a:1,w:"The helmet must be fastened well."}]}},
 {id:"r4",emoji:"🦜",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Tukana",text:"Tukanak moko handia eta koloretsua du. Mokoa handia da, baina arina, ez da astuna.\n\nFruituak jaten ditu. Amerikako baso beroetan bizi da, zuhaitz goietan.",qs:[
-{q:"Nolakoa da tukanaren mokoa?",o:["Handia eta koloretsua","Txikia eta beltza","Zuzena eta zuria"],a:0,w:"Tukanak moko handia eta koloretsua du."},
+{q:"Nolakoa da tukanaren mokoa?",o:["Handia eta koloretsua","Txikia eta guztiz beltza","Zuzena eta guztiz zuria"],a:0,w:"Tukanak moko handia eta koloretsua du."},
 {q:"Zer jaten du?",o:["Haragi gordina eta arrainak","Fruituak","Harea eta harri txikiak"],a:1,w:"Fruituak jaten ditu."},
 {q:"Non bizi da?",o:["Polo hotzean, elurretan","Basamortu lehorrean, harea artean","Amerikako baso beroetan"],a:2,w:"Amerikako baso beroetan bizi da."}]},
 es:{title:"El tucán",text:"El tucán tiene un pico grande y de muchos colores. El pico es grande, pero ligero, no pesa mucho.\n\nCome frutas. Vive en los bosques cálidos de América, en lo alto de los árboles.",qs:[
-{q:"¿Cómo es el pico del tucán?",o:["Grande y de colores","Pequeño y negro","Recto y blanco"],a:0,w:"El tucán tiene un pico grande y de muchos colores."},
+{q:"¿Cómo es el pico del tucán?",o:["Grande y de colores","Pequeño y todo negro","Recto y todo blanco"],a:0,w:"El tucán tiene un pico grande y de muchos colores."},
 {q:"¿Qué come?",o:["Carne cruda y pescado","Frutas","Arena y piedras pequeñas"],a:1,w:"Come frutas."},
 {q:"¿Dónde vive?",o:["En el polo frío, entre nieve","En el desierto seco, entre arena","En bosques cálidos de América"],a:2,w:"Vive en los bosques cálidos de América."}]},
 en:{title:"The toucan",text:"The toucan has a big, colourful beak. The beak is big, but light, it does not weigh much.\n\nIt eats fruit. It lives in the warm forests of America, high up in the trees.",qs:[
-{q:"What is the toucan's beak like?",o:["Big and colourful","Small and black","Straight and white"],a:0,w:"The toucan has a big, colourful beak."},
+{q:"What is the toucan's beak like?",o:["Big and colourful","Small and all black","Straight and all white"],a:0,w:"The toucan has a big, colourful beak."},
 {q:"What does it eat?",o:["Raw meat and fish","Fruit","Sand and small stones"],a:1,w:"It eats fruit."},
 {q:"Where does it live?",o:["At the cold pole, in the snow","In the dry desert, among sand","In warm American forests"],a:2,w:"It lives in the warm forests of America."}]}},
 {id:"r5",emoji:"🪿",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
@@ -198,15 +198,15 @@ en:{title:"The seven continents",text:"The Earth has great pieces of land, the c
 eu:{title:"Erlojua",text:"Erlojuak zer ordu den esaten digu. Hamabi zenbaki eta bi orratz ditu. Orratz laburrak orduak adierazten ditu. Orratz luzeak minutuak adierazten ditu.\n\nOrratz luzea hamabian dagoenean, ordu zehatza da. Seian dagoenean, ordu erdia da. Ordu batek hirurogei minutu ditu. Ordu erdiak hogeita hamar.\n\nEgun batek hogeita lau ordu ditu. Horregatik, orratz laburrak bi buelta ematen dizkio erlojuari egunean. Erloju digitalek ez dute orratzik. Zenbakiak zuzenean erakusten dituzte.\n\nDuela asko, jendeak eguzki-erlojuak erabiltzen zituen. Itzalak ordua adierazten zuen.",qs:[
 {q:"Zer adierazten du orratz laburrak?",o:["Minutuak","Orduak","Egunak"],a:1,w:"Orratz laburrak orduak adierazten ditu."},
 {q:"Zenbat minutu ditu ordu batek?",o:["Hogeita hamar","Hirurogei","Ehun"],a:1,w:"Ordu batek hirurogei minutu ditu."},
-{q:"Zenbat ordu ditu egun batek?",o:["Hamabi","Hogeita lau","Hirurogei"],a:1,w:"Egun batek hogeita lau ordu ditu."}]},
+{q:"Zenbat ordu ditu egun batek?",o:["Berrogeita zortzi","Hogeita lau","Hogeita hamasei"],a:1,w:"Egun batek hogeita lau ordu ditu."}]},
 es:{title:"El reloj",text:"El reloj nos dice qué hora es. Tiene doce números y dos agujas. La aguja corta marca las horas. La aguja larga marca los minutos.\n\nCuando la larga está en el doce, es una hora en punto. Cuando está en el seis, es la media hora. Una hora tiene sesenta minutos. Media hora tiene treinta.\n\nUn día tiene veinticuatro horas. Por eso, la aguja corta da dos vueltas al reloj en un día. Los relojes digitales no tienen agujas. Muestran los números directamente.\n\nHace mucho tiempo, la gente usaba relojes de sol. La sombra marcaba la hora.",qs:[
 {q:"¿Qué marca la aguja corta?",o:["Los minutos","Las horas","Los días"],a:1,w:"La aguja corta marca las horas."},
 {q:"¿Cuántos minutos tiene una hora?",o:["Treinta","Sesenta","Cien"],a:1,w:"Una hora tiene sesenta minutos."},
-{q:"¿Cuántas horas tiene un día?",o:["Doce","Veinticuatro","Sesenta"],a:1,w:"Un día tiene veinticuatro horas."}]},
+{q:"¿Cuántas horas tiene un día?",o:["Cuarenta y ocho","Veinticuatro","Treinta y seis"],a:1,w:"Un día tiene veinticuatro horas."}]},
 en:{title:"The clock",text:"The clock tells us what time it is. It has twelve numbers and two hands. The short hand shows the hours. The long hand shows the minutes.\n\nWhen the long hand is on twelve, it is an exact hour. When it is on six, it is half past. An hour has sixty minutes. Half an hour has thirty.\n\nA day has twenty-four hours. So the short hand goes round the clock twice in a day. Digital clocks have no hands. They show the numbers directly.\n\nLong ago, people used sundials. The shadow showed the time.",qs:[
 {q:"What does the short hand show?",o:["The minutes","The hours","The days"],a:1,w:"The short hand shows the hours."},
 {q:"How many minutes are there in an hour?",o:["Thirty","Sixty","One hundred"],a:1,w:"An hour has sixty minutes."},
-{q:"How many hours are there in a day?",o:["Twelve","Twenty-four","Sixty"],a:1,w:"A day has twenty-four hours."}]}},
+{q:"How many hours are there in a day?",o:["Forty-eight","Twenty-four","Thirty-six"],a:1,w:"A day has twenty-four hours."}]}},
 {id:"r17",emoji:"🌴",tag:{eu:"Natura",es:"Naturaleza",en:"Nature"},
 eu:{title:"Euri-basoa",text:"Euri-basoa baso handi eta beroa da. Han ia egunero egiten du euria, eta zuhaitzak oso garaiak dira.\n\nBasoak hainbat maila ditu. Goian, zuhaitzen adarrek teilatu bat osatzen dute. Teilatu horretan tukanak, tximinoak eta loro asko bizi dira. Behean, ilunago dago, eta lurrean ez da argi askorik iristen.\n\nHorrela, animalia eta landare asko bizi dira euri-basoan. Batzuk beste inon ez dira bizi. Horregatik, oso garrantzitsua da basoa zaintzea.\n\nEuri-basoak Amerikan, Afrikan eta Asian daude.",qs:[
 {q:"Zer eguraldi egiten du euri-basoan?",o:["Beti elurra","Beti haizea eta hotza","Ia egunero euria"],a:2,w:"Han ia egunero egiten du euria."},

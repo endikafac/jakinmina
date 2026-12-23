@@ -6,7 +6,7 @@ eu:{title:"Nire familia",text:"Nire familia handia da. Aita, ama eta nire arreba
 {q:"Nolakoa da familia?",o:["Txikia","Zaharra","Handia"],a:2,w:"Testuak dio: nire familia handia da."}]},
 es:{title:"Mi familia",text:"Mi familia es grande. Tengo papá, mamá y mi hermana. También están el abuelo y la abuela. La abuela cocina muy bien. Los domingos comemos todos juntos. Estamos contentos.",qs:[
 {q:"¿Quién cocina muy bien?",o:["El papá","La abuela","La hermana"],a:1,w:"La abuela cocina muy bien."},
-{q:"¿Cuándo comen juntos?",o:["Los domingos","Los lunes","Los sábados"],a:0,w:"Los domingos comemos todos juntos."},
+{q:"¿Cuándo comen juntos?",o:["Los domingos","Los lunes","Los miércoles"],a:0,w:"Los domingos comemos todos juntos."},
 {q:"¿Cómo es la familia?",o:["Pequeña","Vieja","Grande"],a:2,w:"El texto dice: mi familia es grande."}]},
 en:{title:"My family",text:"My family is big. I have a dad, a mum and a sister. There is a grandad and a grandma too. Grandma cooks very well. On Sundays we all eat together. We are happy.",qs:[
 {q:"Who cooks very well?",o:["Dad","Grandma","My sister"],a:1,w:"Grandma cooks very well."},
@@ -145,15 +145,15 @@ en:{title:"The cat and the mouse",text:"A little mouse is in the kitchen. A big 
 {id:"a12",emoji:"🐑",tag:{eu:"Euskal Herria",es:"Euskal Herria",en:"Basque Country"},
 eu:{title:"Artzaina eta txakurra",text:"Mendian ardi asko daude. Artzainak txakur bat du. Txakurrak korrika egiten du eta ardiak biltzen ditu. Ardiak elkarrekin joaten dira. Gauean artzaina, txakurra eta ardiak etxera itzultzen dira.",qs:[
 {q:"Non daude ardiak?",o:["Hondartzan","Eskolan","Mendian"],a:2,w:"Mendian ardi asko daude."},
-{q:"Zer egiten du txakurrak?",o:["Esnea ematen du","Ardiak biltzen ditu","Ogia erosten du"],a:1,w:"Txakurrak ardiak biltzen ditu."},
+{q:"Zer egiten du txakurrak?",o:["Esnea ematen die ardiei","Ardiak biltzen ditu","Ogia erosten du dendan"],a:1,w:"Txakurrak ardiak biltzen ditu."},
 {q:"Noiz itzultzen dira etxera?",o:["Gauean","Goizean","Eguerdian"],a:0,w:"Gauean itzultzen dira etxera."}]},
 es:{title:"El pastor y el perro",text:"En el monte hay muchas ovejas. El pastor tiene un perro. El perro corre y reúne las ovejas. Las ovejas van juntas. Por la noche el pastor, el perro y las ovejas vuelven a casa.",qs:[
 {q:"¿Dónde están las ovejas?",o:["En la playa","En el cole","En el monte"],a:2,w:"En el monte hay muchas ovejas."},
-{q:"¿Qué hace el perro?",o:["Da leche","Reúne las ovejas","Compra pan"],a:1,w:"El perro reúne las ovejas."},
+{q:"¿Qué hace el perro?",o:["Da leche a las ovejas","Reúne las ovejas","Compra pan fresco"],a:1,w:"El perro reúne las ovejas."},
 {q:"¿Cuándo vuelven a casa?",o:["Por la noche","Por la mañana","Al mediodía"],a:0,w:"Por la noche vuelven a casa."}]},
 en:{title:"The shepherd and the dog",text:"There are many sheep on the mountain. The shepherd has a dog. The dog runs and gathers the sheep. The sheep go together. At night the shepherd, the dog and the sheep go home.",qs:[
 {q:"Where are the sheep?",o:["On the beach","At school","On the mountain"],a:2,w:"There are many sheep on the mountain."},
-{q:"What does the dog do?",o:["It gives milk","It gathers the sheep","It buys bread"],a:1,w:"The dog gathers the sheep."},
+{q:"What does the dog do?",o:["It gives milk to sheep","It gathers the sheep","It buys bread"],a:1,w:"The dog gathers the sheep."},
 {q:"When do they go home?",o:["At night","In the morning","At noon"],a:0,w:"At night they go home."}]}},
 {id:"a13",emoji:"🥖",tag:{eu:"Janaria",es:"Comida",en:"Food"},
 eu:{title:"Ogia",text:"Okina goizean goiz jaikitzen da. Irina eta ura nahasten ditu. Gero ogia labean jartzen du. Ogia beroa eta goxoa da. Jendea okindegira doa eta ogia erosten du.",qs:[
@@ -317,11 +317,11 @@ eu:{title:"Basajaun",text:"Basajaun Euskal Herriko ipuinetako izaki bat da. Baso
 {q:"Nolakoa da Basajaun?",o:["Altua eta indartsua","Txikia eta ahula","Gozoa eta beroa"],a:0,w:"Oso altua eta indartsua da."},
 {q:"Zer zaintzen ditu ipuinen arabera?",o:["Arrainak","Oilarrak","Ardiak"],a:2,w:"Ipuinen arabera artzainen ardiak zaintzen ditu."}]},
 es:{title:"Basajaun",text:"Basajaun es un ser de los cuentos de Euskal Herria. Vive en el bosque. Es muy alto y fuerte, y tiene el pelo largo. Según los cuentos, cuida las ovejas de los pastores.",qs:[
-{q:"¿Dónde vive Basajaun?",o:["En el mar","En el bosque","En el cole"],a:1,w:"Basajaun vive en el bosque."},
+{q:"¿Dónde vive Basajaun?",o:["En el desierto","En el bosque","En el cole"],a:1,w:"Basajaun vive en el bosque."},
 {q:"¿Cómo es Basajaun?",o:["Alto y fuerte","Pequeño y débil","Dulce y caliente"],a:0,w:"Es muy alto y fuerte."},
 {q:"¿Qué cuida según los cuentos?",o:["Los peces","Los gallos","Las ovejas"],a:2,w:"Según los cuentos, cuida las ovejas de los pastores."}]},
 en:{title:"Basajaun",text:"Basajaun is a being from Basque tales. He lives in the forest. He is very tall and strong, and he has long hair. In the stories, he looks after the shepherds' sheep.",qs:[
-{q:"Where does Basajaun live?",o:["In the sea","In the forest","At school"],a:1,w:"He lives in the forest."},
+{q:"Where does Basajaun live?",o:["In the desert","In the forest","At school"],a:1,w:"He lives in the forest."},
 {q:"What is Basajaun like?",o:["Tall and strong","Small and weak","Sweet and hot"],a:0,w:"He is very tall and strong."},
 {q:"What does he look after in the stories?",o:["Fish","Cockerels","Sheep"],a:2,w:"In the stories, he looks after the shepherds' sheep."}]}},
 {id:"a26",emoji:"🥁",tag:{eu:"Euskal Herria",es:"Euskal Herria",en:"Basque Country"},

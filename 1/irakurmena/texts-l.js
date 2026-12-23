@@ -118,15 +118,15 @@ en:{title:"The clownfish",text:"The clownfish is small and orange. It has white 
 {q:"What is the anemone?",o:["A real flower","An animal","A stone"],a:1,w:"but it is an animal"}]}},
 {id:"l10",emoji:"🦜",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Tukana",text:"Tukana Amerikako baso beroetan bizi da. Moko erraldoia eta kolore askokoa du. Mokoa handia da, baina oso arina. Mokoarekin zuhaitzetako fruituak hartzen ditu. Batez ere fruta jaten du.",qs:[
-{q:"Non bizi da tukana?",o:["Amerikako baso beroetan","Poloetan","Itsasoan"],a:0,w:"Amerikako baso beroetan bizi da"},
+{q:"Non bizi da tukana?",o:["Amerikako baso beroetan","Poloetako izotz artean","Itsaso hotzaren hondoan"],a:0,w:"Amerikako baso beroetan bizi da"},
 {q:"Nolakoa da bere mokoa?",o:["Txikia eta gogorra","Handia, baina arina","Oso astuna"],a:1,w:"handia da, baina oso arina"},
 {q:"Zer jaten du batez ere?",o:["Arraina","Haragia","Fruta"],a:2,w:"Batez ere fruta jaten du"}]},
 es:{title:"El tucán",text:"El tucán vive en los bosques cálidos de América. Tiene un pico enorme y de muchos colores. El pico es grande, pero pesa muy poco. Con él coge frutas de los árboles. Come sobre todo fruta.",qs:[
-{q:"¿Dónde vive el tucán?",o:["En los bosques cálidos de América","En los polos","En el mar"],a:0,w:"vive en los bosques cálidos de América"},
+{q:"¿Dónde vive el tucán?",o:["En los bosques cálidos de América","En las llanuras heladas de Europa","En el mar frío del norte"],a:0,w:"vive en los bosques cálidos de América"},
 {q:"¿Cómo es su pico?",o:["Pequeño y duro","Grande, pero ligero","Muy pesado"],a:1,w:"grande, pero pesa muy poco"},
 {q:"¿Qué come sobre todo?",o:["Pescado","Carne","Fruta"],a:2,w:"Come sobre todo fruta"}]},
 en:{title:"The toucan",text:"The toucan lives in the warm forests of America. It has a huge beak with many colours. The beak is big, but very light. It picks fruit from the trees with it. It eats mostly fruit.",qs:[
-{q:"Where does the toucan live?",o:["In the warm forests of America","At the poles","In the sea"],a:0,w:"lives in the warm forests of America"},
+{q:"Where does the toucan live?",o:["In the warm forests of America","In the icy mountains of Europe","In the cold sea of the north"],a:0,w:"lives in the warm forests of America"},
 {q:"What is its beak like?",o:["Small and hard","Big, but light","Very heavy"],a:1,w:"big, but very light"},
 {q:"What does it eat mostly?",o:["Fish","Meat","Fruit"],a:2,w:"It eats mostly fruit"}]}},
 {id:"l11",emoji:"🪱",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
@@ -211,15 +211,15 @@ en:{title:"The bones",text:"We have bones inside our body. Bones are hard. All t
 eu:{title:"Azala",text:"Azalak gorputz osoa estaltzen du. Gure gorputzaren zatirik handiena da. Hautsetik eta kolpeetatik babesten gaitu. Azalarekin beroa eta hotza sentitzen ditugu. Zerbait leuna ala gogorra den ere sentitzen dugu.",qs:[
 {q:"Zer estaltzen du azalak?",o:["Eskuak bakarrik","Gorputz osoa","Aurpegia bakarrik"],a:1,w:"gorputz osoa estaltzen du"},
 {q:"Zer sentitzen dugu azalarekin?",o:["Koloreak","Usainak","Beroa eta hotza"],a:2,w:"beroa eta hotza sentitzen ditugu"},
-{q:"Zeren aurka babesten gaitu?",o:["Hautsetik eta kolpeetatik","Loaren aurka","Egarritik"],a:0,w:"Hautsetik eta kolpeetatik babesten gaitu"}]},
+{q:"Zeren aurka babesten gaitu?",o:["Hautsetik eta kolpeetatik","Loaren eta gosearen aurka","Egarritik eta nekeagatik"],a:0,w:"Hautsetik eta kolpeetatik babesten gaitu"}]},
 es:{title:"La piel",text:"La piel cubre todo el cuerpo. Es la parte más grande de nuestro cuerpo. Nos protege del polvo y de los golpes. Con la piel sentimos el calor y el frío. También sentimos si algo es suave o duro.",qs:[
 {q:"¿Qué cubre la piel?",o:["Solo las manos","Todo el cuerpo","Solo la cara"],a:1,w:"cubre todo el cuerpo"},
 {q:"¿Qué sentimos con la piel?",o:["Los colores","Los olores","El calor y el frío"],a:2,w:"sentimos el calor y el frío"},
-{q:"¿De qué nos protege?",o:["Del polvo y de los golpes","Del sueño","De la sed"],a:0,w:"Nos protege del polvo y de los golpes"}]},
+{q:"¿De qué nos protege?",o:["Del polvo y de los golpes","Del hambre y del cansancio","De la sed y del sueño"],a:0,w:"Nos protege del polvo y de los golpes"}]},
 en:{title:"The skin",text:"The skin covers the whole body. It is the biggest part of our body. It protects us from dust and from bumps. With our skin we feel heat and cold. We also feel if something is soft or hard.",qs:[
 {q:"What does the skin cover?",o:["Only the hands","The whole body","Only the face"],a:1,w:"covers the whole body"},
 {q:"What do we feel with the skin?",o:["Colours","Smells","Heat and cold"],a:2,w:"we feel heat and cold"},
-{q:"What does it protect us from?",o:["From dust and from bumps","From sleep","From thirst"],a:0,w:"It protects us from dust and from bumps"}]}},
+{q:"What does it protect us from?",o:["From dust and from bumps","From hunger and from sleep","From thirst and from noise"],a:0,w:"It protects us from dust and from bumps"}]}},
 {id:"l18",emoji:"✋",tag:{eu:"Gorputza",es:"Cuerpo",en:"Body"},
 eu:{title:"Azkazalak",text:"Azkazalak hatzen puntan daude. Hatzak babesten dituzte. Poliki-poliki hazten dira. Luzeak direnean, moztu egin behar dira. Moztea ez da mingarria. Haiekin gauza oso txikiak hartzen ditugu. Garbi eduki behar ditugu.",qs:[
 {q:"Non daude azkazalak?",o:["Belarrietan","Ukondoetan","Hatzen puntan"],a:2,w:"hatzen puntan daude"},
@@ -304,11 +304,11 @@ eu:{title:"Letxuga",text:"Letxuga landare berdea da. Hosto asko ditu. Baratzean 
 {q:"Nola jaten da?",o:["Gordinik, entsaladan","Frijituta","Izozkian"],a:0,w:"Gordinik jaten da"},
 {q:"Zer du asko?",o:["Azukrea","Ura","Gatza"],a:1,w:"Ur asko du"}]},
 es:{title:"La lechuga",text:"La lechuga es una planta verde. Tiene muchas hojas. Crece en la huerta. Se come cruda, en ensalada. Tiene mucha agua, por eso es fresca. Es crujiente. Con tomate y cebolla queda muy rica.",qs:[
-{q:"¿De qué color es?",o:["Roja","Azul","Verde"],a:2,w:"una planta verde"},
+{q:"¿De qué color es?",o:["Morada","Naranja","Verde"],a:2,w:"una planta verde"},
 {q:"¿Cómo se come?",o:["Cruda, en ensalada","Frita","En helado"],a:0,w:"Se come cruda"},
 {q:"¿Qué tiene mucha?",o:["Azúcar","Agua","Sal"],a:1,w:"Tiene mucha agua"}]},
 en:{title:"The lettuce",text:"Lettuce is a green plant. It has many leaves. It grows in the vegetable garden. We eat it raw, in salad. It has a lot of water, so it is fresh. It is crunchy. With tomato and onion it is very tasty.",qs:[
-{q:"What colour is it?",o:["Red","Blue","Green"],a:2,w:"a green plant"},
+{q:"What colour is it?",o:["Purple","Orange","Green"],a:2,w:"a green plant"},
 {q:"How do we eat it?",o:["Raw, in salad","Fried","In ice cream"],a:0,w:"We eat it raw"},
 {q:"What does it have a lot of?",o:["Sugar","Water","Salt"],a:1,w:"It has a lot of water"}]}},
 {id:"l25",emoji:"🫛",tag:{eu:"Janaria",es:"Comida",en:"Food"},
@@ -435,11 +435,11 @@ eu:{title:"Basamortua",text:"Basamortua oso gutxi euritzen duen tokia da. Basamo
 {q:"Zer gordetzen dute kaktusek barruan?",o:["Harea","Hostoak","Ura"],a:2,w:"ura gordetzen dute barruan"}]},
 es:{title:"El desierto",text:"Un desierto es un lugar donde llueve muy poco. En muchos desiertos, de día hace mucho calor. De noche hace frío. Hay dunas, que son montañas de arena. Los cactus guardan agua dentro. El camello puede pasar días sin beber.",qs:[
 {q:"¿Cuánto llueve?",o:["Muy poco","Todos los días","Solo en verano"],a:0,w:"donde llueve muy poco"},
-{q:"¿Qué son las dunas?",o:["Lagos pequeños","Montañas de arena","Cuevas"],a:1,w:"montañas de arena"},
+{q:"¿Qué son las dunas?",o:["Lagos azules y fríos","Montañas de arena","Cuevas grandes de roca"],a:1,w:"montañas de arena"},
 {q:"¿Qué guardan los cactus dentro?",o:["Arena","Hojas","Agua"],a:2,w:"guardan agua dentro"}]},
 en:{title:"The desert",text:"A desert is a place where it rains very little. In many deserts, it is very hot by day. At night it is cold. There are dunes, which are mountains of sand. Cacti keep water inside. A camel can go days without drinking.",qs:[
 {q:"How much does it rain?",o:["Very little","Every day","Only in summer"],a:0,w:"where it rains very little"},
-{q:"What are dunes?",o:["Small lakes","Mountains of sand","Caves"],a:1,w:"mountains of sand"},
+{q:"What are dunes?",o:["Cold lakes among rocks","Mountains of sand","Deep dark caves"],a:1,w:"mountains of sand"},
 {q:"What do cacti keep inside?",o:["Sand","Leaves","Water"],a:2,w:"keep water inside"}]}},
 {id:"l35",emoji:"🕳️",tag:{eu:"Natura",es:"Naturaleza",en:"Nature"},
 eu:{title:"Kobazuloa",text:"Kobazuloa haitzean dagoen zulo handi bat da. Barruan argi gutxi dago. Urte osoan fresko egoten da. Ura sabaitik tantaka erortzen da. Oso poliki, harrizko figurak sortzen ditu. Animalia batzuk bertan bizi dira, saguzarrak adibidez.",qs:[
@@ -561,15 +561,15 @@ en:{title:"The fridge",text:"The fridge keeps food cold. So food lasts more days
 {id:"l44",emoji:"💡",tag:{eu:"Gauzak",es:"Objetos",en:"Objects"},
 eu:{title:"Bonbilla",text:"Bonbillak argia ematen du. Elektrizitatearekin funtzionatzen du. Etengailuarekin pizten da. Etengailua hormako botoi bat da. Bonbilla batzuk asko berotzen dira. Piztuta daudenean ez dira ukitu behar. Tamaina askotako bonbillak daude.",qs:[
 {q:"Zerekin funtzionatzen du?",o:["Urarekin","Elektrizitatearekin","Haizearekin"],a:1,w:"Elektrizitatearekin funtzionatzen du"},
-{q:"Zer da etengailua?",o:["Lanpara bat","Kable luze bat","Hormako botoi bat"],a:2,w:"hormako botoi bat da"},
+{q:"Zer da etengailua?",o:["Mahaiko lanpara bat","Kable luze beltz bat","Hormako botoi bat"],a:2,w:"hormako botoi bat da"},
 {q:"Zer ez da egin behar?",o:["Piztuta dagoenean ukitu","Urrutitik begiratu","Itzali"],a:0,w:"ez dira ukitu behar"}]},
 es:{title:"La bombilla",text:"Una bombilla da luz. Funciona con electricidad. Se enciende con un interruptor. El interruptor es un botón de la pared. Algunas bombillas se calientan mucho. No hay que tocarlas cuando están encendidas. Hay bombillas de muchos tamaños.",qs:[
 {q:"¿Con qué funciona?",o:["Con agua","Con electricidad","Con viento"],a:1,w:"Funciona con electricidad"},
-{q:"¿Qué es el interruptor?",o:["Una lámpara","Un cable largo","Un botón de la pared"],a:2,w:"un botón de la pared"},
+{q:"¿Qué es el interruptor?",o:["Una lámpara de la mesa","Un cable largo y negro","Un botón de la pared"],a:2,w:"un botón de la pared"},
 {q:"¿Qué no hay que hacer?",o:["Tocarla cuando está encendida","Mirarla de lejos","Apagarla"],a:0,w:"No hay que tocarlas"}]},
 en:{title:"The light bulb",text:"A light bulb gives light. It works with electricity. It turns on with a switch. The switch is a button on the wall. Some bulbs get very hot. We must not touch them when they are on. There are bulbs of many sizes.",qs:[
 {q:"What does it work with?",o:["With water","With electricity","With wind"],a:1,w:"It works with electricity"},
-{q:"What is the switch?",o:["A lamp","A long cable","A button on the wall"],a:2,w:"a button on the wall"},
+{q:"What is the switch?",o:["A big lamp on the table","A long black cable","A button on the wall"],a:2,w:"a button on the wall"},
 {q:"What must we not do?",o:["Touch it when it is on","Look at it from far away","Turn it off"],a:0,w:"We must not touch them"}]}},
 {id:"l45",emoji:"🎻",tag:{eu:"Musika",es:"Música",en:"Music"},
 eu:{title:"Biolina",text:"Biolina egurrezko musika-tresna bat da. Lau hari ditu. Sorbaldan eusten da, kokotsaren azpian. Arku batekin jotzen da. Arkua hariei igurtzi egiten zaie. Horrela, soinua ateratzen da. Biolina jotzen dutenei biolinista esaten zaie.",qs:[

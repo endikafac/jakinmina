@@ -100,11 +100,11 @@ en:{title:"Milk",text:"Milk comes from cows. It is white and we drink it cold.\n
 {id:"e8",emoji:"☔",tag:{eu:"Eguraldia",es:"Tiempo",en:"Weather"},
 eu:{title:"Aterkia",text:"Euria egiten duenean, aterkia hartzen dugu. Aterkiak ez gaitu bustitzen uzten.\n\nAterkia ireki egiten da eta itxi ere bai.",qs:[
 {q:"Noiz hartzen dugu aterkia?",o:["Eguzkia ateratzen denean","Euria egiten duenean","Gauean"],a:1,w:"Euria egiten duenean, aterkia hartzen dugu."},
-{q:"Zer egiten du aterkiak?",o:["Hotza ematen digu","Ez gaitu bustitzen uzten","Musika jartzen du"],a:1,w:"Ez gaitu bustitzen uzten."},
+{q:"Zer egiten du aterkiak?",o:["Hotz handia egiten digu","Ez gaitu bustitzen uzten","Euria gehiago ekartzen du"],a:1,w:"Ez gaitu bustitzen uzten."},
 {q:"Zer egin daiteke aterkiarekin?",o:["Jan","Edan","Ireki eta itxi"],a:2,w:"Ireki egiten da eta itxi ere bai."}]},
 es:{title:"El paraguas",text:"Cuando llueve, cogemos el paraguas. El paraguas no deja que nos mojemos.\n\nEl paraguas se abre y también se cierra.",qs:[
 {q:"¿Cuándo cogemos el paraguas?",o:["Cuando sale el sol","Cuando llueve","De noche"],a:1,w:"Cuando llueve, cogemos el paraguas."},
-{q:"¿Qué hace el paraguas?",o:["Nos da frío","No deja que nos mojemos","Pone música"],a:1,w:"No deja que nos mojemos."},
+{q:"¿Qué hace el paraguas?",o:["Nos hace sentir mucho frío","No deja que nos mojemos","Pone música cuando llueve"],a:1,w:"No deja que nos mojemos."},
 {q:"¿Qué se puede hacer con el paraguas?",o:["Comerlo","Beberlo","Abrirlo y cerrarlo"],a:2,w:"Se abre y también se cierra."}]},
 en:{title:"The umbrella",text:"When it rains, we take an umbrella. The umbrella keeps us dry.\n\nThe umbrella opens and it also closes.",qs:[
 {q:"When do we take an umbrella?",o:["When the sun comes out","When it rains","At night"],a:1,w:"When it rains, we take an umbrella."},
@@ -259,11 +259,11 @@ eu:{title:"Azenarioa",text:"Azenarioa laranja kolorekoa da. Lurpean hazten da.\n
 es:{title:"La zanahoria",text:"La zanahoria es de color naranja. Crece bajo tierra.\n\nA los conejos les gustan mucho las zanahorias. A nosotros también, crudas o cocidas.",qs:[
 {q:"¿De qué color es la zanahoria?",o:["Naranja","Azul","Negra"],a:0,w:"La zanahoria es de color naranja."},
 {q:"¿Dónde crece la zanahoria?",o:["En un árbol","En el mar","Bajo tierra"],a:2,w:"Crece bajo tierra."},
-{q:"¿A quién le gustan mucho?",o:["A los peces","A los conejos","A los lobos"],a:1,w:"A los conejos les gustan mucho las zanahorias."}]},
+{q:"¿A quién le gustan mucho?",o:["A los tiburones","A los conejos","A los lobos"],a:1,w:"A los conejos les gustan mucho las zanahorias."}]},
 en:{title:"The carrot",text:"The carrot is orange. It grows under the ground.\n\nRabbits love carrots. We like them too, raw or cooked.",qs:[
 {q:"What colour is the carrot?",o:["Orange","Blue","Black"],a:0,w:"The carrot is orange."},
 {q:"Where does the carrot grow?",o:["On a tree","In the sea","Under the ground"],a:2,w:"It grows under the ground."},
-{q:"Who loves carrots?",o:["Fish","Rabbits","Wolves"],a:1,w:"Rabbits love carrots."}]}
+{q:"Who loves carrots?",o:["Crocodiles","Rabbits","Wolves"],a:1,w:"Rabbits love carrots."}]}
 },
 {id:"e20",emoji:"🎉",tag:{eu:"Jaiak",es:"Fiestas",en:"Festivals"},
 eu:{title:"Herriko jaiak",text:"Herriko jaietan jende asko elkartzen da kalean. Musika dago eta dantzan egiten dugu.\n\nHaurrek jolasak dituzte eta familiak elkarrekin jaten du.",qs:[
@@ -394,15 +394,15 @@ en:{title:"The night",text:"At night we see the moon and the stars in the sky. E
 {id:"e29",emoji:"🪢",tag:{eu:"Jolasak",es:"Juegos",en:"Games"},
 eu:{title:"Sokarekin jauzika",text:"Sokarekin jauzi egiten dugu. Bi lagunek soka mugitzen dute eta besteak jauzi egiten du.\n\nJauzi egitean, kontatu egiten dugu. Ez dugu sokan estropezu egin nahi!",qs:[
 {q:"Zerekin jolasten dugu?",o:["Baloiarekin","Sokarekin","Aterkiarekin"],a:1,w:"Sokarekin jauzi egiten dugu."},
-{q:"Zer egiten dute bi lagunek?",o:["Kantatzen dute","Lo egiten dute","Soka mugitzen dute"],a:2,w:"Bi lagunek soka mugitzen dute."},
+{q:"Zer egiten dute bi lagunek?",o:["Kantu bat abesten dute","Patioan lo egiten dute","Soka mugitzen dute"],a:2,w:"Bi lagunek soka mugitzen dute."},
 {q:"Zer egiten dugu jauzi egitean?",o:["Jan","Kontatu","Lo egin"],a:1,w:"Jauzi egitean, kontatu egiten dugu."}]},
 es:{title:"Saltar a la comba",text:"Saltamos a la comba. Dos amigos mueven la cuerda y otro salta.\n\nMientras saltamos, contamos. ¡No queremos tropezar con la cuerda!",qs:[
 {q:"¿Con qué jugamos?",o:["Con el balón","Con la cuerda","Con el paraguas"],a:1,w:"Saltamos a la comba."},
-{q:"¿Qué hacen dos amigos?",o:["Cantan","Duermen","Mueven la cuerda"],a:2,w:"Dos amigos mueven la cuerda."},
+{q:"¿Qué hacen dos amigos?",o:["Cantan una canción","Duermen en el patio","Mueven la cuerda"],a:2,w:"Dos amigos mueven la cuerda."},
 {q:"¿Qué hacemos mientras saltamos?",o:["Comemos","Contamos","Dormimos"],a:1,w:"Mientras saltamos, contamos."}]},
 en:{title:"Skipping rope",text:"We skip with a rope. Two friends swing the rope and another one jumps.\n\nWhile we jump, we count. We do not want to trip on the rope!",qs:[
 {q:"What do we play with?",o:["A ball","A rope","An umbrella"],a:1,w:"We skip with a rope."},
-{q:"What do two friends do?",o:["They sing","They sleep","They swing the rope"],a:2,w:"Two friends swing the rope."},
+{q:"What do two friends do?",o:["They sing a song","They sleep on the grass","They swing the rope"],a:2,w:"Two friends swing the rope."},
 {q:"What do we do while we jump?",o:["We eat","We count","We sleep"],a:1,w:"While we jump, we count."}]}
 },
 {id:"e30",emoji:"🌸",tag:{eu:"Natura",es:"Naturaleza",en:"Nature"},

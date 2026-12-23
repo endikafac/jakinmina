@@ -72,15 +72,15 @@ en:{title:"The donkey",text:"The donkey has long ears and is strong. It carries 
 {id:"h6",emoji:"🦓",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Zebra",text:"Zebra zaldiaren familiakoa da. Marra beltzak eta zuriak ditu gorputzean.\n\nAfrikako zelaietan bizi da, taldean. Belarra jaten du eta azkar korrika egiten du. Zebra oso polita da eta ez dago bi berdin.",qs:[
 {q:"Nolako marrak ditu zebrak?",o:["Gorriak","Berdeak","Beltzak eta zuriak"],a:2,w:"Marra beltzak eta zuriak ditu."},
-{q:"Non bizi da zebra?",o:["Afrikako zelaietan","Elurretan","Itsasoan"],a:0,w:"Afrikako zelaietan bizi da."},
+{q:"Non bizi da zebra?",o:["Afrikako zelaietan","Asiako elur mendietan","Itsasoaren hondoan"],a:0,w:"Afrikako zelaietan bizi da."},
 {q:"Zer egiten du zebrak azkar?",o:["Margotu","Korrika","Irakurri"],a:1,w:"Azkar korrika egiten du."}]},
 es:{title:"La cebra",text:"La cebra es de la familia del caballo. Tiene rayas negras y blancas en el cuerpo.\n\nVive en las llanuras de África, en grupo. Come hierba y corre muy rápido. La cebra es muy bonita y no hay dos iguales.",qs:[
 {q:"¿Cómo son las rayas de la cebra?",o:["Rojas","Verdes","Negras y blancas"],a:2,w:"Tiene rayas negras y blancas."},
-{q:"¿Dónde vive la cebra?",o:["En las llanuras de África","En la nieve","En el mar"],a:0,w:"Vive en las llanuras de África."},
+{q:"¿Dónde vive la cebra?",o:["En las llanuras de África","En las montañas con nieve","En el fondo del mar azul"],a:0,w:"Vive en las llanuras de África."},
 {q:"¿Qué hace rápido la cebra?",o:["Pintar","Correr","Leer"],a:1,w:"Corre muy rápido."}]},
 en:{title:"The zebra",text:"The zebra is from the horse family. It has black and white stripes on its body.\n\nIt lives on the plains of Africa, in a group. It eats grass and runs very fast. The zebra is very pretty and no two are the same.",qs:[
 {q:"What are the zebra's stripes like?",o:["Red","Green","Black and white"],a:2,w:"It has black and white stripes."},
-{q:"Where does the zebra live?",o:["On the plains of Africa","In the snow","In the sea"],a:0,w:"It lives on the plains of Africa."},
+{q:"Where does the zebra live?",o:["On the plains of Africa","In the snowy mountains","At the bottom of the sea"],a:0,w:"It lives on the plains of Africa."},
 {q:"What does the zebra do fast?",o:["Paint","Run","Read"],a:1,w:"It runs very fast."}]}
 },
 {id:"h7",emoji:"🍓",tag:{eu:"Fruta",es:"Fruta",en:"Fruit"},
@@ -199,15 +199,15 @@ en:{title:"The snowman",text:"It has snowed and we have made a snowman. A big ba
 eu:{title:"Egunsentia",text:"Egunsentian eguzkia ateratzen da. Zerua laranja eta arrosa kolorekoa izaten da.\n\nTxoriak abesten hasten dira. Egun berria hasten da, eta jagitzeko ordua da. Egunsentia oso polita da begiratzeko.",qs:[
 {q:"Zer gertatzen da egunsentian?",o:["Ilargia ateratzen da","Elurra egiten du","Eguzkia ateratzen da"],a:2,w:"Eguzkia ateratzen da."},
 {q:"Zer kolore izaten du zeruak?",o:["Laranja eta arrosa","Beltza","Berde iluna"],a:0,w:"Laranja eta arrosa izaten da."},
-{q:"Zer egiten dute txoriek?",o:["Lo egiten dute","Abesten hasten dira","Alde egiten dute"],a:1,w:"Abesten hasten dira."}]},
+{q:"Zer egiten dute txoriek?",o:["Habietan lo egiten dute","Abesten hasten dira","Beste baso batera doaz"],a:1,w:"Abesten hasten dira."}]},
 es:{title:"El amanecer",text:"Al amanecer sale el sol. El cielo es de color naranja y rosa.\n\nLos pájaros empiezan a cantar. Empieza un nuevo día y es hora de levantarse. El amanecer es muy bonito de mirar.",qs:[
 {q:"¿Qué pasa al amanecer?",o:["Sale la luna","Nieva","Sale el sol"],a:2,w:"Sale el sol."},
 {q:"¿De qué color es el cielo?",o:["Naranja y rosa","Negro","Verde oscuro"],a:0,w:"Es naranja y rosa."},
-{q:"¿Qué hacen los pájaros?",o:["Duermen","Empiezan a cantar","Se van"],a:1,w:"Empiezan a cantar."}]},
+{q:"¿Qué hacen los pájaros?",o:["Duermen en los nidos","Empiezan a cantar","Se van a otro bosque"],a:1,w:"Empiezan a cantar."}]},
 en:{title:"The sunrise",text:"At sunrise the sun comes up. The sky is orange and pink.\n\nThe birds start to sing. A new day begins and it is time to get up. The sunrise is very pretty to look at.",qs:[
 {q:"What happens at sunrise?",o:["The moon comes up","It snows","The sun comes up"],a:2,w:"The sun comes up."},
 {q:"What colour is the sky?",o:["Orange and pink","Black","Dark green"],a:0,w:"It is orange and pink."},
-{q:"What do the birds do?",o:["They sleep","They start to sing","They leave"],a:1,w:"They start to sing."}]}
+{q:"What do the birds do?",o:["They sleep in the nests","They start to sing","They fly far away"],a:1,w:"They start to sing."}]}
 },
 {id:"h16",emoji:"🧦",tag:{eu:"Arropa",es:"La ropa",en:"Clothes"},
 eu:{title:"Galtzerdiak",text:"Galtzerdiak oinetan jartzen dira. Oinak epelik izaten ditugu.\n\nGaltzerdiak bikoteka joaten dira. Batzuetan bat galtzen da, eta bestea bakarrik geratzen da. Galtzerdi koloretsuak oso politak dira.",qs:[
@@ -324,15 +324,15 @@ en:{title:"Blue",text:"Blue is a colour. The clear sky is blue and the sea is to
 {id:"h24",emoji:"🧂",tag:{eu:"Esperimentua",es:"Experimento",en:"Experiment"},
 eu:{title:"Azukrea uretan",text:"Ur ontzi batean azukrea sartzen dut. Koilararekin nahasten dut.\n\nAzukrea ez da ikusten, baina ura gozoa da. Azukrea uretan desegin da. Esperimentu erraza da, egin ezazu etxean.",qs:[
 {q:"Zer sartzen du uretan?",o:["Harea","Ogia","Azukrea"],a:2,w:"Azukrea sartzen dut."},
-{q:"Zerekin nahasten du?",o:["Koilararekin","Oinarekin","Eskuarekin"],a:0,w:"Koilararekin nahasten dut."},
+{q:"Zerekin nahasten du?",o:["Koilararekin","Labanarekin","Esku zabalarekin"],a:0,w:"Koilararekin nahasten dut."},
 {q:"Nolakoa da ura azkenean?",o:["Gazia","Gozoa","Gogorra"],a:1,w:"Ura gozoa da."}]},
 es:{title:"Azúcar en agua",text:"Echo azúcar en un vaso de agua. Lo mezclo con una cuchara.\n\nEl azúcar ya no se ve, pero el agua está dulce. El azúcar se ha disuelto en el agua. Es un experimento fácil, hazlo en casa.",qs:[
 {q:"¿Qué echa en el agua?",o:["Arena","Pan","Azúcar"],a:2,w:"Echo azúcar."},
-{q:"¿Con qué lo mezcla?",o:["Con una cuchara","Con el pie","Con la mano"],a:0,w:"Lo mezclo con una cuchara."},
+{q:"¿Con qué lo mezcla?",o:["Con una cuchara","Con un cuchillo","Con una regla larga"],a:0,w:"Lo mezclo con una cuchara."},
 {q:"¿Cómo está el agua al final?",o:["Salada","Dulce","Dura"],a:1,w:"El agua está dulce."}]},
 en:{title:"Sugar in water",text:"I put sugar in a glass of water. I stir it with a spoon.\n\nThe sugar can no longer be seen, but the water is sweet. The sugar has dissolved in the water. It is an easy experiment, try it at home.",qs:[
 {q:"What does he put in the water?",o:["Sand","Bread","Sugar"],a:2,w:"I put sugar in."},
-{q:"What does he stir it with?",o:["A spoon","A foot","A hand"],a:0,w:"I stir it with a spoon."},
+{q:"What does he stir it with?",o:["A spoon","A knife","A big stick"],a:0,w:"I stir it with a spoon."},
 {q:"What is the water like at the end?",o:["Salty","Sweet","Hard"],a:1,w:"The water is sweet."}]}
 },
 {id:"h25",emoji:"🥛",tag:{eu:"Ipuina",es:"Cuento",en:"Story"},

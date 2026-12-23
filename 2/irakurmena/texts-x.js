@@ -27,15 +27,15 @@ en:{title:"The fox and the grapes",text:"The fox is hungry. She sees sweet grape
 {q:"What does the fox say at the end?",o:["That the grapes are sour","That the grapes are sweet","That she wants to go home"],a:0,w:"The fox says the grapes are sour."}]}},
 {id:"x3",emoji:"🐑",tag:{eu:"Fabulak",es:"Fábulas",en:"Fables"},
 eu:{title:"Artzain gezurtia",text:"Mikel artzaina da. Egun batean aspertuta dago eta oihu egiten du: \"Otsoa dator!\" Herriko jendea korrika etortzen da, baina otsorik ez dago. Mikelek barre egiten du.\n\nGero, otsoa benetan etortzen da. Mikelek oihu egiten du, baina inork ez du sinesten. Zorionez, ardiak etxera doaz.\n\nMikelek badaki: ez da gezurrik esan behar.",qs:[
-{q:"Zer egiten du Mikelek aspertuta dagoenean?",o:["Kantatu","Oihu egin: Otsoa dator!","Lo egin"],a:1,w:"Mikelek oihu egiten du: Otsoa dator!"},
+{q:"Zer egiten du Mikelek aspertuta dagoenean?",o:["Abestu eta dantzatu","Oihu egin: Otsoa dator!","Lo egin zuhaitz baten azpian"],a:1,w:"Mikelek oihu egiten du: Otsoa dator!"},
 {q:"Zergatik ez du inork sinesten bigarren aldian?",o:["Mikelek gezurra esan du lehen","Jendea lo dago","Ez dute entzuten"],a:0,w:"Mikelek lehen gezurra esan zuen."},
 {q:"Zer ikasten du Mikelek?",o:["Korrika egiten","Ez dela gezurrik esan behar","Otsoak lagunak direla"],a:1,w:"Ez da gezurrik esan behar."}]},
 es:{title:"El pastor mentiroso",text:"Mikel es pastor. Un día está aburrido y grita: \"¡Viene el lobo!\" La gente del pueblo viene corriendo, pero no hay lobo. Mikel se ríe.\n\nLuego el lobo viene de verdad. Mikel grita, pero nadie le cree. Por suerte, las ovejas van a casa.\n\nMikel lo sabe: no hay que decir mentiras.",qs:[
-{q:"¿Qué hace Mikel cuando está aburrido?",o:["Cantar","Gritar: ¡Viene el lobo!","Dormir"],a:1,w:"Mikel grita: ¡Viene el lobo!"},
+{q:"¿Qué hace Mikel cuando está aburrido?",o:["Cantar canciones al sol","Gritar: ¡Viene el lobo!","Dormir bajo un árbol grande"],a:1,w:"Mikel grita: ¡Viene el lobo!"},
 {q:"¿Por qué nadie le cree la segunda vez?",o:["Porque Mikel mintió antes","Porque la gente duerme","Porque no oyen"],a:0,w:"Mikel mintió la primera vez."},
 {q:"¿Qué aprende Mikel?",o:["A correr","Que no hay que decir mentiras","Que los lobos son amigos"],a:1,w:"No hay que decir mentiras."}]},
 en:{title:"The boy who cried wolf",text:"Mikel is a shepherd. One day he is bored and shouts, \"The wolf is coming!\" The people of the village run to help, but there is no wolf. Mikel laughs.\n\nLater the wolf really comes. Mikel shouts, but nobody believes him. Luckily, the sheep go home.\n\nMikel knows now: we must not tell lies.",qs:[
-{q:"What does Mikel do when he is bored?",o:["He sings","He shouts: The wolf is coming!","He sleeps"],a:1,w:"Mikel shouts, \"The wolf is coming!\""},
+{q:"What does Mikel do when he is bored?",o:["He sings to the sheep all day","He shouts: The wolf is coming!","He sleeps under a big old tree"],a:1,w:"Mikel shouts, \"The wolf is coming!\""},
 {q:"Why does nobody believe him the second time?",o:["Mikel told a lie before","The people are asleep","They cannot hear"],a:0,w:"Mikel told a lie the first time."},
 {q:"What does Mikel learn?",o:["To run","We must not tell lies","Wolves are friends"],a:1,w:"We must not tell lies."}]}},
 {id:"x4",emoji:"🐷",tag:{eu:"Ipuinak",es:"Cuentos",en:"Tales"},
@@ -68,15 +68,15 @@ en:{title:"The ugly duckling",text:"A duckling is bigger and greyer than the oth
 eu:{title:"Urre-ile eta hiru hartzak",text:"Urre-ile neska bat da. Basoan etxe bat ikusten du eta sartzen da. Mahaian hiru ontzi daude. Txikiko ontziko zopa jaten du. Gero, hiru aulki daude, eta txikian eserzen da. Aulkia apurtzen da!\n\nHiru hartzak etxera datoz. Urre-ilek barkamena eskatzen du. Hartzek barkatzen diote.\n\nGaldetu baino lehen ez sartu inoren etxean.",qs:[
 {q:"Non dago etxea?",o:["Hondartzan","Basoan","Hirian"],a:1,w:"Urre-ile basoan ikusten du etxea."},
 {q:"Zer gertatzen da aulki txikiarekin?",o:["Apurtzen da","Handitzen da","Desagertzen da"],a:0,w:"Aulki txikia apurtzen da."},
-{q:"Zer egiten du Urre-ilek hartzak etortzean?",o:["Ihes egiten du","Lo egiten du","Barkamena eskatzen du"],a:2,w:"Urre-ilek barkamena eskatzen du."}]},
+{q:"Zer egiten du Urre-ilek hartzak etortzean?",o:["Atetik ihes egiten du","Oheratu eta lo egiten du","Barkamena eskatzen du"],a:2,w:"Urre-ilek barkamena eskatzen du."}]},
 es:{title:"Ricitos de Oro y los tres osos",text:"Ricitos de Oro es una niña. Ve una casa en el bosque y entra. Hay tres platos en la mesa. Come la sopa del plato pequeño. Luego hay tres sillas y se sienta en la pequeña. ¡La silla se rompe!\n\nLos tres osos vuelven a casa. Ricitos pide perdón. Los osos la perdonan.\n\nNo entres en casa de nadie sin preguntar.",qs:[
 {q:"¿Dónde está la casa?",o:["En la playa","En el bosque","En la ciudad"],a:1,w:"Ricitos ve la casa en el bosque."},
 {q:"¿Qué pasa con la silla pequeña?",o:["Se rompe","Se hace grande","Desaparece"],a:0,w:"La silla pequeña se rompe."},
-{q:"¿Qué hace Ricitos cuando vuelven los osos?",o:["Huye","Duerme","Pide perdón"],a:2,w:"Ricitos pide perdón."}]},
+{q:"¿Qué hace Ricitos cuando vuelven los osos?",o:["Huye por la puerta","Se queda dormida","Pide perdón"],a:2,w:"Ricitos pide perdón."}]},
 en:{title:"Goldilocks and the three bears",text:"Goldilocks is a girl. She sees a house in the forest and goes in. There are three bowls on the table. She eats the soup from the small bowl. Then there are three chairs, and she sits on the small one. The chair breaks!\n\nThe three bears come home. Goldilocks says sorry. The bears forgive her.\n\nDo not go into anyone's house without asking.",qs:[
 {q:"Where is the house?",o:["On the beach","In the forest","In the city"],a:1,w:"Goldilocks sees the house in the forest."},
 {q:"What happens to the small chair?",o:["It breaks","It gets big","It disappears"],a:0,w:"The small chair breaks."},
-{q:"What does Goldilocks do when the bears come?",o:["She runs away","She sleeps","She says sorry"],a:2,w:"Goldilocks says sorry."}]}},
+{q:"What does Goldilocks do when the bears come?",o:["She runs out the door","She falls fast asleep","She says sorry"],a:2,w:"Goldilocks says sorry."}]}},
 {id:"x7",emoji:"🍪",tag:{eu:"Ipuinak",es:"Cuentos",en:"Tales"},
 eu:{title:"Gaileta-gizontxoa",text:"Okin batek gaileta-gizontxo bat egiten du. Labetik ateratzean, gizontxoak dio: \"Ni ez nauzu harrapatuko!\" Eta korrika hasten da.\n\nOkina, behia eta neska bat haren atzetik doaz. Gaileta-gizontxoa nekatzen da eta gelditzen da.\n\nOkinak dio: \"Ez zaitut jango. Lagun bat nahi dut.\" Hirurek tea hartzen dute eta barre egiten dute.",qs:[
 {q:"Nork egiten du gaileta-gizontxoa?",o:["Neska batek","Okin batek","Behi batek"],a:1,w:"Okin batek egiten du."},
@@ -105,15 +105,15 @@ en:{title:"Stone soup",text:"A hungry man arrives in a village. He has no food. 
 {q:"What happens at the end?",o:["The soup smells bad","The man goes away","Everyone eats together"],a:2,w:"Everyone eats together."}]}},
 {id:"x9",emoji:"🌉",tag:{eu:"Euskal ipuinak",es:"Cuentos vascos",en:"Basque tales"},
 eu:{title:"Galtzagorriak eta zubia",text:"Galtzagorriak gizon txikiak dira, galtza gorriekin. Gau batean zubi bat egin nahi dute errekan. Harri handiak eramaten dituzte denek batera.\n\nOilarrak kantatzen du eta eguna argitzen du. Galtzagorriak alde egiten dute. Zubiak arku bat falta du!\n\nHerriko jendeak barre egiten du, baina zubia polita da. Elkarrekin lan egiten bada, gauza handiak egiten dira.",qs:[
-{q:"Nolakoak dira galtzagorriak?",o:["Gizon handiak","Gizon txikiak, galtza gorriekin","Hegaztiak"],a:1,w:"Gizon txikiak dira, galtza gorriekin."},
+{q:"Nolakoak dira galtzagorriak?",o:["Gizon handiak, galtza berdeekin","Gizon txikiak, galtza gorriekin","Hegazti txikiak, hegal gorriekin"],a:1,w:"Gizon txikiak dira, galtza gorriekin."},
 {q:"Zer egin nahi dute gauean?",o:["Zubi bat","Etxe bat","Ogia"],a:0,w:"Zubi bat egin nahi dute errekan."},
 {q:"Zer gertatzen da oilarra kantatzean?",o:["Zubia amaitzen da","Galtzagorriak lo gelditzen dira","Alde egiten dute"],a:2,w:"Oilarrak kantatzean, galtzagorriak alde egiten dute."}]},
 es:{title:"Los Galtzagorris y el puente",text:"Los Galtzagorris son hombrecillos con pantalones rojos. Una noche quieren hacer un puente en el río. Llevan piedras grandes, todos juntos.\n\nEl gallo canta y amanece. Los Galtzagorris se van. ¡Al puente le falta un arco!\n\nLa gente del pueblo se ríe, pero el puente es bonito. Si trabajamos juntos, hacemos cosas grandes.",qs:[
-{q:"¿Cómo son los Galtzagorris?",o:["Hombres grandes","Hombrecillos con pantalones rojos","Pájaros"],a:1,w:"Son hombrecillos con pantalones rojos."},
+{q:"¿Cómo son los Galtzagorris?",o:["Hombres altos con pantalones verdes","Hombrecillos con pantalones rojos","Pájaros pequeños de alas rojas"],a:1,w:"Son hombrecillos con pantalones rojos."},
 {q:"¿Qué quieren hacer de noche?",o:["Un puente","Una casa","Pan"],a:0,w:"Quieren hacer un puente en el río."},
 {q:"¿Qué pasa cuando canta el gallo?",o:["Acaban el puente","Se quedan dormidos","Se van"],a:2,w:"Cuando canta el gallo, se van."}]},
 en:{title:"The Galtzagorris and the bridge",text:"The Galtzagorris are little men with red trousers. One night they want to build a bridge over the river. They all carry big stones together.\n\nThe rooster sings and the day begins. The Galtzagorris go away. The bridge has one arch missing!\n\nThe people of the village laugh, but the bridge is nice. When we work together, we do great things.",qs:[
-{q:"What are the Galtzagorris like?",o:["Big men","Little men with red trousers","Birds"],a:1,w:"They are little men with red trousers."},
+{q:"What are the Galtzagorris like?",o:["Tall men with green trousers","Little men with red trousers","Small birds with red wings"],a:1,w:"They are little men with red trousers."},
 {q:"What do they want to build at night?",o:["A bridge","A house","Bread"],a:0,w:"They want to build a bridge over the river."},
 {q:"What happens when the rooster sings?",o:["They finish the bridge","They fall asleep","They go away"],a:2,w:"When the rooster sings, they go away."}]}},
 {id:"x10",emoji:"👬",tag:{eu:"Euskal ipuinak",es:"Cuentos vascos",en:"Basque tales"},
@@ -170,15 +170,15 @@ en:{title:"Tink the helper robot",text:"Tink is a small robot. He helps Grandma 
 {q:"What happens to Tink?",o:["He falls asleep","He goes away","He gets wet"],a:2,w:"Tink gets wet."}]}},
 {id:"x14",emoji:"🕯️",tag:{eu:"Ipuinak",es:"Cuentos",en:"Tales"},
 eu:{title:"Suzko txispa",text:"Dragoi txiki bat triste dago. Beste dragoiek suzko urrutiraino botatzen dute, baina berak txispa txiki bat bakarrik botatzen du.\n\nEgun batean, Maiaren urtebetetzea da. Pastelaren kandelak ez dira pizten. Dragoi txikiak txispa bota eta kandelak piztu ditu!\n\nTxikia izatea ez da txarra. Zerbaitetarako balio du.",qs:[
-{q:"Zer botatzen du dragoi txikiak?",o:["Ura","Txispa txiki bat","Elur bola bat"],a:1,w:"Txispa txiki bat bakarrik botatzen du."},
+{q:"Zer botatzen du dragoi txikiak?",o:["Ur-jauzi handi bat","Txispa txiki bat","Elur bola handi bat"],a:1,w:"Txispa txiki bat bakarrik botatzen du."},
 {q:"Zeren urtebetetzea da?",o:["Maiarena","Dragoiarena","Amarena"],a:0,w:"Maiaren urtebetetzea da."},
 {q:"Zer pizten du dragoiak?",o:["Argia","Sua sukaldean","Pastelaren kandelak"],a:2,w:"Dragoiak kandelak pizten ditu."}]},
 es:{title:"La chispa del dragón",text:"Un dragón pequeño está triste. Los otros dragones echan fuego muy lejos, pero él solo echa una chispa pequeña.\n\nUn día es el cumpleaños de Maia. Las velas de la tarta no se encienden. ¡El dragón pequeño echa su chispa y enciende las velas!\n\nSer pequeño no es malo. Sirve para algo.",qs:[
-{q:"¿Qué echa el dragón pequeño?",o:["Agua","Una chispa pequeña","Una bola de nieve"],a:1,w:"Solo echa una chispa pequeña."},
+{q:"¿Qué echa el dragón pequeño?",o:["Un chorro de agua fría","Una chispa pequeña","Una gran bola de nieve"],a:1,w:"Solo echa una chispa pequeña."},
 {q:"¿De quién es el cumpleaños?",o:["De Maia","Del dragón","De mamá"],a:0,w:"Es el cumpleaños de Maia."},
 {q:"¿Qué enciende el dragón?",o:["La luz","El fuego de la cocina","Las velas de la tarta"],a:2,w:"El dragón enciende las velas."}]},
 en:{title:"The little dragon's spark",text:"A little dragon is sad. The other dragons breathe fire very far, but he breathes only a small spark.\n\nOne day it is Maia's birthday. The candles on the cake will not light. The little dragon breathes his spark and lights the candles!\n\nBeing small is not bad. It is useful for something.",qs:[
-{q:"What does the little dragon breathe?",o:["Water","A small spark","A snowball"],a:1,w:"He breathes only a small spark."},
+{q:"What does the little dragon breathe?",o:["A jet of cold water","A small spark","A big snowball"],a:1,w:"He breathes only a small spark."},
 {q:"Whose birthday is it?",o:["Maia's","The dragon's","Mum's"],a:0,w:"It is Maia's birthday."},
 {q:"What does the dragon light?",o:["The lamp","The kitchen fire","The candles on the cake"],a:2,w:"The dragon lights the candles."}]}},
 {id:"x15",emoji:"👑",tag:{eu:"Ipuinak",es:"Cuentos",en:"Tales"},
@@ -209,15 +209,15 @@ en:{title:"The pirate who is afraid of water",text:"Captain Beltz is a pirate. H
 {q:"Who helps him?",o:["The cat","A starfish","The horse"],a:1,w:"A starfish helps him."}]}},
 {id:"x17",emoji:"🖌️",tag:{eu:"Ipuinak",es:"Cuentos",en:"Tales"},
 eu:{title:"Pintzel magikoa",text:"Mirenek pintzel magiko bat du. Zerbait margotzen duenean, benetakoa bihurtzen da! Sagar bat margotzen du eta sagarra mahaian agertzen da.\n\nEgun batean, txori bat goseak dago. Mirenek ale pila bat margotzen du. Txoriak jaten du eta pozik kantatzen du.\n\nMirenek badaki: dohain bat denontzat da, ez bakarrik niretzat.",qs:[
-{q:"Zer gertatzen da Mirenek margotzen duenean?",o:["Ezer ez","Benetakoa bihurtzen da","Desagertzen da"],a:1,w:"Margotzen duena benetakoa bihurtzen da."},
+{q:"Zer gertatzen da Mirenek margotzen duenean?",o:["Paperean bakarrik geratzen da","Benetakoa bihurtzen da","Berehala desagertzen da"],a:1,w:"Margotzen duena benetakoa bihurtzen da."},
 {q:"Zer margotzen du txoriarentzat?",o:["Ale pila bat","Etxe bat","Zuhaitz bat"],a:0,w:"Txoriarentzat ale pila bat margotzen du."},
 {q:"Zer egiten du txoriak?",o:["Ihes egiten du","Lo egiten du","Jan eta kantatu egiten du"],a:2,w:"Txoriak jaten du eta kantatzen du."}]},
 es:{title:"El pincel mágico",text:"Miren tiene un pincel mágico. Cuando pinta algo, ¡se hace de verdad! Pinta una manzana y la manzana aparece en la mesa.\n\nUn día, un pájaro tiene hambre. Miren pinta un montón de semillas. El pájaro come y canta contento.\n\nMiren lo sabe: un regalo es para todos, no solo para mí.",qs:[
-{q:"¿Qué pasa cuando Miren pinta?",o:["Nada","Se hace de verdad","Desaparece"],a:1,w:"Lo que pinta se hace de verdad."},
+{q:"¿Qué pasa cuando Miren pinta?",o:["Se queda solo en el papel","Se hace de verdad","Desaparece enseguida"],a:1,w:"Lo que pinta se hace de verdad."},
 {q:"¿Qué pinta para el pájaro?",o:["Semillas","Una casa","Un árbol"],a:0,w:"Pinta un montón de semillas."},
 {q:"¿Qué hace el pájaro?",o:["Huye","Duerme","Come y canta"],a:2,w:"El pájaro come y canta."}]},
 en:{title:"The magic paintbrush",text:"Miren has a magic paintbrush. When she paints something, it becomes real! She paints an apple and the apple appears on the table.\n\nOne day, a bird is hungry. Miren paints a pile of seeds. The bird eats and sings happily.\n\nMiren knows: a gift is for everyone, not only for me.",qs:[
-{q:"What happens when Miren paints?",o:["Nothing","It becomes real","It disappears"],a:1,w:"What she paints becomes real."},
+{q:"What happens when Miren paints?",o:["It stays only on paper","It becomes real","It vanishes at once"],a:1,w:"What she paints becomes real."},
 {q:"What does she paint for the bird?",o:["A pile of seeds","A house","A tree"],a:0,w:"She paints a pile of seeds."},
 {q:"What does the bird do?",o:["It runs away","It sleeps","It eats and sings"],a:2,w:"The bird eats and sings."}]}},
 {id:"x18",emoji:"☁️",tag:{eu:"Ipuinak",es:"Cuentos",en:"Tales"},

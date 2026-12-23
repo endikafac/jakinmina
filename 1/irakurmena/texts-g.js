@@ -76,11 +76,11 @@ eu:{title:"Arrautza",text:"Oiloak arrautzak jartzen ditu. Arrautzak oskola du ka
 {q:"Zer dago arrautzaren barruan?",o:["Gazta","Gorringoa","Harea"],a:1,w:"Barruan gorringoa dago."}]},
 es:{title:"El huevo",text:"La gallina pone huevos. El huevo tiene cáscara por fuera.\n\nEl huevo se puede cocer o freír. Dentro hay una yema. El huevo es un alimento muy bueno.",qs:[
 {q:"¿Quién pone los huevos?",o:["La vaca","El conejo","La gallina"],a:2,w:"La gallina pone huevos."},
-{q:"¿Qué tiene el huevo por fuera?",o:["Cáscara","Pelo","Alas"],a:0,w:"Tiene cáscara por fuera."},
+{q:"¿Qué tiene el huevo por fuera?",o:["Cáscara","Pelo largo","Cuernos"],a:0,w:"Tiene cáscara por fuera."},
 {q:"¿Qué hay dentro del huevo?",o:["Queso","Una yema","Arena"],a:1,w:"Dentro hay una yema."}]},
 en:{title:"The egg",text:"The hen lays eggs. The egg has a shell outside.\n\nAn egg can be boiled or fried. Inside there is a yolk. The egg is a very good food.",qs:[
 {q:"Who lays eggs?",o:["The cow","The rabbit","The hen"],a:2,w:"The hen lays eggs."},
-{q:"What does the egg have outside?",o:["A shell","Hair","Wings"],a:0,w:"It has a shell outside."},
+{q:"What does the egg have outside?",o:["A shell","Long hair","Wings"],a:0,w:"It has a shell outside."},
 {q:"What is inside the egg?",o:["Cheese","A yolk","Sand"],a:1,w:"Inside there is a yolk."}]}
 },
 {id:"g7",emoji:"👩",tag:{eu:"Familia",es:"Familia",en:"Family"},
@@ -189,7 +189,7 @@ eu:{title:"Haserre nago",text:"Haserre nago. Nire anaiak nire jostailua hartu du
 es:{title:"Estoy enfadado",text:"Estoy enfadado. Mi hermano ha cogido mi juguete.\n\nRespiro y hablo. Luego estoy tranquilo. Mi hermano pide perdón.",qs:[
 {q:"¿Por qué está enfadado el niño?",o:["Llueve","Su hermano cogió su juguete","La comida está rica"],a:1,w:"Su hermano ha cogido su juguete."},
 {q:"¿Qué hace el niño?",o:["Gritar","Dormir","Respirar y hablar"],a:2,w:"Respiro y hablo."},
-{q:"¿Cómo está después?",o:["Tranquilo","Enfadado","Triste"],a:0,w:"Luego estoy tranquilo."}]},
+{q:"¿Cómo está después?",o:["Tranquilo","Muy enfadado","Muy triste"],a:0,w:"Luego estoy tranquilo."}]},
 en:{title:"I am angry",text:"I am angry. My brother took my toy.\n\nI breathe and I talk. Then I am calm. My brother says sorry.",qs:[
 {q:"Why is the child angry?",o:["It is raining","His brother took his toy","The food is nice"],a:1,w:"My brother took my toy."},
 {q:"What does the child do?",o:["Shouts","Sleeps","Breathes and talks"],a:2,w:"I breathe and I talk."},
@@ -329,7 +329,7 @@ eu:{title:"Leihoa",text:"Leihoak etxean daude. Leihotik argia sartzen da eta kan
 es:{title:"La ventana",text:"Las ventanas están en la casa. Por la ventana entra la luz y vemos lo que hay fuera.\n\nCuando hace calor, abrimos la ventana. Cuando hace frío, la cerramos. Desde la ventana de mi cuarto veo un árbol.",qs:[
 {q:"¿Qué entra por la ventana?",o:["La luz","El coche","La mesa"],a:0,w:"Por la ventana entra la luz."},
 {q:"¿Qué vemos por la ventana?",o:["El techo","Lo de fuera","El suelo"],a:1,w:"Vemos lo que hay fuera."},
-{q:"¿Cuándo abrimos la ventana?",o:["Cuando hace frío","Cuando dormimos","Cuando hace calor"],a:2,w:"Cuando hace calor, abrimos."}]},
+{q:"¿Cuándo abrimos la ventana?",o:["Cuando hace mucho frío","Cuando nos dormimos","Cuando hace calor"],a:2,w:"Cuando hace calor, abrimos."}]},
 en:{title:"The window",text:"Windows are in the house. Light comes in through the window and we see outside.\n\nWhen it is hot, we open the window. When it is cold, we close it. From my bedroom window I see a tree.",qs:[
 {q:"What comes in through the window?",o:["Light","A car","A table"],a:0,w:"Light comes in."},
 {q:"What do we see through the window?",o:["The ceiling","Outside","The floor"],a:1,w:"We see outside."},

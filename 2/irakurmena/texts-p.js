@@ -41,15 +41,15 @@ en:{title:"The txistu and the dance",text:"Today there is a party in the town. A
 {id:"p4",emoji:"🚌",tag:{eu:"Bidaia",es:"Viaje",en:"Trip"},
 eu:{title:"Autobusez amonarenera",text:"Gaur autobusez goaz amonaren herrira. Nik leihoaren ondoan esertzen naiz. Kanpoan, mendiak eta behiak ikusten ditut. Amak liburu bat irakurtzen du. Nire ahizpak abesten du. Ordubete geroago, autobusa gelditzen da. Amona geltokian dago! Besarkada handi bat ematen diogu.",qs:[
 {q:"Nora goaz autobusez?",o:["Eskolara","Amonaren herrira","Hondartzara"],a:1,w:"Amonaren herrira goaz."},
-{q:"Non esertzen da narratzailea?",o:["Leihoaren ondoan","Atzean","Zorua"],a:0,w:"Leihoaren ondoan esertzen da."},
+{q:"Non esertzen da narratzailea?",o:["Leihoaren ondoan","Atzeko eserlekuan","Gidariaren ondoan"],a:0,w:"Leihoaren ondoan esertzen da."},
 {q:"Nor dago geltokian?",o:["Aitona","Irakaslea","Amona"],a:2,w:"Amona geltokian dago."}]},
 es:{title:"En autobús a casa de la abuela",text:"Hoy vamos en autobús al pueblo de la abuela. Yo me siento junto a la ventana. Fuera veo montañas y vacas. Mamá lee un libro. Mi hermana canta. Una hora después, el autobús para. ¡La abuela está en la parada! Le damos un abrazo grande.",qs:[
 {q:"¿A dónde vamos en autobús?",o:["A la escuela","Al pueblo de la abuela","A la playa"],a:1,w:"Vamos al pueblo de la abuela."},
-{q:"¿Dónde se sienta el niño?",o:["Junto a la ventana","Atrás","En el suelo"],a:0,w:"Se sienta junto a la ventana."},
+{q:"¿Dónde se sienta el niño?",o:["Junto a la ventana","En el último asiento","Junto al conductor"],a:0,w:"Se sienta junto a la ventana."},
 {q:"¿Quién está en la parada?",o:["El abuelo","La maestra","La abuela"],a:2,w:"La abuela está en la parada."}]},
 en:{title:"By bus to Grandma's",text:"Today we go by bus to Grandma's town. I sit next to the window. Outside, I see mountains and cows. Mum reads a book. My sister sings. An hour later, the bus stops. Grandma is at the bus stop! We give her a big hug.",qs:[
 {q:"Where do we go by bus?",o:["To school","To Grandma's town","To the beach"],a:1,w:"We go to Grandma's town."},
-{q:"Where does the child sit?",o:["Next to the window","At the back","On the floor"],a:0,w:"The child sits next to the window."},
+{q:"Where does the child sit?",o:["Next to the window","On the very back seat","Next to the driver"],a:0,w:"The child sits next to the window."},
 {q:"Who is at the bus stop?",o:["Grandpa","The teacher","Grandma"],a:2,w:"Grandma is at the bus stop."}]}},
 {id:"p5",emoji:"🚦",tag:{eu:"Segurtasuna",es:"Seguridad",en:"Safety"},
 eu:{title:"Zebra-bidea",text:"Ane eta Jon kalean doaz. Semaforoa gorria da. Autoak pasatzen dira. Haurrak itxaroten dute. Gero, semaforoa berdea da. Autoak gelditzen dira. Ane eta Jon alde batera eta bestera begiratzen dute. Gero, zebra-bidetik pasatzen dira. Ondo egin dute!",qs:[
@@ -118,15 +118,15 @@ en:{title:"Sheep on the mountain",text:"Near a farmhouse there are many sheep. T
 {q:"Who looks after the sheep?",o:["The cat","The cows","The dog"],a:2,w:"The dog looks after the sheep."}]}},
 {id:"p10",emoji:"🥁",tag:{eu:"Musika",es:"Música",en:"Music"},
 eu:{title:"Musika-ikasgaia",text:"Gaur musika-ikasgaia dugu. Irakasleak instrumentuak ekartzen ditu. Nik xilofonoa jotzen dut. Mikelek danbor bat jotzen du. Lehenengo, poliki jotzen dugu. Gero, azkar jotzen dugu. Azkenean, denok batera abesten dugu. Musika-ikasgaia oso dibertigarria da!",qs:[
-{q:"Zer jotzen du narratzaileak?",o:["Xilofonoa","Danborra","Txistua"],a:0,w:"Narratzaileak xilofonoa jotzen du."},
+{q:"Zer jotzen du narratzaileak?",o:["Xilofonoa","Danbor handia","Txistu berria"],a:0,w:"Narratzaileak xilofonoa jotzen du."},
 {q:"Zer jotzen du Mikelek?",o:["Gitarra bat","Danbor bat","Pianoa"],a:1,w:"Mikelek danbor bat jotzen du."},
 {q:"Nola jotzen dute lehenengo?",o:["Azkar","Oso ozen","Poliki"],a:2,w:"Lehenengo poliki jotzen dute."}]},
 es:{title:"La clase de música",text:"Hoy tenemos clase de música. La maestra trae los instrumentos. Yo toco el xilófono. Mikel toca un tambor. Primero tocamos despacio. Luego tocamos rápido. Al final, cantamos todos juntos. ¡La clase de música es muy divertida!",qs:[
-{q:"¿Qué toca el niño que cuenta?",o:["El xilófono","El tambor","El txistu"],a:0,w:"Toca el xilófono."},
+{q:"¿Qué toca el niño que cuenta?",o:["El xilófono","El tambor grande","El txistu nuevo"],a:0,w:"Toca el xilófono."},
 {q:"¿Qué toca Mikel?",o:["Una guitarra","Un tambor","El piano"],a:1,w:"Mikel toca un tambor."},
 {q:"¿Cómo tocan primero?",o:["Rápido","Muy fuerte","Despacio"],a:2,w:"Primero tocan despacio."}]},
 en:{title:"The music class",text:"Today we have music class. The teacher brings the instruments. I play the xylophone. Mikel plays a drum. First we play slowly. Then we play fast. At the end, we all sing together. Music class is so much fun!",qs:[
-{q:"What does the child who tells the story play?",o:["The xylophone","The drum","The txistu"],a:0,w:"The child plays the xylophone."},
+{q:"What does the child who tells the story play?",o:["The xylophone","The big drum","The new txistu"],a:0,w:"The child plays the xylophone."},
 {q:"What does Mikel play?",o:["A guitar","A drum","The piano"],a:1,w:"Mikel plays a drum."},
 {q:"How do they play first?",o:["Fast","Very loud","Slowly"],a:2,w:"First they play slowly."}]}},
 {id:"p11",emoji:"🛏️",tag:{eu:"Familia",es:"Familia",en:"Family"},
@@ -159,15 +159,15 @@ en:{title:"Washing our hands",text:"Washing your hands is very important. We was
 eu:{title:"Inurria eta txitxarra",text:"Udan, txitxarra kantari dago. Inurria lanean ari da: ale asko biltzen ditu. Txitxarrak dio: Etorri jolastera! Inurriak erantzuten du: Ezin dut, neguko janaria prestatzen ari naiz. Negua heltzen da. Txitxarrak hotza eta gosea ditu. Inurriak ale batzuk ematen dizkio. Hurrengo udan, txitxarrak ere lan egiten du.",qs:[
 {q:"Zergatik biltzen ditu inurriak aleak?",o:["Neguan janaria izateko","Jostatzeko","Lanik ez egiteko"],a:0,w:"Neguko janaria prestatzen ari da."},
 {q:"Zer ditu txitxarrak neguan?",o:["Hotza eta gosea","Janari asko","Opariak"],a:0,w:"Txitxarrak hotza eta gosea ditu."},
-{q:"Zer egiten du inurriak txitxarrarekin?",o:["Kanporatu egiten du","Ale batzuk ematen dizkio","Ez dio ezer esaten"],a:1,w:"Inurriak ale batzuk ematen dizkio."}]},
+{q:"Zer egiten du inurriak txitxarrarekin?",o:["Etxetik kanpora botatzen du","Ale batzuk ematen dizkio","Ez dio ezer ematen"],a:1,w:"Inurriak ale batzuk ematen dizkio."}]},
 es:{title:"La hormiga y la cigarra",text:"En verano, la cigarra canta. La hormiga trabaja: recoge muchos granos. La cigarra dice: ¡Ven a jugar! La hormiga responde: No puedo, preparo la comida para el invierno. Llega el invierno. La cigarra tiene frío y hambre. La hormiga le da unos granos. El verano siguiente, la cigarra también trabaja.",qs:[
 {q:"¿Por qué recoge granos la hormiga?",o:["Para tener comida en invierno","Para jugar","Para no trabajar"],a:0,w:"Prepara la comida para el invierno."},
 {q:"¿Qué tiene la cigarra en invierno?",o:["Frío y hambre","Mucha comida","Regalos"],a:0,w:"La cigarra tiene frío y hambre."},
-{q:"¿Qué hace la hormiga con la cigarra?",o:["La echa","Le da unos granos","No le dice nada"],a:1,w:"La hormiga le da unos granos."}]},
+{q:"¿Qué hace la hormiga con la cigarra?",o:["La echa de su casa","Le da unos granos","No le da ni un grano"],a:1,w:"La hormiga le da unos granos."}]},
 en:{title:"The ant and the cicada",text:"In summer, the cicada sings. The ant works: she picks up many seeds. The cicada says: Come and play! The ant answers: I cannot, I am getting food ready for winter. Winter comes. The cicada is cold and hungry. The ant gives her some seeds. Next summer, the cicada works too.",qs:[
 {q:"Why does the ant pick up seeds?",o:["To have food in winter","To play","To avoid work"],a:0,w:"She is getting food ready for winter."},
 {q:"How is the cicada in winter?",o:["Cold and hungry","Full of food","Full of presents"],a:0,w:"The cicada is cold and hungry."},
-{q:"What does the ant do for the cicada?",o:["Sends her away","Gives her some seeds","Says nothing"],a:1,w:"The ant gives her some seeds."}]}},
+{q:"What does the ant do for the cicada?",o:["Sends her away from home","Gives her some seeds","Gives her nothing at all"],a:1,w:"The ant gives her some seeds."}]}},
 {id:"p14",emoji:"🛒",tag:{eu:"Elkarrizketa",es:"Diálogo",en:"Dialogue"},
 eu:{title:"Dendan",text:"Ane dendara doa.\nDendaria: Egun on, Ane! Zer nahi duzu?\nAne: Egun on! Bi sagar nahi ditut, mesedez.\nDendaria: Hemen dituzu. Beste zerbait?\nAne: Ez, eskerrik asko. Zenbat da?\nDendaria: Bi euro.\nAne: Hemen dago dirua. Agur!",qs:[
 {q:"Nora doa Ane?",o:["Dendara","Parkera","Eskolara"],a:0,w:"Ane dendara doa."},
@@ -198,15 +198,15 @@ en:{title:"Two riddles",text:"Riddles are for playing!\n\nThe first: It lives in
 eu:{title:"Lehoia eta saguxka",text:"Lehoia lo dago basoan. Saguxka txiki bat bere gainetik pasatzen da. Lehoia esnatzen da eta haserre dago. Saguxkak dio: Barkatu, mesedez! Lehoiak barre egiten du eta joaten uzten du. Egun batean, sare batek lehoia harrapatzen du. Saguxkak sarea mozten du eta lehoia aske dago. Txikiek ere lagun dezakete!",qs:[
 {q:"Zer egiten du lehoiak saguxkarekin?",o:["Jan egiten du","Joaten uzten du","Kanpora botatzen du"],a:1,w:"Lehoiak joaten uzten du."},
 {q:"Nork laguntzen dio lehoiari?",o:["Saguxkak","Artzainak","Hegaztiak"],a:0,w:"Saguxkak sarea mozten du."},
-{q:"Zer irakasten digu ipuinak?",o:["Handiek ez dute behar laguntzarik","Txikiek ere lagun dezakete","Lo asko egin behar da"],a:1,w:"Txikiek ere lagun dezakete."}]},
+{q:"Zer irakasten digu ipuinak?",o:["Handiek ez dute behar laguntzarik","Txikiek ere lagun dezakete","Beti lo asko egin behar da"],a:1,w:"Txikiek ere lagun dezakete."}]},
 es:{title:"El león y el ratoncito",text:"El león duerme en el bosque. Un ratoncito pasa por encima de él. El león se despierta y está enfadado. El ratoncito dice: ¡Perdón, por favor! El león se ríe y lo deja marchar. Un día, una red atrapa al león. El ratoncito corta la red y el león queda libre. ¡Los pequeños también pueden ayudar!",qs:[
 {q:"¿Qué hace el león con el ratoncito?",o:["Se lo come","Lo deja marchar","Lo echa fuera"],a:1,w:"El león lo deja marchar."},
 {q:"¿Quién ayuda al león?",o:["El ratoncito","El pastor","Los pájaros"],a:0,w:"El ratoncito corta la red."},
-{q:"¿Qué nos enseña el cuento?",o:["Los grandes no necesitan ayuda","Los pequeños también pueden ayudar","Hay que dormir mucho"],a:1,w:"Los pequeños también pueden ayudar."}]},
+{q:"¿Qué nos enseña el cuento?",o:["Los grandes nunca necesitan ayuda de nadie","Los pequeños también pueden ayudar","Hay que dormir muchas horas cada noche"],a:1,w:"Los pequeños también pueden ayudar."}]},
 en:{title:"The lion and the little mouse",text:"The lion is asleep in the forest. A little mouse runs over him. The lion wakes up and is angry. The mouse says: Sorry, please! The lion laughs and lets him go. One day, a net catches the lion. The mouse cuts the net and the lion is free. Small ones can help too!",qs:[
 {q:"What does the lion do with the mouse?",o:["Eats him","Lets him go","Throws him out"],a:1,w:"The lion lets him go."},
 {q:"Who helps the lion?",o:["The mouse","The shepherd","The birds"],a:0,w:"The mouse cuts the net."},
-{q:"What does the story teach us?",o:["Big ones do not need help","Small ones can help too","We must sleep a lot"],a:1,w:"Small ones can help too."}]}},
+{q:"What does the story teach us?",o:["Big ones do not need help","Small ones can help too","We must always sleep a lot"],a:1,w:"Small ones can help too."}]}},
 {id:"p17",emoji:"🚆",tag:{eu:"Bidaia",es:"Viaje",en:"Trip"},
 eu:{title:"Trenez itsasora",text:"Julenek trenez doa itsasora. Trena luzea eta azkarra da. Ama ondoan esertzen da. Leihotik soroak eta etxeak ikusten dituzte. Julenek bokata jaten du. Bat-batean, itsasoa ikusten du! Trena geltokian gelditzen da. Julen pozik jaisten da.",qs:[
 {q:"Nora doa Julen?",o:["Itsasora","Mendira","Eskolara"],a:0,w:"Julenek trenez doa itsasora."},

@@ -46,7 +46,7 @@ eu:{title:"Ipuin ordua",text:"Ostiraletan, gelan ipuin ordua dugu. Maite irakasl
 es:{title:"La hora del cuento",text:"Los viernes, en clase tenemos la hora del cuento. La profe Maite se sienta en una silla grande. Nosotros nos sentamos en el suelo, a su alrededor. Hoy lee un cuento de Basajaun. Todos escuchamos en silencio. Al acabar el cuento, aplaudimos.",qs:[
 {q:"¿Cuándo tienen la hora del cuento?",o:["Los viernes","Los lunes","Los sábados"],a:0,w:"Los viernes tenemos la hora del cuento."},
 {q:"¿Dónde se sientan los niños?",o:["En sillas","En el suelo","En la mesa"],a:1,w:"Nosotros nos sentamos en el suelo."},
-{q:"¿Qué hacen al acabar el cuento?",o:["Cantan","Corren","Aplauden"],a:2,w:"Al acabar el cuento, aplaudimos."}]},
+{q:"¿Qué hacen al acabar el cuento?",o:["Cantan todos","Salen a jugar","Aplauden"],a:2,w:"Al acabar el cuento, aplaudimos."}]},
 en:{title:"Story time",text:"On Fridays, we have story time in class. Maite the teacher sits on a big chair. We sit on the floor around her. Today she reads a story about Basajaun. We all listen in silence. When the story ends, we clap.",qs:[
 {q:"When do they have story time?",o:["On Fridays","On Mondays","On Saturdays"],a:0,w:"On Fridays, we have story time."},
 {q:"Where do the children sit?",o:["On chairs","On the floor","On the table"],a:1,w:"We sit on the floor around her."},
@@ -171,15 +171,15 @@ en:{title:"Walking to school",text:"Every day I walk to school with Grandma. On 
 {id:"m14",emoji:"🍪",tag:{eu:"Etxea",es:"Casa",en:"Home"},
 eu:{title:"Hamaiketako ordua",text:"Arratsaldean, eskolatik etxera iristen naiz. Gose naiz! Amak hamaiketakoa prestatu du: ogi zati bat eta sagar bat. Mahaian esertzen naiz eta poliki jaten dut. Sagarra gozoa eta gogorra da. Bukatzean, edalontzia sukaldera eramaten dut.",qs:[
 {q:"Noiz iristen da haurra etxera?",o:["Goizean","Arratsaldean","Gauean"],a:1,w:"Arratsaldean, eskolatik etxera iristen naiz."},
-{q:"Zer jaten du hamaiketakoan?",o:["Txokolatea","Sopa","Ogia eta sagarra"],a:2,w:"Ogi zati bat eta sagar bat."},
+{q:"Zer jaten du hamaiketakoan?",o:["Txokolatea eta esnea","Zopa beroa eta arroza","Ogia eta sagarra"],a:2,w:"Ogi zati bat eta sagar bat."},
 {q:"Zer eramaten du sukaldera?",o:["Edalontzia","Sagarra","Mahaia"],a:0,w:"Edalontzia sukaldera eramaten dut."}]},
 es:{title:"La merienda",text:"Por la tarde llego a casa del cole. ¡Tengo hambre! Mamá ha preparado la merienda: un trozo de pan y una manzana. Me siento a la mesa y como despacio. La manzana está dulce y crujiente. Al acabar, llevo el vaso a la cocina.",qs:[
 {q:"¿Cuándo llega el niño a casa?",o:["Por la mañana","Por la tarde","Por la noche"],a:1,w:"Por la tarde llego a casa."},
-{q:"¿Qué come en la merienda?",o:["Chocolate","Sopa","Pan y una manzana"],a:2,w:"Un trozo de pan y una manzana."},
+{q:"¿Qué come en la merienda?",o:["Chocolate y galletas","Sopa caliente y arroz","Pan y una manzana"],a:2,w:"Un trozo de pan y una manzana."},
 {q:"¿Qué lleva a la cocina?",o:["El vaso","La manzana","La mesa"],a:0,w:"Llevo el vaso a la cocina."}]},
 en:{title:"Snack time",text:"In the afternoon I get home from school. I am hungry! Mum has made a snack: a piece of bread and an apple. I sit at the table and eat slowly. The apple is sweet and crunchy. When I finish, I take my glass to the kitchen.",qs:[
 {q:"When does the child get home?",o:["In the morning","In the afternoon","At night"],a:1,w:"In the afternoon I get home from school."},
-{q:"What does the child eat?",o:["Chocolate","Soup","Bread and an apple"],a:2,w:"A piece of bread and an apple."},
+{q:"What does the child eat?",o:["Chocolate and biscuits","Hot soup and rice","Bread and an apple"],a:2,w:"A piece of bread and an apple."},
 {q:"What does the child take to the kitchen?",o:["The glass","The apple","The table"],a:0,w:"I take my glass to the kitchen."}]}},
 {id:"m15",emoji:"🍲",tag:{eu:"Etxea",es:"Casa",en:"Home"},
 eu:{title:"Afaria familian",text:"Gauean denok afaltzen dugu elkarrekin. Aitak zopa ekartzen du. Amak ogia mozten du. Nik koilarak jartzen ditut. Zopa beroa dago, eta putz egiten dut. Afaltzen dugunean, elkarri gure eguna kontatzen diogu. Nik nire lagun berria aipatzen dut.",qs:[
@@ -293,11 +293,11 @@ eu:{title:"Aitaren ogitartekoak",text:"Larunbatean irteera egingo dugu. Aitak og
 es:{title:"Los bocadillos de papá",text:"El sábado hacemos una excursión. Papá prepara bocadillos. Coge un trozo de pan, pone queso y lo cierra con otro trozo de pan. Yo le ayudo a partir uno. Hacemos siete bocadillos para toda la familia. ¡En el monte están riquísimos!",qs:[
 {q:"¿Qué prepara papá?",o:["Sopa","Bocadillos","Una tarta"],a:1,w:"Papá prepara bocadillos."},
 {q:"¿Cuántos bocadillos hacen?",o:["Tres","Dos","Siete"],a:2,w:"Hacemos siete bocadillos."},
-{q:"¿Dónde los comerán?",o:["En el monte","En el cole","En casa"],a:0,w:"En el monte están riquísimos."}]},
+{q:"¿Dónde los comerán?",o:["En el monte","En el cole","En la ciudad"],a:0,w:"En el monte están riquísimos."}]},
 en:{title:"Dad's sandwiches",text:"On Saturday we go on a trip. Dad makes sandwiches. He takes a piece of bread, puts on some cheese and closes it with another piece of bread. I help him cut one. We make seven sandwiches for the whole family. On the mountain they taste great!",qs:[
 {q:"What does Dad make?",o:["Soup","Sandwiches","A cake"],a:1,w:"Dad makes sandwiches."},
 {q:"How many sandwiches do they make?",o:["Three","Two","Seven"],a:2,w:"We make seven sandwiches."},
-{q:"Where will they eat them?",o:["On the mountain","At school","At home"],a:0,w:"On the mountain they taste great!"}]}},
+{q:"Where will they eat them?",o:["On the mountain","At school","In the city centre"],a:0,w:"On the mountain they taste great!"}]}},
 {id:"m24",emoji:"📷",tag:{eu:"Familia",es:"Familia",en:"Family"},
 eu:{title:"Familiaren argazkia",text:"Gaur familiaren argazkia atera dugu. Zortzi gara: aitona, amona, aita, ama, arreba, anaia, txakurra eta ni. Denok elkarrekin jartzen gara. Kamerak klik egiten du. Txakurra mugitu egin da eta argazkian lausoa ateratzen da. Barre handia egiten dugu!",qs:[
 {q:"Zenbat dira argazkian?",o:["Bost","Hamar","Zortzi"],a:2,w:"Zortzi gara."},
@@ -408,7 +408,7 @@ eu:{title:"Marrazkia Egoitzentzat",text:"Egoitz katarroarekin dago etxean. Gelan
 {q:"Zer egiten du Leirek?",o:["Ipuin bat","Pastel bat","Marrazki bat"],a:2,w:"Marrazki bat egiten du."},
 {q:"Zer dago marrazkian?",o:["Egoitz eta bere txakurra","Etxe bat","Itsasoa"],a:0,w:"Egoitz eta bere txakurra parkean."}]},
 es:{title:"Un dibujo para Egoitz",text:"Egoitz está en casa con un catarro. No ha venido a clase. Leire piensa: ¿Qué puedo hacer? ¡Ya lo sé! Hace un dibujo: Egoitz y su perro en el parque. Al día siguiente se lo da a la mamá de Egoitz. Egoitz abre los ojos de par en par: ¡qué regalo tan bonito!",qs:[
-{q:"¿Por qué no ha venido Egoitz a clase?",o:["Estaba dormido","Tiene un catarro","Era fiesta"],a:1,w:"Egoitz está en casa con un catarro."},
+{q:"¿Por qué no ha venido Egoitz a clase?",o:["Estaba de vacaciones","Tiene un catarro","Era un día de fiesta"],a:1,w:"Egoitz está en casa con un catarro."},
 {q:"¿Qué hace Leire?",o:["Un cuento","Una tarta","Un dibujo"],a:2,w:"Hace un dibujo."},
 {q:"¿Qué hay en el dibujo?",o:["Egoitz y su perro","Una casa","El mar"],a:0,w:"Egoitz y su perro en el parque."}]},
 en:{title:"A drawing for Egoitz",text:"Egoitz is at home with a cold. He did not come to class. Leire thinks: What can I do? I know! She makes a drawing: Egoitz and his dog in the park. The next day she gives it to Egoitz's mum. Egoitz opens his eyes wide: what a lovely present!",qs:[
@@ -500,11 +500,11 @@ eu:{title:"Arnasa hartu",text:"Jonek dorrea egin du, baina dorrea erori da. Jon 
 {q:"Zenbat aldiz egiten du?",o:["Bat","Hiru","Bost"],a:1,w:"Hiru aldiz."}]},
 es:{title:"Respirar hondo",text:"Jon ha hecho una torre, pero la torre se cae. ¡Jon se enfada! Tiene la cara caliente. Entonces recuerda lo que le ha enseñado Maite: respirar hondo. Uno: mete el aire por la nariz. Dos: lo suelta por la boca. Tres veces. Jon se calma y vuelve a hacer la torre.",qs:[
 {q:"¿Por qué se enfada Jon?",o:["Porque tiene hambre","Porque tiene sueño","Porque la torre se cae"],a:2,w:"La torre se cae."},
-{q:"¿Qué hace Jon para calmarse?",o:["Respira hondo","Corre","Grita"],a:0,w:"Respirar hondo."},
+{q:"¿Qué hace Jon para calmarse?",o:["Respira hondo","Corre por la sala","Grita muy fuerte"],a:0,w:"Respirar hondo."},
 {q:"¿Cuántas veces lo hace?",o:["Una","Tres","Cinco"],a:1,w:"Tres veces."}]},
 en:{title:"Breathing deeply",text:"Jon has built a tower, but the tower falls down. Jon gets angry! His face feels hot. Then he remembers what Maite taught him: take a deep breath. One: he breathes in through his nose. Two: he lets it out through his mouth. Three times. Jon calms down and builds the tower again.",qs:[
 {q:"Why does Jon get angry?",o:["He is hungry","He is sleepy","The tower falls down"],a:2,w:"The tower falls down."},
-{q:"What does Jon do to calm down?",o:["Takes a deep breath","Runs","Shouts"],a:0,w:"Take a deep breath."},
+{q:"What does Jon do to calm down?",o:["Takes a deep breath","Runs around the room","Shouts very loudly"],a:0,w:"Take a deep breath."},
 {q:"How many times does he do it?",o:["One","Three","Five"],a:1,w:"Three times."}]}},
 {id:"m40",emoji:"🎉",tag:{eu:"Sentimenduak",es:"Emociones",en:"Feelings"},
 eu:{title:"Poz-pozik",text:"Gaur aita lanetik goiz irten da eta eskolara etorri da niri bila! Ikusi dudanean, jauzi egin dut poztasunez. Korrika joan naiz berarengana eta besarkatu egin dugu. Gero, elkarrekin ogitartekoa jan dugu parkean. Eguna ederra izan da!",qs:[
@@ -588,11 +588,11 @@ en:{title:"The fruit of the day",text:"In our kitchen there is a fruit bowl. Tod
 eu:{title:"Doministiku egiten",text:"Atx! Nire sudurra kilikatu egin du eta doministiku egin dut. Eskuekin ez, ukondoarekin estaltzen dut ahoa. Horrela, mikrobioak ez dira nire eskuetara iristen eta ez ditut lagunei pasatzen. Gero, eskuak garbitzera noa. Jon ere horrela egiten du.",qs:[
 {q:"Zerekin estaltzen du ahoa?",o:["Ukondoarekin","Eskuekin","Eskularruekin"],a:0,w:"Ukondoarekin estaltzen dut ahoa."},
 {q:"Zer egin du haurrak?",o:["Eztula","Doministiku","Barre"],a:1,w:"Doministiku egin dut."},
-{q:"Zer egiten du gero?",o:["Lo egitera doa","Jolastera doa","Eskuak garbitzera doa"],a:2,w:"Gero, eskuak garbitzera noa."}]},
+{q:"Zer egiten du gero?",o:["Siesta egitera doa gelan","Kalera jolastera doa","Eskuak garbitzera doa"],a:2,w:"Gero, eskuak garbitzera noa."}]},
 es:{title:"Estornudar",text:"¡Achís! Me ha hecho cosquillas la nariz y he estornudado. No me tapo la boca con las manos, sino con el codo. Así los microbios no llegan a mis manos y no se los paso a mis amigos. Luego voy a lavarme las manos. Jon también lo hace así.",qs:[
 {q:"¿Con qué se tapa la boca?",o:["Con el codo","Con las manos","Con los guantes"],a:0,w:"Me tapo la boca con el codo."},
 {q:"¿Qué ha hecho el niño?",o:["Toser","Estornudar","Reírse"],a:1,w:"He estornudado."},
-{q:"¿Qué hace después?",o:["Va a dormir","Va a jugar","Va a lavarse las manos"],a:2,w:"Luego voy a lavarme las manos."}]},
+{q:"¿Qué hace después?",o:["Va a dormir un buen rato","Va a jugar al patio","Va a lavarse las manos"],a:2,w:"Luego voy a lavarme las manos."}]},
 en:{title:"Sneezing",text:"Achoo! My nose tickled and I sneezed. I cover my mouth with my elbow, not with my hands. This way the germs do not get on my hands and I do not pass them to my friends. Then I go and wash my hands. Jon does it like this too.",qs:[
 {q:"What does the child cover their mouth with?",o:["With the elbow","With the hands","With gloves"],a:0,w:"I cover my mouth with my elbow."},
 {q:"What did the child do?",o:["Coughed","Sneezed","Laughed"],a:1,w:"I sneezed."},
@@ -773,11 +773,11 @@ eu:{title:"Dena horia da",text:"Ikusi duzu zer kolore den horia? Eguzkia horia d
 {q:"Zer egiten du horia ikustean?",o:["Negar egiten du","Irribarre egiten du","Lo egiten du"],a:1,w:"Horia ikusten dudanean, irribarre egiten dut."}]},
 es:{title:"Todo es amarillo",text:"¿Has visto qué color es el amarillo? El sol es amarillo. El plátano es amarillo. El limón también es amarillo. ¡Mi nuevo timbre también es amarillo! Jon dice: El amarillo es alegre. Estoy de acuerdo con él. Cuando veo amarillo, sonrío. ¿Qué color te gusta a ti?",qs:[
 {q:"¿Qué es amarillo?",o:["La lluvia","El árbol","El sol"],a:2,w:"El sol es amarillo."},
-{q:"¿De qué color es el plátano?",o:["Amarillo","Rojo","Azul"],a:0,w:"El plátano es amarillo."},
+{q:"¿De qué color es el plátano?",o:["Amarillo","Rojo oscuro","Azul claro"],a:0,w:"El plátano es amarillo."},
 {q:"¿Qué hace al ver amarillo?",o:["Llora","Sonríe","Duerme"],a:1,w:"Cuando veo amarillo, sonrío."}]},
 en:{title:"Everything is yellow",text:"Have you seen what colour yellow is? The sun is yellow. The banana is yellow. The lemon is yellow too. My new bell is also yellow! Jon says: Yellow is cheerful. I agree with him. When I see yellow, I smile. What colour do you like?",qs:[
 {q:"What is yellow?",o:["The rain","The tree","The sun"],a:2,w:"The sun is yellow."},
-{q:"What colour is the banana?",o:["Yellow","Red","Blue"],a:0,w:"The banana is yellow."},
+{q:"What colour is the banana?",o:["Yellow","Dark red","Light blue"],a:0,w:"The banana is yellow."},
 {q:"What does the child do when seeing yellow?",o:["Cries","Smiles","Sleeps"],a:1,w:"When I see yellow, I smile."}]}},
 {id:"m61",emoji:"🍊",tag:{eu:"Koloreak",es:"Colores",en:"Colours"},
 eu:{title:"Laranja eta laranja",text:"Laranja fruta da, eta laranja kolore bat ere bada. Zergatik dute izen bera? Kolorea frutaren izena hartu du! Azenarioak eta kalabazak laranja kolorekoak dira. Nik marrazki batean laranja jartzen dut eguzkiaren ondoan. Laranja kolorea beroa eta alaia iruditzen zait.",qs:[
@@ -859,15 +859,15 @@ en:{title:"Rock, paper, scissors",text:"Jon and I play. We both put out a hand a
 {q:"Who won today?",o:["Jon","The child","Nobody"],a:1,w:"Today I won."}]}},
 {id:"m67",emoji:"📦",tag:{eu:"Jolasak",es:"Juegos",en:"Games"},
 eu:{title:"Kartoizko kutxa",text:"Amonak kartoizko kutxa handi bat ekarri du. Zer da? Ez da kutxa bat, untzi bat da! Nik aulki bat sartzen dut eta txanoa jartzen dut: ni kapitaina naiz. Anaiak untzia bultzatzen du. Itsasoan gaude! Kutxak asko balio du, irudikatzen badugu.",qs:[
-{q:"Zer ekarri du amonak?",o:["Kartoizko kutxa handi bat","Untzi bat","Pilota bat"],a:0,w:"Kartoizko kutxa handi bat ekarri du."},
+{q:"Zer ekarri du amonak?",o:["Kartoizko kutxa handi bat","Egurrezko untzi handi bat","Gomazko pilota handi bat"],a:0,w:"Kartoizko kutxa handi bat ekarri du."},
 {q:"Zer da kutxa jolasean?",o:["Etxe bat","Untzi bat","Auto bat"],a:1,w:"Ez da kutxa bat, untzi bat da!"},
 {q:"Nor da kapitaina?",o:["Amona","Anaia","Haurra"],a:2,w:"Ni kapitaina naiz."}]},
 es:{title:"La caja de cartón",text:"La abuela ha traído una caja de cartón enorme. ¿Qué es? ¡No es una caja, es un barco! Yo meto una silla y me pongo un gorro: soy el capitán. Mi hermano empuja el barco. ¡Estamos en el mar! Una caja sirve para mucho si imaginamos.",qs:[
-{q:"¿Qué ha traído la abuela?",o:["Una caja de cartón enorme","Un barco","Una pelota"],a:0,w:"La abuela ha traído una caja de cartón enorme."},
+{q:"¿Qué ha traído la abuela?",o:["Una caja de cartón enorme","Un barco de madera enorme","Una pelota de goma grande"],a:0,w:"La abuela ha traído una caja de cartón enorme."},
 {q:"¿Qué es la caja en el juego?",o:["Una casa","Un barco","Un coche"],a:1,w:"¡No es una caja, es un barco!"},
 {q:"¿Quién es el capitán?",o:["La abuela","El hermano","El niño"],a:2,w:"Soy el capitán."}]},
 en:{title:"The cardboard box",text:"Grandma has brought a huge cardboard box. What is it? It is not a box, it is a ship! I put in a chair and wear a hat: I am the captain. My brother pushes the ship. We are at sea! A box is useful for a lot if we imagine.",qs:[
-{q:"What did Grandma bring?",o:["A huge cardboard box","A ship","A ball"],a:0,w:"Grandma has brought a huge cardboard box."},
+{q:"What did Grandma bring?",o:["A huge cardboard box","A huge wooden toy ship","A big rubber ball"],a:0,w:"Grandma has brought a huge cardboard box."},
 {q:"What is the box in the game?",o:["A house","A ship","A car"],a:1,w:"It is not a box, it is a ship!"},
 {q:"Who is the captain?",o:["Grandma","The brother","The child"],a:2,w:"I am the captain."}]}},
 {id:"m68",emoji:"🫧",tag:{eu:"Jolasak",es:"Juegos",en:"Games"},

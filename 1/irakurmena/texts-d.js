@@ -3,15 +3,15 @@ window.TEXTS=(window.TEXTS||[]).concat([
 eu:{title:"Mari, mendiko andrea",text:"Mari Euskal Herriko ipuinetako andrea da. Mendiko kobazulo batean bizi da. Ile luzea du eta orrazi bat.\n\nMarik ez du gezurrik gustuko. Ipuinetan, egia esaten duten pertsonei laguntzen die.",qs:[
 {q:"Non bizi da Mari?",o:["Itsasoan","Mendiko kobazulo batean","Herri handi batean"],a:1,w:"Mendiko kobazulo batean bizi da."},
 {q:"Zer du Marik ile luzearekin batera?",o:["Orrazi bat","Txapel bat","Txalupa bat"],a:0,w:"Ile luzea du eta orrazi bat."},
-{q:"Zer ez du gustuko Marik?",o:["Gezurra","Musika","Euria"],a:0,w:"Marik ez du gezurrik gustuko."}]},
+{q:"Zer ez du gustuko Marik?",o:["Gezurra","Egia esatea","Ile luzea"],a:0,w:"Marik ez du gezurrik gustuko."}]},
 es:{title:"Mari, la señora de la montaña",text:"Mari es una señora de los cuentos de Euskal Herria. Vive en una cueva de la montaña. Tiene el pelo largo y un peine.\n\nA Mari no le gustan las mentiras. En los cuentos, ayuda a las personas que dicen la verdad.",qs:[
 {q:"¿Dónde vive Mari?",o:["En el mar","En una cueva de la montaña","En un pueblo grande"],a:1,w:"Vive en una cueva de la montaña."},
 {q:"¿Qué tiene Mari además del pelo largo?",o:["Un peine","Una boina","Una barca"],a:0,w:"Tiene el pelo largo y un peine."},
-{q:"¿Qué no le gusta a Mari?",o:["La mentira","La música","La lluvia"],a:0,w:"A Mari no le gustan las mentiras."}]},
+{q:"¿Qué no le gusta a Mari?",o:["La mentira","La verdad","El pelo largo"],a:0,w:"A Mari no le gustan las mentiras."}]},
 en:{title:"Mari, the lady of the mountain",text:"Mari is a lady from Basque stories. She lives in a cave in the mountain. She has long hair and a comb.\n\nMari does not like lies. In the stories, she helps people who tell the truth.",qs:[
 {q:"Where does Mari live?",o:["In the sea","In a cave in the mountain","In a big town"],a:1,w:"She lives in a cave in the mountain."},
 {q:"What does Mari have, as well as long hair?",o:["A comb","A beret","A boat"],a:0,w:"She has long hair and a comb."},
-{q:"What does Mari not like?",o:["Lies","Music","Rain"],a:0,w:"Mari does not like lies."}]}},
+{q:"What does Mari not like?",o:["Lies","The truth","Long hair"],a:0,w:"Mari does not like lies."}]}},
 
 {id:"d2",emoji:"🏛️",tag:{eu:"Artea",es:"Arte",en:"Art"},
 eu:{title:"Guggenheim museoa",text:"Guggenheim museoa Bilbon dago. Oso handia da eta zilarrezko kolorekoa. Itsasadarraren ondoan dago.\n\nBarruan arte lan asko daude. Kanpoan armiarma erraldoi bat dago.",qs:[
@@ -131,7 +131,7 @@ eu:{title:"Joaldunak",text:"Nafarroako Ituren eta Zubieta herrietan, joaldunak a
 {q:"Non ateratzen dira joaldunak?",o:["Donostian","Ituren eta Zubietan","Bilbon"],a:1,w:"Ituren eta Zubieta herrietan ateratzen dira."},
 {q:"Zer egiten dute kanpaiek?",o:["Isiltasuna","Zarata","Argia"],a:1,w:"Kanpaiek zarata handia egiten dute."}]},
 es:{title:"Los joaldunak",text:"En los pueblos navarros de Ituren y Zubieta salen los joaldunak. Llevan cencerros grandes en la cintura. Cuando caminan, los cencerros hacen mucho ruido.\n\nMucha gente va a verlos.",qs:[
-{q:"¿Qué llevan los joaldunak en la cintura?",o:["Cencerros","Pelotas","Panderos"],a:0,w:"Llevan cencerros grandes en la cintura."},
+{q:"¿Qué llevan los joaldunak en la cintura?",o:["Cencerros","Panderetas","Pelotas"],a:0,w:"Llevan cencerros grandes en la cintura."},
 {q:"¿Dónde salen los joaldunak?",o:["En San Sebastián","En Ituren y Zubieta","En Bilbao"],a:1,w:"Salen en los pueblos de Ituren y Zubieta."},
 {q:"¿Qué hacen los cencerros?",o:["Silencio","Ruido","Luz"],a:1,w:"Los cencerros hacen mucho ruido."}]},
 en:{title:"The joaldunak",text:"In the villages of Ituren and Zubieta, in Navarre, the joaldunak come out. They wear big bells at their waist. When they walk, the bells make a lot of noise.\n\nMany people go to see them.",qs:[
@@ -273,11 +273,11 @@ eu:{title:"Kalabaza handia",text:"Anek eta Jonek kalabaza oso handi bat dute. Bi
 es:{title:"La calabaza grande",text:"Ane y Jon tienen una calabaza muy grande. Es demasiado pesada para dos niños. Piden ayuda a los vecinos. Seis personas la llevan a la feria.\n\nLa calabaza gana el primer premio: una tarta grande. Ane y Jon la reparten con todos los vecinos.",qs:[
 {q:"¿Por qué piden ayuda a los vecinos?",o:["Porque la calabaza pesa demasiado","Porque tienen miedo","Porque están perdidos"],a:0,w:"La calabaza es demasiado pesada para dos niños."},
 {q:"¿Cuántas personas la llevan?",o:["Tres","Seis","Diez"],a:1,w:"Seis personas la llevan a la feria."},
-{q:"¿Qué hacen con la tarta?",o:["La reparten con los vecinos","La comen solos","La guardan"],a:0,w:"La reparten con todos los vecinos."}]},
+{q:"¿Qué hacen con la tarta?",o:["La reparten con los vecinos","La comen ellos dos solos en casa","La guardan en el armario"],a:0,w:"La reparten con todos los vecinos."}]},
 en:{title:"The big pumpkin",text:"Ane and Jon have a very big pumpkin. It is too heavy for two children. They ask the neighbours for help. Six people carry it to the fair.\n\nThe pumpkin wins first prize: a big cake. Ane and Jon share it with all the neighbours.",qs:[
 {q:"Why do they ask the neighbours for help?",o:["The pumpkin is too heavy","They are afraid","They are lost"],a:0,w:"The pumpkin is too heavy for two children."},
 {q:"How many people carry the pumpkin?",o:["Three","Six","Ten"],a:1,w:"Six people carry it to the fair."},
-{q:"What do they do with the cake?",o:["Share it with the neighbours","Eat it alone","Hide it"],a:0,w:"They share it with all the neighbours."}]}},
+{q:"What do they do with the cake?",o:["Share it with the neighbours","Eat all of the cake by themselves","Keep it in the cupboard"],a:0,w:"They share it with all the neighbours."}]}},
 
 {id:"d21",emoji:"🎹",tag:{eu:"Musika",es:"Música",en:"Music"},
 eu:{title:"Mozart",text:"Mozart Austrian jaio zen. Haurra zenean, pianoa jotzen zuen. Bost urte zituela, bere lehen musika idatzi zuen.\n\nGero, Europako hiri askotan jo zuen. Gaur egun ere, jende askok entzuten du bere musika.",qs:[
@@ -411,11 +411,11 @@ eu:{title:"Bizikletak Herbehereetan",text:"Herbehereetan jende askok bizikleta e
 {q:"Zer dituzte hiriek bizikletentzat?",o:["Mendiak","Bide bereziak","Ur-jauziak"],a:1,w:"Hiriek bizikletentzako bide berezi asko dituzte."},
 {q:"Nola doaz haur txikiak?",o:["Oinez","Autoan","Gurasoen bizikletan"],a:2,w:"Haur txikiak gurasoen bizikletan doaz."}]},
 es:{title:"Bicicletas en los Países Bajos",text:"En los Países Bajos mucha gente usa la bicicleta. Van en bici al cole, al trabajo y a la tienda. Las ciudades tienen muchos caminos especiales para bicis.\n\nLos niños pequeños van en la bici de su padre o su madre, sentados delante o detrás.",qs:[
-{q:"¿Qué usa mucha gente?",o:["La bicicleta","El avión","El caballo"],a:0,w:"Mucha gente usa la bicicleta."},
+{q:"¿Qué usa mucha gente?",o:["La bicicleta","El helicóptero","El caballo"],a:0,w:"Mucha gente usa la bicicleta."},
 {q:"¿Qué tienen las ciudades para las bicis?",o:["Montañas","Caminos especiales","Cascadas"],a:1,w:"Las ciudades tienen caminos especiales para bicis."},
 {q:"¿Cómo van los niños pequeños?",o:["Andando","En coche","En la bici de sus padres"],a:2,w:"Los niños pequeños van en la bici de su padre o su madre."}]},
 en:{title:"Bikes in the Netherlands",text:"In the Netherlands many people use bicycles. They cycle to school, to work and to the shop. Cities have many special paths for bikes.\n\nSmall children ride on a parent's bike, sitting in front or behind.",qs:[
-{q:"What do many people use?",o:["Bicycles","Planes","Horses"],a:0,w:"Many people use bicycles."},
+{q:"What do many people use?",o:["Bicycles","Helicopters","Horses"],a:0,w:"Many people use bicycles."},
 {q:"What do cities have for bikes?",o:["Mountains","Special paths","Waterfalls"],a:1,w:"Cities have many special paths for bikes."},
 {q:"How do small children travel?",o:["On foot","By car","On a parent's bike"],a:2,w:"Small children ride on a parent's bike."}]}}
 

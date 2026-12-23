@@ -2,15 +2,15 @@ window.TEXTS=(window.TEXTS||[]).concat([
 {id:"u1",emoji:"🧒",tag:{eu:"Lagunak",es:"Amigos",en:"Friends"},
 eu:{title:"Lagun berria",text:"Gaur Aitor klase berrira dator. Isilik dago eta apur bat beldur da. Ez du inor ezagutzen.\n\nNerea berarengana doa. Esaten dio: Kaixo! Nirekin jolastu nahi duzu? Aitorrek irribarre egiten du. Patioan elkarrekin jolasten dute. Orain Aitor ez dago triste. Lagun berri bat du.",qs:[
 {q:"Nola dago Aitor hasieran?",o:["Beldur apur bat","Haserre","Oso pozik"],a:0,w:"Aitor isilik dago eta apur bat beldur da."},
-{q:"Zer egiten du Nerea?",o:["Etxera doa","Aitorri jolastea proposatzen dio","Ezer ez"],a:1,w:"Nerea Aitorrengana doa eta jolastea proposatzen dio."},
+{q:"Zer egiten du Nerea?",o:["Aitorri alde egiteko esaten dio","Aitorri jolastea proposatzen dio","Ezer esan gabe patiora joaten da"],a:1,w:"Nerea Aitorrengana doa eta jolastea proposatzen dio."},
 {q:"Zer du Aitorrek amaieran?",o:["Jostailu berria","Liburu bat","Lagun berri bat"],a:2,w:"Aitorrek lagun berri bat du."}]},
 es:{title:"Un amigo nuevo",text:"Hoy Aitor llega a una clase nueva. Está callado y tiene un poco de miedo. No conoce a nadie.\n\nNerea va hacia él. Le dice: ¡Hola! ¿Quieres jugar conmigo? Aitor sonríe. En el patio juegan juntos. Ahora Aitor ya no está triste. Tiene una amiga nueva.",qs:[
 {q:"¿Cómo está Aitor al principio?",o:["Con un poco de miedo","Enfadado","Muy contento"],a:0,w:"Aitor está callado y tiene un poco de miedo."},
-{q:"¿Qué hace Nerea?",o:["Se va a casa","Le propone jugar a Aitor","Nada"],a:1,w:"Nerea va hacia Aitor y le propone jugar."},
+{q:"¿Qué hace Nerea?",o:["Le dice que se vaya a casa","Le propone jugar a Aitor","Se va a otra clase"],a:1,w:"Nerea va hacia Aitor y le propone jugar."},
 {q:"¿Qué tiene Aitor al final?",o:["Un juguete nuevo","Un libro","Una amiga nueva"],a:2,w:"Aitor tiene una amiga nueva."}]},
 en:{title:"A new friend",text:"Today Aitor comes to a new class. He is quiet and a little afraid. He does not know anyone.\n\nNerea walks up to him. She says: Hello! Do you want to play with me? Aitor smiles. They play together in the yard. Now Aitor is not sad. He has a new friend.",qs:[
 {q:"How does Aitor feel at the start?",o:["A little afraid","Angry","Very happy"],a:0,w:"Aitor is quiet and a little afraid."},
-{q:"What does Nerea do?",o:["She goes home","She asks Aitor to play","Nothing"],a:1,w:"Nerea walks up to Aitor and asks him to play."},
+{q:"What does Nerea do?",o:["She tells Aitor to go away","She asks Aitor to play","She goes home alone"],a:1,w:"Nerea walks up to Aitor and asks him to play."},
 {q:"What does Aitor have at the end?",o:["A new toy","A book","A new friend"],a:2,w:"Aitor has a new friend."}]}},
 {id:"u2",emoji:"🧸",tag:{eu:"Sentimenduak",es:"Sentimientos",en:"Feelings"},
 eu:{title:"Galdutako hartza",text:"Unaik hartz txiki bat du. Beti berarekin eramaten du. Gaur parkean galdu du eta oso triste dago. Negar egiten du.\n\nAitak esaten dio: Ea, bila goazen. Bidea berriro egiten dute. Hartza banku azpian dago! Unai oso pozik dago eta aitari besarkada handi bat ematen dio.",qs:[
@@ -67,15 +67,15 @@ en:{title:"My plant",text:"Ibon has a plant in his room. Every day he gives it w
 {id:"u6",emoji:"🥦",tag:{eu:"Osasuna",es:"Salud",en:"Health"},
 eu:{title:"Ongi jaten",text:"Gure gorputzak jan osasungarria behar du. Frutak eta barazkiak oso onak dira. Esnea eta ogia ere behar ditugu.\n\nGozokiak noizean behin jan daitezke, baina ez egunero. Ura edatea ere garrantzitsua da. Ongi jaten badugu, indar handia izaten dugu eta ondo hazten gara.",qs:[
 {q:"Zer dira oso onak?",o:["Gozokiak","Frutak eta barazkiak","Patata frijituak"],a:1,w:"Frutak eta barazkiak oso onak dira."},
-{q:"Noiz jan daitezke gozokiak?",o:["Noizean behin","Egunero","Inoiz ez"],a:0,w:"Gozokiak noizean behin jan daitezke."},
+{q:"Noiz jan daitezke gozokiak?",o:["Noizean behin","Egunero eta gehiegi","Eguneko hiru aldiz"],a:0,w:"Gozokiak noizean behin jan daitezke."},
 {q:"Zer gertatzen da ongi jaten badugu?",o:["Lo egiten dugu","Ez gara hazten","Indartsu gara"],a:2,w:"Ongi jaten badugu, indar handia dugu."}]},
 es:{title:"Comer bien",text:"Nuestro cuerpo necesita comida sana. La fruta y la verdura son muy buenas. También necesitamos leche y pan.\n\nLos dulces se pueden comer de vez en cuando, pero no cada día. Beber agua también es importante. Si comemos bien, tenemos mucha fuerza y crecemos sanos.",qs:[
 {q:"¿Qué es muy bueno?",o:["Los dulces","La fruta y la verdura","Las patatas fritas"],a:1,w:"La fruta y la verdura son muy buenas."},
-{q:"¿Cuándo se pueden comer dulces?",o:["De vez en cuando","Cada día","Nunca"],a:0,w:"Los dulces se pueden comer de vez en cuando."},
+{q:"¿Cuándo se pueden comer dulces?",o:["De vez en cuando","Cada día, muchas veces","Solo cuando estamos malos"],a:0,w:"Los dulces se pueden comer de vez en cuando."},
 {q:"¿Qué pasa si comemos bien?",o:["Dormimos","No crecemos","Tenemos fuerza"],a:2,w:"Si comemos bien, tenemos mucha fuerza."}]},
 en:{title:"Eating well",text:"Our body needs healthy food. Fruit and vegetables are very good. We also need milk and bread.\n\nSweets are fine once in a while, but not every day. Drinking water is important too. If we eat well, we have lots of strength and we grow up healthy.",qs:[
 {q:"What is very good for us?",o:["Sweets","Fruit and vegetables","Chips"],a:1,w:"Fruit and vegetables are very good."},
-{q:"When can we eat sweets?",o:["Once in a while","Every day","Never"],a:0,w:"Sweets are fine once in a while."},
+{q:"When can we eat sweets?",o:["Once in a while","Every day, many times","Only when we are ill"],a:0,w:"Sweets are fine once in a while."},
 {q:"What happens if we eat well?",o:["We sleep","We do not grow","We have strength"],a:2,w:"If we eat well, we have lots of strength."}]}},
 {id:"u7",emoji:"🚲",tag:{eu:"Kirola",es:"Deporte",en:"Sport"},
 eu:{title:"Bizikletan lehen aldiz",text:"Ainhoak bizikleta berria du. Laguntzeko gurpil txikiak kentzen dizkiote gaur. Apur bat beldur da.\n\nAitak atzetik helduta laguntzen dio. Ainhoak pedalak mugitzen ditu. Erori egiten da, baina altxatu eta berriro saiatzen da. Azkenean, bakarrik doa! Aitak txalo egiten du.",qs:[
@@ -106,15 +106,15 @@ en:{title:"Sports day",text:"Today it is sports day at school. All the children 
 {id:"u9",emoji:"🩺",tag:{eu:"Osasuna",es:"Salud",en:"Health"},
 eu:{title:"Medikuarenean",text:"Xabierrek eztula du eta eztarria mina. Amak medikuarenera eramaten du. Medikuak dio: Ireki ahoa, mesedez. Gero, bularra entzuten du.\n\nXabier ez dago beldur. Medikua atsegina da. Esaten dio: Ur asko edan eta etxean atseden hartu. Bi egun barru hobeto egongo zara.",qs:[
 {q:"Zer du Xabierrek?",o:["Sukarra","Eztula eta eztarria mina","Hanka mina"],a:1,w:"Xabierrek eztula du eta eztarria mina."},
-{q:"Zer eskatzen dio medikuak?",o:["Ahoa irekitzeko","Korrika egiteko","Kantatzeko"],a:0,w:"Medikuak ahoa irekitzeko eskatzen dio."},
+{q:"Zer eskatzen dio medikuak?",o:["Ahoa irekitzeko","Kanpoan korrika egiteko","Abesti bat kantatzeko"],a:0,w:"Medikuak ahoa irekitzeko eskatzen dio."},
 {q:"Zer egin behar du Xabierrek?",o:["Eskolara joan","Ur gutxi edan","Ur asko edan eta atseden hartu"],a:2,w:"Ur asko edan eta atseden hartu behar du."}]},
 es:{title:"En el médico",text:"Xabier tiene tos y le duele la garganta. Mamá lo lleva al médico. El médico dice: Abre la boca, por favor. Luego le escucha el pecho.\n\nXabier no tiene miedo. El médico es amable. Le dice: Bebe mucha agua y descansa en casa. En dos días estarás mejor.",qs:[
 {q:"¿Qué tiene Xabier?",o:["Fiebre","Tos y dolor de garganta","Dolor de pie"],a:1,w:"Xabier tiene tos y le duele la garganta."},
-{q:"¿Qué le pide el médico?",o:["Que abra la boca","Que corra","Que cante"],a:0,w:"El médico le pide que abra la boca."},
+{q:"¿Qué le pide el médico?",o:["Que abra la boca","Que corra por la sala","Que cante una canción"],a:0,w:"El médico le pide que abra la boca."},
 {q:"¿Qué debe hacer Xabier?",o:["Ir a la escuela","Beber poca agua","Beber agua y descansar"],a:2,w:"Debe beber mucha agua y descansar."}]},
 en:{title:"At the doctor",text:"Xabier has a cough and a sore throat. Mum takes him to the doctor. The doctor says: Open your mouth, please. Then she listens to his chest.\n\nXabier is not afraid. The doctor is kind. She says: Drink lots of water and rest at home. In two days you will feel better.",qs:[
 {q:"What is wrong with Xabier?",o:["A fever","A cough and a sore throat","A sore foot"],a:1,w:"Xabier has a cough and a sore throat."},
-{q:"What does the doctor ask?",o:["To open his mouth","To run","To sing"],a:0,w:"The doctor asks him to open his mouth."},
+{q:"What does the doctor ask?",o:["To open his mouth","To run around the room","To sing a short song"],a:0,w:"The doctor asks him to open his mouth."},
 {q:"What must Xabier do?",o:["Go to school","Drink little water","Drink water and rest"],a:2,w:"He must drink lots of water and rest."}]}},
 {id:"u10",emoji:"✂️",tag:{eu:"Eguneroko bizitza",es:"Vida diaria",en:"Daily life"},
 eu:{title:"Ile-mozketa",text:"Maddik ile luzea du eta begietan sartzen zaio. Gaur ile-mozten joango da. Aulki handi batean esertzen da.\n\nIle-mozlea oso atsegina da. Pasta bat jartzen dio sorbalda gainean eta ilea mozten du. Ez du minik egiten. Amaieran, Maddi ispiluan begiratzen du eta irribarre egiten du.",qs:[
@@ -158,15 +158,15 @@ en:{title:"Saving water",text:"Water is very important, but it can run out. We c
 {id:"u13",emoji:"🧺",tag:{eu:"Herria",es:"El pueblo",en:"Town"},
 eu:{title:"Azokan",text:"Larunbatetan herriko plazan azoka dago. Saltzaileek tomateak, letxugak, sagarrak eta arrautzak saltzen dituzte. Dena freskoa da.\n\nIdoiak eta aitonak zerrenda bat dute. Pisatzen dute fruta, ordaintzen dute eta poltsa batean sartzen dute. Saltzaileak esaten die: Eskerrik asko, gero arte!",qs:[
 {q:"Noiz dago azoka?",o:["Egunero","Larunbatetan","Igandeetan"],a:1,w:"Larunbatetan dago azoka."},
-{q:"Non dago azoka?",o:["Herriko plazan","Eskolan","Hondartzan"],a:0,w:"Herriko plazan dago."},
+{q:"Non dago azoka?",o:["Herriko plazan","Eskolako patioan","Hondartza handian"],a:0,w:"Herriko plazan dago."},
 {q:"Zer dute Idoiak eta aitonak?",o:["Pilota bat","Mapa bat","Erosketa-zerrenda bat"],a:2,w:"Zerrenda bat dute."}]},
 es:{title:"En el mercado",text:"Los sábados hay mercado en la plaza del pueblo. Los vendedores venden tomates, lechugas, manzanas y huevos. Todo es fresco.\n\nIdoia y su abuelo llevan una lista. Pesan la fruta, pagan y la meten en una bolsa. La vendedora les dice: ¡Gracias, hasta luego!",qs:[
 {q:"¿Cuándo hay mercado?",o:["Cada día","Los sábados","Los domingos"],a:1,w:"Los sábados hay mercado."},
-{q:"¿Dónde está el mercado?",o:["En la plaza del pueblo","En la escuela","En la playa"],a:0,w:"Está en la plaza del pueblo."},
+{q:"¿Dónde está el mercado?",o:["En la plaza del pueblo","En el patio de la escuela","En la playa del pueblo"],a:0,w:"Está en la plaza del pueblo."},
 {q:"¿Qué llevan Idoia y su abuelo?",o:["Una pelota","Un mapa","Una lista de la compra"],a:2,w:"Llevan una lista."}]},
 en:{title:"At the market",text:"On Saturdays there is a market in the town square. Sellers sell tomatoes, lettuces, apples and eggs. Everything is fresh.\n\nIdoia and her grandpa have a list. They weigh the fruit, pay and put it in a bag. The seller says: Thank you, see you soon!",qs:[
 {q:"When is the market?",o:["Every day","On Saturdays","On Sundays"],a:1,w:"On Saturdays there is a market."},
-{q:"Where is the market?",o:["In the town square","At school","On the beach"],a:0,w:"It is in the town square."},
+{q:"Where is the market?",o:["In the town square","In the school yard","On the big beach"],a:0,w:"It is in the town square."},
 {q:"What do Idoia and her grandpa have?",o:["A ball","A map","A shopping list"],a:2,w:"They have a list."}]}},
 {id:"u14",emoji:"📚",tag:{eu:"Herria",es:"El pueblo",en:"Town"},
 eu:{title:"Liburutegian",text:"Liburutegian liburu asko daude. Ez dira erosten: maileguan hartzen dira. Txartel bat behar da.\n\nLiburutegian isilik egon behar da, besteek irakurri ahal izateko. Liburua etxera eramaten da eta bi aste barru itzultzen da. Horrela, beste haurrek ere irakur dezakete.",qs:[
@@ -196,15 +196,15 @@ en:{title:"At the museum",text:"Today our class goes to the museum. In the rooms
 {q:"What does Julia do in her notebook?",o:["Writes her name","Eats","Draws a picture"],a:2,w:"She draws a picture in her notebook."}]}},
 {id:"u16",emoji:"🚌",tag:{eu:"Irteerak",es:"Salidas",en:"Trips"},
 eu:{title:"Eskola-irteera baserrira",text:"Gaur gure klasea autobusez baserrira doa. Denek eserlekuko gerrikoa jartzen dute. Baserrian behiak, ardiak eta oiloak ikusten dituzte.\n\nMikelek arrautza bat hartzen du oilategian. Beroa dago oraindik! Eguerdian, haurrek belardian jaten dute. Autobusean, bueltan, asko nekatuta daude eta batzuk lo geratzen dira.",qs:[
-{q:"Nola doaz baserrira?",o:["Autobusez","Trenez","Oinez"],a:0,w:"Autobusez doaz baserrira."},
+{q:"Nola doaz baserrira?",o:["Autobusez","Tren azkarrez","Oinez mendian zehar"],a:0,w:"Autobusez doaz baserrira."},
 {q:"Zer hartzen du Mikelek oilategian?",o:["Esnea","Arrautza bat","Ogia"],a:1,w:"Mikelek arrautza bat hartzen du."},
 {q:"Zer gertatzen da bueltan?",o:["Euria ari du","Autobusa galtzen da","Batzuk lo geratzen dira"],a:2,w:"Batzuk lo geratzen dira."}]},
 es:{title:"Excursión a la granja",text:"Hoy nuestra clase va en autobús a una granja. Todos se ponen el cinturón. En la granja ven vacas, ovejas y gallinas.\n\nMikel coge un huevo en el gallinero. ¡Todavía está caliente! Al mediodía, los niños comen en el prado. Al volver en el autobús, están muy cansados y algunos se duermen.",qs:[
-{q:"¿Cómo van a la granja?",o:["En autobús","En tren","Andando"],a:0,w:"Van en autobús."},
+{q:"¿Cómo van a la granja?",o:["En autobús","En un tren rápido","Andando por el monte"],a:0,w:"Van en autobús."},
 {q:"¿Qué coge Mikel en el gallinero?",o:["Leche","Un huevo","Pan"],a:1,w:"Mikel coge un huevo."},
 {q:"¿Qué pasa al volver?",o:["Llueve","El autobús se pierde","Algunos se duermen"],a:2,w:"Algunos se duermen."}]},
 en:{title:"School trip to the farm",text:"Today our class goes to a farm by bus. Everyone puts on a seat belt. On the farm they see cows, sheep and hens.\n\nMikel takes an egg in the henhouse. It is still warm! At noon the children eat in the meadow. On the bus back they are very tired and some fall asleep.",qs:[
-{q:"How do they go to the farm?",o:["By bus","By train","On foot"],a:0,w:"They go by bus."},
+{q:"How do they go to the farm?",o:["By bus","By fast train","On foot all the way"],a:0,w:"They go by bus."},
 {q:"What does Mikel take in the henhouse?",o:["Milk","An egg","Bread"],a:1,w:"Mikel takes an egg."},
 {q:"What happens on the way back?",o:["It rains","The bus gets lost","Some fall asleep"],a:2,w:"Some fall asleep."}]}},
 {id:"u17",emoji:"🌙",tag:{eu:"Sentimenduak",es:"Sentimientos",en:"Feelings"},
@@ -236,15 +236,15 @@ en:{title:"Sharing cookies",text:"Uxue has four cookies for her snack. She sees 
 {id:"u19",emoji:"🏊",tag:{eu:"Kirola",es:"Deporte",en:"Sport"},
 eu:{title:"Igeriketa-eskola",text:"Oihanek igeriketa-eskola du astean bitan. Hasieran uretik beldur zen. Monitoreak esaten dio: Lasai, ni hemen nago.\n\nOihanek hankak mugitzen ditu eta xafla bat heltzen du. Gero, urperatzen du aurpegia eta burbuilak egiten ditu. Gaur lehen aldiz zortzi metro egin ditu bakarrik. Oso harro dago!",qs:[
 {q:"Zenbat aldiz du eskola astean?",o:["Behin","Bitan","Egunero"],a:1,w:"Astean bitan du eskola."},
-{q:"Zer egiten du uretan burbuilak egiteko?",o:["Aurpegia urperatu","Ura edan","Kantatu"],a:0,w:"Aurpegia urperatzen du eta burbuilak egiten ditu."},
+{q:"Zer egiten du uretan burbuilak egiteko?",o:["Aurpegia urperatu","Ur asko edan","Kantari egon uretan"],a:0,w:"Aurpegia urperatzen du eta burbuilak egiten ditu."},
 {q:"Nola sentitzen da amaieran?",o:["Triste","Haserre","Harro"],a:2,w:"Oso harro dago."}]},
 es:{title:"La clase de natación",text:"Oihan tiene clase de natación dos veces por semana. Al principio tenía miedo al agua. El monitor le dice: Tranquilo, estoy aquí.\n\nOihan mueve las piernas y se agarra a una tabla. Luego mete la cara en el agua y hace burbujas. Hoy ha nadado ocho metros solo por primera vez. ¡Está muy orgulloso!",qs:[
 {q:"¿Cuántas veces por semana tiene clase?",o:["Una","Dos","Cada día"],a:1,w:"Tiene clase dos veces por semana."},
-{q:"¿Qué hace para hacer burbujas?",o:["Mete la cara en el agua","Bebe agua","Canta"],a:0,w:"Mete la cara en el agua y hace burbujas."},
+{q:"¿Qué hace para hacer burbujas?",o:["Mete la cara en el agua","Bebe un vaso de agua fría","Canta con la boca abierta"],a:0,w:"Mete la cara en el agua y hace burbujas."},
 {q:"¿Cómo se siente al final?",o:["Triste","Enfadado","Orgulloso"],a:2,w:"Está muy orgulloso."}]},
 en:{title:"The swimming lesson",text:"Oihan has a swimming lesson twice a week. At first he was afraid of the water. The teacher says: Relax, I am here.\n\nOihan kicks his legs and holds a float. Then he puts his face in the water and blows bubbles. Today he swam eight metres alone for the first time. He is very proud!",qs:[
 {q:"How many times a week is the lesson?",o:["Once","Twice","Every day"],a:1,w:"He has a lesson twice a week."},
-{q:"What does he do to blow bubbles?",o:["Puts his face in the water","Drinks water","Sings"],a:0,w:"He puts his face in the water and blows bubbles."},
+{q:"What does he do to blow bubbles?",o:["Puts his face in the water","Drinks a lot of cold water","Sings with his mouth open"],a:0,w:"He puts his face in the water and blows bubbles."},
 {q:"How does he feel at the end?",o:["Sad","Angry","Proud"],a:2,w:"He is very proud."}]}},
 {id:"u20",emoji:"🎁",tag:{eu:"Familia",es:"Familia",en:"Family"},
 eu:{title:"Aitonaren oparia",text:"Gaur Nahiaren urtebetetzea da eta aitona etortzen da. Pakete handi bat dakar. Nahiak irekitzen du: barruan liburu bat dago!\n\nAitonak dio: Gaur gauean elkarrekin irakurriko dugu. Nahiak besarkada handi bat ematen dio. Oparirik onena liburua baino gehiago da: aitonaren denbora da.",qs:[

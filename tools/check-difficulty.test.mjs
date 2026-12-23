@@ -14,8 +14,8 @@ test(`should_not_get_easier_from_one_course_to_the_next_when_looking_at_${label.
 }
 
 // Share of questions whose correct option is the single longest one (chance is about 33 %). The old corpus is above that,
-// so each course has a ceiling that may only go down (2 to 4 ESO and 1 and 2 Bach were rebalanced on 2026-12-23: 45 %); the new texts of the 2026-12-22 wave must stay at 45 % or below.
-const CEILING = { 1: 47, 2: 54, 3: 45, 4: 45, 5: 45, 6: 45, e1: 45, e2: 45, e3: 45, e4: 45, b1: 45, b2: 45 };
+// so each course has a ceiling that may only go down (every course was rebalanced on 2026-12-23: 43-45 %); the new texts of the 2026-12-22 wave must stay at 45 % or below.
+const CEILING = { 1: 43, 2: 45, 3: 45, 4: 45, 5: 45, 6: 45, e1: 45, e2: 45, e3: 45, e4: 45, b1: 45, b2: 45 };
 const longestShare = (T) => { let n = 0, l = 0; for (const t of T) for (const q of t.es.qs) { n++; const L = q.o.map((o) => o.length), mx = Math.max(...L); if (L[q.a] === mx && L.filter((v) => v === mx).length === 1) l++; } return n ? (100 * l) / n : 0; };
 for (const c of COURSES) test(`should_not_let_the_longest_option_give_the_answer_away_more_than_before_when_course_${c}`, () => {
   assert.ok(longestShare(loadTexts(c)) <= CEILING[c], `course ${c}: ${longestShare(loadTexts(c)).toFixed(1)} % of correct answers are the longest option (ceiling ${CEILING[c]})`);

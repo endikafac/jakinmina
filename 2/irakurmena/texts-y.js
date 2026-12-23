@@ -17,15 +17,15 @@ en:{title:"The school timetable",text:"The week has seven days: Monday, Tuesday,
 eu:{title:"Urteko hilabeteak",text:"Urtean hamabi hilabete daude: urtarrila, otsaila, martxoa, apirila, maiatza, ekaina, uztaila, abuztua, iraila, urria, azaroa eta abendua.\n\nUrtea urtarrilean hasten da eta abenduan amaitzen da. Uztailean eta abuztuan bero egiten du eta oporrak ditugu. Abenduan Gabonak ditugu. Nire urtebetetzea maiatzean da, eta tarta handi bat izaten dut.",qs:[
 {q:"Zenbat hilabete daude urtean?",o:["12","10","11"],a:0,w:"Urtean hamabi hilabete daude."},
 {q:"Zein hilabetetan hasten da urtea?",o:["Martxoan","Abenduan","Urtarrilean"],a:2,w:"Urtea urtarrilean hasten da."},
-{q:"Zein hilabetetan ditugu Gabonak?",o:["Ekainean","Abenduan","Urrian"],a:1,w:"Abenduan Gabonak ditugu."}]},
+{q:"Zein hilabetetan ditugu Gabonak?",o:["Urtarrilean","Abenduan","Irailean"],a:1,w:"Abenduan Gabonak ditugu."}]},
 es:{title:"Los meses del año",text:"El año tiene doce meses: enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre y diciembre.\n\nEl año empieza en enero y termina en diciembre. En julio y agosto hace calor y tenemos vacaciones. En diciembre es Navidad. Me gusta mirar el calendario para saber qué mes es. Mi cumpleaños es en mayo, y tengo una tarta grande.",qs:[
 {q:"¿Cuántos meses tiene el año?",o:["12","10","11"],a:0,w:"El año tiene doce meses."},
 {q:"¿En qué mes empieza el año?",o:["En marzo","En diciembre","En enero"],a:2,w:"El año empieza en enero."},
-{q:"¿En qué mes es Navidad?",o:["En junio","En diciembre","En octubre"],a:1,w:"En diciembre es Navidad."}]},
+{q:"¿En qué mes es Navidad?",o:["En el mes de enero","En diciembre","En el mes de septiembre"],a:1,w:"En diciembre es Navidad."}]},
 en:{title:"The months of the year",text:"The year has twelve months: January, February, March, April, May, June, July, August, September, October, November and December.\n\nThe year starts in January and ends in December. In July and August it is hot and we have holidays. In December we have Christmas. I like to look at the calendar to know what month it is. My birthday is in May, and I have a big cake.",qs:[
 {q:"How many months are in a year?",o:["12","10","11"],a:0,w:"The year has twelve months."},
 {q:"Which month does the year start in?",o:["March","December","January"],a:2,w:"The year starts in January."},
-{q:"Which month is Christmas in?",o:["June","December","October"],a:1,w:"In December we have Christmas."}]}},
+{q:"Which month is Christmas in?",o:["January","December","September"],a:1,w:"In December we have Christmas."}]}},
 
 {id:"y3",emoji:"🔵",tag:{eu:"Zenbakiak",es:"Números",en:"Numbers"},
 eu:{title:"Kanika-poltsa",text:"Jonek 10 kanika ditu poltsan. Ainhoak 7 kanika ditu. Jonek hiru kanika gehiago ditu.\n\nJonek bi kanika ematen dizkio Ainhoari. Orain Jonek 8 kanika ditu eta Ainhoak 9. Orain Ainhoak kanika gehiago ditu. Biak pozik jolasten dute. Kanikak gorriak, urdinak eta berdeak dira. Oso politak dira!",qs:[
@@ -143,15 +143,15 @@ en:{title:"A letter for Grandma",text:"Amaia has written a letter to her grandmo
 eu:{title:"Arropa urtaro bakoitzeko",text:"Neguan hotz egiten du, eta berokia, bufanda eta eskularruak jartzen ditugu. Udaberrian askotan euria egiten du, eta euritakoa eta botak erabiltzen ditugu.\n\nUdan bero egiten du: kamiseta, galtza motzak eta kapela jartzen ditugu. Udazkenean jertsea eta jaka jartzen ditugu. Egunero, goizean, leihotik begiratzen dut eta eguraldiaren arabera janzten naiz.",qs:[
 {q:"Zer jartzen dugu udan?",o:["Galtza motzak","Berokia","Eskularruak"],a:0,w:"Udan kamiseta, galtza motzak eta kapela jartzen ditugu."},
 {q:"Zer jartzen dugu neguan?",o:["Kapela","Eskularruak","Kamiseta"],a:1,w:"Neguan berokia, bufanda eta eskularruak jartzen ditugu."},
-{q:"Zer erabiltzen dugu euria egiten duenean?",o:["Bufanda","Kapela","Euritakoa"],a:2,w:"Euritakoa eta botak erabiltzen ditugu."}]},
+{q:"Zer erabiltzen dugu euria egiten duenean?",o:["Praka motzak","Bufanda lodia","Euritakoa"],a:2,w:"Euritakoa eta botak erabiltzen ditugu."}]},
 es:{title:"Ropa para cada estación",text:"En invierno hace frío, y nos ponemos abrigo, bufanda y guantes. En primavera llueve a menudo, y usamos impermeable y botas.\n\nEn verano hace calor: nos ponemos camiseta, pantalones cortos y gorra. En otoño nos ponemos jersey y chaqueta. Cada mañana miro por la ventana y me visto según el tiempo. Así no paso ni frío ni calor.",qs:[
 {q:"¿Qué nos ponemos en verano?",o:["Pantalones cortos","Abrigo","Guantes"],a:0,w:"En verano nos ponemos camiseta, pantalones cortos y gorra."},
 {q:"¿Qué nos ponemos en invierno?",o:["Gorra","Guantes","Camiseta"],a:1,w:"En invierno nos ponemos abrigo, bufanda y guantes."},
-{q:"¿Qué usamos cuando llueve?",o:["Bufanda","Gorra","Impermeable"],a:2,w:"Usamos impermeable y botas."}]},
+{q:"¿Qué usamos cuando llueve?",o:["Bufanda gruesa","Pantalones cortos","Impermeable"],a:2,w:"Usamos impermeable y botas."}]},
 en:{title:"Clothes for each season",text:"In winter it is cold, and we wear a coat, a scarf and gloves. In spring it often rains, and we use a raincoat and boots.\n\nIn summer it is hot: we wear a T-shirt, shorts and a cap. In autumn we wear a jumper and a jacket. Every morning I look out of the window and dress for the weather.",qs:[
 {q:"What do we wear in summer?",o:["Shorts","A coat","Gloves"],a:0,w:"In summer we wear a T-shirt, shorts and a cap."},
 {q:"What do we wear in winter?",o:["A cap","Gloves","A T-shirt"],a:1,w:"In winter we wear a coat, a scarf and gloves."},
-{q:"What do we use when it rains?",o:["A scarf","A cap","A raincoat"],a:2,w:"We use a raincoat and boots."}]}},
+{q:"What do we use when it rains?",o:["A thick scarf","Short trousers","A raincoat"],a:2,w:"We use a raincoat and boots."}]}},
 
 {id:"y12",emoji:"🏠",tag:{eu:"Etxea",es:"Casa",en:"Home"},
 eu:{title:"Etxeko gelak",text:"Nire etxean sukaldea, egongela, bainugela eta hiru logela daude. Sukaldean amak bazkaria prestatzen du. Egongelan liburuak irakurtzen ditugu eta telebista ikusten dugu.\n\nBainugelan hortzak garbitzen ditut. Nire logelan lo egiten dut eta jolasten dut. Etxe txiki bat da, baina asko maite dut. Gauean, familia guztia egongelan biltzen da, eta gero denok lotara goaz.",qs:[
@@ -241,15 +241,15 @@ en:{title:"Farm products",text:"On the farm we get a lot of food. Cows give milk
 eu:{title:"Baratzeko egutegia",text:"Baratzean landare bakoitzak bere garaia du. Udaberrian tomate-landareak eta letxugak landatzen ditugu. Udan tomateak biltzen ditugu.\n\nUdazkenean kalabazak helduak dira. Neguan azak eta porruak bil ditzakegu. Landareek denbora behar dute hazteko, eta guk pazientzia izan behar dugu. Aitonak dio baratzeko lana gustatzen zaiola, eta niri ere bai.",qs:[
 {q:"Noiz biltzen ditugu tomateak?",o:["Neguan","Udan","Udazkenean"],a:1,w:"Udan tomateak biltzen ditugu."},
 {q:"Zer bil dezakegu neguan?",o:["Azak eta porruak","Tomateak","Kalabazak"],a:0,w:"Neguan azak eta porruak bil ditzakegu."},
-{q:"Noiz landatzen ditugu tomate-landareak?",o:["Neguan","Udazkenean","Udaberrian"],a:2,w:"Udaberrian tomate-landareak landatzen ditugu."}]},
+{q:"Noiz landatzen ditugu tomate-landareak?",o:["Negu hotzean","Udazken euritsuan","Udaberrian"],a:2,w:"Udaberrian tomate-landareak landatzen ditugu."}]},
 es:{title:"El calendario de la huerta",text:"En la huerta cada planta tiene su tiempo. En primavera plantamos tomateras y lechugas. En verano recogemos los tomates.\n\nEn otoño las calabazas están maduras. En invierno podemos recoger coles y puerros. Las plantas necesitan tiempo para crecer, y nosotros tenemos que tener paciencia. Mi abuelo dice que le gusta trabajar en la huerta, y a mí también.",qs:[
 {q:"¿Cuándo recogemos los tomates?",o:["En invierno","En verano","En otoño"],a:1,w:"En verano recogemos los tomates."},
 {q:"¿Qué podemos recoger en invierno?",o:["Coles y puerros","Tomates","Calabazas"],a:0,w:"En invierno podemos recoger coles y puerros."},
-{q:"¿Cuándo plantamos las tomateras?",o:["En invierno","En otoño","En primavera"],a:2,w:"En primavera plantamos tomateras."}]},
+{q:"¿Cuándo plantamos las tomateras?",o:["En pleno invierno","En pleno otoño","En primavera"],a:2,w:"En primavera plantamos tomateras."}]},
 en:{title:"The vegetable garden calendar",text:"In the garden each plant has its own time. In spring we plant tomato plants and lettuces. In summer we pick the tomatoes.\n\nIn autumn the pumpkins are ready. In winter we can pick cabbages and leeks. Plants need time to grow, and we must be patient. My grandfather says he likes working in the garden, and so do I.",qs:[
 {q:"When do we pick the tomatoes?",o:["In winter","In summer","In autumn"],a:1,w:"In summer we pick the tomatoes."},
 {q:"What can we pick in winter?",o:["Cabbages and leeks","Tomatoes","Pumpkins"],a:0,w:"In winter we can pick cabbages and leeks."},
-{q:"When do we plant tomato plants?",o:["In winter","In autumn","In spring"],a:2,w:"In spring we plant tomato plants."}]}},
+{q:"When do we plant tomato plants?",o:["In deep winter","In late autumn","In spring"],a:2,w:"In spring we plant tomato plants."}]}},
 
 {id:"y19",emoji:"🎂",tag:{eu:"Zenbakiak",es:"Números",en:"Numbers"},
 eu:{title:"Tarta zatitan",text:"Oihanek zortzi urte betetzen ditu. Tartak zortzi kandela ditu. Oihanek kandelak itzaltzen ditu.\n\nGero, tarta zortzi zati berdinetan zatitzen dute. Zazpi lagun etorri dira, eta Oihanekin zortzi lagun dira. Bakoitzak zati bat jaten du, eta ez da tartarik geratzen. Kandelak itzali aurretik, Oihanek nahi bat egiten du, eta denek abesten dute.",qs:[

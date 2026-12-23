@@ -3,15 +3,15 @@ window.TEXTS=(window.TEXTS||[]).concat([
 eu:{title:"Zazpi lurralde",text:"Euskal Herrian zazpi lurralde daude: Araba, Bizkaia, Gipuzkoa, Nafarroa, Lapurdi, Behe Nafarroa eta Zuberoa.\n\nAraba, Bizkaia, Gipuzkoa eta Nafarroa Espainian daude. Lapurdi, Behe Nafarroa eta Zuberoa Frantzian daude. Hiru lurralde horiei Iparralde esaten diegu. Zazpi lurraldeak batera Euskal Herria dira.",qs:[
 {q:"Zenbat lurralde daude Euskal Herrian?",o:["Zazpi","Bost","Hiru"],a:0,w:"Euskal Herrian zazpi lurralde daude."},
 {q:"Zein lurralde dago Frantzian?",o:["Bizkaia","Zuberoa","Araba"],a:1,w:"Lapurdi, Behe Nafarroa eta Zuberoa Frantzian daude."},
-{q:"Nola esaten diegu Frantziako hiru lurralde horiei?",o:["Hegoalde","Erdialde","Iparralde"],a:2,w:"Hiru lurralde horiei Iparralde esaten diegu."}]},
+{q:"Nola esaten diegu Frantziako hiru lurralde horiei?",o:["Hegoalde","Mendebalde","Iparralde"],a:2,w:"Hiru lurralde horiei Iparralde esaten diegu."}]},
 es:{title:"Siete territorios",text:"Euskal Herria tiene siete territorios: Araba, Bizkaia, Gipuzkoa, Navarra, Lapurdi, Baja Navarra y Zuberoa.\n\nAraba, Bizkaia, Gipuzkoa y Navarra están en España. Lapurdi, Baja Navarra y Zuberoa están en Francia. A esos tres territorios les llamamos Iparralde. Los siete juntos forman Euskal Herria.",qs:[
 {q:"¿Cuántos territorios tiene Euskal Herria?",o:["Siete","Cinco","Tres"],a:0,w:"Euskal Herria tiene siete territorios."},
 {q:"¿Qué territorio está en Francia?",o:["Bizkaia","Zuberoa","Araba"],a:1,w:"Lapurdi, Baja Navarra y Zuberoa están en Francia."},
-{q:"¿Cómo llamamos a esos tres territorios de Francia?",o:["Hegoalde","Erdialde","Iparralde"],a:2,w:"A esos tres territorios les llamamos Iparralde."}]},
+{q:"¿Cómo llamamos a esos tres territorios de Francia?",o:["Hegoalde","Mendebalde","Iparralde"],a:2,w:"A esos tres territorios les llamamos Iparralde."}]},
 en:{title:"Seven provinces",text:"The Basque Country has seven provinces: Araba, Bizkaia, Gipuzkoa, Navarre, Lapurdi, Lower Navarre and Zuberoa.\n\nAraba, Bizkaia, Gipuzkoa and Navarre are in Spain. Lapurdi, Lower Navarre and Zuberoa are in France. We call these three provinces Iparralde. All seven together make Euskal Herria.",qs:[
 {q:"How many provinces does the Basque Country have?",o:["Seven","Five","Three"],a:0,w:"The Basque Country has seven provinces."},
 {q:"Which province is in France?",o:["Bizkaia","Zuberoa","Araba"],a:1,w:"Lapurdi, Lower Navarre and Zuberoa are in France."},
-{q:"What do we call the three French provinces?",o:["Hegoalde","Erdialde","Iparralde"],a:2,w:"We call these three provinces Iparralde."}]}},
+{q:"What do we call the three French provinces?",o:["Hegoalde","Mendebalde","Iparralde"],a:2,w:"We call these three provinces Iparralde."}]}},
 
 {id:"e3",emoji:"🐚",tag:{eu:"Gipuzkoa",es:"Gipuzkoa",en:"Gipuzkoa"},
 eu:{title:"Maskor formako badia",text:"Donostia Gipuzkoan dago, itsasoaren ondoan. Bertan badia ederra dago, Kontxa. Goitik begiratuta, maskor baten itxura du.\n\nHondartza zabala da, eta hondar horia du. Udan jende asko joaten da bainatzera. Badiaren erdian Santa Klara uhartea dago, txikia eta berdea.",qs:[
@@ -73,15 +73,15 @@ en:{title:"The little train of Larrun",text:"Mount Larrun is in Lapurdi. A littl
 eu:{title:"Maskarada Zuberoan",text:"Zuberoa Euskal Herriko lurraldea da. Neguan, Zuberoan maskarada egiten da. Dantzariek jantzi koloretsuak janzten dituzte.\n\nTaldea herriz herri doa. Musikariek musika jotzen dute eta dantzariek jauzi egiten dute. Pertsonaia batzuk gorriz janzten dira eta beste batzuk beltzez. Herriko jende guztia pozik ateratzen da ikustera.",qs:[
 {q:"Noiz egiten da maskarada Zuberoan?",o:["Neguan","Udan","Gauean bakarrik"],a:0,w:"Neguan, Zuberoan maskarada egiten da."},
 {q:"Zer janzten dute dantzariek?",o:["Pijama zuriak","Jantzi koloretsuak","Txandal grisak"],a:1,w:"Dantzariek jantzi koloretsuak janzten dituzte."},
-{q:"Nora doa taldea?",o:["Eskolara","Hondartzara","Herriz herri"],a:2,w:"Taldea herriz herri doa."}]},
+{q:"Nora doa taldea?",o:["Eskola handira","Hondartza luzera","Herriz herri"],a:2,w:"Taldea herriz herri doa."}]},
 es:{title:"La mascarada de Zuberoa",text:"Zuberoa es un territorio de Euskal Herria. En invierno, en Zuberoa se hace la mascarada. Los bailarines se ponen trajes de colores.\n\nEl grupo va de pueblo en pueblo. Los músicos tocan y los bailarines saltan. Algunos personajes visten de rojo y otros de negro. Toda la gente del pueblo sale contenta a verlos.",qs:[
 {q:"¿Cuándo se hace la mascarada en Zuberoa?",o:["En invierno","En verano","Solo de noche"],a:0,w:"En invierno, en Zuberoa se hace la mascarada."},
 {q:"¿Qué se ponen los bailarines?",o:["Pijamas blancos","Trajes de colores","Chándales grises"],a:1,w:"Los bailarines se ponen trajes de colores."},
-{q:"¿Adónde va el grupo?",o:["Al cole","A la playa","De pueblo en pueblo"],a:2,w:"El grupo va de pueblo en pueblo."}]},
+{q:"¿Adónde va el grupo?",o:["A la playa del pueblo","Al cole de la ciudad","De pueblo en pueblo"],a:2,w:"El grupo va de pueblo en pueblo."}]},
 en:{title:"The masquerade of Zuberoa",text:"Zuberoa is a province of the Basque Country. In winter, people in Zuberoa do the maskarada. The dancers wear colourful costumes.\n\nThe group goes from village to village. The musicians play and the dancers jump. Some characters are dressed in red and others in black. All the people of the village come out happily to watch.",qs:[
 {q:"When is the maskarada in Zuberoa?",o:["In winter","In summer","Only at night"],a:0,w:"In winter, people in Zuberoa do the maskarada."},
 {q:"What do the dancers wear?",o:["White pyjamas","Colourful costumes","Grey tracksuits"],a:1,w:"The dancers wear colourful costumes."},
-{q:"Where does the group go?",o:["To school","To the beach","From village to village"],a:2,w:"The group goes from village to village."}]}},
+{q:"Where does the group go?",o:["To the big school in town","To the beach by the sea","From village to village"],a:2,w:"The group goes from village to village."}]}},
 
 {id:"e8",emoji:"🚪",tag:{eu:"Behe Nafarroa",es:"Baja Navarra",en:"Lower Navarre"},
 eu:{title:"Donibane Garazi eta bere atea",text:"Donibane Garazi herri txikia da, Behe Nafarroan. Harrizko etxe zaharrak ditu, teilatu gorriekin. Herriaren erdian ibai bat pasatzen da.\n\nHerrian ate zahar bat dago. Bidaiari asko pasatzen dira ate horretatik. Oinez doaz, Santiagoko bidean. Motxila bat eta makila bat eramaten dituzte, eta eguzkitik babesteko kapela.",qs:[
@@ -114,15 +114,15 @@ en:{title:"Colourful balconies",text:"Hondarribia is a pretty town in Gipuzkoa. 
 {id:"e10",emoji:"⛰️",tag:{eu:"Mendiak",es:"Montañas",en:"Mountains"},
 eu:{title:"Gipuzkoako mendirik garaiena",text:"Aizkorri Gipuzkoako mendirik garaiena da. Gipuzkoa ez da oso handia, baina mendi asko ditu. Aizkorri Aizkorriko mendilerroan dago, beste mendi batzuekin batera.\n\nNeguan, goiko tontorrean elurra egon daiteke. Familia asko igotzen dira udan, eguraldi onarekin. Goian, ikuspegia ederra da eta ardiak ikusten dira.",qs:[
 {q:"Zein da Gipuzkoako mendirik garaiena?",o:["Aizkorri","Larrun","Gorbea"],a:0,w:"Aizkorri Gipuzkoako mendirik garaiena da."},
-{q:"Noiz egon daiteke elurra goian?",o:["Udan","Neguan","Inoiz ez"],a:1,w:"Neguan, goiko tontorrean elurra egon daiteke."},
+{q:"Noiz egon daiteke elurra goian?",o:["Uda beroan","Neguan","Udako egunetan"],a:1,w:"Neguan, goiko tontorrean elurra egon daiteke."},
 {q:"Zer ikusten da goian?",o:["Hondartza","Zirkua","Ikuspegi ederra"],a:2,w:"Goian ikuspegia ederra da."}]},
 es:{title:"La montaña más alta de Gipuzkoa",text:"El Aizkorri es la montaña más alta de Gipuzkoa. Gipuzkoa no es muy grande, pero tiene muchas montañas. El Aizkorri está en la sierra de Aizkorri, junto con otras montañas.\n\nEn invierno puede haber nieve en la cima. Muchas familias suben en verano, con buen tiempo. Arriba, la vista es preciosa y se ven ovejas.",qs:[
 {q:"¿Cuál es la montaña más alta de Gipuzkoa?",o:["El Aizkorri","El Larrun","El Gorbea"],a:0,w:"El Aizkorri es la montaña más alta de Gipuzkoa."},
-{q:"¿Cuándo puede haber nieve arriba?",o:["En verano","En invierno","Nunca"],a:1,w:"En invierno puede haber nieve en la cima."},
+{q:"¿Cuándo puede haber nieve arriba?",o:["En pleno verano","En invierno","En los días de calor"],a:1,w:"En invierno puede haber nieve en la cima."},
 {q:"¿Qué se ve arriba?",o:["Una playa","Un circo","Una vista preciosa"],a:2,w:"Arriba, la vista es preciosa."}]},
 en:{title:"The highest mountain in Gipuzkoa",text:"Aizkorri is the highest mountain in Gipuzkoa. Gipuzkoa is not very big, but it has many mountains. Aizkorri is in the Aizkorri range, together with other mountains.\n\nIn winter there can be snow on the top. Many families climb it in summer, in good weather. At the top, the view is beautiful and you can see sheep.",qs:[
 {q:"What is the highest mountain in Gipuzkoa?",o:["Aizkorri","Larrun","Gorbea"],a:0,w:"Aizkorri is the highest mountain in Gipuzkoa."},
-{q:"When can there be snow at the top?",o:["In summer","In winter","Never"],a:1,w:"In winter there can be snow on the top."},
+{q:"When can there be snow at the top?",o:["In hot summer","In winter","On very warm days"],a:1,w:"In winter there can be snow on the top."},
 {q:"What can you see at the top?",o:["A beach","A circus","A beautiful view"],a:2,w:"At the top, the view is beautiful."}]}},
 
 {id:"e11",emoji:"✝️",tag:{eu:"Mendiak",es:"Montañas",en:"Mountains"},
@@ -171,15 +171,15 @@ en:{title:"Fishermen at dawn",text:"Fishermen get up very early. It is still dar
 eu:{title:"Artzainaren txabola",text:"Artzaina mendian bizi da udan. Bere ardiak latxak dira. Txakur bat du lagun, ardiak biltzen laguntzen diona.\n\nMendian txabola txiki bat du. Goizean, artzainak ardiak jezten ditu. Esnearekin gazta egiten du. Gaua iristen denean, ardiak ukuiluan sartzen ditu, hotzetik babesteko.",qs:[
 {q:"Non bizi da artzaina udan?",o:["Hondartzan","Mendian","Hirian"],a:1,w:"Artzaina mendian bizi da udan."},
 {q:"Nork laguntzen dio artzainari?",o:["Zaldi batek","Katu batek","Txakur batek"],a:2,w:"Txakur bat du lagun, ardiak biltzen laguntzen diona."},
-{q:"Zer egiten du esnearekin?",o:["Gazta","Ogia","Zukua"],a:0,w:"Esnearekin gazta egiten du."}]},
+{q:"Zer egiten du esnearekin?",o:["Gazta","Ogi beltza","Fruitu-zukua"],a:0,w:"Esnearekin gazta egiten du."}]},
 es:{title:"La cabaña del pastor",text:"El pastor vive en la montaña en verano. Sus ovejas son de raza latxa. Tiene un perro como compañero, que le ayuda a reunir las ovejas.\n\nEn el monte tiene una cabaña pequeña. Por la mañana, el pastor ordeña las ovejas. Con la leche hace queso. Cuando llega la noche, mete las ovejas en el redil, para protegerlas del frío.",qs:[
 {q:"¿Dónde vive el pastor en verano?",o:["En la playa","En la montaña","En la ciudad"],a:1,w:"El pastor vive en la montaña en verano."},
 {q:"¿Quién ayuda al pastor?",o:["Un caballo","Un gato","Un perro"],a:2,w:"Tiene un perro que le ayuda a reunir las ovejas."},
-{q:"¿Qué hace con la leche?",o:["Queso","Pan","Zumo"],a:0,w:"Con la leche hace queso."}]},
+{q:"¿Qué hace con la leche?",o:["Queso","Pan blanco","Zumo de fruta"],a:0,w:"Con la leche hace queso."}]},
 en:{title:"The shepherd's hut",text:"The shepherd lives in the mountain in summer. His sheep are latxa sheep. He has a dog for company, which helps him to gather the sheep.\n\nIn the mountain he has a small hut. In the morning, the shepherd milks the sheep. He makes cheese with the milk. When night comes, he puts the sheep in the pen, to keep them safe from the cold.",qs:[
 {q:"Where does the shepherd live in summer?",o:["On the beach","In the mountain","In the city"],a:1,w:"The shepherd lives in the mountain in summer."},
 {q:"Who helps the shepherd?",o:["A horse","A cat","A dog"],a:2,w:"He has a dog which helps him to gather the sheep."},
-{q:"What does he make with the milk?",o:["Cheese","Bread","Juice"],a:0,w:"He makes cheese with the milk."}]}},
+{q:"What does he make with the milk?",o:["Cheese","White bread","Fruit juice"],a:0,w:"He makes cheese with the milk."}]}},
 
 {id:"e15",emoji:"🔨",tag:{eu:"Lanbideak",es:"Oficios",en:"Jobs"},
 eu:{title:"Errementariaren sua",text:"Errementaria burdinarekin lan egiten duen pertsona da. Bere lantegian su handi bat du. Burdina sutan jartzen du, gorri egon arte.\n\nBurdina gorri dagoenean, bigun egoten da. Orduan, mailuarekin kolpeka jotzen du. Horrela, ferrak, aizkorak eta tresnak egiten ditu. Gaur egun errementari gutxi dago, baina tresna zaharrak oraindik hor daude.",qs:[
@@ -212,15 +212,15 @@ en:{title:"Sticks on the floor",text:"On the eve of Saint Agatha's day, 4 Februa
 {id:"e17",emoji:"🔔",tag:{eu:"Jaiak",es:"Fiestas",en:"Fiestas"},
 eu:{title:"Zintzarriak dituzten gizonak",text:"Nafarroako Ituren eta Zubieta herrietan, urtarrilaren bukaeran, joaldunak ateratzen dira. Joaldunak zintzarri handiak dituzten gizonak dira.\n\nArdi larruak eta kapelak ere janzten dituzte. Ibiltzen direnean, zintzarriek soinu handia egiten dute, eta herri osoak entzuten du. Kaleetan jende asko ateratzen da ikustera, eta haurrak txundituta geratzen dira.",qs:[
 {q:"Zer dute joaldunek bizkarrean?",o:["Motxilak","Zintzarri handiak","Aterkiak"],a:1,w:"Joaldunek zintzarri handiak dituzte."},
-{q:"Noiz ateratzen dira?",o:["Abuztuan","Irailean","Urtarrilaren bukaeran"],a:2,w:"Urtarrilaren bukaeran ateratzen dira."},
+{q:"Noiz ateratzen dira?",o:["Abuztuaren erdialdean","Ekainaren amaieran","Urtarrilaren bukaeran"],a:2,w:"Urtarrilaren bukaeran ateratzen dira."},
 {q:"Zer egiten dute zintzarriek?",o:["Soinu handia","Ez dute ezer egiten","Argia"],a:0,w:"Zintzarriek soinu handia egiten dute."}]},
 es:{title:"Los hombres con cencerros",text:"En los pueblos navarros de Ituren y Zubieta, a finales de enero, salen los joaldunak. Los joaldunak son hombres con grandes cencerros.\n\nTambién visten pieles de oveja y sombreros. Cuando andan, los cencerros hacen mucho ruido y todo el pueblo lo oye. En las calles, mucha gente sale a verlos, y los niños se quedan asombrados.",qs:[
 {q:"¿Qué llevan los joaldunak en la espalda?",o:["Mochilas","Grandes cencerros","Paraguas"],a:1,w:"Los joaldunak llevan grandes cencerros."},
-{q:"¿Cuándo salen?",o:["En agosto","En septiembre","A finales de enero"],a:2,w:"Salen a finales de enero."},
+{q:"¿Cuándo salen?",o:["A mediados de agosto","A finales de junio","A finales de enero"],a:2,w:"Salen a finales de enero."},
 {q:"¿Qué hacen los cencerros?",o:["Mucho ruido","Nada","Luz"],a:0,w:"Los cencerros hacen mucho ruido."}]},
 en:{title:"The men with bells",text:"In the Navarrese villages of Ituren and Zubieta, at the end of January, the joaldunak come out. The joaldunak are men with big cowbells.\n\nThey also wear sheepskins and hats. When they walk, the bells make a lot of noise and the whole village hears it. In the streets, many people come to watch, and children are amazed.",qs:[
 {q:"What do the joaldunak carry on their back?",o:["Backpacks","Big cowbells","Umbrellas"],a:1,w:"The joaldunak carry big cowbells."},
-{q:"When do they come out?",o:["In August","In September","At the end of January"],a:2,w:"They come out at the end of January."},
+{q:"When do they come out?",o:["In the middle of August","At the end of June","At the end of January"],a:2,w:"They come out at the end of January."},
 {q:"What do the bells do?",o:["Make a lot of noise","Nothing","Give light"],a:0,w:"The bells make a lot of noise."}]}},
 
 {id:"e18",emoji:"🥁",tag:{eu:"Jaiak",es:"Fiestas",en:"Fiestas"},
@@ -253,15 +253,15 @@ en:{title:"The Saint Thomas fair",text:"On 21 December it is Saint Thomas Day. A
 
 {id:"e20",emoji:"🎺",tag:{eu:"Musika eta dantza",es:"Música y baile",en:"Music and dance"},
 eu:{title:"Bi tresna eta musikari bakarra",text:"Txistularia musikari berezia da. Txistua ahoz jotzen du, hegazti baten kantua bezala. Beste eskuarekin, atabala jotzen du.\n\nTxistua esku batean eramaten du. Txistua gitarra baino askoz txikiagoa da. Txistularia jai-egunetan plazan jotzen du, dantzarientzat. Dantzariak txistuaren soinuarekin dantzatzen dira, eta jendeak txalotzen du.",qs:[
-{q:"Zer jotzen du txistulariak?",o:["Pianoa","Txistua eta atabala","Biolina"],a:1,w:"Txistua eta atabala jotzen ditu."},
+{q:"Zer jotzen du txistulariak?",o:["Gitarra eta bateria","Txistua eta atabala","Biolina eta pianoa"],a:1,w:"Txistua eta atabala jotzen ditu."},
 {q:"Zenbat musikarik jotzen dituzte biak?",o:["Biek","Hamar musikarik","Batek"],a:2,w:"Musikari bakar batek jotzen ditu biak."},
 {q:"Nork dantzatzen du txistuaren soinuarekin?",o:["Dantzariek","Behiek","Arrantzaleek"],a:0,w:"Dantzariak txistuaren soinuarekin dantzatzen dira."}]},
 es:{title:"Dos instrumentos y un solo músico",text:"El txistulari es un músico especial. Toca el txistu con la boca, como el canto de un pájaro. Con la otra mano toca el tamboril.\n\nSujeta el txistu con una mano, y es mucho más pequeño que una guitarra. El txistulari toca en la plaza en los días de fiesta, para los bailarines. Los bailarines bailan con el sonido del txistu, y la gente aplaude.",qs:[
-{q:"¿Qué toca el txistulari?",o:["Piano","Txistu y tamboril","Violín"],a:1,w:"Toca el txistu y el tamboril."},
+{q:"¿Qué toca el txistulari?",o:["Guitarra y batería","Txistu y tamboril","Violín y piano"],a:1,w:"Toca el txistu y el tamboril."},
 {q:"¿Cuántos músicos tocan los dos?",o:["Dos","Diez","Uno"],a:2,w:"Un solo músico toca los dos."},
 {q:"¿Quién baila con el sonido del txistu?",o:["Los bailarines","Las vacas","Los pescadores"],a:0,w:"Los bailarines bailan con el sonido del txistu."}]},
 en:{title:"Two instruments, one musician",text:"The txistulari is a special musician. He plays the txistu with his mouth, like the song of a bird. With his other hand, he plays the drum.\n\nHe holds the txistu in one hand, and it is much smaller than a guitar. The txistulari plays in the square on fiesta days, for the dancers. The dancers dance to the sound of the txistu, and people clap.",qs:[
-{q:"What does the txistulari play?",o:["Piano","Txistu and drum","Violin"],a:1,w:"He plays the txistu and the drum."},
+{q:"What does the txistulari play?",o:["Guitar and piano","Txistu and drum","Violin and piano"],a:1,w:"He plays the txistu and the drum."},
 {q:"How many musicians play both?",o:["Two","Ten","One"],a:2,w:"One single musician plays both."},
 {q:"Who dances to the sound of the txistu?",o:["The dancers","The cows","The fishermen"],a:0,w:"The dancers dance to the sound of the txistu."}]}},
 
@@ -311,15 +311,15 @@ en:{title:"Little green peppers",text:"Gernika peppers are small green peppers. 
 eu:{title:"Basoko jauna",text:"Basajaun basoko jauna da, ipuin zaharren arabera. Gizon altua da, ile luzea du eta oso indartsua da. Basoan bizi da, zuhaitzen artean.\n\nIpuinaren arabera, Basajaunek artzainak eta ardiak zaintzen ditu. Ekaitza datorrenean, oihu egiten du, artzainei abisatzeko. Jendeak uste zuen Basajaunek laguntzen ziela, baina ez da benetakoa, ipuina besterik ez da.",qs:[
 {q:"Non bizi da Basajaun?",o:["Itsasoan","Hirian","Basoan"],a:2,w:"Basoan bizi da, zuhaitzen artean."},
 {q:"Zer du luzea Basajaunek?",o:["Ilea","Isatsa","Sudurra"],a:0,w:"Ile luzea du."},
-{q:"Zergatik egiten du oihu?",o:["Jolasteko","Artzainei abisatzeko","Lo egiteko"],a:1,w:"Oihu egiten du, artzainei abisatzeko."}]},
+{q:"Zergatik egiten du oihu?",o:["Mendian lagunak deitzeko","Artzainei abisatzeko","Artzainak uxatzeko"],a:1,w:"Oihu egiten du, artzainei abisatzeko."}]},
 es:{title:"El señor del bosque",text:"Basajaun es el señor del bosque, según los cuentos antiguos. Es un hombre alto, con el pelo largo, y muy fuerte. Vive en el bosque, entre los árboles.\n\nSegún el cuento, Basajaun cuida a los pastores y a las ovejas. Cuando viene una tormenta, da un grito, para avisar a los pastores. La gente creía que Basajaun les ayudaba, pero no es real, es solo un cuento.",qs:[
 {q:"¿Dónde vive Basajaun?",o:["En el mar","En la ciudad","En el bosque"],a:2,w:"Vive en el bosque, entre los árboles."},
 {q:"¿Qué tiene largo Basajaun?",o:["El pelo","La cola","La nariz"],a:0,w:"Tiene el pelo largo."},
-{q:"¿Por qué da un grito?",o:["Para jugar","Para avisar a los pastores","Para dormir"],a:1,w:"Da un grito para avisar a los pastores."}]},
+{q:"¿Por qué da un grito?",o:["Para jugar con sus amigos","Para avisar a los pastores","Para asustar a los pastores"],a:1,w:"Da un grito para avisar a los pastores."}]},
 en:{title:"The lord of the woods",text:"Basajaun is the lord of the woods, according to old tales. He is a tall man with long hair, and he is very strong. He lives in the forest, among the trees.\n\nAccording to the story, Basajaun looks after the shepherds and the sheep. When a storm comes, he shouts, to warn the shepherds. People believed that Basajaun helped them, but he is not real, he is only a story.",qs:[
 {q:"Where does Basajaun live?",o:["In the sea","In the city","In the forest"],a:2,w:"He lives in the forest, among the trees."},
 {q:"What is long on Basajaun?",o:["His hair","His tail","His nose"],a:0,w:"He has long hair."},
-{q:"Why does he shout?",o:["To play","To warn the shepherds","To sleep"],a:1,w:"He shouts to warn the shepherds."}]}},
+{q:"Why does he shout?",o:["To play with his friends","To warn the shepherds","To scare the shepherds"],a:1,w:"He shouts to warn the shepherds."}]}},
 
 {id:"e25",emoji:"👁️",tag:{eu:"Ipuinak",es:"Cuentos",en:"Stories"},
 eu:{title:"Begi bakarreko erraldoia",text:"Tartalo euskal ipuinetako erraldoia da. Begi bakarra du, kopetaren erdian. Oso handia da eta kobazulo handi batean bizi da.\n\nTartalok harriak botatzen ditu. Ipuin batzuetan, artzain azkar batek Tartalo engainatzen du. Haurrei ipuin hauek kontatzen dizkiete, pixka bat beldurtzeko. Baina erraldoia ez da benetakoa, ipuinetan bakarrik dago.",qs:[
@@ -366,15 +366,15 @@ en:{title:"From apple to cider",text:"In autumn the apples are ripe and fall to 
 {id:"e28",emoji:"👋",tag:{eu:"Euskara",es:"Euskera",en:"Basque words"},
 eu:{title:"Kaixo eta eskerrik asko",text:"Euskaraz, \"kaixo\" esaten dugu agurtzeko. Goizean, \"egunon\" esaten dugu. Gauean, \"gabon\".\n\nZerbait ematen digutenean, \"eskerrik asko\" esaten dugu. Zerbait eskatzen dugunean, \"mesedez\" esaten dugu. Alde egiten dugunean, \"agur\" esaten dugu. Hitz horiek ikasi eta erabili itzazu egunero!",qs:[
 {q:"Zer esaten dugu goizean?",o:["Egunon","Gabon","Agur"],a:0,w:"Goizean \"egunon\" esaten dugu."},
-{q:"Zer esaten dugu eskertzeko?",o:["Mesedez","Eskerrik asko","Kaixo"],a:1,w:"Zerbait ematen digutenean \"eskerrik asko\" esaten dugu."},
+{q:"Zer esaten dugu eskertzeko?",o:["Mesedez eta agur","Eskerrik asko","Kaixo eta egunon"],a:1,w:"Zerbait ematen digutenean \"eskerrik asko\" esaten dugu."},
 {q:"Zer esaten dugu alde egiterakoan?",o:["Kaixo","Egunon","Agur"],a:2,w:"Alde egiten dugunean \"agur\" esaten dugu."}]},
 es:{title:"Kaixo y eskerrik asko",text:"En euskera decimos \"kaixo\" para saludar. Por la mañana decimos \"egunon\". Por la noche, \"gabon\".\n\nCuando nos dan algo, decimos \"eskerrik asko\". Cuando pedimos algo, decimos \"mesedez\". Cuando nos vamos, decimos \"agur\". ¡Aprende estas palabras y úsalas cada día!",qs:[
 {q:"¿Qué decimos por la mañana?",o:["Egunon","Gabon","Agur"],a:0,w:"Por la mañana decimos \"egunon\"."},
-{q:"¿Qué decimos para dar las gracias?",o:["Mesedez","Eskerrik asko","Kaixo"],a:1,w:"Cuando nos dan algo, decimos \"eskerrik asko\"."},
+{q:"¿Qué decimos para dar las gracias?",o:["Mesedez y agur","Eskerrik asko","Kaixo y egunon"],a:1,w:"Cuando nos dan algo, decimos \"eskerrik asko\"."},
 {q:"¿Qué decimos al irnos?",o:["Kaixo","Egunon","Agur"],a:2,w:"Cuando nos vamos, decimos \"agur\"."}]},
 en:{title:"Hello and thank you in Basque",text:"In Basque, we say \"kaixo\" to say hello. In the morning we say \"egunon\". At night we say \"gabon\".\n\nWhen somebody gives us something, we say \"eskerrik asko\". When we ask for something, we say \"mesedez\". When we leave, we say \"agur\". Learn these words and use them every day!",qs:[
 {q:"What do we say in the morning?",o:["Egunon","Gabon","Agur"],a:0,w:"In the morning we say \"egunon\"."},
-{q:"What do we say to thank somebody?",o:["Mesedez","Eskerrik asko","Kaixo"],a:1,w:"When somebody gives us something, we say \"eskerrik asko\"."},
+{q:"What do we say to thank somebody?",o:["Mesedez and agur","Eskerrik asko","Kaixo and egunon"],a:1,w:"When somebody gives us something, we say \"eskerrik asko\"."},
 {q:"What do we say when we leave?",o:["Kaixo","Egunon","Agur"],a:2,w:"When we leave, we say \"agur\"."}]}},
 
 {id:"e29",emoji:"🔢",tag:{eu:"Euskara",es:"Euskera",en:"Basque words"},

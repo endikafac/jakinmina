@@ -2,15 +2,15 @@ window.TEXTS=(window.TEXTS||[]).concat([
 {id:"q1",emoji:"🦉",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Hontza gauean",text:"Hontza hegazti bat da. Egunean lo egiten du, eta gauean esna dago. Begi handiak ditu eta ondo ikusten du iluntasunean.\n\nHontzak burua asko biratzen du. Hegan egiten duenean, ez du zaratarik egiten. Gauean sagu txikiak jaten ditu. Zuhaitz zulo batean bizi da.",qs:[
 {q:"Noiz egiten du lo hontzak?",o:["Egunean","Gauean","Goizean goiz"],a:0,w:"Hontzak egunean lo egiten du."},
-{q:"Zer jaten du gauean?",o:["Fruta","Sagu txikiak","Belarra"],a:1,w:"Gauean sagu txikiak jaten ditu."},
+{q:"Zer jaten du gauean?",o:["Fruitu gozoak","Sagu txikiak","Belar berde freskoa"],a:1,w:"Gauean sagu txikiak jaten ditu."},
 {q:"Non bizi da?",o:["Zuhaitz zulo batean","Itsasoan","Etxe batean"],a:0,w:"Zuhaitz zulo batean bizi da."}]},
 es:{title:"El búho de noche",text:"El búho es un ave. Duerme de día y está despierto de noche. Tiene ojos grandes y ve bien en la oscuridad.\n\nEl búho gira mucho la cabeza. Cuando vuela, no hace ruido. De noche come ratones pequeños. Vive en el hueco de un árbol.",qs:[
 {q:"¿Cuándo duerme el búho?",o:["De día","De noche","Muy temprano"],a:0,w:"El búho duerme de día."},
-{q:"¿Qué come de noche?",o:["Fruta","Ratones pequeños","Hierba"],a:1,w:"De noche come ratones pequeños."},
+{q:"¿Qué come de noche?",o:["Fruta dulce y madura","Ratones pequeños","Hierba verde y fresca"],a:1,w:"De noche come ratones pequeños."},
 {q:"¿Dónde vive?",o:["En el hueco de un árbol","En el mar","En una casa"],a:0,w:"Vive en el hueco de un árbol."}]},
 en:{title:"The owl at night",text:"The owl is a bird. It sleeps in the day and is awake at night. It has big eyes and sees well in the dark.\n\nThe owl turns its head a lot. When it flies, it makes no noise. At night it eats small mice. It lives in a hole in a tree.",qs:[
 {q:"When does the owl sleep?",o:["In the day","At night","Very early"],a:0,w:"The owl sleeps in the day."},
-{q:"What does it eat at night?",o:["Fruit","Small mice","Grass"],a:1,w:"At night it eats small mice."},
+{q:"What does it eat at night?",o:["Sweet fruit","Small mice","Fresh green grass"],a:1,w:"At night it eats small mice."},
 {q:"Where does it live?",o:["In a hole in a tree","In the sea","In a house"],a:0,w:"It lives in a hole in a tree."}]}},
 {id:"q2",emoji:"🐝",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Erleak lanean",text:"Erleak intsektu txikiak dira. Erlauntzean bizi dira, asko elkarrekin. Egunero loreetara joaten dira.\n\nLoreetan, polena eta nektarra hartzen dituzte. Nektarrarekin, eztia egiten dute. Eztia goxoa da eta gustatzen zaigu. Erleek lan asko egiten dute, eta loreei laguntzen diete.",qs:[
@@ -40,15 +40,15 @@ en:{title:"Penguins on the ice",text:"Penguins are birds, but they do not fly. T
 {q:"Who takes care of the egg?",o:["The bees","The father penguin","The bears"],a:1,w:"The father penguin takes care of the egg."}]}},
 {id:"q4",emoji:"☀️",tag:{eu:"Espazioa",es:"Espacio",en:"Space"},
 eu:{title:"Eguzkia",text:"Eguzkia izar bat da. Oso handia da eta oso beroa. Guretzat txikia dirudi, baina urrun dago.\n\nEguzkiak argia eta beroa ematen digu. Eguzkirik gabe, ez dago egunik. Landareek ere eguzkia behar dute hazteko. Ez dugu Eguzkiari zuzenean begiratu behar, begiei kalte egiten diela.",qs:[
-{q:"Zer da Eguzkia?",o:["Planeta bat","Izar bat","Hodei bat"],a:1,w:"Eguzkia izar bat da."},
+{q:"Zer da Eguzkia?",o:["Planeta handi bat","Izar bat","Hodei bero bat"],a:1,w:"Eguzkia izar bat da."},
 {q:"Zer ematen digu Eguzkiak?",o:["Argia eta beroa","Euria","Elurra"],a:0,w:"Eguzkiak argia eta beroa ematen digu."},
 {q:"Zergatik ez dugu Eguzkiari begiratu behar?",o:["Begiei kalte egiten diolako","Lotsatia delako","Oso txikia delako"],a:0,w:"Begiei kalte egiten die."}]},
 es:{title:"El Sol",text:"El Sol es una estrella. Es muy grande y muy caliente. Nos parece pequeño, pero está lejos.\n\nEl Sol nos da luz y calor. Sin el Sol, no hay día. Las plantas también necesitan el Sol para crecer. No debemos mirar al Sol de frente, porque daña los ojos.",qs:[
-{q:"¿Qué es el Sol?",o:["Un planeta","Una estrella","Una nube"],a:1,w:"El Sol es una estrella."},
+{q:"¿Qué es el Sol?",o:["Un planeta grande","Una estrella","Una nube caliente"],a:1,w:"El Sol es una estrella."},
 {q:"¿Qué nos da el Sol?",o:["Luz y calor","Lluvia","Nieve"],a:0,w:"El Sol nos da luz y calor."},
 {q:"¿Por qué no debemos mirar al Sol?",o:["Porque daña los ojos","Porque es tímido","Porque es muy pequeño"],a:0,w:"Porque daña los ojos."}]},
 en:{title:"The Sun",text:"The Sun is a star. It is very big and very hot. It looks small to us, but it is far away.\n\nThe Sun gives us light and heat. Without the Sun, there is no day. Plants also need the Sun to grow. We must not look straight at the Sun, because it hurts our eyes.",qs:[
-{q:"What is the Sun?",o:["A planet","A star","A cloud"],a:1,w:"The Sun is a star."},
+{q:"What is the Sun?",o:["A big planet","A star","A hot cloud"],a:1,w:"The Sun is a star."},
 {q:"What does the Sun give us?",o:["Light and heat","Rain","Snow"],a:0,w:"The Sun gives us light and heat."},
 {q:"Why must we not look at the Sun?",o:["It hurts our eyes","It is shy","It is very small"],a:0,w:"It hurts our eyes."}]}},
 {id:"q5",emoji:"🧊",tag:{eu:"Zientzia",es:"Ciencia",en:"Science"},
@@ -107,15 +107,15 @@ en:{title:"Recycling",text:"We can recycle many things. We put our waste in the 
 eu:{title:"Suhiltzailea",text:"Suhiltzaileak suteak itzaltzen ditu. Kamioi gorri handi batean doa, sirenarekin. Kamioiak ur asko eramaten du.\n\nSuhiltzaileek kasko bat eta traje berezi bat janzten dituzte. Suari ez diote beldurrik, baina oso kontuz ibiltzen dira. Gainera, jendeari laguntzen diote eta katuak zuhaitzetik jaisten dituzte. Suhiltzaileak oso ausartak dira.",qs:[
 {q:"Zer itzaltzen du suhiltzaileak?",o:["Argia","Suteak","Telebista"],a:1,w:"Suhiltzaileak suteak itzaltzen ditu."},
 {q:"Zer kolore du kamioiak?",o:["Berdea","Gorria","Zuria"],a:1,w:"Kamioia gorria da."},
-{q:"Zer janzten dute suhiltzaileek?",o:["Kasko bat eta traje berezi bat","Soineko bat","Pijama bat"],a:0,w:"Kasko bat eta traje berezi bat janzten dituzte."}]},
+{q:"Zer janzten dute suhiltzaileek?",o:["Kasko bat eta traje berezi bat","Soineko luze bat eta kapela handi bat","Pijama bat eta zapatila batzuk"],a:0,w:"Kasko bat eta traje berezi bat janzten dituzte."}]},
 es:{title:"El bombero",text:"El bombero apaga los incendios. Va en un camión rojo y grande, con sirena. El camión lleva mucha agua.\n\nLos bomberos se ponen un casco y un traje especial. No tienen miedo al fuego, pero van con mucho cuidado. Además, ayudan a la gente y bajan a los gatos de los árboles. Los bomberos son muy valientes.",qs:[
 {q:"¿Qué apaga el bombero?",o:["La luz","Los incendios","La tele"],a:1,w:"El bombero apaga los incendios."},
 {q:"¿De qué color es el camión?",o:["Verde","Rojo","Blanco"],a:1,w:"El camión es rojo."},
-{q:"¿Qué se ponen los bomberos?",o:["Un casco y un traje especial","Un vestido","Un pijama"],a:0,w:"Se ponen un casco y un traje especial."}]},
+{q:"¿Qué se ponen los bomberos?",o:["Un casco y un traje especial","Un vestido largo y un sombrero","Un pijama y unas zapatillas"],a:0,w:"Se ponen un casco y un traje especial."}]},
 en:{title:"The firefighter",text:"The firefighter puts out fires. He goes in a big red truck, with a siren. The truck carries a lot of water.\n\nFirefighters wear a helmet and a special suit. They are not afraid of fire, but they are very careful. They also help people and get cats down from trees. Firefighters are very brave.",qs:[
 {q:"What does the firefighter put out?",o:["The light","Fires","The TV"],a:1,w:"The firefighter puts out fires."},
 {q:"What color is the truck?",o:["Green","Red","White"],a:1,w:"The truck is red."},
-{q:"What do firefighters wear?",o:["A helmet and a special suit","A dress","Pajamas"],a:0,w:"They wear a helmet and a special suit."}]}},
+{q:"What do firefighters wear?",o:["A helmet and a special suit","A long dress and a large hat","Pyjamas and some slippers"],a:0,w:"They wear a helmet and a special suit."}]}},
 {id:"q10",emoji:"🦋",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Tximeletaren bidaia",text:"Tximeleta bat hasieran arrautza txiki bat da. Gero, beldarra jaiotzen da. Beldarrak hostoak jaten ditu eta asko hazten da.\n\nOndoren, beldarra krisalida batean sartzen da. Aste batzuk geroago, tximeleta ateratzen da. Hegal koloretsuak ditu. Orain, lorez lore hegan egiten du eta nektarra edaten du.",qs:[
 {q:"Zer jaten du beldarrak?",o:["Hostoak","Arrainak","Ogia"],a:0,w:"Beldarrak hostoak jaten ditu."},
@@ -145,15 +145,15 @@ en:{title:"The treasure map",text:"Ane and Jon found an old map in the attic. On
 {id:"q12",emoji:"🗝️",tag:{eu:"Abentura",es:"Aventura",en:"Adventure"},
 eu:{title:"Giltza magikoa",text:"Leirek giltza txiki bat aurkitu zuen basoan. Giltza distiratsua zen, urrezkoa. Zuhaitz handi baten enborrean, ate txiki bat zegoen.\n\nLeirek giltza sartu zuen eta atea ireki zen. Barruan, igel txiki bat zegoen, koroarekin. Igelak esan zuen: Mila esker! Giltza galdu nuen eta ezin nuen etxera sartu. Leirek irribarre egin zuen eta igelak opari bat eman zion: harri distiratsu bat.",qs:[
 {q:"Non aurkitu zuen Leirek giltza?",o:["Basoan","Etxean","Eskolan"],a:0,w:"Leirek giltza basoan aurkitu zuen."},
-{q:"Zer zegoen zuhaitzaren enborrean?",o:["Ate txiki bat","Katu bat","Kutxa bat"],a:0,w:"Zuhaitzaren enborrean ate txiki bat zegoen."},
+{q:"Zer zegoen zuhaitzaren enborrean?",o:["Ate txiki bat","Katu beltz txiki bat","Kutxa handi bat"],a:0,w:"Zuhaitzaren enborrean ate txiki bat zegoen."},
 {q:"Zer eman zion igelak Leirri?",o:["Harri distiratsu bat","Giltza bat","Fruta bat"],a:0,w:"Igelak harri distiratsu bat eman zion."}]},
 es:{title:"La llave mágica",text:"Leire encontró una llave pequeña en el bosque. La llave brillaba, era de oro. En el tronco de un árbol grande había una puerta pequeña.\n\nLeire metió la llave y la puerta se abrió. Dentro había una rana pequeña, con corona. La rana dijo: ¡Muchas gracias! Perdí la llave y no podía entrar en casa. Leire sonrió y la rana le regaló una piedra brillante.",qs:[
 {q:"¿Dónde encontró Leire la llave?",o:["En el bosque","En casa","En la escuela"],a:0,w:"Leire encontró la llave en el bosque."},
-{q:"¿Qué había en el tronco del árbol?",o:["Una puerta pequeña","Un gato","Una caja"],a:0,w:"En el tronco había una puerta pequeña."},
+{q:"¿Qué había en el tronco del árbol?",o:["Una puerta pequeña","Un gato negro y gordo","Una caja grande y vieja"],a:0,w:"En el tronco había una puerta pequeña."},
 {q:"¿Qué le regaló la rana a Leire?",o:["Una piedra brillante","Una llave","Una fruta"],a:0,w:"La rana le regaló una piedra brillante."}]},
 en:{title:"The magic key",text:"Leire found a small key in the forest. The key shone, it was made of gold. On the trunk of a big tree there was a small door.\n\nLeire put in the key and the door opened. Inside there was a little frog, with a crown. The frog said: Thank you so much! I lost my key and could not get into my house. Leire smiled and the frog gave her a shiny stone.",qs:[
 {q:"Where did Leire find the key?",o:["In the forest","At home","At school"],a:0,w:"Leire found the key in the forest."},
-{q:"What was on the tree trunk?",o:["A small door","A cat","A box"],a:0,w:"There was a small door on the trunk."},
+{q:"What was on the tree trunk?",o:["A small door","A fat black cat","A big old box"],a:0,w:"There was a small door on the trunk."},
 {q:"What did the frog give Leire?",o:["A shiny stone","A key","A fruit"],a:0,w:"The frog gave her a shiny stone."}]}},
 {id:"q13",emoji:"🌙",tag:{eu:"Euskal kondairak",es:"Leyendas vascas",en:"Basque legends"},
 eu:{title:"Mari, Anboto mendiko andrea",text:"Euskal Herrian kondaira bat dago. Mari andre bat da, eta mendi barruan bizi da. Anboto mendiko kobazuloan bizi dela diote.\n\nMarik soineko politak eta ile luzea ditu. Batzuetan, ahuntz baten edo hodei baten itxura hartzen du. Mari kontent badago, eguraldi ona dago. Haserre badago, ekaitza dator. Horregatik, jendeak maite eta errespetatzen du.",qs:[
@@ -184,15 +184,15 @@ en:{title:"Basajaun, lord of the forest",text:"Basajaun lives in the forest. He 
 {id:"q15",emoji:"🐉",tag:{eu:"Abentura",es:"Aventura",en:"Adventure"},
 eu:{title:"Herensuge beldurtia",text:"Mendi altu batean, herensuge bat bizi zen. Herensuge handia zen, baina oso beldurtia. Sua botatzen zuen eta jendeak ihes egiten zuen.\n\nEgun batean, Uxue neska txikiak herensugea ikusi zuen. Uxuek ez zuen ihes egin. Herensugeari esan zion: Zer duzu? Herensugeak erantzun zuen: Bakarrik nago. Uxuek eskua eman zion. Ordutik aurrera, biak lagunak ziren.",qs:[
 {q:"Nolakoa zen herensugea?",o:["Handia eta beldurtia","Txikia eta haserrea","Zuria eta altua"],a:0,w:"Herensugea handia zen, baina oso beldurtia."},
-{q:"Zer egin zuen Uxuek herensugea ikusi zuenean?",o:["Ihes egin zuen","Ez zuen ihes egin","Oihu egin zuen"],a:1,w:"Uxuek ez zuen ihes egin."},
+{q:"Zer egin zuen Uxuek herensugea ikusi zuenean?",o:["Oso azkar ihes egin zuen","Ez zuen ihes egin","Oihu egin eta ezkutatu zen"],a:1,w:"Uxuek ez zuen ihes egin."},
 {q:"Zergatik zegoen herensugea triste?",o:["Bakarrik zegoelako","Gose zegoelako","Hotz zegoelako"],a:0,w:"Herensugeak esan zuen bakarrik zegoela."}]},
 es:{title:"El dragón miedoso",text:"En una montaña alta vivía un dragón. Era un dragón grande, pero muy miedoso. Echaba fuego y la gente huía.\n\nUn día, la pequeña Uxue vio al dragón. Uxue no huyó. Le dijo al dragón: ¿Qué te pasa? El dragón contestó: Estoy solo. Uxue le dio la mano. Desde entonces, los dos fueron amigos.",qs:[
 {q:"¿Cómo era el dragón?",o:["Grande y miedoso","Pequeño y enfadado","Blanco y alto"],a:0,w:"El dragón era grande, pero muy miedoso."},
-{q:"¿Qué hizo Uxue al ver al dragón?",o:["Huyó","No huyó","Gritó"],a:1,w:"Uxue no huyó."},
+{q:"¿Qué hizo Uxue al ver al dragón?",o:["Huyó muy rápido","No huyó","Gritó y se escondió"],a:1,w:"Uxue no huyó."},
 {q:"¿Por qué estaba triste el dragón?",o:["Porque estaba solo","Porque tenía hambre","Porque tenía frío"],a:0,w:"El dragón dijo que estaba solo."}]},
 en:{title:"The scared dragon",text:"On a high mountain lived a dragon. He was a big dragon, but very scared. He breathed fire and people ran away.\n\nOne day, little Uxue saw the dragon. Uxue did not run away. She said to the dragon: What is wrong? The dragon answered: I am alone. Uxue gave him her hand. From then on, the two were friends.",qs:[
 {q:"What was the dragon like?",o:["Big and scared","Small and angry","White and tall"],a:0,w:"The dragon was big, but very scared."},
-{q:"What did Uxue do when she saw the dragon?",o:["She ran away","She did not run away","She shouted"],a:1,w:"Uxue did not run away."},
+{q:"What did Uxue do when she saw the dragon?",o:["She ran away very fast","She did not run away","She shouted and hid"],a:1,w:"Uxue did not run away."},
 {q:"Why was the dragon sad?",o:["He was alone","He was hungry","He was cold"],a:0,w:"The dragon said he was alone."}]}},
 {id:"q16",emoji:"🐸",tag:{eu:"Adiskidetasuna",es:"Amistad",en:"Friendship"},
 eu:{title:"Igela eta untxia",text:"Igel bat putzu baten ondoan bizi zen. Egun batean, untxi bat triste ikusi zuen. Untxiak ez zuen lagunik.\n\nIgelak esan zion: Nirekin jolastu nahi duzu? Untxia pozik jarri zen. Biek salto egin zuten, lasterketak egin zituzten eta barre asko egin zuten. Gauean, untxiak esan zuen: Mila esker! Nire laguna zara. Igelak irribarre egin zuen.",qs:[
@@ -224,15 +224,15 @@ en:{title:"Mikel the turtle and the dog",text:"Mikel the turtle walked slowly. T
 eu:{title:"Igerilekuan",text:"Oihanek ez zekien igeri egiten. Uretik beldur zen. Asteazkenean, igeriketa ikastaroa hasi zen.\n\nIrakasleak esan zuen: Lasai, nirekin ura ez da beldurgarria. Oihanek flotagailu bat jarri zuen eta hankak mugitu zituen. Pixkanaka, hobeto egin zuen. Hilabete bat geroago, Oihanek igeri egin zuen bere kasa. Oso pozik zegoen!",qs:[
 {q:"Zer ez zekien Oihanek?",o:["Igeri egiten","Korrika egiten","Dantzatzen"],a:0,w:"Oihanek ez zekien igeri egiten."},
 {q:"Zer jarri zuen Oihanek?",o:["Flotagailu bat","Kapela bat","Bufanda bat"],a:0,w:"Oihanek flotagailu bat jarri zuen."},
-{q:"Noiz egin zuen igeri bere kasa?",o:["Hilabete bat geroago","Berehala","Bihar"],a:0,w:"Hilabete bat geroago igeri egin zuen bere kasa."}]},
+{q:"Noiz egin zuen igeri bere kasa?",o:["Hilabete bat geroago","Lehenengo egunean bertan","Hiru egun geroago"],a:0,w:"Hilabete bat geroago igeri egin zuen bere kasa."}]},
 es:{title:"En la piscina",text:"Oihan no sabía nadar. Le daba miedo el agua. El miércoles empezó el curso de natación.\n\nLa profesora dijo: Tranquilo, conmigo el agua no da miedo. Oihan se puso un flotador y movió las piernas. Poco a poco, lo hizo mejor. Un mes después, Oihan nadó él solo. ¡Estaba muy feliz!",qs:[
 {q:"¿Qué no sabía hacer Oihan?",o:["Nadar","Correr","Bailar"],a:0,w:"Oihan no sabía nadar."},
 {q:"¿Qué se puso Oihan?",o:["Un flotador","Un gorro","Una bufanda"],a:0,w:"Oihan se puso un flotador."},
-{q:"¿Cuándo nadó él solo?",o:["Un mes después","Enseguida","Mañana"],a:0,w:"Un mes después, Oihan nadó él solo."}]},
+{q:"¿Cuándo nadó él solo?",o:["Un mes después","El primer día mismo","Tres días después"],a:0,w:"Un mes después, Oihan nadó él solo."}]},
 en:{title:"At the swimming pool",text:"Oihan could not swim. He was afraid of the water. On Wednesday, the swimming course began.\n\nThe teacher said: Relax, with me the water is not scary. Oihan put on a float and moved his legs. Little by little, he got better. One month later, Oihan swam by himself. He was very happy!",qs:[
 {q:"What could Oihan not do?",o:["Swim","Run","Dance"],a:0,w:"Oihan could not swim."},
 {q:"What did Oihan put on?",o:["A float","A hat","A scarf"],a:0,w:"Oihan put on a float."},
-{q:"When did he swim by himself?",o:["One month later","Right away","Tomorrow"],a:0,w:"One month later, Oihan swam by himself."}]}},
+{q:"When did he swim by himself?",o:["One month later","On the very first day","Three days later"],a:0,w:"One month later, Oihan swam by himself."}]}},
 {id:"q19",emoji:"👁️",tag:{eu:"Euskal kondairak",es:"Leyendas vascas",en:"Basque legends"},
 eu:{title:"Tartalo erraldoia",text:"Tartalo erraldoi bat zen. Begi bakarra zuen, bekokian, eta oso handia zen. Haitz handien artean zegoen kobazulo batean bizi zen.\n\nTartalok ardiak jaten zituen eta artzainak beldurtzen zituen. Egun batean, artzain azkar batek su-makila bat hartu zuen. Su-makilarekin, Tartaloren begia ukitu zuen. Tartalok ez zuen gehiago ikusi, eta artzainak ihes egin zuen ardiekin.",qs:[
 {q:"Zenbat begi zituen Tartalok?",o:["Bat","Bi","Hiru"],a:0,w:"Tartalok begi bakarra zuen."},

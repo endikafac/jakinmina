@@ -2,15 +2,15 @@ window.TEXTS=(window.TEXTS||[]).concat([
 {id:"c1",emoji:"🦇",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Saguzarra",text:"Saguzarra ez da hegaztia. Hegodun ugaztuna da, eta bere kumeei esnea ematen die. Egunean kobazuloetan lo egiten du, eta gauean hegan egiten du.\n\nIlunpean soinu txikiak egiten ditu. Soinuak gauzetatik errebotatzen dute, eta horrela saguzarrak entzuten du non dauden. Saguzarrek intsektu asko jaten dituzte.",qs:[
 {q:"Noiz egiten du hegan saguzarrak?",o:["Egunean","Gauean","Neguan bakarrik"],a:1,w:"Egunean lo egiten du eta gauean hegan egiten du."},
-{q:"Nola aurkitzen ditu gauzak ilunpean?",o:["Soinu txikiak eginez","Begi handiekin","Ilargiari jarraituz"],a:0,w:"Soinuak gauzetatik errebotatzen dute eta saguzarrak entzuten du non dauden."},
+{q:"Nola aurkitzen ditu gauzak ilunpean?",o:["Soinu txikiak eginez","Begi handiak irekiz","Ilargiari begira ibiliz"],a:0,w:"Soinuak gauzetatik errebotatzen dute eta saguzarrak entzuten du non dauden."},
 {q:"Zer jaten dute saguzarrek?",o:["Arrainak","Intsektuak","Sagarrak"],a:1,w:"Saguzarrek intsektu asko jaten dituzte."}]},
 es:{title:"El murciélago",text:"El murciélago no es un pájaro. Es un mamífero con alas y da leche a sus crías. De día duerme en cuevas y de noche vuela.\n\nEn la oscuridad hace sonidos muy pequeños. Los sonidos rebotan en las cosas y así el murciélago oye dónde están. Los murciélagos comen muchos insectos.",qs:[
 {q:"¿Cuándo vuela el murciélago?",o:["De día","De noche","Solo en invierno"],a:1,w:"De día duerme y de noche vuela."},
-{q:"¿Cómo encuentra las cosas en la oscuridad?",o:["Haciendo sonidos pequeños","Con ojos grandes","Siguiendo la luna"],a:0,w:"Los sonidos rebotan en las cosas y el murciélago oye dónde están."},
+{q:"¿Cómo encuentra las cosas en la oscuridad?",o:["Haciendo sonidos pequeños","Abriendo mucho los ojos","Siguiendo la luz de la luna"],a:0,w:"Los sonidos rebotan en las cosas y el murciélago oye dónde están."},
 {q:"¿Qué comen los murciélagos?",o:["Peces","Insectos","Manzanas"],a:1,w:"Los murciélagos comen muchos insectos."}]},
 en:{title:"The bat",text:"A bat is not a bird. It is a mammal with wings, and it feeds its babies milk. In the day it sleeps in caves, and at night it flies.\n\nIn the dark it makes tiny sounds. The sounds bounce back from things, so the bat can hear where they are. Bats eat many insects.",qs:[
 {q:"When does a bat fly?",o:["In the day","At night","Only in winter"],a:1,w:"It sleeps in the day and flies at night."},
-{q:"How does a bat find things in the dark?",o:["It makes tiny sounds","It has big eyes","It follows the moon"],a:0,w:"The sounds bounce back from things, so the bat hears where they are."},
+{q:"How does a bat find things in the dark?",o:["It makes tiny sounds","It has very big eyes","It follows the moonlight"],a:0,w:"The sounds bounce back from things, so the bat hears where they are."},
 {q:"What do bats eat?",o:["Fish","Insects","Apples"],a:1,w:"Bats eat many insects."}]}},
 {id:"c2",emoji:"🪼",tag:{eu:"Itsasoa",es:"El mar",en:"The sea"},
 eu:{title:"Medusa",text:"Medusak ez du hezurrik, ez bihotzik eta ez burunik. Bere gorputz biguna ia ura da. Itsasoan flotatzen du, eta aterkia bezala irekiz eta itxiz mugitzen da.\n\nMedusa batzuek ziztatu egiten dute, beraz hondartzan ez ditugu ukitu behar. Bat ikusten baduzu, esan heldu bati.",qs:[
@@ -55,15 +55,15 @@ en:{title:"The salmon's journey",text:"The salmon is born in a river. When it gr
 eu:{title:"Satorra",text:"Satorra lur azpian bizi da. Aurreko hanka indartsuak ditu, pala txikiak bezalakoak, eta tunel luzeak egiten ditu. Begi oso txikiak ditu, beraz ez du ondo ikusten, baina gauzak oso ondo sentitzen ditu.\n\nLorategian lur-muino txikiak ikus ditzakezu. Satorrak tuneletik kanpora bultzatutako lurra dira.",qs:[
 {q:"Non bizi da satorra?",o:["Zuhaitzetan","Lur azpian","Ibaian"],a:1,w:"Satorra lur azpian bizi da."},
 {q:"Zeren antzekoak dira satorraren aurreko hankak?",o:["Pala txikien","Hegoen","Bizkarroien"],a:0,w:"Aurreko hanka indartsuak ditu, pala txikiak bezalakoak."},
-{q:"Zer dira lorategiko lur-muino txikiak?",o:["Hormigen etxeak","Satorrak tuneletik bultzatutako lurra","Euriak egindako zuloak"],a:1,w:"Satorrak tuneletik kanpora bultzatutako lurra dira."}]},
+{q:"Zer dira lorategiko lur-muino txikiak?",o:["Inurriek lurrean egindako etxeak","Satorrak tuneletik bultzatutako lurra","Euriak lurrean egindako zulo txiki asko"],a:1,w:"Satorrak tuneletik kanpora bultzatutako lurra dira."}]},
 es:{title:"El topo",text:"El topo vive bajo tierra. Tiene las patas delanteras fuertes, como palas pequeñas, y hace túneles largos. Sus ojos son muy pequeños, así que no ve bien, pero siente muy bien las cosas.\n\nEn el jardín puedes ver montoncitos de tierra. Son la tierra que el topo empuja fuera del túnel.",qs:[
 {q:"¿Dónde vive el topo?",o:["En los árboles","Bajo tierra","En el río"],a:1,w:"El topo vive bajo tierra."},
 {q:"¿Como qué son las patas delanteras del topo?",o:["Como palas pequeñas","Como alas","Como ramas"],a:0,w:"Tiene las patas delanteras fuertes, como palas pequeñas."},
-{q:"¿Qué son los montoncitos de tierra del jardín?",o:["Casas de hormigas","La tierra que el topo empuja fuera del túnel","Agujeros de la lluvia"],a:1,w:"Son la tierra que el topo empuja fuera del túnel."}]},
+{q:"¿Qué son los montoncitos de tierra del jardín?",o:["Casas pequeñas que hacen las hormigas","La tierra que el topo empuja fuera del túnel","Agujeros que la lluvia hace en la tierra seca"],a:1,w:"Son la tierra que el topo empuja fuera del túnel."}]},
 en:{title:"The mole",text:"A mole lives under the ground. It has strong front paws, like little shovels, and digs long tunnels. Its eyes are very small, so it does not see well, but it feels things very well.\n\nIn the garden you may see small hills of earth. They are the earth the mole pushes out of the tunnel.",qs:[
 {q:"Where does a mole live?",o:["In trees","Under the ground","In the river"],a:1,w:"A mole lives under the ground."},
 {q:"What are a mole's front paws like?",o:["Little shovels","Wings","Branches"],a:0,w:"It has strong front paws, like little shovels."},
-{q:"What are the small hills of earth in the garden?",o:["Ant houses","Earth the mole pushes out of the tunnel","Holes made by rain"],a:1,w:"They are the earth the mole pushes out of the tunnel."}]}},
+{q:"What are the small hills of earth in the garden?",o:["Small houses that ants build in the garden","Earth the mole pushes out of the tunnel","Holes that the rain makes in the soil"],a:1,w:"They are the earth the mole pushes out of the tunnel."}]}},
 {id:"c6",emoji:"🪱",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Zizarea",text:"Zizareak ez du hankarik, ez begirik eta ez belarririk. Lurrean bizi da eta hosto hilak jaten ditu. Mugitzen denean, zulo txikiak egiten ditu.\n\nZulo horietatik airea eta ura sartzen dira lurrean. Beraz, zizareek landareei hazten laguntzen diete. Euriaren ondoren, zizareak maiz azalera ateratzen dira.",qs:[
 {q:"Zer jaten du zizareak?",o:["Hosto hilak","Arrainak","Haziak"],a:0,w:"Lurrean bizi da eta hosto hilak jaten ditu."},
@@ -92,15 +92,15 @@ en:{title:"The acorn and the oak",text:"An acorn is the fruit of the oak tree. I
 {q:"What can happen to a forgotten acorn?",o:["A new oak tree can grow","It melts","It flies away"],a:0,w:"A new oak tree can grow from a forgotten acorn."}]}},
 {id:"c8",emoji:"🌻",tag:{eu:"Landareak",es:"Plantas",en:"Plants"},
 eu:{title:"Ekilorea",text:"Ekilorea lore handi eta horia da, eguzkia bezalakoa. Gazteak direnean, ekiloreek eguzkiari jarraitzen diote egunean zehar: loreak buelta ematen du.\n\nLorearen erdian ehunka hazi daude. Haziak jaten ditugu, eta haietatik olioa ere egiten dugu.",qs:[
-{q:"Zer kolore du ekiloreak?",o:["Horia","Urdina","Beltza"],a:0,w:"Ekilorea lore handi eta horia da."},
+{q:"Zer kolore du ekiloreak?",o:["Horia","Urdin argia","Beltz iluna"],a:0,w:"Ekilorea lore handi eta horia da."},
 {q:"Zer egiten dute ekilore gazteek egunean zehar?",o:["Eguzkiari jarraitzen diote","Loreak ixten dituzte","Lurrera erortzen dira"],a:0,w:"Gazteak direnean, ekiloreek eguzkiari jarraitzen diote."},
 {q:"Zer egiten dugu ekilore-haziekin?",o:["Olioa","Papera","Ura"],a:0,w:"Haziak jaten ditugu eta haietatik olioa egiten dugu."}]},
 es:{title:"El girasol",text:"El girasol es una flor grande y amarilla, como un sol. Cuando es joven, el girasol sigue al sol durante el día: la flor va girando.\n\nEn el centro de la flor hay cientos de semillas. Nos comemos las semillas y también hacemos aceite con ellas.",qs:[
-{q:"¿De qué color es el girasol?",o:["Amarillo","Azul","Negro"],a:0,w:"El girasol es una flor grande y amarilla."},
+{q:"¿De qué color es el girasol?",o:["Amarillo","Azul claro","Negro oscuro"],a:0,w:"El girasol es una flor grande y amarilla."},
 {q:"¿Qué hacen los girasoles jóvenes durante el día?",o:["Siguen al sol","Cierran las flores","Se caen al suelo"],a:0,w:"Cuando son jóvenes, los girasoles siguen al sol."},
 {q:"¿Qué hacemos con las semillas del girasol?",o:["Aceite","Papel","Agua"],a:0,w:"Nos comemos las semillas y hacemos aceite con ellas."}]},
 en:{title:"The sunflower",text:"The sunflower is a big yellow flower, like a sun. When it is young, it follows the sun during the day: the flower slowly turns.\n\nIn the middle of the flower there are hundreds of seeds. We eat the seeds, and we also make oil from them.",qs:[
-{q:"What colour is a sunflower?",o:["Yellow","Blue","Black"],a:0,w:"The sunflower is a big yellow flower."},
+{q:"What colour is a sunflower?",o:["Yellow","Light blue","Dark grey"],a:0,w:"The sunflower is a big yellow flower."},
 {q:"What do young sunflowers do during the day?",o:["They follow the sun","They close their flowers","They fall to the ground"],a:0,w:"When they are young, sunflowers follow the sun."},
 {q:"What do we make from sunflower seeds?",o:["Oil","Paper","Water"],a:0,w:"We eat the seeds and we also make oil from them."}]}},
 {id:"c9",emoji:"🪸",tag:{eu:"Itsasoa",es:"El mar",en:"The sea"},
@@ -131,30 +131,30 @@ en:{title:"Why is the sea salty?",text:"Rain falls on the land and runs into riv
 {q:"Why does river water not taste salty?",o:["It is cold","It has very little salt","It always moves"],a:1,w:"River water has very little salt."}]}},
 {id:"c11",emoji:"☄️",tag:{eu:"Espazioa",es:"Espacio",en:"Space"},
 eu:{title:"Izar iheskorrak",text:"Izar iheskorra ez da izarra. Espaziotik datorren harri puska txiki bat da. Lurraren inguruko airera oso azkar sartzen da.\n\nHarria hain berotzen da, non distira egiten duen, eta zeruan marra argi bat ikusten dugu. Puska gehienak lurrera iritsi baino lehen erre egiten dira. Gau batean, begiratu gora eta desio bat egin.",qs:[
-{q:"Zer da izar iheskorra?",o:["Izar bat","Espaziotik datorren harri puska txiki bat","Hegazti bat"],a:1,w:"Espaziotik datorren harri puska txiki bat da."},
+{q:"Zer da izar iheskorra?",o:["Ilargitik erortzen den izar handi eta beroa","Espaziotik datorren harri puska txiki bat","Gauean hegan egiten duen txori handi bat"],a:1,w:"Espaziotik datorren harri puska txiki bat da."},
 {q:"Zergatik egiten du distira harriak?",o:["Oso beroa delako","Ura duelako","Eguzkia ikusten duelako"],a:0,w:"Harria hain berotzen da, non distira egiten duen."},
 {q:"Zer gertatzen zaie puska gehienei?",o:["Lurrera erortzen dira","Lurrera iritsi baino lehen erre egiten dira","Ilargira doaz"],a:1,w:"Puska gehienak lurrera iritsi baino lehen erre egiten dira."}]},
 es:{title:"Las estrellas fugaces",text:"Una estrella fugaz no es una estrella. Es un trocito de roca que viene del espacio. Entra muy rápido en el aire que rodea la Tierra.\n\nLa roca se calienta tanto que brilla, y vemos una línea de luz en el cielo. La mayoría de los trozos se queman antes de llegar al suelo. Una noche, mira hacia arriba y pide un deseo.",qs:[
-{q:"¿Qué es una estrella fugaz?",o:["Una estrella","Un trocito de roca del espacio","Un pájaro"],a:1,w:"Es un trocito de roca que viene del espacio."},
+{q:"¿Qué es una estrella fugaz?",o:["Una estrella muy grande que se cae","Un trocito de roca del espacio","Un pájaro que brilla de noche"],a:1,w:"Es un trocito de roca que viene del espacio."},
 {q:"¿Por qué brilla la roca?",o:["Porque se calienta mucho","Porque tiene agua","Porque ve el sol"],a:0,w:"La roca se calienta tanto que brilla."},
 {q:"¿Qué les pasa a la mayoría de los trozos?",o:["Caen al suelo","Se queman antes de llegar al suelo","Van a la Luna"],a:1,w:"La mayoría se quema antes de llegar al suelo."}]},
 en:{title:"Shooting stars",text:"A shooting star is not a star. It is a small piece of rock from space. It enters the air around the Earth very fast.\n\nThe rock gets so hot that it shines, and we see a bright line in the sky. Most pieces burn up before they reach the ground. One night, look up and make a wish.",qs:[
-{q:"What is a shooting star?",o:["A star","A small piece of rock from space","A bird"],a:1,w:"It is a small piece of rock from space."},
+{q:"What is a shooting star?",o:["A big star that falls from the moon","A small piece of rock from space","A bird that glows in the night sky"],a:1,w:"It is a small piece of rock from space."},
 {q:"Why does the rock shine?",o:["It gets very hot","It has water","It sees the sun"],a:0,w:"The rock gets so hot that it shines."},
 {q:"What happens to most pieces?",o:["They fall to the ground","They burn up before they reach the ground","They go to the Moon"],a:1,w:"Most pieces burn up before they reach the ground."}]}},
 {id:"c12",emoji:"🔴",tag:{eu:"Espazioa",es:"Espacio",en:"Space"},
 eu:{title:"Marte, planeta gorria",text:"Marte planeta gorria da. Bere lurra hauts gorriz estalita dago, eta Lurretik puntu gorri bat dirudi. Martek hotz egiten du eta ez dago jenderik.\n\nBaina rover izeneko robotak ibiltzen dira haren gainean, eta argazkiak bidaltzen dizkigute. Marte Lurra baino txikiagoa da. Martetako egun bat Lurreko egun bat ia bezain luzea da.",qs:[
 {q:"Zergatik da gorria Marte?",o:["Hauts gorriz estalita dagoelako","Su handia dagoelako","Itsasoa gorria delako"],a:0,w:"Bere lurra hauts gorriz estalita dago."},
 {q:"Nork ibiltzen dira Marten gainean?",o:["Astronautak","Rover izeneko robotak","Hegaztiak"],a:1,w:"Rover izeneko robotak ibiltzen dira haren gainean."},
-{q:"Nolakoa da Marte Lurrarekin alderatuta?",o:["Handiagoa","Txikiagoa","Berdina"],a:1,w:"Marte Lurra baino txikiagoa da."}]},
+{q:"Nolakoa da Marte Lurrarekin alderatuta?",o:["Askoz handiagoa","Txikiagoa","Berdin-berdina"],a:1,w:"Marte Lurra baino txikiagoa da."}]},
 es:{title:"Marte, el planeta rojo",text:"Marte es el planeta rojo. Su suelo está cubierto de polvo rojo, y desde la Tierra parece un punto rojo. En Marte hace frío y no vive nadie.\n\nPero unos robots llamados rovers se mueven sobre él y nos mandan fotos. Marte es más pequeño que la Tierra. Un día en Marte dura casi lo mismo que un día en la Tierra.",qs:[
 {q:"¿Por qué es rojo Marte?",o:["Porque está cubierto de polvo rojo","Porque hay fuego","Porque el mar es rojo"],a:0,w:"Su suelo está cubierto de polvo rojo."},
 {q:"¿Quién se mueve sobre Marte?",o:["Astronautas","Robots llamados rovers","Pájaros"],a:1,w:"Unos robots llamados rovers se mueven sobre él."},
-{q:"¿Cómo es Marte comparado con la Tierra?",o:["Más grande","Más pequeño","Igual"],a:1,w:"Marte es más pequeño que la Tierra."}]},
+{q:"¿Cómo es Marte comparado con la Tierra?",o:["Mucho más grande","Más pequeño","Igual de grande"],a:1,w:"Marte es más pequeño que la Tierra."}]},
 en:{title:"Mars, the red planet",text:"Mars is the red planet. Its ground is covered with red dust, so from Earth it looks like a red dot. Mars is cold and nobody lives there.\n\nBut robots called rovers drive over it and send us photos. Mars is smaller than Earth. A day on Mars is almost as long as a day on Earth.",qs:[
 {q:"Why is Mars red?",o:["It is covered with red dust","There is a big fire","The sea is red"],a:0,w:"Its ground is covered with red dust."},
 {q:"Who drives over Mars?",o:["Astronauts","Robots called rovers","Birds"],a:1,w:"Robots called rovers drive over it."},
-{q:"How is Mars compared with Earth?",o:["Bigger","Smaller","The same"],a:1,w:"Mars is smaller than Earth."}]}},
+{q:"How is Mars compared with Earth?",o:["Much bigger","Smaller","Just the same"],a:1,w:"Mars is smaller than Earth."}]}},
 {id:"c13",emoji:"🛰️",tag:{eu:"Espazioa",es:"Espacio",en:"Space"},
 eu:{title:"Espazio Estazioa",text:"Nazioarteko Espazio Estazioa Lurraren inguruan ibiltzen da. Astronautak bizi eta lan egiten dute han. Barruan dena flotatzen da, baita ura eta janaria ere!\n\nLo egiteko, astronautek lo-zakuak horman lotzen dituzte. Estazioak egunean hainbat aldiz ematen dio buelta Lurrari.",qs:[
 {q:"Nork bizi da Espazio Estazioan?",o:["Astronautak","Arrantzaleak","Marinelak"],a:0,w:"Astronautak bizi eta lan egiten dute han."},
@@ -198,15 +198,15 @@ en:{title:"Fingerprints",text:"Look at the tips of your fingers. You can see tin
 eu:{title:"Tximista eta trumoia",text:"Ekaitzean tximista lehenago ikusten dugu eta trumoia geroago entzuten dugu. Argia soinua baino azkarrago doalako gertatzen da.\n\nZenbatu bien arteko segundoak. Segundo asko badira, ekaitza urrun dago. Gutxi badira, gertu dago. Ekaitzean, etxe barruan geratzea da seguruena.",qs:[
 {q:"Zer ikusten dugu lehenago?",o:["Tximista","Trumoia","Biak batera"],a:0,w:"Tximista lehenago ikusten dugu eta trumoia geroago entzuten dugu."},
 {q:"Zergatik gertatzen da hori?",o:["Soinua argia baino azkarragoa delako","Argia soinua baino azkarrago doalako","Trumoia txikia delako"],a:1,w:"Argia soinua baino azkarrago doa."},
-{q:"Zer da seguruena ekaitzean?",o:["Etxe barruan geratzea","Zuhaitz baten azpian egotea","Parkean jolastea"],a:0,w:"Ekaitzean, etxe barruan geratzea da seguruena."}]},
+{q:"Zer da seguruena ekaitzean?",o:["Etxe barruan geratzea","Zuhaitz baten azpian egotea","Parkean korrika ibiltzea"],a:0,w:"Ekaitzean, etxe barruan geratzea da seguruena."}]},
 es:{title:"Relámpagos y truenos",text:"En una tormenta vemos primero el relámpago y oímos después el trueno. Pasa porque la luz va más rápido que el sonido.\n\nCuenta los segundos entre los dos. Si son muchos, la tormenta está lejos. Si son pocos, está cerca. Durante una tormenta, lo más seguro es quedarse dentro de casa.",qs:[
 {q:"¿Qué vemos primero?",o:["El relámpago","El trueno","Los dos a la vez"],a:0,w:"Vemos primero el relámpago y oímos después el trueno."},
 {q:"¿Por qué pasa eso?",o:["Porque el sonido es más rápido que la luz","Porque la luz va más rápido que el sonido","Porque el trueno es pequeño"],a:1,w:"La luz va más rápido que el sonido."},
-{q:"¿Qué es lo más seguro en una tormenta?",o:["Quedarse dentro de casa","Estar bajo un árbol","Jugar en el parque"],a:0,w:"Lo más seguro es quedarse dentro de casa."}]},
+{q:"¿Qué es lo más seguro en una tormenta?",o:["Quedarse dentro de casa","Esperar bajo un árbol alto","Salir a jugar al parque"],a:0,w:"Lo más seguro es quedarse dentro de casa."}]},
 en:{title:"Thunder and lightning",text:"In a storm, we see the lightning first and hear the thunder later. This happens because light travels faster than sound.\n\nCount the seconds between them. If there are many seconds, the storm is far away. If there are only a few, it is close. During a storm, it is safest to stay inside the house.",qs:[
 {q:"What do we see first?",o:["The lightning","The thunder","Both at the same time"],a:0,w:"We see the lightning first and hear the thunder later."},
 {q:"Why does this happen?",o:["Sound is faster than light","Light travels faster than sound","Thunder is small"],a:1,w:"Light travels faster than sound."},
-{q:"What is the safest thing in a storm?",o:["Stay inside the house","Stand under a tree","Play in the park"],a:0,w:"During a storm, it is safest to stay inside the house."}]}},
+{q:"What is the safest thing in a storm?",o:["Stay inside the house","Stand under a tall tree","Run around in the park"],a:0,w:"During a storm, it is safest to stay inside the house."}]}},
 {id:"c17",emoji:"❄️",tag:{eu:"Eguraldia",es:"El tiempo",en:"Weather"},
 eu:{title:"Elur-malutak",text:"Elur-maluta izotz-kristal txiki bat da. Elur-maluta gehienek sei beso dituzte. Elur-maluta bakoitza desberdina izan daiteke.\n\nHodeietan oso hotz egiten duenean erortzen da elurra. Neguan, Euskal Herriko mendietan elurra maiz iristen da. Maluta bat eskularru ilun batean hartzen baduzu, begiratu azkar: berehala urtzen da!",qs:[
 {q:"Zer da elur-maluta?",o:["Izotz-kristal txiki bat","Euri tanta bat","Hodei zati bat"],a:0,w:"Elur-maluta izotz-kristal txiki bat da."},
@@ -261,15 +261,15 @@ en:{title:"The bicycle",text:"The first bicycles did not have pedals. People pus
 {q:"Why does a bicycle not make smoke?",o:["It does not need petrol","It is small","It has big wheels"],a:0,w:"A bicycle does not need petrol."}]}},
 {id:"c21",emoji:"💡",tag:{eu:"Asmakizunak",es:"Inventos",en:"Inventions"},
 eu:{title:"Bonbilla",text:"Duela urte asko, jendeak kandelak eta olio-lanparak erabiltzen zituen gauean. Argi gutxi ematen zuten eta suteak sor zitzaketen. Gero, asmatzaileek bonbilla elektrikoa egin zuten.\n\nBonbillaren barruan hari mehe bat berotu egiten da eta distira egiten du. Gaur egun, bonbilla asko LED motakoak dira eta elektrizitate gutxiago erabiltzen dute. Gela batetik ateratzean, itzali argia.",qs:[
-{q:"Zer erabiltzen zuen jendeak gauean, bonbillak baino lehen?",o:["Kandelak eta olio-lanparak","Linternak","Telebistak"],a:0,w:"Jendeak kandelak eta olio-lanparak erabiltzen zituen."},
+{q:"Zer erabiltzen zuen jendeak gauean, bonbillak baino lehen?",o:["Kandelak eta olio-lanparak","Linterna handiak eta pilak","Telebistak eta irratiak"],a:0,w:"Jendeak kandelak eta olio-lanparak erabiltzen zituen."},
 {q:"Zerk egiten du distira bonbillaren barruan?",o:["Ur tanta batek","Hari mehe batek","Harri batek"],a:1,w:"Barruko hari mehe bat berotu egiten da eta distira egiten du."},
 {q:"Zer onura dute LED bonbillek?",o:["Elektrizitate gutxiago erabiltzen dute","Kandelak dira","Ura erabiltzen dute"],a:0,w:"LED bonbillek elektrizitate gutxiago erabiltzen dute."}]},
 es:{title:"La bombilla",text:"Hace muchos años, la gente usaba velas y lámparas de aceite por la noche. Daban poca luz y podían causar incendios. Después, los inventores hicieron la bombilla eléctrica.\n\nDentro de la bombilla, un hilo fino se calienta y brilla. Hoy muchas bombillas son LED y gastan menos electricidad. Cuando salgas de una habitación, apaga la luz.",qs:[
-{q:"¿Qué usaba la gente por la noche antes de las bombillas?",o:["Velas y lámparas de aceite","Linternas","Televisiones"],a:0,w:"La gente usaba velas y lámparas de aceite."},
+{q:"¿Qué usaba la gente por la noche antes de las bombillas?",o:["Velas y lámparas de aceite","Linternas y pilas grandes","Televisiones y radios viejas"],a:0,w:"La gente usaba velas y lámparas de aceite."},
 {q:"¿Qué brilla dentro de la bombilla?",o:["Una gota de agua","Un hilo fino","Una piedra"],a:1,w:"Dentro, un hilo fino se calienta y brilla."},
 {q:"¿Qué ventaja tienen las bombillas LED?",o:["Gastan menos electricidad","Son velas","Usan agua"],a:0,w:"Las bombillas LED gastan menos electricidad."}]},
 en:{title:"The light bulb",text:"Long ago, people used candles and oil lamps at night. They gave little light and could start fires. Then inventors made the electric light bulb.\n\nInside the bulb, a thin wire gets hot and shines. Today many bulbs are LED, and they use less electricity. When you leave a room, turn off the light.",qs:[
-{q:"What did people use at night before light bulbs?",o:["Candles and oil lamps","Torches","Televisions"],a:0,w:"People used candles and oil lamps."},
+{q:"What did people use at night before light bulbs?",o:["Candles and oil lamps","Torches and big batteries","Televisions and radios"],a:0,w:"People used candles and oil lamps."},
 {q:"What shines inside the bulb?",o:["A drop of water","A thin wire","A stone"],a:1,w:"Inside the bulb, a thin wire gets hot and shines."},
 {q:"What is good about LED bulbs?",o:["They use less electricity","They are candles","They use water"],a:0,w:"LED bulbs use less electricity."}]}},
 {id:"c22",emoji:"🛗",tag:{eu:"Nola funtzionatzen du?",es:"Cómo funciona",en:"How it works"},
@@ -327,15 +327,15 @@ en:{title:"Euros and cents",text:"In Spain and France we pay with euros. One eur
 {id:"c26",emoji:"💨",tag:{eu:"Nola funtzionatzen du?",es:"Cómo funciona",en:"How it works"},
 eu:{title:"Aerosorgailuak",text:"Haizea mugitzen den airea da. Haizea sarri jotzen duten muinoetan, hiru xafla luze dituzten makina zuri handiak ikus ditzakegu. Aerosorgailuak dira.\n\nHaizeak xaflak bultzatzen dituenean, biratu egiten dute. Barruko makina batek biraketa horrekin elektrizitatea sortzen du. Haizea doakoa da eta ez du kerik egiten. Euskal Herrian parke eolikoak daude.",qs:[
 {q:"Zerk bultzatzen ditu aerosorgailuaren xaflak?",o:["Haizeak","Urak","Eguzkiak"],a:0,w:"Haizeak xaflak bultzatzen ditu eta biratu egiten dute."},
-{q:"Zer sortzen du aerosorgailuak?",o:["Ura","Elektrizitatea","Kea"],a:1,w:"Barruko makinak biraketarekin elektrizitatea sortzen du."},
+{q:"Zer sortzen du aerosorgailuak?",o:["Ur garbi freskoa","Elektrizitatea","Ke beltz asko"],a:1,w:"Barruko makinak biraketarekin elektrizitatea sortzen du."},
 {q:"Zer onura du haizeak?",o:["Doakoa da eta ez du kerik egiten","Beti hotza da","Oso garestia da"],a:0,w:"Haizea doakoa da eta ez du kerik egiten."}]},
 es:{title:"Los aerogeneradores",text:"El viento es aire que se mueve. En las colinas donde sopla mucho viento vemos grandes máquinas blancas con tres palas largas. Son aerogeneradores.\n\nCuando el viento empuja las palas, estas giran. Una máquina dentro usa ese giro para producir electricidad. El viento es gratis y no hace humo. En Euskal Herria hay parques eólicos.",qs:[
 {q:"¿Qué empuja las palas del aerogenerador?",o:["El viento","El agua","El sol"],a:0,w:"El viento empuja las palas y estas giran."},
-{q:"¿Qué produce el aerogenerador?",o:["Agua","Electricidad","Humo"],a:1,w:"Una máquina dentro usa el giro para producir electricidad."},
+{q:"¿Qué produce el aerogenerador?",o:["Agua fría limpia","Electricidad","Mucho humo negro"],a:1,w:"Una máquina dentro usa el giro para producir electricidad."},
 {q:"¿Qué ventaja tiene el viento?",o:["Es gratis y no hace humo","Siempre está frío","Es muy caro"],a:0,w:"El viento es gratis y no hace humo."}]},
 en:{title:"Wind turbines",text:"The wind is air that moves. On windy hills we can see big white machines with three long blades. They are wind turbines.\n\nWhen the wind pushes the blades, they turn. A machine inside uses the turning to make electricity. The wind is free and does not make smoke. There are wind farms in the Basque Country.",qs:[
 {q:"What pushes the blades of a wind turbine?",o:["The wind","Water","The sun"],a:0,w:"The wind pushes the blades and they turn."},
-{q:"What does a wind turbine make?",o:["Water","Electricity","Smoke"],a:1,w:"A machine inside uses the turning to make electricity."},
+{q:"What does a wind turbine make?",o:["Cold clean water","Electricity","Black smoke"],a:1,w:"A machine inside uses the turning to make electricity."},
 {q:"What is good about the wind?",o:["It is free and does not make smoke","It is always cold","It is very expensive"],a:0,w:"The wind is free and does not make smoke."}]}},
 {id:"c27",emoji:"🌧️",tag:{eu:"Euskal Herria",es:"Euskal Herria",en:"Basque Country"},
 eu:{title:"Zergatik da berdea Euskal Herria?",text:"Euskal Herria oso berdea da, euri asko egiten duelako. Haize hezea Ozeano Atlantikotik dator. Mendiekin topo egiten duenean, gora egiten du eta hoztu egiten da.\n\nAirean dagoen ura hodei eta euri bihurtzen da. Euriak belarrari, zuhaitzei eta ibaiei ura ematen die. Horregatik daude hainbeste baso eta soro.",qs:[
@@ -366,15 +366,15 @@ en:{title:"The lighthouse",text:"A lighthouse is a tall tower on the coast. At n
 {id:"c29",emoji:"🐹",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Marmota",text:"Marmotak Pirinioetako mendi garaietan bizi dira. Familia-taldeetan bizi dira, zuloetan. Arrano bat gertu hegan egiten badu, marmota batek txistu egiten du ozen, besteei abisatzeko.\n\nUdazkenean asko jaten dute, koipea metatzeko. Neguan hilabeteetan zehar lo egiten dute zuloan. Horri hibernazioa esaten zaio.",qs:[
 {q:"Nola abisatzen die marmota batek besteei?",o:["Txistu eginez","Lurra joz","Hegan eginez"],a:0,w:"Marmota batek txistu egiten du ozen besteei abisatzeko."},
-{q:"Zer egiten dute marmotek neguan?",o:["Hilabeteetan lo egiten dute","Hegoaldera doaz","Elurrean jolasten dute"],a:0,w:"Neguan hilabeteetan zehar lo egiten dute zuloan."},
+{q:"Zer egiten dute marmotek neguan?",o:["Hilabeteetan lo egiten dute","Hegoaldeko mendietara joaten dira","Elurrean egunero jolasten dute"],a:0,w:"Neguan hilabeteetan zehar lo egiten dute zuloan."},
 {q:"Zergatik jaten dute asko udazkenean?",o:["Koipea metatzeko","Beroa dutelako","Haziak jartzeko"],a:0,w:"Asko jaten dute koipea metatzeko, neguan lo egiteko."}]},
 es:{title:"La marmota",text:"Las marmotas viven en las montañas altas de los Pirineos. Viven en grupos familiares, en madrigueras. Si un águila vuela cerca, una marmota silba fuerte para avisar a las demás.\n\nEn otoño comen mucho para engordar. En invierno duermen durante meses en su madriguera. A eso se le llama hibernación.",qs:[
 {q:"¿Cómo avisa una marmota a las demás?",o:["Silbando","Golpeando el suelo","Volando"],a:0,w:"Una marmota silba fuerte para avisar a las demás."},
-{q:"¿Qué hacen las marmotas en invierno?",o:["Duermen durante meses","Van al sur","Juegan en la nieve"],a:0,w:"En invierno duermen durante meses en su madriguera."},
+{q:"¿Qué hacen las marmotas en invierno?",o:["Duermen durante meses","Se van a los países del sur","Juegan mucho en la nieve"],a:0,w:"En invierno duermen durante meses en su madriguera."},
 {q:"¿Por qué comen mucho en otoño?",o:["Para engordar","Porque tienen calor","Para poner huevos"],a:0,w:"Comen mucho para engordar y poder dormir en invierno."}]},
 en:{title:"The marmot",text:"Marmots live high in the Pyrenees mountains. They live in family groups, in burrows. If an eagle flies near, one marmot whistles loudly to warn the others.\n\nIn autumn they eat a lot to get fat. In winter they sleep for months in their burrow. This is called hibernation.",qs:[
 {q:"How does a marmot warn the others?",o:["It whistles","It hits the ground","It flies"],a:0,w:"One marmot whistles loudly to warn the others."},
-{q:"What do marmots do in winter?",o:["They sleep for months","They go south","They play in the snow"],a:0,w:"In winter they sleep for months in their burrow."},
+{q:"What do marmots do in winter?",o:["They sleep for months","They fly to the warm south","They play in the deep snow"],a:0,w:"In winter they sleep for months in their burrow."},
 {q:"Why do they eat a lot in autumn?",o:["To get fat","They are hot","To lay eggs"],a:0,w:"They eat a lot to get fat, so they can sleep through winter."}]}},
 {id:"c30",emoji:"🌋",tag:{eu:"Lurra",es:"La Tierra",en:"Earth"},
 eu:{title:"Lurrikarak",text:"Lurraren azala puzzle baten antzekoa da: zati handi askoz osatuta dago. Zati horiei plaka deitzen zaie, eta oso poliki mugitzen dira.\n\nBatzuetan plakak elkarren kontra jotzen dute, eta lurra dardarka hasten da. Hori lurrikara da. Lurrikara txiki gehienak ia ez dira sumatzen. Lurrikara handi baten ondoren, kanpoan, leku zabal batean geratzea komeni da.",qs:[

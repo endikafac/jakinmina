@@ -27,15 +27,15 @@ en:{title:"The oxen and the stone",text:"Farmers have used oxen to work. Today t
 {q:"What are oxen like?",o:["Small and fast","Scared and noisy","Strong and calm"],a:2,w:"Oxen are very strong and calm."}]}},
 {id:"d3",emoji:"🌉",tag:{eu:"Lekuak",es:"Lugares",en:"Places"},
 eu:{title:"Zubi zintzilikaria",text:"Bizkaiko Zubia Nerbioi ibaian dago, Portugalete eta Getxo artean. Duela ehun urte baino gehiago eraiki zuten. Zubi hau bitxia da: plataforma bat zintzilik dago eta ibaia zeharkatzen du.\n\nPlataforma horretan jendea eta autoak doaz alde batetik bestera. Zubia oso garaia da, eta itsasontziak azpitik pasatzen dira. UNESCOk Munduko Ondare izendatu du.",qs:[
-{q:"Zer zeharkatzen du zubiak?",o:["Mendi bat","Nerbioi ibaia","Errepide bat"],a:1,w:"Zubia Nerbioi ibaian dago."},
+{q:"Zer zeharkatzen du zubiak?",o:["Mendi handi bat","Nerbioi ibaia","Errepide luze bat"],a:1,w:"Zubia Nerbioi ibaian dago."},
 {q:"Zerk pasatzen dira zubiaren azpitik?",o:["Itsasontziak","Autobusak","Trenak"],a:0,w:"Zubia oso garaia da, eta itsasontziak azpitik pasatzen dira."},
 {q:"Zer eramaten du plataformak?",o:["Arrainak","Itsasontziak","Jendea eta autoak"],a:2,w:"Plataforman jendea eta autoak doaz."}]},
 es:{title:"El puente colgante",text:"El Puente de Bizkaia está en el río Nervión, entre Portugalete y Getxo. Lo construyeron hace más de cien años. Este puente es raro: una plataforma cuelga y cruza el río.\n\nEn esa plataforma van personas y coches de un lado a otro. El puente es muy alto y los barcos pasan por debajo. La UNESCO lo ha declarado Patrimonio Mundial.",qs:[
-{q:"¿Qué cruza el puente?",o:["Una montaña","El río Nervión","Una carretera"],a:1,w:"El puente está en el río Nervión."},
+{q:"¿Qué cruza el puente?",o:["Una montaña alta","El río Nervión","Una carretera larga"],a:1,w:"El puente está en el río Nervión."},
 {q:"¿Qué pasa por debajo del puente?",o:["Barcos","Autobuses","Trenes"],a:0,w:"El puente es muy alto y los barcos pasan por debajo."},
 {q:"¿Qué lleva la plataforma?",o:["Peces","Barcos","Personas y coches"],a:2,w:"En la plataforma van personas y coches."}]},
 en:{title:"The hanging bridge",text:"The Bizkaia Bridge is over the Nervion river, between Portugalete and Getxo. People built it more than one hundred years ago. This bridge is strange: a platform hangs from it and crosses the river.\n\nPeople and cars ride on the platform from one side to the other. The bridge is very high, so boats go under it. UNESCO says it is a World Heritage site.",qs:[
-{q:"What does the bridge cross?",o:["A mountain","The Nervion river","A road"],a:1,w:"The bridge is over the Nervion river."},
+{q:"What does the bridge cross?",o:["A very tall mountain","The Nervion river","A wide motorway"],a:1,w:"The bridge is over the Nervion river."},
 {q:"What goes under the bridge?",o:["Boats","Buses","Trains"],a:0,w:"The bridge is very high, so boats go under it."},
 {q:"What does the platform carry?",o:["Fish","Boats","People and cars"],a:2,w:"People and cars ride on the platform."}]}},
 {id:"d4",emoji:"⛵",tag:{eu:"Historia",es:"Historia",en:"History"},
@@ -66,15 +66,15 @@ en:{title:"The Comb of the Wind",text:"In Donostia, next to Ondarreta beach, the
 {q:"Who made the sculptures?",o:["Elcano","Picasso","Eduardo Chillida"],a:2,w:"Eduardo Chillida made them."}]}},
 {id:"d6",emoji:"🔔",tag:{eu:"Tradizioak",es:"Tradiciones",en:"Traditions"},
 eu:{title:"Joaldunak",text:"Urtarrilaren amaieran, Iturengo eta Zubietako gizonak joaldun bihurtzen dira. Ituren eta Zubieta Nafarroan daude. Joaldunek ardi-larruak janzten dituzte eta bizkarrean kanpai handiak eramaten dituzte.\n\nIlaran ibiltzen dira, pausoz pauso, eta kanpaiek zarata handia egiten dute. Zaharren esanetan, kanpai-hotsak espiritu gaiztoak uxatzen ditu eta lurra esnatzen du.",qs:[
-{q:"Zer eramaten dute bizkarrean joaldunek?",o:["Zaku astunak","Txapelak","Kanpai handiak"],a:2,w:"Bizkarrean kanpai handiak eramaten dituzte."},
+{q:"Zer eramaten dute bizkarrean joaldunek?",o:["Zaku astun handiak","Txapel beltz handiak","Kanpai handiak"],a:2,w:"Bizkarrean kanpai handiak eramaten dituzte."},
 {q:"Noiz ateratzen dira joaldunak?",o:["Urtarrilaren amaieran","Abuztuan","Eguberrian"],a:0,w:"Urtarrilaren amaieran ateratzen dira."},
 {q:"Zaharren esanetan, zertarako dira kanpaiak?",o:["Musika egiteko","Espiritu gaiztoak uxatzeko","Euria egiteko"],a:1,w:"Kanpai-hotsak espiritu gaiztoak uxatzen ditu."}]},
 es:{title:"Los joaldunak",text:"A finales de enero, los hombres de Ituren y Zubieta se convierten en joaldunak. Ituren y Zubieta están en Navarra. Los joaldunak se visten con pieles de oveja y llevan grandes campanas a la espalda.\n\nVan en fila, paso a paso, y las campanas hacen mucho ruido. Según los mayores, el sonido de las campanas aleja a los malos espíritus y despierta la tierra.",qs:[
-{q:"¿Qué llevan a la espalda los joaldunak?",o:["Sacos pesados","Txapelas","Campanas grandes"],a:2,w:"Llevan grandes campanas a la espalda."},
+{q:"¿Qué llevan a la espalda los joaldunak?",o:["Sacos muy pesados","Txapelas negras","Campanas grandes"],a:2,w:"Llevan grandes campanas a la espalda."},
 {q:"¿Cuándo salen los joaldunak?",o:["A finales de enero","En agosto","En Navidad"],a:0,w:"Salen a finales de enero."},
 {q:"Según los mayores, ¿para qué sirven las campanas?",o:["Para hacer música","Para alejar a los malos espíritus","Para que llueva"],a:1,w:"El sonido de las campanas aleja a los malos espíritus."}]},
 en:{title:"The Joaldunak",text:"At the end of January, men from Ituren and Zubieta become joaldunak. Ituren and Zubieta are in Navarre. The joaldunak wear sheepskins and carry big bells on their backs.\n\nThey walk in a line, step by step, and the bells make a lot of noise. Old people say the sound of the bells scares away bad spirits and wakes up the land.",qs:[
-{q:"What do the joaldunak carry on their backs?",o:["Heavy bags","Berets","Big bells"],a:2,w:"They carry big bells on their backs."},
+{q:"What do the joaldunak carry on their backs?",o:["Heavy bags","Black berets","Big bells"],a:2,w:"They carry big bells on their backs."},
 {q:"When do the joaldunak come out?",o:["At the end of January","In August","At Christmas"],a:0,w:"They come out at the end of January."},
 {q:"What do old people say the bells do?",o:["Make music","Scare away bad spirits","Bring rain"],a:1,w:"The sound of the bells scares away bad spirits."}]}},
 {id:"d7",emoji:"🐚",tag:{eu:"Historia",es:"Historia",en:"History"},
@@ -94,15 +94,15 @@ en:{title:"The scallop shell",text:"Many people walk the Camino de Santiago. Pil
 eu:{title:"Zazpiak bat",text:"Euskal Herriak zazpi lurralde ditu: Araba, Bizkaia, Gipuzkoa, Nafarroa, Lapurdi, Nafarroa Beherea eta Zuberoa. Lau Espainian daude eta hiru Frantzian.\n\nZazpi lurraldeetan euskaldunak daude, eta bakoitzak bere eran hitz egiten du. Horregatik esaten dugu: Zazpiak bat. Esaldi horrek esan nahi du zazpi lurraldeak bat direla.",qs:[
 {q:"Zenbat lurralde ditu Euskal Herriak?",o:["Hiru","Zazpi","Hamar"],a:1,w:"Euskal Herriak zazpi lurralde ditu."},
 {q:"Zenbat daude Frantzian?",o:["Bat","Zazpi","Hiru"],a:2,w:"Lau Espainian daude eta hiru Frantzian."},
-{q:"Zer esan nahi du Zazpiak bat esaldiak?",o:["Zazpi lurraldeak bat direla","Zazpi mendi daudela","Astean zazpi egun daudela"],a:0,w:"Esaldiak esan nahi du zazpi lurraldeak bat direla."}]},
+{q:"Zer esan nahi du Zazpiak bat esaldiak?",o:["Zazpi lurraldeak bat direla","Zazpi mendi handi daudela hemen","Astean zazpi egun daudela"],a:0,w:"Esaldiak esan nahi du zazpi lurraldeak bat direla."}]},
 es:{title:"Zazpiak bat",text:"Euskal Herria tiene siete territorios: Araba, Bizkaia, Gipuzkoa, Nafarroa, Lapurdi, Nafarroa Beherea y Zuberoa. Cuatro están en España y tres en Francia.\n\nEn los siete territorios hay vascohablantes, y cada uno habla a su manera. Por eso decimos: Zazpiak bat. Esta frase quiere decir que los siete territorios son uno.",qs:[
 {q:"¿Cuántos territorios tiene Euskal Herria?",o:["Tres","Siete","Diez"],a:1,w:"Euskal Herria tiene siete territorios."},
 {q:"¿Cuántos están en Francia?",o:["Uno","Siete","Tres"],a:2,w:"Cuatro están en España y tres en Francia."},
-{q:"¿Qué quiere decir Zazpiak bat?",o:["Que los siete territorios son uno","Que hay siete montañas","Que la semana tiene siete días"],a:0,w:"La frase quiere decir que los siete territorios son uno."}]},
+{q:"¿Qué quiere decir Zazpiak bat?",o:["Que los siete territorios son uno","Que hay siete montañas altas y bonitas","Que la semana tiene siete días de fiesta"],a:0,w:"La frase quiere decir que los siete territorios son uno."}]},
 en:{title:"Zazpiak bat",text:"The Basque Country has seven territories: Araba, Bizkaia, Gipuzkoa, Nafarroa, Lapurdi, Nafarroa Beherea and Zuberoa. Four are in Spain and three are in France.\n\nIn all seven there are Basque speakers, and each one speaks in its own way. So we say: Zazpiak bat. This means the seven are one.",qs:[
 {q:"How many territories does the Basque Country have?",o:["Three","Seven","Ten"],a:1,w:"The Basque Country has seven territories."},
 {q:"How many are in France?",o:["One","Seven","Three"],a:2,w:"Four are in Spain and three are in France."},
-{q:"What does Zazpiak bat mean?",o:["The seven are one","There are seven mountains","A week has seven days"],a:0,w:"It means the seven territories are one."}]}},
+{q:"What does Zazpiak bat mean?",o:["The seven are one","There are seven big hills","A week has seven long days"],a:0,w:"It means the seven territories are one."}]}},
 {id:"d9",emoji:"🎭",tag:{eu:"Jaiak",es:"Fiestas",en:"Fiestas"},
 eu:{title:"Erraldoiak jaietan",text:"Euskal Herriko herri askotan, jaietan erraldoiak eta buruhandiak ateratzen dira kalera. Erraldoiak pertsona bat baino askoz handiagoak dira. Barruan pertsona bat dago, eta hark erraldoia dantzatzen du.\n\nBuruhandiek buru handia eta gorputz txikia dute. Haurrak haien atzetik korrika joaten dira. Batzuetan buruhandiek haurrak ikaratzen dituzte, baina barre egiteko bakarrik!",qs:[
 {q:"Nor dago erraldoiaren barruan?",o:["Animalia bat","Pertsona bat","Inor ez"],a:1,w:"Erraldoiaren barruan pertsona bat dago, eta hark dantzatzen du."},
@@ -132,15 +132,15 @@ en:{title:"The cross on Gorbeia",text:"Gorbeia is a mountain in Bizkaia and Arab
 {id:"d11",emoji:"👟",tag:{eu:"Munduko kulturak",es:"Culturas del mundo",en:"World cultures"},
 eu:{title:"Zapatak atean, Japonian",text:"Japonian, etxera sartzen direnean, jendeak zapatak kentzen ditu atean. Gero zapatilak jantzi edo oinutsik ibili daitezke. Horrela, kalearen lohia ez da etxean sartzen.\n\nJaponiarrek agurtzeko, burua makurtzen dute. Hori da begirunea erakusteko modu bat. Zenbat eta gehiago makurtu, orduan eta begirune handiagoa.",qs:[
 {q:"Zer egiten dute japoniarrek etxera sartzean?",o:["Zapatak kendu","Txapela jantzi","Abestu"],a:0,w:"Etxera sartzean zapatak kentzen dituzte atean."},
-{q:"Zergatik kentzen dituzte zapatak?",o:["Zapatak txikiak direlako","Kalearen lohia etxean sartu ez dadin","Beroa dagoelako"],a:1,w:"Horrela kalearen lohia ez da etxean sartzen."},
+{q:"Zergatik kentzen dituzte zapatak?",o:["Zapatak oso txiki eta estuak direlako","Kalearen lohia etxean sartu ez dadin","Etxean oso bero egiten duelako beti"],a:1,w:"Horrela kalearen lohia ez da etxean sartzen."},
 {q:"Nola agurtzen dute japoniarrek?",o:["Eskua astinduz","Musu emanez","Burua makurtuz"],a:2,w:"Agurtzeko burua makurtzen dute."}]},
 es:{title:"Zapatos en la puerta, en Japón",text:"En Japón, cuando la gente entra en casa, se quita los zapatos en la puerta. Después se pone zapatillas o anda descalza. Así el barro de la calle no entra en casa.\n\nPara saludar, los japoneses inclinan la cabeza. Es una forma de mostrar respeto. Cuanto más se inclinan, más respeto muestran.",qs:[
 {q:"¿Qué hacen los japoneses al entrar en casa?",o:["Quitarse los zapatos","Ponerse un sombrero","Cantar"],a:0,w:"Al entrar en casa se quitan los zapatos en la puerta."},
-{q:"¿Por qué se quitan los zapatos?",o:["Porque son pequeños","Para que el barro no entre en casa","Porque hace calor"],a:1,w:"Así el barro de la calle no entra en casa."},
+{q:"¿Por qué se quitan los zapatos?",o:["Porque los zapatos son muy pequeños","Para que el barro no entre en casa","Porque en casa hace mucho calor"],a:1,w:"Así el barro de la calle no entra en casa."},
 {q:"¿Cómo saludan los japoneses?",o:["Dando la mano","Dando besos","Inclinando la cabeza"],a:2,w:"Para saludar, inclinan la cabeza."}]},
 en:{title:"Shoes at the door in Japan",text:"In Japan, people take off their shoes at the door when they go into a house. Then they put on slippers or walk in socks. This way the mud from the street stays outside.\n\nTo say hello, Japanese people bow. This shows respect. A bigger bow shows more respect.",qs:[
 {q:"What do people do when they go into a house in Japan?",o:["Take off their shoes","Put on a hat","Sing"],a:0,w:"They take off their shoes at the door."},
-{q:"Why do they take off their shoes?",o:["The shoes are small","So the mud stays outside","Because it is hot"],a:1,w:"This way the mud from the street stays outside."},
+{q:"Why do they take off their shoes?",o:["The shoes are very small","So the mud stays outside","Because it is hot inside"],a:1,w:"This way the mud from the street stays outside."},
 {q:"How do Japanese people say hello?",o:["They shake hands","They give kisses","They bow"],a:2,w:"To say hello, they bow."}]}},
 {id:"d12",emoji:"🪈",tag:{eu:"Musika",es:"Música",en:"Music"},
 eu:{title:"Didgeridooa",text:"Didgeridooa Australiako musika-tresna bat da. Aborigenek duela mila urte asko jotzen zuten. Egurrezko hodi luze bat da.\n\nHodi hori sortzeko, batzuetan eukalipto-adar bat erabiltzen dute. Termitek barrutik jaten dute egurra, eta adarra hutsik gelditzen da. Didgeridooaren soinua sakona da, eta jotzen duenak arnasa hartzeko modu berezia erabiltzen du.",qs:[
@@ -158,15 +158,15 @@ en:{title:"The didgeridoo",text:"The didgeridoo is a musical instrument from Aus
 {id:"d13",emoji:"🎨",tag:{eu:"Munduko kulturak",es:"Culturas del mundo",en:"World cultures"},
 eu:{title:"Holi, koloreen jaia",text:"Indian udaberria heltzen denean, Holi jaia ospatzen da. Kalean jendea koloretako hautsak botatzen dizkio elkarri. Urarekin ere jolasten dute.\n\nAzkenean, denak kolore guztiz beteta daude: gorria, horia, berdea eta urdina. Holi lagunak egiteko eguna ere bada. Jendeak barre egiten du eta gozokiak banatzen ditu.",qs:[
 {q:"Noiz ospatzen da Holi?",o:["Udaberrian","Neguan","Udazkenean"],a:0,w:"Indian udaberria heltzen denean ospatzen da."},
-{q:"Zer botatzen diote jendeak elkarri?",o:["Harea","Koloretako hautsak","Elurra"],a:1,w:"Koloretako hautsak botatzen dizkiote elkarri."},
+{q:"Zer botatzen diote jendeak elkarri?",o:["Harea fina eta bustia","Koloretako hautsak","Elur bola zuriak"],a:1,w:"Koloretako hautsak botatzen dizkiote elkarri."},
 {q:"Zer banatzen dute jendeak?",o:["Zapatak","Liburuak","Gozokiak"],a:2,w:"Jendeak barre egiten du eta gozokiak banatzen ditu."}]},
 es:{title:"Holi, la fiesta de los colores",text:"Cuando llega la primavera en la India, se celebra la fiesta de Holi. En la calle la gente se lanza polvos de colores. También juega con agua.\n\nAl final todos están llenos de colores: rojo, amarillo, verde y azul. Holi también es un día para hacer amigos. La gente ríe y reparte dulces.",qs:[
 {q:"¿Cuándo se celebra Holi?",o:["En primavera","En invierno","En otoño"],a:0,w:"Se celebra cuando llega la primavera en la India."},
-{q:"¿Qué se lanzan las personas?",o:["Arena","Polvos de colores","Nieve"],a:1,w:"Se lanzan polvos de colores."},
+{q:"¿Qué se lanzan las personas?",o:["Arena fina y mojada","Polvos de colores","Bolas de nieve blanca"],a:1,w:"Se lanzan polvos de colores."},
 {q:"¿Qué reparte la gente?",o:["Zapatos","Libros","Dulces"],a:2,w:"La gente ríe y reparte dulces."}]},
 en:{title:"Holi, the festival of colours",text:"When spring comes in India, people celebrate Holi. In the street, people throw coloured powder at each other. They also play with water.\n\nAt the end, everybody is full of colour: red, yellow, green and blue. Holi is also a day to make friends. People laugh and share sweets.",qs:[
 {q:"When do people celebrate Holi?",o:["In spring","In winter","In autumn"],a:0,w:"They celebrate it when spring comes in India."},
-{q:"What do people throw at each other?",o:["Sand","Coloured powder","Snow"],a:1,w:"They throw coloured powder at each other."},
+{q:"What do people throw at each other?",o:["Wet sand and stones","Coloured powder","Big white snowballs"],a:1,w:"They throw coloured powder at each other."},
 {q:"What do people share?",o:["Shoes","Books","Sweets"],a:2,w:"People laugh and share sweets."}]}},
 {id:"d14",emoji:"🛶",tag:{eu:"Geografia",es:"Geografía",en:"Geography"},
 eu:{title:"Venezia, ur gaineko hiria",text:"Venezia Italian dago. Hiri hau uharte txiki askotan eraiki zuten. Kaleen ordez, kanal asko ditu: ura da bidea.\n\nHorregatik, Veneziako erdigunean ez dago autorik. Jendeak txalupak erabiltzen ditu: gondolak eta ur-autobusak. Haurrak ere txalupan joaten dira eskolara. Hiriak zubi asko ditu kanalak pasatzeko.",qs:[
@@ -209,15 +209,15 @@ en:{title:"Chess",text:"Chess is a game for two players. The board has 64 square
 {q:"Where did chess begin?",o:["In Japan","In France","In India"],a:2,w:"Chess began in India."}]}},
 {id:"d17",emoji:"🚴",tag:{eu:"Kirolak",es:"Deportes",en:"Sports"},
 eu:{title:"Elastiko horia",text:"Frantziako Tourra munduko bizikleta-lasterketa ezagunenetakoa da. Hiru aste inguru irauten du, eta txirrindulariek Frantzia osoa zeharkatzen dute.\n\nLider dagoenak elastiko horia janzten du. Elastiko hori ikusita, denek dakite nor doan aurretik. Egunero beste norbait izan daiteke liderra, eta elastikoa aldatu egiten da.",qs:[
-{q:"Zenbat irauten du lasterketak?",o:["Egun bat","Hiru aste inguru","Urte bat"],a:1,w:"Hiru aste inguru irauten du."},
+{q:"Zenbat irauten du lasterketak?",o:["Egun bat edo bi soilik","Hiru aste inguru","Urte oso bat gutxienez"],a:1,w:"Hiru aste inguru irauten du."},
 {q:"Zer janzten du liderrak?",o:["Elastiko horia","Txapela gorria","Galtza urdinak"],a:0,w:"Lider dagoenak elastiko horia janzten du."},
 {q:"Elastiko horia beti pertsona berak janzten du?",o:["Bai, beti","Ez, liderra aldatzen bada, elastikoa ere aldatzen da","Ez, inork ez du janzten"],a:1,w:"Egunero beste norbait izan daiteke liderra, eta elastikoa aldatu egiten da."}]},
 es:{title:"El maillot amarillo",text:"El Tour de Francia es una de las carreras de bicicleta más famosas del mundo. Dura unas tres semanas, y los ciclistas recorren toda Francia.\n\nQuien va primero lleva el maillot amarillo. Así todos saben quién va delante. Cada día puede ser líder otra persona, y el maillot cambia de dueño.",qs:[
-{q:"¿Cuánto dura la carrera?",o:["Un día","Unas tres semanas","Un año"],a:1,w:"Dura unas tres semanas."},
+{q:"¿Cuánto dura la carrera?",o:["Un solo día completo","Unas tres semanas","Más de un año entero"],a:1,w:"Dura unas tres semanas."},
 {q:"¿Qué lleva el líder?",o:["El maillot amarillo","Una txapela roja","Un pantalón azul"],a:0,w:"Quien va primero lleva el maillot amarillo."},
 {q:"¿Siempre lo lleva la misma persona?",o:["Sí, siempre","No, si cambia el líder, cambia el maillot","No, nadie lo lleva"],a:1,w:"Cada día puede ser líder otra persona, y el maillot cambia de dueño."}]},
 en:{title:"The yellow jersey",text:"The Tour de France is one of the most famous bike races in the world. It lasts about three weeks, and the cyclists ride all around France.\n\nThe leader wears a yellow jersey. So everybody knows who is in front. Each day a different person can be the leader, and then the jersey changes owner.",qs:[
-{q:"How long does the race last?",o:["One day","About three weeks","One year"],a:1,w:"It lasts about three weeks."},
+{q:"How long does the race last?",o:["Only one day or two","About three weeks","Over one whole year"],a:1,w:"It lasts about three weeks."},
 {q:"What does the leader wear?",o:["A yellow jersey","A red beret","Blue trousers"],a:0,w:"The leader wears a yellow jersey."},
 {q:"Does the same person always wear it?",o:["Yes, always","No, if the leader changes, the jersey changes","No, nobody wears it"],a:1,w:"A different person can be the leader, and then the jersey changes owner."}]}},
 {id:"d18",emoji:"🎹",tag:{eu:"Pertsona ospetsuak",es:"Personas famosas",en:"Famous people"},
@@ -235,15 +235,15 @@ en:{title:"Mozart, the child musician",text:"Wolfgang Amadeus Mozart was born in
 {q:"Who did they play for?",o:["Princes and queens","Horses","Sailors"],a:0,w:"They played for princes and queens."}]}},
 {id:"d19",emoji:"🌻",tag:{eu:"Artea",es:"Arte",en:"Art"},
 eu:{title:"Van Goghen lore horiak",text:"Vincent van Gogh Herbehereetako margolaria zen. Frantzian bizi zenean, eguzki-loreak margotu zituen pitxer batean. Margolan horietan kolore horia asko dago.\n\nVan Goghek pintura lodia erabiltzen zuen. Margolanean pintzelaren marrak ikus daitezke. Horregatik, loreak mugitzen ari balira bezala dirudite. Margolan hauek munduan ezagunenetakoak dira.",qs:[
-{q:"Zer margotu zuen Van Goghek pitxerrean?",o:["Eguzki-loreak","Arrainak","Mendiak"],a:0,w:"Frantzian eguzki-loreak margotu zituen pitxer batean."},
+{q:"Zer margotu zuen Van Goghek pitxerrean?",o:["Eguzki-loreak","Arrain handiak","Mendi elurtuak"],a:0,w:"Frantzian eguzki-loreak margotu zituen pitxer batean."},
 {q:"Zein kolore dago gehien margolanetan?",o:["Urdina","Horia","Beltza"],a:1,w:"Margolan horietan kolore horia asko dago."},
 {q:"Nolako pintura erabiltzen zuen?",o:["Urdina","Argia","Lodia"],a:2,w:"Van Goghek pintura lodia erabiltzen zuen."}]},
 es:{title:"Los girasoles de Van Gogh",text:"Vincent van Gogh era un pintor de los Países Bajos. Cuando vivía en Francia, pintó girasoles en un jarrón. En esos cuadros hay mucho color amarillo.\n\nVan Gogh usaba pintura gruesa. En el cuadro se ven las marcas del pincel. Por eso las flores parecen moverse. Estos cuadros son de los más famosos del mundo.",qs:[
-{q:"¿Qué pintó Van Gogh en un jarrón?",o:["Girasoles","Peces","Montañas"],a:0,w:"En Francia pintó girasoles en un jarrón."},
+{q:"¿Qué pintó Van Gogh en un jarrón?",o:["Girasoles","Peces grandes","Montañas nevadas"],a:0,w:"En Francia pintó girasoles en un jarrón."},
 {q:"¿Qué color hay más en los cuadros?",o:["Azul","Amarillo","Negro"],a:1,w:"En esos cuadros hay mucho color amarillo."},
 {q:"¿Qué tipo de pintura usaba?",o:["Azul","Clara","Gruesa"],a:2,w:"Van Gogh usaba pintura gruesa."}]},
 en:{title:"Van Gogh's sunflowers",text:"Vincent van Gogh was a painter from the Netherlands. When he lived in France, he painted sunflowers in a vase. There is a lot of yellow in these paintings.\n\nVan Gogh used thick paint. You can see the marks of the brush in the picture. So the flowers look as if they are moving. These paintings are some of the most famous in the world.",qs:[
-{q:"What did Van Gogh paint in a vase?",o:["Sunflowers","Fish","Mountains"],a:0,w:"In France he painted sunflowers in a vase."},
+{q:"What did Van Gogh paint in a vase?",o:["Sunflowers","Big goldfish","Snowy mountains"],a:0,w:"In France he painted sunflowers in a vase."},
 {q:"Which colour is in the paintings most?",o:["Blue","Yellow","Black"],a:1,w:"There is a lot of yellow in these paintings."},
 {q:"What kind of paint did he use?",o:["Blue paint","Light paint","Thick paint"],a:2,w:"Van Gogh used thick paint."}]}},
 {id:"d20",emoji:"📖",tag:{eu:"Liburuak",es:"Libros",en:"Books"},
@@ -261,15 +261,15 @@ en:{title:"Books made by hand",text:"A long time ago, people copied books by han
 {q:"What did Gutenberg make?",o:["A lamp","A map","A printing press"],a:2,w:"Johannes Gutenberg made a printing press."}]}},
 {id:"d21",emoji:"🕊️",tag:{eu:"Pertsona ospetsuak",es:"Personas famosas",en:"Famous people"},
 eu:{title:"Nelson Mandela",text:"Nelson Mandela Hego Afrikan jaio zen. Garai hartan, lege bidegabe batzuek jendea larruazalaren kolorearen arabera bereizten zuten. Mandelak lege horien aurka egin zuen eta 27 urtez kartzelan egon zen.\n\nKartzelatik atera zenean, 1990ean, ez zuen mendekua nahi. Bakea nahi zuen. Geroago, Hego Afrikako presidente izan zen. Jende askok maite zuen, pertsona atsegina zelako.",qs:[
-{q:"Zer zioten lege bidegabeek?",o:["Haurrek eskolara ez joatea","Jendea larruazalaren kolorearen arabera bereiztea","Jendea ez bidaiatzea"],a:1,w:"Lege batzuek jendea larruazalaren kolorearen arabera bereizten zuten."},
+{q:"Zer zioten lege bidegabeek?",o:["Jendeari beste herri batera bidaiatzea debekatzea","Jendea larruazalaren kolorearen arabera bereiztea","Haur guztiei eskolara joatea eta jolastea debekatzea"],a:1,w:"Lege batzuek jendea larruazalaren kolorearen arabera bereizten zuten."},
 {q:"Zenbat urte egon zen Mandela kartzelan?",o:["27","3","100"],a:0,w:"27 urtez egon zen kartzelan."},
 {q:"Zer nahi zuen kartzelatik atera zenean?",o:["Mendekua","Dirua","Bakea"],a:2,w:"Ez zuen mendekua nahi, bakea nahi zuen."}]},
 es:{title:"Nelson Mandela",text:"Nelson Mandela nació en Sudáfrica. En aquella época, unas leyes injustas separaban a las personas según el color de la piel. Mandela luchó contra esas leyes y estuvo 27 años en la cárcel.\n\nCuando salió, en 1990, no quiso venganza. Quiso paz. Más tarde fue presidente de Sudáfrica. Mucha gente lo quería porque era una persona amable.",qs:[
-{q:"¿Qué hacían las leyes injustas?",o:["Impedían ir a la escuela","Separaban a las personas según el color de la piel","Prohibían viajar"],a:1,w:"Unas leyes separaban a las personas según el color de la piel."},
+{q:"¿Qué hacían las leyes injustas?",o:["Prohibían a todas las personas viajar a otros países","Separaban a las personas según el color de la piel","Impedían a todos los niños ir a la escuela y jugar"],a:1,w:"Unas leyes separaban a las personas según el color de la piel."},
 {q:"¿Cuántos años estuvo Mandela en la cárcel?",o:["27","3","100"],a:0,w:"Estuvo 27 años en la cárcel."},
 {q:"¿Qué quiso al salir de la cárcel?",o:["Venganza","Dinero","Paz"],a:2,w:"No quiso venganza, quiso paz."}]},
 en:{title:"Nelson Mandela",text:"Nelson Mandela was born in South Africa. At that time, unfair laws kept people apart because of the colour of their skin. Mandela fought against those laws and spent 27 years in prison.\n\nWhen he came out, in 1990, he did not want revenge. He wanted peace. Later he became president of South Africa. Many people loved him because he was kind.",qs:[
-{q:"What did the unfair laws do?",o:["Stopped children going to school","Kept people apart because of skin colour","Stopped people travelling"],a:1,w:"The laws kept people apart because of the colour of their skin."},
+{q:"What did the unfair laws do?",o:["Stopped all children going to any school","Kept people apart because of skin colour","Stopped people from travelling abroad"],a:1,w:"The laws kept people apart because of the colour of their skin."},
 {q:"How many years was Mandela in prison?",o:["27","3","100"],a:0,w:"He spent 27 years in prison."},
 {q:"What did he want when he came out?",o:["Revenge","Money","Peace"],a:2,w:"He did not want revenge, he wanted peace."}]}},
 {id:"d22",emoji:"🎨",tag:{eu:"Pertsona ospetsuak",es:"Personas famosas",en:"Famous people"},
@@ -315,15 +315,15 @@ en:{title:"Rock, paper, scissors",text:"Rock, paper, scissors is a game for two 
 eu:{title:"Kometa eta zuhaitza",text:"Aitorrek eta Naiak kometa berri bat zuten. Haizea indartsua zen, eta kometa goian-goian hegan hasi zen. Bat-batean, haize-bolada batek zuhaitz batera bota zuen, eta adar artean trabatu zen.\n\nAitor eta Naia tristeak zeuden. Pello auzokoak ikusi zituen, eta kometa-hagatxo luze bat ekarri zuen. Kometa jaitsi zuen, eta esan zien: Txikitan nik ere asko galdu nituen. Hiru lagunak elkarrekin hegan egin zuten kometarekin.",qs:[
 {q:"Zer gertatu zen kometarekin?",o:["Zuhaitz batean trabatu zen","Zeruan galdu zen","Haizeak apurtu zuen"],a:0,w:"Haize-bolada batek zuhaitzera bota zuen eta adar artean trabatu zen."},
 {q:"Nork lagundu zien?",o:["Pello auzokoak","Irakasleak","Jostun bat"],a:0,w:"Pello auzokoak ikusi zituen eta lagundu zien."},
-{q:"Zer egin zuten amaieran?",o:["Etxera joan ziren","Hiruek elkarrekin hegan egin zuten kometarekin","Kometa bota zuten"],a:1,w:"Hiru lagunak elkarrekin hegan egin zuten kometarekin."}]},
+{q:"Zer egin zuten amaieran?",o:["Kometa zuhaitzean utzi eta etxera joan ziren berehala","Hiruek elkarrekin hegan egin zuten kometarekin","Kometa hautsi eta zakarrontzira bota zuten"],a:1,w:"Hiru lagunak elkarrekin hegan egin zuten kometarekin."}]},
 es:{title:"La cometa y el árbol",text:"Aitor y Naia tenían una cometa nueva. El viento era fuerte y la cometa subió muy alto. De repente, una ráfaga la lanzó contra un árbol y se quedó atrapada entre las ramas.\n\nAitor y Naia estaban tristes. El vecino Pello los vio y trajo una vara larga. Bajó la cometa y les dijo: De pequeño yo también perdí muchas. Los tres amigos volaron la cometa juntos.",qs:[
 {q:"¿Qué le pasó a la cometa?",o:["Se quedó atrapada en un árbol","Se perdió en el cielo","El viento la rompió"],a:0,w:"Una ráfaga la lanzó contra un árbol y quedó atrapada entre las ramas."},
 {q:"¿Quién les ayudó?",o:["El vecino Pello","La maestra","Un sastre"],a:0,w:"El vecino Pello los vio y les ayudó."},
-{q:"¿Qué hicieron al final?",o:["Se fueron a casa","Los tres volaron la cometa juntos","Tiraron la cometa"],a:1,w:"Los tres amigos volaron la cometa juntos."}]},
+{q:"¿Qué hicieron al final?",o:["Dejaron la cometa en el árbol, tristes","Los tres volaron la cometa juntos","Rompieron la cometa y la tiraron"],a:1,w:"Los tres amigos volaron la cometa juntos."}]},
 en:{title:"The kite and the tree",text:"Aitor and Naia had a new kite. The wind was strong, and the kite flew very high. Suddenly, a gust threw it into a tree, and it got stuck in the branches.\n\nAitor and Naia were sad. Their neighbour Pello saw them and brought a long pole. He got the kite down and said: When I was small, I lost many kites too. The three friends flew the kite together.",qs:[
 {q:"What happened to the kite?",o:["It got stuck in a tree","It was lost in the sky","The wind broke it"],a:0,w:"A gust threw it into a tree and it got stuck in the branches."},
 {q:"Who helped them?",o:["Their neighbour Pello","Their teacher","A tailor"],a:0,w:"Their neighbour Pello saw them and helped."},
-{q:"What did they do at the end?",o:["They went home","The three of them flew the kite","They threw the kite away"],a:1,w:"The three friends flew the kite together."}]}},
+{q:"What did they do at the end?",o:["They left the kite up in the tree","The three of them flew the kite","They broke the kite and binned it"],a:1,w:"The three friends flew the kite together."}]}},
 {id:"d26",emoji:"🐦‍⬛",tag:{eu:"Ipuinak",es:"Cuentos",en:"Stories"},
 eu:{title:"Bele eta pitxerra",text:"Egun bero batean, bele bat egarri zegoen. Pitxer bat ikusi zuen, baina barruan ur gutxi zegoen. Ez zen iristen: mokoa laburregia zen.\n\nBeleak pentsatu zuen eta harri txikiak bildu zituen. Harriak bat-bat bota zituen pitxerrera. Ura pixkanaka igo zen. Azkenean beleak edan zuen. Ipuin honek erakusten du: pentsatzen badugu, irtenbidea aurkitzen dugu.",qs:[
 {q:"Zergatik ez zen beleak iristen uraraino?",o:["Mokoa laburregia zelako","Pitxerra itxita zegoelako","Ura beroa zegoelako"],a:0,w:"Ur gutxi zegoen eta mokoa laburregia zen."},
@@ -353,15 +353,15 @@ en:{title:"The two goats on the bridge",text:"Over a river there was a narrow br
 {id:"d28",emoji:"🚌",tag:{eu:"Balioak",es:"Valores",en:"Values"},
 eu:{title:"Autobusaren eserlekua",text:"Lide autobusean zihoan eskolara. Leihoaren ondoko eserlekua zuen, bere gogokoena. Bat-batean, emakume zahar bat igo zen, poltsa handi batekin. Autobusa beteta zegoen.\n\nLidek zutitu egin zen eta esan zuen: Eseri zaitez hemen, mesedez. Emakume zaharrak irribarre egin zuen eta eskerrak eman zizkion. Hurrengo egunean, eskolan, irakasle berria sartu zen gelara. Emakume zahar bera zen! Lideri begiratu eta irribarre egin zion.",qs:[
 {q:"Zergatik utzi zion Lidek eserlekua emakume zaharrari?",o:["Autobusa beteta zegoelako eta emakume zaharrak poltsa handia zeukalako","Eserlekua apurtuta zegoelako","Eskolara iritsi zelako"],a:0,w:"Autobusa beteta zegoen eta emakume zaharrak poltsa handi bat zeukan."},
-{q:"Nor zen irakasle berria?",o:["Lideren ama","Autobusean ikusitako emakume zaharra","Autobus-gidaria"],a:1,w:"Irakasle berria autobusean ikusitako emakume zaharra zen."},
+{q:"Nor zen irakasle berria?",o:["Lideren amaren lagun zaharra eta alaia","Autobusean ikusitako emakume zaharra","Autobusa gidatzen zuen gizona"],a:1,w:"Irakasle berria autobusean ikusitako emakume zaharra zen."},
 {q:"Zer erakusten du istorioak?",o:["Jendeari lagunduz gero, pozik gaude","Beti lehena izan behar dela","Autobusak azkarrak direla"],a:0,w:"Lidek lagundu zuen eta emakume zaharrak irribarre egin zion."}]},
 es:{title:"El asiento del autobús",text:"Lide iba en el autobús al colegio. Tenía el asiento junto a la ventanilla, su favorito. De repente subió una señora mayor con una bolsa grande. El autobús estaba lleno.\n\nLide se levantó y dijo: Siéntese aquí, por favor. La señora sonrió y le dio las gracias. Al día siguiente, en el cole, entró en clase una maestra nueva. ¡Era la misma señora! Miró a Lide y sonrió.",qs:[
 {q:"¿Por qué le dejó Lide el asiento a la señora?",o:["Porque el autobús estaba lleno y la señora llevaba una bolsa grande","Porque el asiento estaba roto","Porque llegó al colegio"],a:0,w:"El autobús estaba lleno y la señora llevaba una bolsa grande."},
-{q:"¿Quién era la maestra nueva?",o:["La madre de Lide","La señora del autobús","El conductor"],a:1,w:"La maestra nueva era la señora del autobús."},
+{q:"¿Quién era la maestra nueva?",o:["Una amiga de la madre de Lide","La señora del autobús","El conductor del autobús"],a:1,w:"La maestra nueva era la señora del autobús."},
 {q:"¿Qué enseña la historia?",o:["Que ayudar a los demás nos alegra","Que hay que ser siempre el primero","Que los autobuses son rápidos"],a:0,w:"Lide ayudó y la señora le sonrió."}]},
 en:{title:"The bus seat",text:"Lide was on the bus to school. She had the seat next to the window, her favourite. Suddenly an old lady got on with a big bag. The bus was full.\n\nLide stood up and said: Please sit here. The old lady smiled and thanked her. The next day, at school, a new teacher came into the classroom. It was the same lady! She looked at Lide and smiled.",qs:[
 {q:"Why did Lide give her seat to the lady?",o:["The bus was full and the lady had a big bag","The seat was broken","She arrived at school"],a:0,w:"The bus was full and the lady had a big bag."},
-{q:"Who was the new teacher?",o:["Lide's mother","The lady from the bus","The bus driver"],a:1,w:"The new teacher was the lady from the bus."},
+{q:"Who was the new teacher?",o:["Lide's mother's friend","The lady from the bus","The man driving the bus"],a:1,w:"The new teacher was the lady from the bus."},
 {q:"What does the story teach?",o:["Helping others makes us happy","You must always be first","Buses are fast"],a:0,w:"Lide helped, and the lady smiled at her."}]}},
 {id:"d29",emoji:"🌬️",tag:{eu:"Munduko kulturak",es:"Culturas del mundo",en:"World cultures"},
 eu:{title:"Herbehereetako haize-errotak",text:"Herbehereetan haize-errota asko daude. Haize-errota batek hegal handiak ditu. Haizea heltzen denean, hegalak biraka hasten dira.\n\nHerbehereetako lur asko itsasoa baino baxuagoa da. Errotek ura ponpatzen zuten lurra lehor mantentzeko. Beste errota batzuek garia irin bihurtzen zuten. Gaur egun, errota asko ikusgai daude, eta turistek bisitatzen dituzte.",qs:[

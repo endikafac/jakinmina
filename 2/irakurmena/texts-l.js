@@ -66,15 +66,15 @@ en:{title:"My Five Senses",text:"Jon wants to know his body. He has five senses.
 {q:"How many senses does he have?",o:["Three","Four","Five"],a:2,w:"He has five senses."}]}},
 {id:"l6",emoji:"⚽",tag:{eu:"Kirola",es:"Deporte",en:"Sport"},
 eu:{title:"Futbola parkean",text:"Iker eta bere lagunak parkean futbolean ari dira. Pilota oso azkar doa! Ikerrek gola sartu nahi du.\n\nJon erortzen da. Ikerrek ez du jolasten jarraitzen: eskua ematen dio eta altxatzen laguntzen dio. Hori da fair play! Denek txalotzen dute.",qs:[
-{q:"Non jolasten dute?",o:["Parkean","Etxean","Eskolan"],a:0,w:"Parkean futbolean ari dira."},
+{q:"Non jolasten dute?",o:["Parkean","Etxe handian","Eskola barruan"],a:0,w:"Parkean futbolean ari dira."},
 {q:"Zer jolasten dute?",o:["Saskibaloia","Futbola","Tenisa"],a:1,w:"Futbolean ari dira."},
 {q:"Zer egiten du Ikerrek Jon erortzen denean?",o:["Ihes egiten du","Barre egiten du","Altxatzen laguntzen dio"],a:2,w:"Ikerrek eskua ematen dio eta altxatzen laguntzen dio."}]},
 es:{title:"Fútbol en el parque",text:"Iker y sus amigos juegan al fútbol en el parque. ¡La pelota va muy rápida! Iker quiere meter gol.\n\nJon se cae. Iker no sigue jugando: le da la mano y le ayuda a levantarse. ¡Eso es juego limpio! Todos aplauden.",qs:[
-{q:"¿Dónde juegan?",o:["En el parque","En casa","En el cole"],a:0,w:"Juegan al fútbol en el parque."},
+{q:"¿Dónde juegan?",o:["En el parque","En casa de Jon","En el patio del cole"],a:0,w:"Juegan al fútbol en el parque."},
 {q:"¿A qué juegan?",o:["Al baloncesto","Al fútbol","Al tenis"],a:1,w:"Juegan al fútbol."},
 {q:"¿Qué hace Iker cuando Jon se cae?",o:["Se va corriendo","Se ríe","Le ayuda a levantarse"],a:2,w:"Iker le da la mano y le ayuda a levantarse."}]},
 en:{title:"Football in the Park",text:"Iker and his friends play football in the park. The ball is fast! Iker wants to score a goal.\n\nJon falls down. Iker stops the game. He gives Jon his hand. He helps him up. This is fair play! Everybody claps.",qs:[
-{q:"Where do they play?",o:["In the park","At home","At school"],a:0,w:"They play football in the park."},
+{q:"Where do they play?",o:["In the park","At Iker's house","In the school yard"],a:0,w:"They play football in the park."},
 {q:"What do they play?",o:["Basketball","Football","Tennis"],a:1,w:"They play football."},
 {q:"What does Iker do when Jon falls?",o:["Runs away","Laughs","Helps him up"],a:2,w:"Iker gives Jon his hand and helps him up."}]}},
 {id:"l7",emoji:"🍞",tag:{eu:"Familia",es:"Familia",en:"Family"},
@@ -120,15 +120,15 @@ en:{title:"The Slow Snail",text:"Marisa the snail is very slow. She carries her 
 eu:{title:"Patioko arauak",text:"Eskolako patioan arauak daude. Txandari itxaron behar zaio eta ez da inor bultzatu behar.\n\nGaur Ainhoak txirrista nahi du, baina Jon lehenago iritsi da. Ainhoak itxaron egiten du. Gero Ainhoak pilotarekin ukitu du Jon, nahi gabe. «Barkatu!» esaten du. Jonek irribarre egiten du.",qs:[
 {q:"Non daude arauak?",o:["Etxean","Patioan","Dendan"],a:1,w:"Eskolako patioan arauak daude."},
 {q:"Zer egiten du Ainhoak Jon lehenago iristen denean?",o:["Itxaron","Bultzatu","Negar egin"],a:0,w:"Ainhoak itxaron egiten du."},
-{q:"Zer esaten du Ainhoak?",o:["Agur","Kaixo","Barkatu"],a:2,w:"Ainhoak «Barkatu!» esaten du."}]},
+{q:"Zer esaten du Ainhoak?",o:["Eskerrik asko","Agur, Jon","Barkatu"],a:2,w:"Ainhoak «Barkatu!» esaten du."}]},
 es:{title:"Las normas del patio",text:"En el patio del cole hay normas. Hay que esperar el turno y no hay que empujar a nadie.\n\nHoy Ainhoa quiere el tobogán, pero Jon ha llegado antes. Ainhoa espera. Luego toca a Jon con la pelota, sin querer. «¡Perdón!», dice. Jon sonríe.",qs:[
 {q:"¿Dónde hay normas?",o:["En casa","En el patio","En la tienda"],a:1,w:"En el patio del cole hay normas."},
 {q:"¿Qué hace Ainhoa cuando Jon llega antes?",o:["Esperar","Empujar","Llorar"],a:0,w:"Ainhoa espera."},
-{q:"¿Qué dice Ainhoa?",o:["Adiós","Hola","Perdón"],a:2,w:"Ainhoa dice «¡Perdón!»."}]},
+{q:"¿Qué dice Ainhoa?",o:["Muchas gracias","Adiós, Jon","Perdón"],a:2,w:"Ainhoa dice «¡Perdón!»."}]},
 en:{title:"Playground Rules",text:"There are rules in the school playground. We wait for our turn. We do not push.\n\nToday Ainhoa wants the slide, but Jon is first. Ainhoa waits. Later, her ball hits Jon by mistake. \"Sorry!\" she says. Jon smiles.",qs:[
 {q:"Where are the rules?",o:["At home","In the playground","In the shop"],a:1,w:"There are rules in the school playground."},
 {q:"What does Ainhoa do when Jon is first?",o:["Waits","Pushes","Cries"],a:0,w:"Ainhoa waits."},
-{q:"What does Ainhoa say?",o:["Bye","Hello","Sorry"],a:2,w:"Ainhoa says sorry."}]}},
+{q:"What does Ainhoa say?",o:["Thank you","Bye, Jon","Sorry"],a:2,w:"Ainhoa says sorry."}]}},
 {id:"l11",emoji:"🌞",tag:{eu:"Zerua",es:"Cielo",en:"Sky"},
 eu:{title:"Eguna eta gaua",text:"Egunean eguzkia ikusten dugu. Argia ematen digu eta bero egiten du. Nagorek parkean jolasten du.\n\nGauean eguzkia ez dago. Zeruan ilargia eta izarrak ikusten dira. Nagorek lo egiten du. Biharamunean eguzkia berriro ateratzen da!",qs:[
 {q:"Zer ikusten dugu egunean?",o:["Izarrak","Eguzkia","Ilargia"],a:1,w:"Egunean eguzkia ikusten dugu."},

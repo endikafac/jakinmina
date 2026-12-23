@@ -15,15 +15,15 @@ en:{title:"Why is the sky blue?",text:"Sunlight looks white, but it is made of m
 
 {id:"v2",emoji:"🌈",tag:{eu:"Natura",es:"Naturaleza",en:"Nature"},
 eu:{title:"Ortzadarra",text:"Euria egin ondoren, eguzkia atera daiteke. Eguzkiaren argiak euri-tantak zeharkatzen ditu, eta ortzadarra agertzen da.\n\nOrtzadarrak zazpi kolore ditu: gorria, laranja, horia, berdea, urdina, indigoa eta more. Ortzadarra ikusteko, eguzkia gure atzean egon behar da eta euria gure aurrean.",qs:[
-{q:"Noiz ikus dezakegu ortzadarra?",o:["Gauean, ilargiarekin","Euria eta eguzkia daudenean","Elurra egiten duenean"],a:1,w:"Euria egin ondoren eguzkiak ortzadarra sortzen du."},
+{q:"Noiz ikus dezakegu ortzadarra?",o:["Gauean, ilargia ikusten dugunean","Euria eta eguzkia daudenean","Elurra eta haizea daudenean"],a:1,w:"Euria egin ondoren eguzkiak ortzadarra sortzen du."},
 {q:"Zenbat kolore ditu ortzadarrak?",o:["Hiru","Bost","Zazpi"],a:2,w:"Ortzadarrak zazpi kolore ditu."},
 {q:"Non egon behar da eguzkia?",o:["Gure atzean","Gure aurrean","Etxe barruan"],a:0,w:"Eguzkia gure atzean egon behar da."}]},
 es:{title:"El arcoíris",text:"Después de llover, puede salir el Sol. La luz del Sol atraviesa las gotas de lluvia y aparece el arcoíris.\n\nEl arcoíris tiene siete colores: rojo, naranja, amarillo, verde, azul, añil y violeta. Para ver el arcoíris, el Sol tiene que estar detrás de nosotros y la lluvia delante.",qs:[
-{q:"¿Cuándo podemos ver el arcoíris?",o:["De noche, con la Luna","Cuando hay lluvia y Sol","Cuando nieva"],a:1,w:"Después de llover, el Sol hace el arcoíris."},
+{q:"¿Cuándo podemos ver el arcoíris?",o:["De noche, con la Luna llena","Cuando hay lluvia y Sol","Cuando hay nieve y viento"],a:1,w:"Después de llover, el Sol hace el arcoíris."},
 {q:"¿Cuántos colores tiene el arcoíris?",o:["Tres","Cinco","Siete"],a:2,w:"El arcoíris tiene siete colores."},
 {q:"¿Dónde tiene que estar el Sol?",o:["Detrás de nosotros","Delante de nosotros","Dentro de casa"],a:0,w:"El Sol tiene que estar detrás de nosotros."}]},
 en:{title:"The rainbow",text:"After it rains, the Sun can come out. Sunlight goes through the raindrops, and a rainbow appears.\n\nA rainbow has seven colours: red, orange, yellow, green, blue, indigo and violet. To see a rainbow, the Sun must be behind us and the rain in front of us.",qs:[
-{q:"When can we see a rainbow?",o:["At night, with the Moon","When there is rain and Sun","When it snows"],a:1,w:"After rain, the Sun makes a rainbow."},
+{q:"When can we see a rainbow?",o:["At night, with a full Moon","When there is rain and Sun","When there is snow and wind"],a:1,w:"After rain, the Sun makes a rainbow."},
 {q:"How many colours does a rainbow have?",o:["Three","Five","Seven"],a:2,w:"A rainbow has seven colours."},
 {q:"Where must the Sun be?",o:["Behind us","In front of us","Inside the house"],a:0,w:"The Sun must be behind us."}]}},
 
@@ -105,11 +105,11 @@ eu:{title:"Triku txikia",text:"Trikua animalia txikia da. Bizkarrean ehunka aran
 es:{title:"El erizo",text:"El erizo es un animal pequeño. Tiene cientos de púas en el lomo. Cuando siente peligro, se hace una bola y saca las púas.\n\nLos erizos salen de noche a buscar comida. Comen caracoles, lombrices e insectos. En invierno duermen mucho tiempo: están en hibernación y no comen nada.",qs:[
 {q:"¿Qué tiene el erizo en el lomo?",o:["Plumas","Púas","Pelo largo"],a:1,w:"El erizo tiene púas en el lomo."},
 {q:"¿Cuándo sale a buscar comida?",o:["De noche","Por la mañana","Al mediodía"],a:0,w:"Los erizos salen de noche."},
-{q:"¿Qué hacen en invierno?",o:["Se van al sur","Comen mucho","Duermen mucho tiempo"],a:2,w:"En invierno hibernan."}]},
+{q:"¿Qué hacen en invierno?",o:["Se van a vivir al sur","Comen mucho más que nunca","Duermen mucho tiempo"],a:2,w:"En invierno hibernan."}]},
 en:{title:"The little hedgehog",text:"The hedgehog is a small animal. It has hundreds of spines on its back. When it feels danger, it rolls into a ball and sticks out its spines.\n\nHedgehogs go out at night to look for food. They eat snails, worms and insects. In winter they sleep for a long time: they hibernate and do not eat anything.",qs:[
 {q:"What does a hedgehog have on its back?",o:["Feathers","Spines","Long hair"],a:1,w:"A hedgehog has spines on its back."},
 {q:"When does it look for food?",o:["At night","In the morning","At noon"],a:0,w:"Hedgehogs go out at night."},
-{q:"What do they do in winter?",o:["Fly south","Eat a lot","Sleep for a long time"],a:2,w:"In winter they hibernate."}]}},
+{q:"What do they do in winter?",o:["Travel to the warm south","Eat much more than ever","Sleep for a long time"],a:2,w:"In winter they hibernate."}]}},
 
 {id:"v9",emoji:"🦕",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Dinosauroak",text:"Duela milioika urte, dinosauroak bizi ziren Lurrean. Batzuk oso handiak ziren, eta beste batzuk oso txikiak.\n\nBatzuek belarra jaten zuten, eta beste batzuek haragia. Dinosauroek arrautzak jartzen zituzten, txoriek bezala. Gaur ez dago dinosauroarik, baina haien hezurrak lurpean aurkitzen dira. Zientzialariek hezur horiei esker dakite nolakoak ziren.",qs:[
@@ -141,15 +141,15 @@ en:{title:"The Sun and the planets",text:"The Sun is a star. It is very big and 
 
 {id:"v11",emoji:"🦴",tag:{eu:"Gorputza",es:"Cuerpo",en:"Body"},
 eu:{title:"Hezurrak",text:"Gure gorputzak hezurrak ditu. Hezurrek gorputza zutik mantentzen dute. Hezurrik gabe, ezingo ginateke ibili.\n\nHezurrek barruko gauza ahulak babesten dituzte. Garezurrak garuna babesten du, eta saihets-hezurrek bihotza eta birikak. Hezurrak sendo mantentzeko, esnea edo gazta hartu behar dugu eta mugitu egin behar dugu.",qs:[
-{q:"Zer egiten dute hezurrek gorputzarekin?",o:["Hotz ematen diote","Zutik mantentzen dute","Lo egiten dute"],a:1,w:"Hezurrek gorputza zutik mantentzen dute."},
+{q:"Zer egiten dute hezurrek gorputzarekin?",o:["Hotz handia ematen diote","Zutik mantentzen dute","Lo egiten jartzen dute"],a:1,w:"Hezurrek gorputza zutik mantentzen dute."},
 {q:"Zerk babesten du garuna?",o:["Garezurrak","Saihets-hezurrek","Eskuek"],a:0,w:"Garezurrak garuna babesten du."},
 {q:"Zer hartu behar dugu hezurrak sendo mantentzeko?",o:["Gozokiak","Pastelak","Esnea edo gazta"],a:2,w:"Hezurrak sendo mantentzeko esnea edo gazta hartu behar dugu."}]},
 es:{title:"Los huesos",text:"Nuestro cuerpo tiene huesos. Los huesos mantienen el cuerpo de pie. Sin huesos, no podríamos andar.\n\nLos huesos protegen cosas delicadas del interior. El cráneo protege el cerebro, y las costillas protegen el corazón y los pulmones. Para tener huesos fuertes, hay que tomar leche o queso y moverse.",qs:[
-{q:"¿Qué hacen los huesos con el cuerpo?",o:["Le dan frío","Lo mantienen de pie","Lo hacen dormir"],a:1,w:"Los huesos mantienen el cuerpo de pie."},
+{q:"¿Qué hacen los huesos con el cuerpo?",o:["Le dan frío en invierno","Lo mantienen de pie","Lo hacen dormir mejor"],a:1,w:"Los huesos mantienen el cuerpo de pie."},
 {q:"¿Qué protege el cerebro?",o:["El cráneo","Las costillas","Las manos"],a:0,w:"El cráneo protege el cerebro."},
 {q:"¿Qué hay que tomar para tener huesos fuertes?",o:["Caramelos","Pasteles","Leche o queso"],a:2,w:"Hay que tomar leche o queso."}]},
 en:{title:"Bones",text:"Our body has bones. Bones keep the body standing. Without bones, we could not walk.\n\nBones protect delicate things inside us. The skull protects the brain, and the ribs protect the heart and the lungs. To keep our bones strong, we need to have milk or cheese and to move.",qs:[
-{q:"What do bones do for the body?",o:["They make it cold","They keep it standing","They make it sleep"],a:1,w:"Bones keep the body standing."},
+{q:"What do bones do for the body?",o:["They make it feel cold","They keep it standing","They make it sleep better"],a:1,w:"Bones keep the body standing."},
 {q:"What protects the brain?",o:["The skull","The ribs","The hands"],a:0,w:"The skull protects the brain."},
 {q:"What should we have to keep bones strong?",o:["Sweets","Cakes","Milk or cheese"],a:2,w:"We need to have milk or cheese."}]}},
 
@@ -240,15 +240,15 @@ en:{title:"The pelota game",text:"Ander has gone to the pelota court with his gr
 {id:"v18",emoji:"💃",tag:{eu:"Euskal kultura",es:"Cultura vasca",en:"Basque culture"},
 eu:{title:"Aurreskua",text:"Aurreskua euskal dantza bat da. Herriko jaietan dantzatzen da, jendeari ongietorria egiteko eta ohorea emateko.\n\nLehenengo dantzariak, aurresku-lehenak, besoa altxatzen du eta jauzi egiten du. Gero, beste dantzari bati dantzatzeko eskatzen dio. Dantza hori txistuarekin edo trikitixarekin dantzatzen da. Jendeak txalo egiten du amaieran.",qs:[
 {q:"Zer da aurreskua?",o:["Euskal dantza bat","Janari bat","Pilota-joko bat"],a:0,w:"Aurreskua euskal dantza bat da."},
-{q:"Noiz dantzatzen da aurreskua?",o:["Eskolan, ikasgaietan","Herriko jaietan","Lo egiteko orduan"],a:1,w:"Aurreskua herriko jaietan dantzatzen da."},
+{q:"Noiz dantzatzen da aurreskua?",o:["Eskolan, ikasgaietan","Herriko jaietan","Lo egin aurretik ohean"],a:1,w:"Aurreskua herriko jaietan dantzatzen da."},
 {q:"Zer egiten du jendeak amaieran?",o:["Negar egiten du","Kantatzen du","Txalo egiten du"],a:2,w:"Jendeak txalo egiten du amaieran."}]},
 es:{title:"El aurresku",text:"El aurresku es un baile vasco. Se baila en las fiestas del pueblo, para dar la bienvenida y rendir honor a las personas.\n\nEl primer bailarín, el aurresku, levanta el brazo y salta. Luego pide a otra persona que baile. Este baile se baila con txistu o con trikitixa. Al final, la gente aplaude.",qs:[
 {q:"¿Qué es el aurresku?",o:["Un baile vasco","Una comida","Un juego de pelota"],a:0,w:"El aurresku es un baile vasco."},
-{q:"¿Cuándo se baila el aurresku?",o:["En clase","En las fiestas del pueblo","A la hora de dormir"],a:1,w:"Se baila en las fiestas del pueblo."},
+{q:"¿Cuándo se baila el aurresku?",o:["En clase, con la profesora","En las fiestas del pueblo","A la hora de irse a dormir"],a:1,w:"Se baila en las fiestas del pueblo."},
 {q:"¿Qué hace la gente al final?",o:["Llora","Canta","Aplaude"],a:2,w:"Al final, la gente aplaude."}]},
 en:{title:"The aurresku",text:"The aurresku is a Basque dance. It is danced at town festivals, to welcome people and to show them honour.\n\nThe first dancer, the aurresku, lifts an arm and jumps. Then he asks another person to dance. This dance is played with a txistu or a trikitixa. At the end, people clap.",qs:[
 {q:"What is the aurresku?",o:["A Basque dance","A food","A pelota game"],a:0,w:"The aurresku is a Basque dance."},
-{q:"When is the aurresku danced?",o:["In class","At town festivals","At bedtime"],a:1,w:"It is danced at town festivals."},
+{q:"When is the aurresku danced?",o:["In class at school","At town festivals","When we go to sleep"],a:1,w:"It is danced at town festivals."},
 {q:"What do people do at the end?",o:["They cry","They sing","They clap"],a:2,w:"At the end, people clap."}]}},
 
 {id:"v19",emoji:"🎶",tag:{eu:"Euskal kultura",es:"Cultura vasca",en:"Basque culture"},
@@ -268,14 +268,14 @@ en:{title:"Saint Agatha's Eve",text:"On 4 February, Saint Agatha's Eve, many chi
 {id:"v20",emoji:"🪨",tag:{eu:"Euskal kultura",es:"Cultura vasca",en:"Basque culture"},
 eu:{title:"Herri kirolak",text:"Euskal Herrian herri kirol berezi asko daude. Harri-jasotzaileek harri handiak altxatzen dituzte. Aizkolariek enbor handiak mozten dituzte aizkoraz. Sokatiran, bi taldek soka batetik tiratzen dute indarrez.\n\nKirol horiek duela urte asko hasi ziren, baserrietan eta mendietan egiten ziren lanetatik. Gaur, plazan ikusten ditugu, eta jendeak asko gozatzen du.",qs:[
 {q:"Zer altxatzen dute harri-jasotzaileek?",o:["Harri handiak","Zaku arinak","Eskuilak"],a:0,w:"Harri-jasotzaileek harri handiak altxatzen dituzte."},
-{q:"Zer mozten dute aizkolariek?",o:["Ogia","Enbor handiak","Papera"],a:1,w:"Aizkolariek enbor handiak mozten dituzte."},
+{q:"Zer mozten dute aizkolariek?",o:["Ogi eta gazta","Enbor handiak","Paper zuri asko"],a:1,w:"Aizkolariek enbor handiak mozten dituzte."},
 {q:"Zer egiten dute bi taldek sokatiran?",o:["Dantzan egiten dute","Pilotan jolasten dute","Soka batetik tiratzen dute"],a:2,w:"Bi taldek soka batetik tiratzen dute."}]},
 es:{title:"Los deportes rurales",text:"En el País Vasco hay muchos deportes rurales especiales. Los levantadores de piedra alzan piedras grandes. Los aizkolaris cortan troncos grandes con un hacha. En la soga-tira, dos equipos tiran de una cuerda con fuerza.\n\nEstos deportes nacieron hace muchos años de los trabajos del caserío y del monte. Hoy los vemos en la plaza, y a la gente le gusta mucho.",qs:[
 {q:"¿Qué levantan los levantadores de piedra?",o:["Piedras grandes","Sacos ligeros","Cepillos"],a:0,w:"Alzan piedras grandes."},
-{q:"¿Qué cortan los aizkolaris?",o:["Pan","Troncos grandes","Papel"],a:1,w:"Cortan troncos grandes con un hacha."},
+{q:"¿Qué cortan los aizkolaris?",o:["Pan duro y queso","Troncos grandes","Mucho papel blanco"],a:1,w:"Cortan troncos grandes con un hacha."},
 {q:"¿Qué hacen los dos equipos en la soga-tira?",o:["Bailan","Juegan a pelota","Tiran de una cuerda"],a:2,w:"Dos equipos tiran de una cuerda."}]},
 en:{title:"Basque rural sports",text:"In the Basque Country there are many special rural sports. Stone lifters raise big stones. Aizkolaris cut big logs with an axe. In tug of war, two teams pull on a rope with all their strength.\n\nThese sports began many years ago from the work done on farms and in the mountains. Today we see them in the town square, and people enjoy them a lot.",qs:[
 {q:"What do stone lifters raise?",o:["Big stones","Light bags","Brushes"],a:0,w:"They raise big stones."},
-{q:"What do aizkolaris cut?",o:["Bread","Big logs","Paper"],a:1,w:"They cut big logs with an axe."},
+{q:"What do aizkolaris cut?",o:["Fresh bread","Big logs","White paper"],a:1,w:"They cut big logs with an axe."},
 {q:"What do two teams do in tug of war?",o:["Dance","Play pelota","Pull on a rope"],a:2,w:"Two teams pull on a rope."}]}}
 ]);

@@ -27,15 +27,15 @@ en:{title:"The picnic in the park",text:"Today Ane and her family have a picnic 
 {q:"Who does Ane play with?",o:["Mum","The cat","Grandpa"],a:2,w:"Ane plays ball with Grandpa."}]}},
 {id:"k3",emoji:"☂️",tag:{eu:"Eguraldia",es:"Tiempo",en:"Weather"},
 eu:{title:"Euria eta aterki horia",text:"Gaur euria ari du. Leirek aterki horia hartzen du. Aterkia oso handia da.\n\nLeirek putzuetan salto egiten du. Splash, splash! Bere lagunak ere etortzen dira. Denek aterkiaren azpian barre egiten dute. Euria dibertigarria da!",qs:[
-{q:"Zer kolore du aterkiak?",o:["Urdina","Horia","Gorria"],a:1,w:"Aterkia horia da."},
+{q:"Zer kolore du aterkiak?",o:["Urdin argia","Horia","Gorri iluna"],a:1,w:"Aterkia horia da."},
 {q:"Non egiten du salto Leirek?",o:["Putzuetan","Sofan","Ohean"],a:0,w:"Leirek putzuetan salto egiten du."},
 {q:"Zer egiten dute denek aterkiaren azpian?",o:["Lo egin","Jan","Barre egin"],a:2,w:"Denek barre egiten dute."}]},
 es:{title:"La lluvia y el paraguas amarillo",text:"Hoy llueve. Laura coge su paraguas amarillo. El paraguas es muy grande.\n\nLaura salta en los charcos. ¡Plas, plas! Sus amigos también vienen. Todos se ríen debajo del paraguas. ¡La lluvia es divertida!",qs:[
-{q:"¿De qué color es el paraguas?",o:["Azul","Amarillo","Rojo"],a:1,w:"El paraguas es amarillo."},
+{q:"¿De qué color es el paraguas?",o:["Azul claro","Amarillo","Rojo oscuro"],a:1,w:"El paraguas es amarillo."},
 {q:"¿Dónde salta Laura?",o:["En los charcos","En el sofá","En la cama"],a:0,w:"Laura salta en los charcos."},
 {q:"¿Qué hacen todos debajo del paraguas?",o:["Dormir","Comer","Reírse"],a:2,w:"Todos se ríen."}]},
 en:{title:"The rain and the yellow umbrella",text:"Today it rains. Lea takes her yellow umbrella. The umbrella is big.\n\nLea jumps in the puddles. Splash, splash! Her friends come too. They all laugh under the umbrella. Rain is fun!",qs:[
-{q:"What colour is the umbrella?",o:["Blue","Yellow","Red"],a:1,w:"The umbrella is yellow."},
+{q:"What colour is the umbrella?",o:["Light blue","Yellow","Dark red"],a:1,w:"The umbrella is yellow."},
 {q:"Where does Lea jump?",o:["In the puddles","On the sofa","On the bed"],a:0,w:"Lea jumps in the puddles."},
 {q:"What do they do under the umbrella?",o:["Sleep","Eat","Laugh"],a:2,w:"They all laugh."}]}},
 {id:"k4",emoji:"🐄",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
@@ -92,15 +92,15 @@ en:{title:"Fruit salad",text:"Today Marta and Mum make a fruit salad. Mum cuts t
 {q:"What does Marta wash?",o:["Apples","Bananas","Strawberries"],a:2,w:"Marta washes the strawberries."}]}},
 {id:"k8",emoji:"🍂",tag:{eu:"Urtaroak",es:"Estaciones",en:"Seasons"},
 eu:{title:"Lau urtaroak",text:"Lorek lau urtaro ezagutzen ditu. Udaberrian, loreak ateratzen dira. Udan, eguzkia dago eta hondartzara doa.\n\nUdazkenean, hostoak erortzen dira. Neguan, hotz egiten du eta elurra dago. Lorek elurra asko maite du!",qs:[
-{q:"Noiz ateratzen dira loreak?",o:["Udaberrian","Udan","Neguan"],a:0,w:"Loreak udaberrian ateratzen dira."},
+{q:"Noiz ateratzen dira loreak?",o:["Udaberrian","Uda beroan","Negu hotzean"],a:0,w:"Loreak udaberrian ateratzen dira."},
 {q:"Noiz erortzen dira hostoak?",o:["Udan","Neguan","Udazkenean"],a:2,w:"Hostoak udazkenean erortzen dira."},
 {q:"Zer dago neguan?",o:["Hostoak","Elurra","Hondartza"],a:1,w:"Neguan elurra dago."}]},
 es:{title:"Las cuatro estaciones",text:"Lore conoce las cuatro estaciones. En primavera salen las flores. En verano hay sol y va a la playa.\n\nEn otoño caen las hojas. En invierno hace frío y hay nieve. ¡A Lore le encanta la nieve!",qs:[
-{q:"¿Cuándo salen las flores?",o:["En primavera","En verano","En invierno"],a:0,w:"Las flores salen en primavera."},
+{q:"¿Cuándo salen las flores?",o:["En primavera","En pleno verano","En pleno invierno"],a:0,w:"Las flores salen en primavera."},
 {q:"¿Cuándo caen las hojas?",o:["En verano","En invierno","En otoño"],a:2,w:"Las hojas caen en otoño."},
 {q:"¿Qué hay en invierno?",o:["Hojas","Nieve","Playa"],a:1,w:"En invierno hay nieve."}]},
 en:{title:"The four seasons",text:"Lore knows the four seasons. In spring, flowers come out. In summer, it is sunny and she goes to the beach.\n\nIn autumn, the leaves fall. In winter, it is cold and there is snow. Lore loves snow!",qs:[
-{q:"When do flowers come out?",o:["In spring","In summer","In winter"],a:0,w:"Flowers come out in spring."},
+{q:"When do flowers come out?",o:["In spring","In hot summer","In cold winter"],a:0,w:"Flowers come out in spring."},
 {q:"When do leaves fall?",o:["In summer","In winter","In autumn"],a:2,w:"Leaves fall in autumn."},
 {q:"What is there in winter?",o:["Leaves","Snow","A beach"],a:1,w:"In winter there is snow."}]}},
 {id:"k9",emoji:"🌙",tag:{eu:"Gaua",es:"Noche",en:"Night"},
@@ -120,15 +120,15 @@ en:{title:"The moon and bedtime",text:"At night, the moon is in the sky. It is b
 eu:{title:"Eskolako eguna",text:"Amaia goizean eskolara doa. Gelan, irakasleak ipuin bat irakurtzen du. Amaiak koloretako marrazki bat egiten du.\n\nPatioan, lagunekin jolasten du. Gero, jangelan bazkaltzen du. Gaur arroza eta fruta jaten du. Amaiak eskola asko maite du!",qs:[
 {q:"Nora doa Amaia goizean?",o:["Parkera","Eskolara","Etxera"],a:1,w:"Amaia eskolara doa."},
 {q:"Zer egiten du Amaiak gelan?",o:["Marrazki bat","Salto","Lo"],a:0,w:"Amaiak marrazki bat egiten du."},
-{q:"Non bazkaltzen du?",o:["Patioan","Gelan","Jangelan"],a:2,w:"Jangelan bazkaltzen du."}]},
+{q:"Non bazkaltzen du?",o:["Patio handian","Gela txikian","Jangelan"],a:2,w:"Jangelan bazkaltzen du."}]},
 es:{title:"El día en la escuela",text:"Amaia va a la escuela por la mañana. En clase, la profesora lee un cuento. Amaia hace un dibujo de colores.\n\nEn el patio juega con sus amigos. Luego come en el comedor. Hoy come arroz y fruta. ¡A Amaia le encanta la escuela!",qs:[
 {q:"¿A dónde va Amaia por la mañana?",o:["Al parque","A la escuela","A casa"],a:1,w:"Amaia va a la escuela."},
 {q:"¿Qué hace Amaia en clase?",o:["Un dibujo","Saltar","Dormir"],a:0,w:"Amaia hace un dibujo."},
-{q:"¿Dónde come?",o:["En el patio","En clase","En el comedor"],a:2,w:"Come en el comedor."}]},
+{q:"¿Dónde come?",o:["En el patio grande","En la clase pequeña","En el comedor"],a:2,w:"Come en el comedor."}]},
 en:{title:"The school day",text:"Amaia goes to school in the morning. In class, the teacher reads a story. Amaia makes a colourful picture.\n\nIn the playground, she plays with her friends. Then she has lunch in the dining room. Today she eats rice and fruit. Amaia loves school!",qs:[
 {q:"Where does Amaia go in the morning?",o:["To the park","To school","Home"],a:1,w:"Amaia goes to school."},
 {q:"What does Amaia make in class?",o:["A picture","A jump","A nap"],a:0,w:"Amaia makes a picture."},
-{q:"Where does she have lunch?",o:["In the playground","In class","In the dining room"],a:2,w:"She has lunch in the dining room."}]}},
+{q:"Where does she have lunch?",o:["In the big playground","In the small classroom","In the dining room"],a:2,w:"She has lunch in the dining room."}]}},
 {id:"k11",emoji:"🐘",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Zoora bisita",text:"Iratik zoora bisita egiten du. Lehenengo, elefante handi bat ikusten du. Elefanteak ura edaten du tronpa luzearekin.\n\nGero, tximino bat ikusten du. Tximinoak platano bat jaten du. Azkenik, jirafa ikusten du. Jirafak lepo oso luzea du. Iratik asko barre egiten du!",qs:[
 {q:"Zer ikusten du Iratik lehenengo?",o:["Tximino bat","Jirafa bat","Elefante bat"],a:2,w:"Lehenengo elefante bat ikusten du."},

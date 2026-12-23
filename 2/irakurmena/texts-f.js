@@ -15,15 +15,15 @@ en:{title:"The zebra",text:"The zebra lives in Africa. It looks like a horse, bu
 {id:"f2",emoji:"🐨",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Koala",text:"Koala Australian bizi da. Zuhaitzetara igotzen da eta eukaliptoaren hostoak jaten ditu. Hosto horiek ez dute energia handirik ematen. Horregatik, koalak ordu asko lo egiten ditu. Egunaren zatirik handiena zuhaitz-adar batean lo igarotzen du. Koala txikia hasieran amaren poltsan hazten da, ondo babestuta.",qs:[
 {q:"Non bizi da koala?",o:["Groenlandian","Australian","Itsasoan"],a:1,w:"Koala Australian bizi da."},
-{q:"Zer jaten du koalak?",o:["Arrainak","Gaztainak","Eukaliptoaren hostoak"],a:2,w:"Zuhaitzetara igotzen da eta eukaliptoaren hostoak jaten ditu."},
+{q:"Zer jaten du koalak?",o:["Arrain freskoak ibaian","Gaztainak eta intxaurrak","Eukaliptoaren hostoak"],a:2,w:"Zuhaitzetara igotzen da eta eukaliptoaren hostoak jaten ditu."},
 {q:"Zergatik egiten du lo asko koalak?",o:["Hostoek ez dutelako energia handirik ematen","Gauez beldur delako","Hotz egiten duelako"],a:0,w:"Hosto horiek ez dute energia handirik ematen."}]},
 es:{title:"El koala",text:"El koala vive en Australia. Sube a los árboles y come hojas de eucalipto. Esas hojas dan poca energía. Por eso el koala duerme muchas horas. Pasa la mayor parte del día durmiendo en la rama de un árbol. Es un animal muy tranquilo. El koala pequeño crece al principio dentro de la bolsa de su madre.",qs:[
 {q:"¿Dónde vive el koala?",o:["En Groenlandia","En Australia","En el mar"],a:1,w:"El koala vive en Australia."},
-{q:"¿Qué come el koala?",o:["Peces","Castañas","Hojas de eucalipto"],a:2,w:"Sube a los árboles y come hojas de eucalipto."},
+{q:"¿Qué come el koala?",o:["Peces frescos del río","Castañas y nueces","Hojas de eucalipto"],a:2,w:"Sube a los árboles y come hojas de eucalipto."},
 {q:"¿Por qué duerme mucho el koala?",o:["Porque las hojas dan poca energía","Porque de noche tiene miedo","Porque tiene frío"],a:0,w:"Esas hojas dan poca energía."}]},
 en:{title:"The koala",text:"The koala lives in Australia. It climbs trees and eats eucalyptus leaves. Those leaves give little energy. That is why the koala sleeps many hours. It spends most of the day sleeping on the branch of a tree. It is a very calm animal. The baby koala first grows inside its mother's pouch.",qs:[
 {q:"Where does the koala live?",o:["In Greenland","In Australia","In the sea"],a:1,w:"The koala lives in Australia."},
-{q:"What does the koala eat?",o:["Fish","Chestnuts","Eucalyptus leaves"],a:2,w:"It climbs trees and eats eucalyptus leaves."},
+{q:"What does the koala eat?",o:["Fresh fish from the sea","Chestnuts and nuts","Eucalyptus leaves"],a:2,w:"It climbs trees and eats eucalyptus leaves."},
 {q:"Why does the koala sleep a lot?",o:["Because the leaves give little energy","Because it is afraid at night","Because it is cold"],a:0,w:"Those leaves give little energy."}]}},
 {id:"f3",emoji:"🐦",tag:{eu:"Hegaztiak",es:"Aves",en:"Birds"},
 eu:{title:"Kolibria",text:"Kolibria hegazti txikienetakoa da. Hegoak oso azkar mugitzen ditu. Airean geldirik egon daiteke, eta atzerantz ere hegan egin dezake. Moko luzearekin loreen nektarra edaten du. Nektarra gozoa da, eta kolibriari energia asko ematen dio. Kolibriak Amerikan bizi dira, eta ez dago kolibririk Europan.",qs:[
@@ -66,15 +66,15 @@ en:{title:"The shark",text:"The shark is a big fish. It loses teeth all through 
 {q:"What do many sharks eat?",o:["Fish","Leaves","Cheese"],a:0,w:"Many sharks eat fish."}]}},
 {id:"f6",emoji:"🐕",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Txakurraren sudurra",text:"Txakurrak sudur oso fina du. Sudur horrekin usain asko sumatzen ditu, guk usaintzen ez ditugunak ere. Horregatik, txakur batzuek jendea bilatzen laguntzen dute. Paseoan, txakurrak etengabe usaintzen du lurra. Berarentzat, usainak irakurtzea bezala da. Txakurrak gure usainagatik ere ezagutzen gaitu, urrutitik.",qs:[
-{q:"Zer du fina txakurrak?",o:["Buztana","Ilea","Sudurra"],a:2,w:"Txakurrak sudur oso fina du."},
+{q:"Zer du fina txakurrak?",o:["Buztan luzea","Ile beltza","Sudurra"],a:2,w:"Txakurrak sudur oso fina du."},
 {q:"Zertan laguntzen dute txakur batzuek?",o:["Jendea bilatzen","Liburuak idazten","Hegan egiten"],a:0,w:"Horregatik, txakur batzuek jendea bilatzen laguntzen dute."},
 {q:"Zer usaintzen du paseoan?",o:["Zerua","Lurra","Haizea"],a:1,w:"Paseoan, txakurrak etengabe usaintzen du lurra."}]},
 es:{title:"La nariz del perro",text:"El perro tiene una nariz muy fina. Con ella huele muchas cosas que nosotros no podemos oler. Por eso algunos perros ayudan a buscar personas. En el paseo, el perro huele el suelo sin parar. Para él, es como leer olores. El perro también nos reconoce por nuestro olor, aunque no nos vea.",qs:[
-{q:"¿Qué tiene fino el perro?",o:["La cola","El pelo","La nariz"],a:2,w:"El perro tiene una nariz muy fina."},
+{q:"¿Qué tiene fino el perro?",o:["La cola larga","El pelo negro","La nariz"],a:2,w:"El perro tiene una nariz muy fina."},
 {q:"¿En qué ayudan algunos perros?",o:["En buscar personas","En escribir libros","En volar"],a:0,w:"Por eso algunos perros ayudan a buscar personas."},
 {q:"¿Qué huele en el paseo?",o:["El cielo","El suelo","El viento"],a:1,w:"En el paseo, el perro huele el suelo sin parar."}]},
 en:{title:"The dog's nose",text:"The dog has a very fine nose. With it, it smells many things that we cannot smell. That is why some dogs help to find people. On a walk, the dog sniffs the ground all the time. For the dog, it is like reading smells. The dog also knows us by our smell.",qs:[
-{q:"What is very fine in the dog?",o:["The tail","The fur","The nose"],a:2,w:"The dog has a very fine nose."},
+{q:"What is very fine in the dog?",o:["The long tail","The soft fur","The nose"],a:2,w:"The dog has a very fine nose."},
 {q:"What do some dogs help with?",o:["Finding people","Writing books","Flying"],a:0,w:"That is why some dogs help to find people."},
 {q:"What does it sniff on a walk?",o:["The sky","The ground","The wind"],a:1,w:"On a walk, the dog sniffs the ground all the time."}]}},
 {id:"f7",emoji:"🐱",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
@@ -105,15 +105,15 @@ en:{title:"The cactus",text:"The cactus lives in the desert. There it almost nev
 {q:"What does it have instead of leaves?",o:["Spines","Flowers","Wings"],a:0,w:"Instead of leaves, it has spines."}]}},
 {id:"f9",emoji:"🏔️",tag:{eu:"Zientzia",es:"Ciencia",en:"Science"},
 eu:{title:"Oihartzuna",text:"Mendi batean oihu egiten baduzu, zure ahotsa berriro entzun dezakezu. Hori oihartzuna da. Soinua haizean doa eta harri handi bati jotzen dio. Gero atzera itzultzen da zuregana. Leku handi eta hutsetan, oihartzuna hobeto entzuten da. Probatu duzu inoiz mendi batean oihu egiten?",qs:[
-{q:"Zer da oihartzuna?",o:["Haize hotz bat","Elurte bat","Zure ahotsa berriro entzutea"],a:2,w:"Mendi batean oihu egiten baduzu, zure ahotsa berriro entzun dezakezu."},
+{q:"Zer da oihartzuna?",o:["Mendian dagoen haize hotz bat","Elur asko egitea mendian","Zure ahotsa berriro entzutea"],a:2,w:"Mendi batean oihu egiten baduzu, zure ahotsa berriro entzun dezakezu."},
 {q:"Zer jotzen du soinuak?",o:["Harri handi bat","Hodei bat","Zuhaitz bat"],a:0,w:"Soinua haizean doa eta harri handi bati jotzen dio."},
 {q:"Non entzuten da hobeto?",o:["Gela txiki batean","Leku handi eta hutsetan","Autobus batean"],a:1,w:"Leku handi eta hutsetan, oihartzuna hobeto entzuten da."}]},
 es:{title:"El eco",text:"Si gritas en una montaña, puedes oír tu voz otra vez. Eso es el eco. El sonido viaja por el aire y choca contra una gran roca. Luego vuelve hacia ti. En lugares grandes y vacíos, el eco se oye mejor. ¿Has probado alguna vez a gritar en una montaña? Es muy divertido.",qs:[
-{q:"¿Qué es el eco?",o:["Un viento frío","Una nevada","Oír tu voz otra vez"],a:2,w:"Si gritas en una montaña, puedes oír tu voz otra vez."},
+{q:"¿Qué es el eco?",o:["Un viento frío del norte","Una nevada en la montaña","Oír tu voz otra vez"],a:2,w:"Si gritas en una montaña, puedes oír tu voz otra vez."},
 {q:"¿Contra qué choca el sonido?",o:["Una gran roca","Una nube","Un árbol"],a:0,w:"El sonido viaja por el aire y choca contra una gran roca."},
 {q:"¿Dónde se oye mejor?",o:["En una habitación pequeña","En lugares grandes y vacíos","En un autobús"],a:1,w:"En lugares grandes y vacíos, el eco se oye mejor."}]},
 en:{title:"The echo",text:"If you shout on a mountain, you can hear your voice again. That is an echo. The sound travels through the air and hits a big rock. Then it comes back to you. In big, empty places, the echo is heard better. Have you ever tried shouting on a mountain? It is great fun.",qs:[
-{q:"What is an echo?",o:["A cold wind","A snowfall","Hearing your voice again"],a:2,w:"If you shout on a mountain, you can hear your voice again."},
+{q:"What is an echo?",o:["A cold wind on the mountain","A big snowfall in the hills","Hearing your voice again"],a:2,w:"If you shout on a mountain, you can hear your voice again."},
 {q:"What does the sound hit?",o:["A big rock","A cloud","A tree"],a:0,w:"The sound travels through the air and hits a big rock."},
 {q:"Where is it heard better?",o:["In a small room","In big, empty places","On a bus"],a:1,w:"In big, empty places, the echo is heard better."}]}},
 {id:"f10",emoji:"🌳",tag:{eu:"Zientzia",es:"Ciencia",en:"Science"},
@@ -157,15 +157,15 @@ en:{title:"The sneeze",text:"When dust goes into the nose, we sneeze. The body p
 {q:"What must we cover our mouth with?",o:["A hand","Our arm","A book"],a:1,w:"When we sneeze, we must cover our mouth with our arm."}]}},
 {id:"f13",emoji:"🖐️",tag:{eu:"Gorputza",es:"Cuerpo",en:"Body"},
 eu:{title:"Azala",text:"Azala gure gorputzaren estalkia da. Gorputzaren atalik handiena da. Azalak barruko guztia babesten du. Azalarekin ukitzen dugu: beroa, hotza eta leuna sentitzen ditugu. Zauri txiki bat egiten badugu, azala berriro sendatzen da. Eguzkitan gehiegi egoten bagara, eguzkitako krema behar dugu.",qs:[
-{q:"Zer da azala?",o:["Gorputzaren estalkia","Hezur bat","Hortz bat"],a:0,w:"Azala gure gorputzaren estalkia da."},
+{q:"Zer da azala?",o:["Gorputzaren estalkia","Hezur gogor eta luzea","Hortz zuri eta txikia"],a:0,w:"Azala gure gorputzaren estalkia da."},
 {q:"Zer sentitzen dugu azalarekin?",o:["Kolore berriak","Beroa eta hotza","Zaporeak"],a:1,w:"Azalarekin ukitzen dugu: beroa, hotza eta leuna sentitzen ditugu."},
 {q:"Zer gertatzen da zauri txiki batekin?",o:["Hortzak erortzen dira","Ilea hazten da","Azala sendatzen da"],a:2,w:"Zauri txiki bat egiten badugu, azala berriro sendatzen da."}]},
 es:{title:"La piel",text:"La piel es la cubierta de nuestro cuerpo. Es la parte más grande del cuerpo. La piel protege todo lo que hay dentro. Con la piel tocamos: sentimos lo caliente, lo frío y lo suave. Si nos hacemos una herida pequeña, la piel se cura otra vez. Si estamos mucho al sol, necesitamos crema solar.",qs:[
-{q:"¿Qué es la piel?",o:["La cubierta del cuerpo","Un hueso","Un diente"],a:0,w:"La piel es la cubierta de nuestro cuerpo."},
+{q:"¿Qué es la piel?",o:["La cubierta del cuerpo","Un hueso muy largo y duro","Un diente blanco y pequeño"],a:0,w:"La piel es la cubierta de nuestro cuerpo."},
 {q:"¿Qué sentimos con la piel?",o:["Colores nuevos","Calor y frío","Sabores"],a:1,w:"Con la piel tocamos: sentimos lo caliente, lo frío y lo suave."},
 {q:"¿Qué pasa con una herida pequeña?",o:["Los dientes se caen","Crece el pelo","La piel se cura"],a:2,w:"Si nos hacemos una herida pequeña, la piel se cura otra vez."}]},
 en:{title:"The skin",text:"The skin is the cover of our body. It is the biggest part of the body. The skin protects everything inside. With the skin we touch: we feel hot, cold and soft things. If we get a small wound, the skin heals again. If we stay in the sun a lot, we need sun cream.",qs:[
-{q:"What is the skin?",o:["The cover of the body","A bone","A tooth"],a:0,w:"The skin is the cover of our body."},
+{q:"What is the skin?",o:["The cover of the body","A long and very hard bone","A small white baby tooth"],a:0,w:"The skin is the cover of our body."},
 {q:"What do we feel with the skin?",o:["New colours","Hot and cold","Tastes"],a:1,w:"With the skin we touch: we feel hot, cold and soft things."},
 {q:"What happens with a small wound?",o:["Teeth fall out","Hair grows","The skin heals"],a:2,w:"If we get a small wound, the skin heals again."}]}},
 {id:"f14",emoji:"👅",tag:{eu:"Gorputza",es:"Cuerpo",en:"Body"},
@@ -198,15 +198,15 @@ en:{title:"Jupiter",text:"Jupiter is the biggest planet in the Solar System. It 
 eu:{title:"Kometa",text:"Kometa izotzez eta hautsez egindako bola handi bat da. Espazioan ibiltzen da, Eguzkiaren inguruan. Eguzkitik hurbil dagoenean, izotza berotzen da. Orduan kometak isats luze eta distiratsu bat izaten du. Batzuetan gauez ikus daiteke. Kometa bat ikusteko, zeru garbia eta pazientzia behar dira.",qs:[
 {q:"Zerez dago egina kometa?",o:["Izotzez eta hautsez","Urrez eta zilarrez","Egurrez"],a:0,w:"Kometa izotzez eta hautsez egindako bola handi bat da."},
 {q:"Noiz du isats luzea?",o:["Lurrean dagoenean","Eguzkitik hurbil dagoenean","Itsasoan dagoenean"],a:1,w:"Eguzkitik hurbil dagoenean, izotza berotzen da. Orduan kometak isats luze eta distiratsu bat izaten du."},
-{q:"Non ibiltzen da kometa?",o:["Itsasoan","Basoan","Espazioan"],a:2,w:"Espazioan ibiltzen da, Eguzkiaren inguruan."}]},
+{q:"Non ibiltzen da kometa?",o:["Itsaso handian","Baso handian","Espazioan"],a:2,w:"Espazioan ibiltzen da, Eguzkiaren inguruan."}]},
 es:{title:"El cometa",text:"Un cometa es una gran bola de hielo y polvo. Viaja por el espacio, alrededor del Sol. Cuando está cerca del Sol, el hielo se calienta. Entonces el cometa tiene una cola larga y brillante. A veces se puede ver de noche. Para ver un cometa hacen falta un cielo limpio y paciencia.",qs:[
 {q:"¿De qué está hecho un cometa?",o:["De hielo y polvo","De oro y plata","De madera"],a:0,w:"Un cometa es una gran bola de hielo y polvo."},
 {q:"¿Cuándo tiene cola larga?",o:["Cuando está en la Tierra","Cuando está cerca del Sol","Cuando está en el mar"],a:1,w:"Cuando está cerca del Sol, el hielo se calienta. Entonces el cometa tiene una cola larga y brillante."},
-{q:"¿Por dónde viaja un cometa?",o:["Por el mar","Por el bosque","Por el espacio"],a:2,w:"Viaja por el espacio, alrededor del Sol."}]},
+{q:"¿Por dónde viaja un cometa?",o:["Por el mar azul","Por el bosque oscuro","Por el espacio"],a:2,w:"Viaja por el espacio, alrededor del Sol."}]},
 en:{title:"The comet",text:"A comet is a big ball of ice and dust. It travels through space, around the Sun. When it is near the Sun, the ice gets warm. Then the comet has a long, bright tail. Sometimes it can be seen at night. To see a comet you need a clear sky and some patience.",qs:[
 {q:"What is a comet made of?",o:["Ice and dust","Gold and silver","Wood"],a:0,w:"A comet is a big ball of ice and dust."},
 {q:"When does it have a long tail?",o:["When it is on Earth","When it is near the Sun","When it is in the sea"],a:1,w:"When it is near the Sun, the ice gets warm. Then the comet has a long, bright tail."},
-{q:"Where does a comet travel?",o:["In the sea","In the forest","Through space"],a:2,w:"It travels through space, around the Sun."}]}},
+{q:"Where does a comet travel?",o:["In the deep sea","In the dark forest","Through space"],a:2,w:"It travels through space, around the Sun."}]}},
 {id:"f17",emoji:"🌨️",tag:{eu:"Eguraldia",es:"El tiempo",en:"Weather"},
 eu:{title:"Txingorra",text:"Txingorra izotz-bola txikiak dira, eta euriarekin batera erortzen dira. Hodei hotzetan sortzen dira. Hodei barruan ura izoztu egiten da. Txingorra gogorra da, eta kolpe egiten du lurrean eta autoetan. Ez da elurra: bolatxo gogorrak dira. Txingorra erortzen denean, hobe da etxe barruan egotea.",qs:[
 {q:"Zer da txingorra?",o:["Lore txikiak","Izotz-bola txikiak","Hostoak"],a:1,w:"Txingorra izotz-bola txikiak dira, eta euriarekin batera erortzen dira."},
@@ -236,15 +236,15 @@ en:{title:"The compass",text:"The compass helps us find the way. Inside it has a
 {id:"f19",emoji:"🎈",tag:{eu:"Nola funtzionatzen du?",es:"Cómo funciona",en:"How it works"},
 eu:{title:"Aire beroko globoa",text:"Aire beroko globoa airean doa. Su batek globoaren barruko airea berotzen du. Aire beroa arinagoa da aire hotza baino. Horregatik, globoa gora doa. Airea hozten denean, globoa poliki-poliki jaisten da lurrera. Globoak koloretakoak izaten dira, eta urrutitik ikus daitezke zeruan.",qs:[
 {q:"Zerk berotzen du airea?",o:["Su batek","Haizeak","Euriak"],a:0,w:"Su batek globoaren barruko airea berotzen du."},
-{q:"Zein da arinagoa?",o:["Aire hotza","Aire beroa","Ura"],a:1,w:"Aire beroa arinagoa da aire hotza baino."},
+{q:"Zein da arinagoa?",o:["Aire hotz freskoa","Aire beroa","Ur garbi asko"],a:1,w:"Aire beroa arinagoa da aire hotza baino."},
 {q:"Zer gertatzen da airea hozten denean?",o:["Azkarrago igotzen da","Kolorea aldatzen du","Poliki-poliki jaisten da"],a:2,w:"Airea hozten denean, globoa poliki-poliki jaisten da lurrera."}]},
 es:{title:"El globo de aire caliente",text:"El globo de aire caliente vuela por el aire. Un fuego calienta el aire que hay dentro del globo. El aire caliente pesa menos que el aire frío. Por eso el globo sube. Cuando el aire se enfría, el globo baja poco a poco hasta el suelo. Los globos suelen ser de colores y se ven desde lejos.",qs:[
 {q:"¿Qué calienta el aire?",o:["Un fuego","El viento","La lluvia"],a:0,w:"Un fuego calienta el aire que hay dentro del globo."},
-{q:"¿Cuál pesa menos?",o:["El aire frío","El aire caliente","El agua"],a:1,w:"El aire caliente pesa menos que el aire frío."},
+{q:"¿Cuál pesa menos?",o:["El aire muy frío","El aire caliente","El agua del río"],a:1,w:"El aire caliente pesa menos que el aire frío."},
 {q:"¿Qué pasa cuando el aire se enfría?",o:["Sube más rápido","Cambia de color","Baja poco a poco"],a:2,w:"Cuando el aire se enfría, el globo baja poco a poco hasta el suelo."}]},
 en:{title:"The hot air balloon",text:"The hot air balloon flies through the air. A fire heats the air inside the balloon. Hot air is lighter than cold air. That is why the balloon goes up. When the air cools down, the balloon comes down slowly to the ground. Balloons are often colourful and can be seen from far away.",qs:[
 {q:"What heats the air?",o:["A fire","The wind","The rain"],a:0,w:"A fire heats the air inside the balloon."},
-{q:"Which is lighter?",o:["Cold air","Hot air","Water"],a:1,w:"Hot air is lighter than cold air."},
+{q:"Which is lighter?",o:["Very cold air","Hot air","River water"],a:1,w:"Hot air is lighter than cold air."},
 {q:"What happens when the air cools?",o:["It goes up faster","It changes colour","It comes down slowly"],a:2,w:"When the air cools down, the balloon comes down slowly to the ground."}]}},
 {id:"f20",emoji:"🌡️",tag:{eu:"Nola funtzionatzen du?",es:"Cómo funciona",en:"How it works"},
 eu:{title:"Termometroa",text:"Termometroak tenperatura neurtzen du. Barruan hodi mehe bat dauka, likido batekin. Berotzen denean, likidoa gora doa. Hozten denean, behera jaisten da. Sukarra dugunean, termometroak esaten digu gorputza beroegi dagoela. Beste termometro batzuek kanpoan zenbat bero edo hotz egiten duen esaten digute.",qs:[
@@ -274,15 +274,15 @@ en:{title:"The dew",text:"In the morning, little drops of water can be seen on t
 {q:"What happens with the Sun?",o:["The dew grows","The dew dries","The dew freezes"],a:1,w:"When the Sun comes out, the dew dries."}]}},
 {id:"f22",emoji:"🧩",tag:{eu:"Zaletasunak",es:"Aficiones",en:"Hobbies"},
 eu:{title:"Puzzlea",text:"Puzzle batek pieza asko ditu. Piezak kutxan daude, nahastuta. Lehenik, ertzetako piezak bilatzen ditugu. Gero, kolore bereko piezak elkartzen ditugu. Pazientzia behar da. Azken pieza jartzen dugunean, irudi osoa ikusten dugu. Puzzle batzuek pieza gutxi dituzte, eta beste batzuek mila baino gehiago.",qs:[
-{q:"Zer bilatzen dugu lehenik?",o:["Ertzetako piezak","Pieza gorriak","Kutxa"],a:0,w:"Lehenik, ertzetako piezak bilatzen ditugu."},
+{q:"Zer bilatzen dugu lehenik?",o:["Ertzetako piezak","Pieza gorri guztiak","Kutxako irudia"],a:0,w:"Lehenik, ertzetako piezak bilatzen ditugu."},
 {q:"Zer behar da puzzlea egiteko?",o:["Gose handia","Pazientzia","Guraizeak"],a:1,w:"Pazientzia behar da."},
 {q:"Noiz ikusten dugu irudi osoa?",o:["Kutxa irekitzean","Hasieran","Azken pieza jartzean"],a:2,w:"Azken pieza jartzen dugunean, irudi osoa ikusten dugu."}]},
 es:{title:"El puzle",text:"Un puzle tiene muchas piezas. Las piezas están en la caja, mezcladas. Primero buscamos las piezas de los bordes. Luego juntamos las piezas del mismo color. Hace falta paciencia. Cuando ponemos la última pieza, vemos la imagen completa. Algunos puzles tienen pocas piezas y otros tienen más de mil. Hay para todas las edades.",qs:[
-{q:"¿Qué buscamos primero?",o:["Las piezas de los bordes","Las piezas rojas","La caja"],a:0,w:"Primero buscamos las piezas de los bordes."},
+{q:"¿Qué buscamos primero?",o:["Las piezas de los bordes","Las piezas de color rojo","La imagen de la caja"],a:0,w:"Primero buscamos las piezas de los bordes."},
 {q:"¿Qué hace falta para hacer un puzle?",o:["Hambre","Paciencia","Tijeras"],a:1,w:"Hace falta paciencia."},
 {q:"¿Cuándo vemos la imagen completa?",o:["Al abrir la caja","Al empezar","Al poner la última pieza"],a:2,w:"Cuando ponemos la última pieza, vemos la imagen completa."}]},
 en:{title:"The jigsaw puzzle",text:"A jigsaw puzzle has many pieces. The pieces are in the box, all mixed up. First we look for the edge pieces. Then we put together the pieces of the same colour. You need patience. When we put in the last piece, we see the whole picture. Some puzzles have few pieces and others have over a thousand.",qs:[
-{q:"What do we look for first?",o:["The edge pieces","The red pieces","The box"],a:0,w:"First we look for the edge pieces."},
+{q:"What do we look for first?",o:["The edge pieces","The red pieces only","The picture on the box"],a:0,w:"First we look for the edge pieces."},
 {q:"What do you need to do a puzzle?",o:["Hunger","Patience","Scissors"],a:1,w:"You need patience."},
 {q:"When do we see the whole picture?",o:["When we open the box","At the start","When we put in the last piece"],a:2,w:"When we put in the last piece, we see the whole picture."}]}},
 {id:"f23",emoji:"🎨",tag:{eu:"Zaletasunak",es:"Aficiones",en:"Hobbies"},
@@ -327,15 +327,15 @@ en:{title:"Origami",text:"Origami is the art of folding paper. It comes from Jap
 {id:"f26",emoji:"🛼",tag:{eu:"Zaletasunak",es:"Aficiones",en:"Hobbies"},
 eu:{title:"Patinak",text:"Patinekin ibiltzeko, oreka behar da. Lehenik, kaskoa eta belauneko babesak jartzen ditugu. Gero, poliki-poliki aurrera egiten dugu. Erortzen bagara, ez da ezer gertatzen: berriro jaikitzen gara. Gero eta gehiago praktikatu, orduan eta hobeto patinatzen dugu. Patinatzea ariketa polita da, eta autorik gabeko lekuan egin behar da.",qs:[
 {q:"Zer behar da patinekin ibiltzeko?",o:["Hegoak","Oreka","Zaldia"],a:1,w:"Patinekin ibiltzeko, oreka behar da."},
-{q:"Zer jartzen dugu lehenik?",o:["Betaurrekoak","Zapata handiak","Kaskoa eta babesak"],a:2,w:"Lehenik, kaskoa eta belauneko babesak jartzen ditugu."},
+{q:"Zer jartzen dugu lehenik?",o:["Eguzkitako betaurrekoak","Zapata handi lodiak","Kaskoa eta babesak"],a:2,w:"Lehenik, kaskoa eta belauneko babesak jartzen ditugu."},
 {q:"Zer egiten dugu erortzen bagara?",o:["Berriro jaikitzen gara","Ez dugu berriro saiatzen","Etxera joaten gara"],a:0,w:"Erortzen bagara, ez da ezer gertatzen: berriro jaikitzen gara."}]},
 es:{title:"Los patines",text:"Para andar en patines hace falta equilibrio. Primero nos ponemos el casco y las rodilleras. Luego avanzamos poco a poco. Si nos caemos, no pasa nada: nos levantamos otra vez. Cuanto más practicamos, mejor patinamos. Patinar es un buen ejercicio, y con amigos nos lo pasamos muy bien. Mejor en un lugar sin coches.",qs:[
 {q:"¿Qué hace falta para andar en patines?",o:["Alas","Equilibrio","Un caballo"],a:1,w:"Para andar en patines hace falta equilibrio."},
-{q:"¿Qué nos ponemos primero?",o:["Las gafas","Unos zapatos grandes","El casco y las rodilleras"],a:2,w:"Primero nos ponemos el casco y las rodilleras."},
+{q:"¿Qué nos ponemos primero?",o:["Las gafas de sol y una gorra","Unos zapatos muy grandes","El casco y las rodilleras"],a:2,w:"Primero nos ponemos el casco y las rodilleras."},
 {q:"¿Qué hacemos si nos caemos?",o:["Nos levantamos otra vez","No volvemos a intentarlo","Nos vamos a casa"],a:0,w:"Si nos caemos, no pasa nada: nos levantamos otra vez."}]},
 en:{title:"Roller skates",text:"To ride on roller skates you need balance. First we put on the helmet and the knee pads. Then we move forward little by little. If we fall, nothing happens: we get up again. The more we practise, the better we skate. Skating is good exercise, and it is fun with friends. Choose a place without cars.",qs:[
 {q:"What do you need to ride on roller skates?",o:["Wings","Balance","A horse"],a:1,w:"To ride on roller skates you need balance."},
-{q:"What do we put on first?",o:["Glasses","Big shoes","The helmet and the knee pads"],a:2,w:"First we put on the helmet and the knee pads."},
+{q:"What do we put on first?",o:["Sunglasses and a warm woolly hat","Big thick shoes","The helmet and the knee pads"],a:2,w:"First we put on the helmet and the knee pads."},
 {q:"What do we do if we fall?",o:["We get up again","We do not try again","We go home"],a:0,w:"If we fall, nothing happens: we get up again."}]}},
 {id:"f27",emoji:"🦗",tag:{eu:"Intsektuak",es:"Insectos",en:"Insects"},
 eu:{title:"Kilkerra",text:"Gau beroetan kilkerrak kantatzen dute. Kilkerrak ez du ahotsik. Hegoak elkarren kontra igurzten ditu, eta horrela soinua ateratzen da. Kantatzen duena arra da. Horrela, emeak dei egiten ditu. Kilkerrak belarretan bizi dira, eta egunean ezkutatuta egon ohi dira. Udako gauetako musika da.",qs:[

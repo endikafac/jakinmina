@@ -55,15 +55,15 @@ en:{title:"The flamingo",text:"The flamingo is pink and has very long legs. It l
 eu:{title:"Marrazoa",text:"Marrazoa itsasoan bizi den arrain handi bat da. Oso azkar igeri egiten du. Hortz asko ditu.\n\nMarrazo batzuk oso handiak dira, baina beste batzuk txikiak. Marrazo gehienek ez diete kalterik egiten pertsonei.",qs:[
 {q:"Non bizi da marrazoa?",o:["Itsasoan","Zuhaitz batean","Elurretan"],a:0,w:"itsasoan bizi den"},
 {q:"Zer ditu asko?",o:["Hegoak","Hortzak","Hankak"],a:1,w:"Hortz asko ditu."},
-{q:"Zer gertatzen da marrazo gehienekin?",o:["Hegan egiten dute","Elurretan bizi dira","Ez diete kalterik egiten pertsonei"],a:2,w:"ez diete kalterik egiten pertsonei"}]},
+{q:"Zer gertatzen da marrazo gehienekin?",o:["Beti elurretan bizi dira","Pertsona guztiei kalte egiten diete","Ez diete kalterik egiten pertsonei"],a:2,w:"ez diete kalterik egiten pertsonei"}]},
 es:{title:"El tiburón",text:"El tiburón es un pez grande que vive en el mar. Nada muy rápido. Tiene muchos dientes.\n\nAlgunos tiburones son muy grandes, pero otros son pequeños. La mayoría de los tiburones no hacen daño a las personas.",qs:[
 {q:"¿Dónde vive el tiburón?",o:["En el mar","En un árbol","En la nieve"],a:0,w:"vive en el mar"},
 {q:"¿Qué tiene muchos?",o:["Alas","Dientes","Patas"],a:1,w:"Tiene muchos dientes."},
-{q:"¿Qué pasa con la mayoría de los tiburones?",o:["Viven en la nieve","Vuelan","No hacen daño a las personas"],a:2,w:"no hacen daño a las personas"}]},
+{q:"¿Qué pasa con la mayoría de los tiburones?",o:["Viven siempre en la nieve","Hacen daño a todas las personas","No hacen daño a las personas"],a:2,w:"no hacen daño a las personas"}]},
 en:{title:"The shark",text:"The shark is a big fish that lives in the sea. It swims very fast. It has many teeth.\n\nSome sharks are very big, but others are small. Most sharks do not hurt people.",qs:[
 {q:"Where does the shark live?",o:["In the sea","In a tree","In the snow"],a:0,w:"lives in the sea"},
 {q:"What does it have many of?",o:["Wings","Teeth","Legs"],a:1,w:"It has many teeth."},
-{q:"What about most sharks?",o:["They live in the snow","They fly","They do not hurt people"],a:2,w:"do not hurt people"}]}},
+{q:"What about most sharks?",o:["They always live in snow","They hurt all the people","They do not hurt people"],a:2,w:"do not hurt people"}]}},
 {id:"i6",emoji:"🪼",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Marmoka",text:"Marmoka itsasoan bizi da. Biguna da eta ia garden dago. Hari luzeak dituen aterki bat dirudi.\n\nMarmokak ez du hezurrik. Poliki mugitzen da uretan. Ukituz gero, ziztatu dezake. Hobe da ez ukitzea.",qs:[
 {q:"Nolakoa da marmoka?",o:["Biguna","Gogorra","Iletsua"],a:0,w:"Biguna da"},
@@ -170,15 +170,15 @@ en:{title:"Fire",text:"Fire gives light and heat. It is red, orange and yellow. 
 {q:"What do firefighters use to put out fire?",o:["Air","Paper","Water"],a:2,w:"with water"}]}},
 {id:"i14",emoji:"💨",tag:{eu:"Natura",es:"Naturaleza",en:"Nature"},
 eu:{title:"Haizea",text:"Haizea mugitzen den airea da. Ez dugu ikusten, baina aurpegian sumatzen dugu.\n\nHaizearekin hostoak, banderak eta kometak mugitzen dira. Batzuetan haizea leuna da eta beste batzuetan oso indartsua.",qs:[
-{q:"Zer da haizea?",o:["Mugitzen den airea","Ura","Elurra"],a:0,w:"mugitzen den airea da"},
+{q:"Zer da haizea?",o:["Mugitzen den airea","Mugitzen den ura","Hodei beltz handiak"],a:0,w:"mugitzen den airea da"},
 {q:"Zer mugitzen du haizeak?",o:["Etxeak","Hostoak, banderak eta kometak","Autoak"],a:1,w:"hostoak, banderak eta kometak mugitzen dira"},
 {q:"Nolakoa izan daiteke haizea?",o:["Gorria bakarrik","Beti gozoa","Leuna edo oso indartsua"],a:2,w:"oso indartsua"}]},
 es:{title:"El viento",text:"El viento es aire que se mueve. No lo vemos, pero lo notamos en la cara.\n\nCon el viento se mueven las hojas, las banderas y las cometas. A veces el viento es suave y a veces es muy fuerte.",qs:[
-{q:"¿Qué es el viento?",o:["Aire que se mueve","Agua","Nieve"],a:0,w:"aire que se mueve"},
+{q:"¿Qué es el viento?",o:["Aire que se mueve","Agua que se mueve","Nieve que cae despacio"],a:0,w:"aire que se mueve"},
 {q:"¿Qué mueve el viento?",o:["Las casas","Las hojas, las banderas y las cometas","Los coches"],a:1,w:"las hojas, las banderas y las cometas"},
 {q:"¿Cómo puede ser el viento?",o:["Solo rojo","Siempre dulce","Suave o muy fuerte"],a:2,w:"a veces es muy fuerte"}]},
 en:{title:"The wind",text:"The wind is moving air. We cannot see it, but we feel it on our face.\n\nThe wind moves leaves, flags and kites. Sometimes the wind is gentle and sometimes it is very strong.",qs:[
-{q:"What is the wind?",o:["Moving air","Water","Snow"],a:0,w:"moving air"},
+{q:"What is the wind?",o:["Moving air","Moving water","Falling snow"],a:0,w:"moving air"},
 {q:"What does the wind move?",o:["Houses","Leaves, flags and kites","Cars"],a:1,w:"leaves, flags and kites"},
 {q:"What can the wind be like?",o:["Only red","Always sweet","Gentle or very strong"],a:2,w:"sometimes it is very strong"}]}},
 {id:"i15",emoji:"🦇",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},

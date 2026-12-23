@@ -81,15 +81,15 @@ en:{title:"The rooster",text:"In the morning the rooster crows: cock-a-doodle-do
 eu:{title:"Hamsterra",text:"Hamsterrak gauez esnatzen da. Gau osoan gurpil batean korrika egiten du. Haziak jaten ditu, eta masailetan gordetzen ditu. Egunez lo egiten du.",qs:[
 {q:"Noiz esnatzen da hamsterra?",o:["Goizean","Gauez","Eguerdian"],a:1,w:"Hamsterrak gauez esnatzen da."},
 {q:"Zer egiten du gurpilean?",o:["Lo","Jan","Korrika"],a:2,w:"Gurpil batean korrika egiten du."},
-{q:"Non gordetzen ditu haziak?",o:["Masailetan","Hankan","Belarrian"],a:0,w:"Masailetan gordetzen ditu."}]},
+{q:"Non gordetzen ditu haziak?",o:["Masailetan","Atzeko hanketan","Belarrietan"],a:0,w:"Masailetan gordetzen ditu."}]},
 es:{title:"El hámster",text:"El hámster se despierta de noche. Corre toda la noche en su rueda. Come semillas y las guarda en las mejillas. De día duerme.",qs:[
 {q:"¿Cuándo se despierta el hámster?",o:["Por la mañana","De noche","Al mediodía"],a:1,w:"El hámster se despierta de noche."},
 {q:"¿Qué hace en la rueda?",o:["Dormir","Comer","Correr"],a:2,w:"Corre toda la noche en su rueda."},
-{q:"¿Dónde guarda las semillas?",o:["En las mejillas","En las patas","En las orejas"],a:0,w:"Las guarda en las mejillas."}]},
+{q:"¿Dónde guarda las semillas?",o:["En las mejillas","En las patas traseras","En la rueda de casa"],a:0,w:"Las guarda en las mejillas."}]},
 en:{title:"The hamster",text:"The hamster wakes up at night. It runs all night on its wheel. It eats seeds and keeps them in its cheeks. In the day it sleeps.",qs:[
 {q:"When does the hamster wake up?",o:["In the morning","At night","At noon"],a:1,w:"The hamster wakes up at night."},
 {q:"What does it do on the wheel?",o:["Sleep","Eat","Run"],a:2,w:"It runs all night on its wheel."},
-{q:"Where does it keep the seeds?",o:["In its cheeks","On its paws","In its ears"],a:0,w:"It keeps them in its cheeks."}]}},
+{q:"Where does it keep the seeds?",o:["In its cheeks","On its back paws","In its big ears"],a:0,w:"It keeps them in its cheeks."}]}},
 {id:"n8",emoji:"🐕",tag:{"eu":"Animaliak","es":"Animales","en":"Animals"},
 eu:{title:"Nire txakurra zaintzen",text:"Ane bere txakurra zaintzen du. Goizean ura eta janaria ematen dizkio. Arratsaldean paseatzera ateratzen dira. Gero orrazten du. Txakurra oso pozik dago.",qs:[
 {q:"Zer ematen dio Anek goizean?",o:["Jostailuak","Ogia","Ura eta janaria"],a:2,w:"Goizean ura eta janaria ematen dizkio."},
@@ -202,11 +202,11 @@ eu:{title:"Izokina",text:"Izokina ibai txiki batean jaiotzen da. Gero itsasora j
 es:{title:"El salmón",text:"El salmón nace en un río pequeño. Luego va al mar y vive allí unos años. Cuando es mayor, vuelve al río donde nació. En el camino salta pequeñas cascadas.",qs:[
 {q:"¿Dónde nace el salmón?",o:["En el mar","En un lago grande","En un río pequeño"],a:2,w:"El salmón nace en un río pequeño."},
 {q:"¿Dónde vive unos años?",o:["En el río","En el mar","En un charco"],a:1,w:"Va al mar y vive allí unos años."},
-{q:"Cuando es mayor, ¿adónde vuelve?",o:["Al río donde nació","A otro pueblo","Al bosque"],a:0,w:"Vuelve al río donde nació."}]},
+{q:"Cuando es mayor, ¿adónde vuelve?",o:["Al río donde nació","A otro pueblo lejano","Al bosque de al lado"],a:0,w:"Vuelve al río donde nació."}]},
 en:{title:"The salmon",text:"The salmon is born in a small river. Then it goes to the sea and lives there for some years. When it is grown up, it goes back to the river where it was born. On the way it jumps up small waterfalls.",qs:[
 {q:"Where is the salmon born?",o:["In the sea","In a big lake","In a small river"],a:2,w:"The salmon is born in a small river."},
 {q:"Where does it live for some years?",o:["In the river","In the sea","In a puddle"],a:1,w:"It goes to the sea and lives there for some years."},
-{q:"When it is grown up, where does it go back to?",o:["The river where it was born","Another town","The forest"],a:0,w:"It goes back to the river where it was born."}]}},
+{q:"When it is grown up, where does it go back to?",o:["The river where it was born","Another small town far away","The forest next to the sea"],a:0,w:"It goes back to the river where it was born."}]}},
 {id:"n17",emoji:"🐟",tag:{"eu":"Animaliak","es":"Animales","en":"Animals"},
 eu:{title:"Arrainak taldean",text:"Sardina askok elkarrekin egiten dute igeri. Talde handi eta distiratsua osatzen dute. Arrain handi bat gerturatzen bada, guztiak batera biratzen dira. Horrela, zailagoa da sardinak harrapatzea.",qs:[
 {q:"Nola egiten dute igeri sardinek?",o:["Elkarrekin","Bakarrik","Lurrean"],a:0,w:"Sardina askok elkarrekin egiten dute igeri."},
@@ -341,11 +341,11 @@ en:{title:"Ane's garden",text:"Ane has a vegetable garden with her grandad. They
 eu:{title:"Sustraiak",text:"Sustraiak lur azpian daude. Lurreko ura edaten dute. Landarea ere eusten dute, erori ez dadin. Azenarioa jan dezakegun sustrai bat da.",qs:[
 {q:"Non daude sustraiak?",o:["Lur azpian","Hostoen artean","Hodeietan"],a:0,w:"Sustraiak lur azpian daude."},
 {q:"Zer edaten dute sustraiek?",o:["Esnea","Lurreko ura","Zukua"],a:1,w:"Lurreko ura edaten dute."},
-{q:"Zein da jan dezakegun sustrai bat?",o:["Tomatea","Letxuga","Azenarioa"],a:2,w:"Azenarioa jan dezakegun sustrai bat da."}]},
+{q:"Zein da jan dezakegun sustrai bat?",o:["Tomate gorria","Letxuga berdea","Azenarioa"],a:2,w:"Azenarioa jan dezakegun sustrai bat da."}]},
 es:{title:"Las raíces",text:"Las raíces están bajo tierra. Beben el agua del suelo. También sujetan la planta para que no se caiga. La zanahoria es una raíz que podemos comer.",qs:[
 {q:"¿Dónde están las raíces?",o:["Bajo tierra","Entre las hojas","En las nubes"],a:0,w:"Las raíces están bajo tierra."},
 {q:"¿Qué beben las raíces?",o:["Leche","El agua del suelo","Zumo"],a:1,w:"Beben el agua del suelo."},
-{q:"¿Cuál es una raíz que se come?",o:["El tomate","La lechuga","La zanahoria"],a:2,w:"La zanahoria es una raíz que podemos comer."}]},
+{q:"¿Cuál es una raíz que se come?",o:["El tomate rojo","La lechuga verde","La zanahoria"],a:2,w:"La zanahoria es una raíz que podemos comer."}]},
 en:{title:"Roots",text:"Roots are under the ground. They drink the water from the soil. They also hold the plant so it does not fall over. The carrot is a root that we can eat.",qs:[
 {q:"Where are the roots?",o:["Under the ground","Among the leaves","In the clouds"],a:0,w:"Roots are under the ground."},
 {q:"What do roots drink?",o:["Milk","The water from the soil","Juice"],a:1,w:"They drink the water from the soil."},
@@ -458,15 +458,15 @@ en:{title:"Walnuts",text:"Walnuts fall from the walnut tree in autumn. They have
 eu:{title:"Lau hostoko hirusta",text:"Hirustak hiru hosto ditu ia beti. Baina batzuetan lau hostokoa jaiotzen da. Arraroa da, eta zaila da aurkitzea. Mikelek bat bilatzen du belardian.",qs:[
 {q:"Zenbat hosto ditu hirustak ia beti?",o:["Hiru","Bost","Zazpi"],a:0,w:"Hirustak hiru hosto ditu ia beti."},
 {q:"Nolakoa da lau hostokoa?",o:["Oso handia","Beti urdina","Arraroa"],a:2,w:"Arraroa da, eta zaila da aurkitzea."},
-{q:"Non bilatzen du Mikelek?",o:["Itsasoan","Etxean","Belardian"],a:2,w:"Mikelek bat bilatzen du belardian."}]},
+{q:"Non bilatzen du Mikelek?",o:["Itsaso urdinean","Mikelen etxean","Belardian"],a:2,w:"Mikelek bat bilatzen du belardian."}]},
 es:{title:"El trébol de cuatro hojas",text:"El trébol casi siempre tiene tres hojas. Pero a veces nace uno con cuatro. Es raro, y es difícil encontrarlo. Mikel busca uno en el prado.",qs:[
 {q:"¿Cuántas hojas tiene el trébol casi siempre?",o:["Tres","Cinco","Siete"],a:0,w:"El trébol casi siempre tiene tres hojas."},
 {q:"¿Cómo es el de cuatro hojas?",o:["Muy grande","Siempre azul","Raro"],a:2,w:"Es raro, y es difícil encontrarlo."},
-{q:"¿Dónde busca Mikel?",o:["En el mar","En casa","En el prado"],a:2,w:"Mikel busca uno en el prado."}]},
+{q:"¿Dónde busca Mikel?",o:["En el mar azul","En casa de Mikel","En el prado"],a:2,w:"Mikel busca uno en el prado."}]},
 en:{title:"The four-leaf clover",text:"A clover almost always has three leaves. But sometimes one grows with four. It is rare, and hard to find. Mikel looks for one in the meadow.",qs:[
 {q:"How many leaves does a clover almost always have?",o:["Three","Five","Seven"],a:0,w:"A clover almost always has three leaves."},
 {q:"What is the four-leaf one like?",o:["Very big","Always blue","Rare"],a:2,w:"It is rare, and hard to find."},
-{q:"Where does Mikel look?",o:["In the sea","At home","In the meadow"],a:2,w:"Mikel looks for one in the meadow."}]}},
+{q:"Where does Mikel look?",o:["In the blue sea","At Mikel's house","In the meadow"],a:2,w:"Mikel looks for one in the meadow."}]}},
 {id:"n37",emoji:"🌿",tag:{"eu":"Landareak","es":"Plantas","en":"Plants"},
 eu:{title:"Belarra",text:"Belarrak belardia estaltzen du. Berdea eta biguna da. Mozten badugu, berriro hazten da. Behiek jaten dute, eta haurrak gainean etzaten dira.",qs:[
 {q:"Zer kolore du belarrak?",o:["Gorria","Berdea","Zuria"],a:1,w:"Berdea eta biguna da."},
@@ -561,11 +561,11 @@ en:{title:"Frost",text:"In the morning the grass is white. It is not snow, it is
 {id:"n44",emoji:"🌨️",tag:{"eu":"Eguraldia","es":"El tiempo","en":"Weather"},
 eu:{title:"Txingorra",text:"Batzuetan izotz pusketa txikiak erortzen dira euriarekin. Txingorra esaten zaie. Teilatuan hots handia egiten dute: tak, tak, tak. Mikelek eskuan hartzen ditu, eta urtu egiten dira.",qs:[
 {q:"Zer erortzen da euriarekin?",o:["Izotz pusketa txikiak","Hostoak","Hondarra"],a:0,w:"Izotz pusketa txikiak erortzen dira euriarekin."},
-{q:"Non egiten dute hots handia?",o:["Lurrean","Teilatuan","Ibaian"],a:1,w:"Teilatuan hots handia egiten dute."},
+{q:"Non egiten dute hots handia?",o:["Lur gogorrean","Teilatuan","Ibai handian"],a:1,w:"Teilatuan hots handia egiten dute."},
 {q:"Zer gertatzen da Mikelen eskuan?",o:["Hozten dira soilik","Hazten dira","Urtu egiten dira"],a:2,w:"Mikelek eskuan hartzen ditu, eta urtu egiten dira."}]},
 es:{title:"El granizo",text:"A veces caen trocitos de hielo con la lluvia. Se llaman granizo. Hacen mucho ruido en el tejado: tac, tac, tac. Mikel los coge con la mano y se derriten.",qs:[
 {q:"¿Qué cae con la lluvia?",o:["Trocitos de hielo","Hojas","Arena"],a:0,w:"A veces caen trocitos de hielo con la lluvia."},
-{q:"¿Dónde hacen mucho ruido?",o:["En el suelo","En el tejado","En el río"],a:1,w:"Hacen mucho ruido en el tejado."},
+{q:"¿Dónde hacen mucho ruido?",o:["En el suelo duro","En el tejado","En el río grande"],a:1,w:"Hacen mucho ruido en el tejado."},
 {q:"¿Qué pasa en la mano de Mikel?",o:["Solo se enfrían","Crecen","Se derriten"],a:2,w:"Mikel los coge con la mano y se derriten."}]},
 en:{title:"Hail",text:"Sometimes little pieces of ice fall with the rain. It is called hail. It makes a lot of noise on the roof: tap, tap, tap. Mikel catches some in his hand and they melt.",qs:[
 {q:"What falls with the rain?",o:["Little pieces of ice","Leaves","Sand"],a:0,w:"Sometimes little pieces of ice fall with the rain."},
@@ -665,15 +665,15 @@ en:{title:"Lentils",text:"Lentils are small, flat seeds. They have to be boiled 
 {id:"n52",emoji:"🥪",tag:{"eu":"Janaria","es":"Comida","en":"Food"},
 eu:{title:"Ogitartekoa",text:"Leirek ogitartekoa egiten du. Ogia erditik mozten du. Gazta xerra bat eta tomate pixka bat jartzen ditu. Ogia ixten du, eta jateko prest!",qs:[
 {q:"Zer egiten du Leirek?",o:["Ogitartekoa","Tarta","Zopa"],a:0,w:"Leirek ogitartekoa egiten du."},
-{q:"Zer jartzen du barruan?",o:["Arraina","Esnea","Gazta eta tomatea"],a:2,w:"Gazta xerra bat eta tomate pixka bat jartzen ditu."},
+{q:"Zer jartzen du barruan?",o:["Arraina eta arroza","Esnea eta galletak","Gazta eta tomatea"],a:2,w:"Gazta xerra bat eta tomate pixka bat jartzen ditu."},
 {q:"Zer egiten du ogiarekin hasieran?",o:["Janzten du","Erditik mozten du","Botatzen du"],a:1,w:"Ogia erditik mozten du."}]},
 es:{title:"Un bocadillo",text:"Leire hace un bocadillo. Corta el pan por la mitad. Pone una loncha de queso y un poco de tomate. Cierra el pan y ¡a comer!",qs:[
 {q:"¿Qué hace Leire?",o:["Un bocadillo","Una tarta","Una sopa"],a:0,w:"Leire hace un bocadillo."},
-{q:"¿Qué pone dentro?",o:["Pescado","Leche","Queso y tomate"],a:2,w:"Pone una loncha de queso y un poco de tomate."},
+{q:"¿Qué pone dentro?",o:["Pescado y arroz","Leche y galletas","Queso y tomate"],a:2,w:"Pone una loncha de queso y un poco de tomate."},
 {q:"¿Qué hace primero con el pan?",o:["Lo tira","Lo corta por la mitad","Lo pinta"],a:1,w:"Corta el pan por la mitad."}]},
 en:{title:"A sandwich",text:"Leire makes a sandwich. She cuts the bread in half. She puts in a slice of cheese and a little tomato. She closes the bread and it is time to eat!",qs:[
 {q:"What does Leire make?",o:["A sandwich","A cake","A soup"],a:0,w:"Leire makes a sandwich."},
-{q:"What does she put inside?",o:["Fish","Milk","Cheese and tomato"],a:2,w:"She puts in a slice of cheese and a little tomato."},
+{q:"What does she put inside?",o:["Fish and potatoes","Milk and some biscuits","Cheese and tomato"],a:2,w:"She puts in a slice of cheese and a little tomato."},
 {q:"What does she do first with the bread?",o:["Throws it away","Cuts it in half","Paints it"],a:1,w:"She cuts the bread in half."}]}},
 {id:"n53",emoji:"🥗",tag:{"eu":"Janaria","es":"Comida","en":"Food"},
 eu:{title:"Koloretako entsalada",text:"Entsaladarako, Unaik letxuga berdea, tomate gorria eta azenario laranja erabiltzen ditu. Dena puska txikitan mozten du. Olio pixka bat eta gatza botatzen ditu. Entsaladak kolore asko ditu.",qs:[
@@ -756,15 +756,15 @@ en:{title:"Jon has a snack",text:"At five o'clock, Jon has his snack. He eats a 
 {id:"n59",emoji:"🥣",tag:{"eu":"Janaria","es":"Comida","en":"Food"},
 eu:{title:"Norak gosaltzen du",text:"Norak sukaldean gosaltzen du. Esne baso bat eta ogi txigortu bat hartzen ditu olioarekin. Platano bat ere jaten du. Gosariarekin, goiz osorako indarra du.",qs:[
 {q:"Non gosaltzen du Norak?",o:["Parkean","Gelan","Sukaldean"],a:2,w:"Norak sukaldean gosaltzen du."},
-{q:"Zer hartzen du esnearekin?",o:["Zopa","Ogi txigortu bat olioarekin","Arroza"],a:1,w:"Esne baso bat eta ogi txigortu bat hartzen ditu olioarekin."},
+{q:"Zer hartzen du esnearekin?",o:["Zopa bero bat arrozarekin","Ogi txigortu bat olioarekin","Arroza tomate eta arrautzarekin"],a:1,w:"Esne baso bat eta ogi txigortu bat hartzen ditu olioarekin."},
 {q:"Zer ematen dio gosariak?",o:["Goiz osorako indarra","Logura","Hotza"],a:0,w:"Gosariarekin, goiz osorako indarra du."}]},
 es:{title:"El desayuno de Nora",text:"Nora desayuna en la cocina. Toma un vaso de leche y una tostada con aceite. También come un plátano. Con el desayuno tiene fuerza para toda la mañana.",qs:[
 {q:"¿Dónde desayuna Nora?",o:["En el parque","En su cuarto","En la cocina"],a:2,w:"Nora desayuna en la cocina."},
-{q:"¿Qué toma con la leche?",o:["Sopa","Una tostada con aceite","Arroz"],a:1,w:"Toma un vaso de leche y una tostada con aceite."},
+{q:"¿Qué toma con la leche?",o:["Sopa caliente de pollo","Una tostada con aceite","Arroz con tomate y huevo"],a:1,w:"Toma un vaso de leche y una tostada con aceite."},
 {q:"¿Qué le da el desayuno?",o:["Fuerza para toda la mañana","Sueño","Frío"],a:0,w:"Con el desayuno tiene fuerza para toda la mañana."}]},
 en:{title:"Nora's breakfast",text:"Nora has breakfast in the kitchen. She has a glass of milk and a piece of toast with oil. She also eats a banana. With breakfast she has energy for the whole morning.",qs:[
 {q:"Where does Nora have breakfast?",o:["In the park","In her room","In the kitchen"],a:2,w:"Nora has breakfast in the kitchen."},
-{q:"What does she have with the milk?",o:["Soup","Toast with oil","Rice"],a:1,w:"She has a glass of milk and a piece of toast with oil."},
+{q:"What does she have with the milk?",o:["Hot chicken soup","Toast with oil","Rice with tomato"],a:1,w:"She has a glass of milk and a piece of toast with oil."},
 {q:"What does breakfast give her?",o:["Energy for the whole morning","Sleepiness","Cold"],a:0,w:"With breakfast she has energy for the whole morning."}]}},
 {id:"n60",emoji:"🍅",tag:{"eu":"Janaria","es":"Comida","en":"Food"},
 eu:{title:"Ogi txigortua tomatearekin",text:"Tomate heldu bat erditik mozten da. Ogi xerra baten gainean igurzten da. Olio pixka bat eta gatz pixka bat botatzen dira. Erraza da eta oso goxoa dago.",qs:[
@@ -847,15 +847,15 @@ en:{title:"The knees",text:"The knees are in the middle of the leg. They bend so
 {id:"n66",emoji:"👄",tag:{"eu":"Gorputza","es":"El cuerpo","en":"Body"},
 eu:{title:"Ahoa",text:"Ahoan mihia eta hortzak ditugu. Haiekin janaria mastekatzen dugu. Ahoarekin hitz egiten dugu, abesten dugu eta barre egiten dugu. Ahoa oso erabilgarria da!",qs:[
 {q:"Zer ditugu ahoan?",o:["Begiak","Mihia eta hortzak","Hatzak"],a:1,w:"Ahoan mihia eta hortzak ditugu."},
-{q:"Zer egiten dugu hortzekin?",o:["Hitz egin","Entzun","Janaria mastekatu"],a:2,w:"Haiekin janaria mastekatzen dugu."},
+{q:"Zer egiten dugu hortzekin?",o:["Lagunekin hitz egin","Musika ozen entzun","Janaria mastekatu"],a:2,w:"Haiekin janaria mastekatzen dugu."},
 {q:"Zer egiten dugu ahoarekin?",o:["Hitz egin, abestu eta barre egin","Ikusi","Usaindu"],a:0,w:"Ahoarekin hitz egiten dugu, abesten dugu eta barre egiten dugu."}]},
 es:{title:"La boca",text:"En la boca tenemos la lengua y los dientes. Con ellos masticamos la comida. Con la boca hablamos, cantamos y nos reímos. ¡La boca es muy útil!",qs:[
 {q:"¿Qué tenemos en la boca?",o:["Ojos","La lengua y los dientes","Dedos"],a:1,w:"En la boca tenemos la lengua y los dientes."},
-{q:"¿Qué hacemos con los dientes?",o:["Hablar","Oír","Masticar la comida"],a:2,w:"Con ellos masticamos la comida."},
+{q:"¿Qué hacemos con los dientes?",o:["Hablar con los amigos","Oír música y ruidos","Masticar la comida"],a:2,w:"Con ellos masticamos la comida."},
 {q:"¿Qué hacemos con la boca?",o:["Hablar, cantar y reír","Ver","Oler"],a:0,w:"Con la boca hablamos, cantamos y nos reímos."}]},
 en:{title:"The mouth",text:"In the mouth we have the tongue and the teeth. With them we chew our food. With our mouth we talk, sing and laugh. The mouth is very useful!",qs:[
 {q:"What do we have in the mouth?",o:["Eyes","The tongue and the teeth","Fingers"],a:1,w:"In the mouth we have the tongue and the teeth."},
-{q:"What do we do with the teeth?",o:["Talk","Hear","Chew food"],a:2,w:"With them we chew our food."},
+{q:"What do we do with the teeth?",o:["Talk loudly","Hear music","Chew food"],a:2,w:"With them we chew our food."},
 {q:"What do we do with our mouth?",o:["Talk, sing and laugh","See","Smell"],a:0,w:"With our mouth we talk, sing and laugh."}]}},
 {id:"n67",emoji:"✋",tag:{"eu":"Gorputza","es":"El cuerpo","en":"Body"},
 eu:{title:"Hatzak",text:"Esku bakoitzean bost hatz ditugu. Lodiena erpurua da. Hatzekin arkatza, sardexka eta jostailuak hartzen ditugu. Hatz bakoitzak bere izena du.",qs:[

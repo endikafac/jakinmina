@@ -79,15 +79,15 @@ en:{title:"The gardener",text:"The gardener looks after the plants in the park. 
 {q:"What does he cut with the machine?",o:["The grass","The flowers","The trees"],a:0,w:"cuts the grass"}]}},
 {id:"k7",emoji:"🚁",tag:{eu:"Garraioa",es:"Transporte",en:"Transport"},
 eu:{title:"Helikopteroa",text:"Helikopteroa hegan egiten duen ibilgailua da. Goian helize handiak ditu, oso azkar biratzen direnak. Zuzen igo eta jaitsi daiteke, eta airean geldi gelditu. Horregatik leku txikietan lurreratu daiteke, teilatu batean edo mendiaren gailurrean adibidez. Mendian eta itsasoan jendea salbatzen laguntzen du.",qs:[
-{q:"Zer du goian?",o:["Helize handiak","Hegal txikiak","Tximinia bat"],a:0,w:"helize handiak"},
+{q:"Zer du goian?",o:["Helize handiak","Hegal txiki batzuk","Tximinia handi bat"],a:0,w:"helize handiak"},
 {q:"Zer egin dezake airean?",o:["Gauez bakarrik hegan egin","Geldi gelditu","Elurra egin"],a:1,w:"airean geldi gelditu"},
 {q:"Nori laguntzen dio?",o:["Arrainei","Zuhaitzei","Mendian eta itsasoan dagoen jendeari"],a:2,w:"Mendian eta itsasoan jendea salbatzen"}]},
 es:{title:"El helicóptero",text:"El helicóptero es un vehículo que vuela. Arriba tiene unas hélices grandes que giran muy deprisa. Puede subir y bajar en línea recta y quedarse quieto en el aire. Por eso puede aterrizar en lugares pequeños, como una azotea o la cima de un monte. Ayuda a salvar a personas en la montaña y en el mar.",qs:[
-{q:"¿Qué tiene arriba?",o:["Unas hélices grandes","Unas alas pequeñas","Una chimenea"],a:0,w:"unas hélices grandes"},
+{q:"¿Qué tiene arriba?",o:["Unas hélices grandes","Unas alas muy pequeñas","Una chimenea grande"],a:0,w:"unas hélices grandes"},
 {q:"¿Qué puede hacer en el aire?",o:["Volar solo de noche","Quedarse quieto","Hacer nieve"],a:1,w:"quedarse quieto en el aire"},
 {q:"¿A quién ayuda?",o:["A los peces","A los árboles","A personas en la montaña y en el mar"],a:2,w:"salvar a personas en la montaña y en el mar"}]},
 en:{title:"The helicopter",text:"The helicopter is a vehicle that flies. On top it has big propellers that spin very fast. It can go up and down in a straight line and stay still in the air. This is why it can land in small places, like a rooftop or the top of a mountain. It helps to save people in the mountains and at sea.",qs:[
-{q:"What does it have on top?",o:["Big propellers","Small wings","A chimney"],a:0,w:"big propellers"},
+{q:"What does it have on top?",o:["Big propellers","Two small wings","A tall chimney"],a:0,w:"big propellers"},
 {q:"What can it do in the air?",o:["Fly only at night","Stay still","Make snow"],a:1,w:"stay still in the air"},
 {q:"Who does it help?",o:["Fish","Trees","People in the mountains and at sea"],a:2,w:"save people in the mountains and at sea"}]}},
 {id:"k8",emoji:"🦌",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
@@ -159,15 +159,15 @@ en:{title:"The bridge",text:"A bridge is used to cross a river or a road. Some b
 eu:{title:"Lainoa",text:"Batzuetan, goizean, kalera ateratzen gara eta ia ez dugu ezer ikusten. Lainoa dago. Lainoa lurretik oso gertu dagoen hodeia da. Hotza eta hezea da. Autoek argiak pizten dituzte ikus ditzaten. Eguzkia irtetean eta airea berotzean, lainoa apurka-apurka joaten da.",qs:[
 {q:"Zer da lainoa?",o:["Lurretik oso gertu dagoen hodeia","Euri mota bat","Haize hotza"],a:0,w:"lurretik oso gertu dagoen hodeia"},
 {q:"Zer egiten dute autoek?",o:["Gelditu egiten dira","Argiak pizten dituzte","Hotsa egiten dute"],a:1,w:"argiak pizten dituzte"},
-{q:"Zer gertatzen da eguzkia irtetean?",o:["Lainoa handitzen da","Elurra hasten du","Lainoa apurka-apurka joaten da"],a:2,w:"lainoa apurka-apurka joaten da"}]},
+{q:"Zer gertatzen da eguzkia irtetean?",o:["Lainoa gero eta handiagoa egiten da","Elur asko egiten hasten da","Lainoa apurka-apurka joaten da"],a:2,w:"lainoa apurka-apurka joaten da"}]},
 es:{title:"La niebla",text:"A veces, por la mañana, salimos a la calle y casi no vemos nada. Hay niebla. La niebla es una nube que está muy cerca del suelo. Es fría y húmeda. Los coches encienden las luces para que los vean. Cuando sale el sol y calienta el aire, la niebla se va poco a poco.",qs:[
 {q:"¿Qué es la niebla?",o:["Una nube muy cerca del suelo","Un tipo de lluvia","Un viento frío"],a:0,w:"una nube que está muy cerca del suelo"},
 {q:"¿Qué hacen los coches?",o:["Se paran","Encienden las luces","Hacen ruido"],a:1,w:"encienden las luces"},
-{q:"¿Qué pasa cuando sale el sol?",o:["La niebla crece","Empieza a nevar","La niebla se va poco a poco"],a:2,w:"la niebla se va poco a poco"}]},
+{q:"¿Qué pasa cuando sale el sol?",o:["La niebla se hace más grande","Empieza a caer mucha nieve","La niebla se va poco a poco"],a:2,w:"la niebla se va poco a poco"}]},
 en:{title:"Fog",text:"Sometimes, in the morning, we go out into the street and can hardly see anything. There is fog. Fog is a cloud that is very close to the ground. It is cold and damp. Cars turn on their lights so that people can see them. When the sun comes up and warms the air, the fog goes away little by little.",qs:[
 {q:"What is fog?",o:["A cloud very close to the ground","A type of rain","A cold wind"],a:0,w:"a cloud that is very close to the ground"},
 {q:"What do cars do?",o:["They stop","They turn on their lights","They make noise"],a:1,w:"turn on their lights"},
-{q:"What happens when the sun comes up?",o:["The fog grows","It starts to snow","The fog goes away little by little"],a:2,w:"the fog goes away little by little"}]}},
+{q:"What happens when the sun comes up?",o:["The fog grows thicker every minute","It starts to snow a lot","The fog goes away little by little"],a:2,w:"the fog goes away little by little"}]}},
 {id:"k14",emoji:"🦢",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
 eu:{title:"Zisnea",text:"Zisnea hegazti zuri eta oso dotorea da. Lepo luzea eta kurbatua du. Aintziretan eta ibaietan bizi da, eta hankekin egiten du igeri, behatzen artean azal bat dutelako. Kumeak grisak dira. Hazten direnean, lumak zuri bihurtzen zaizkie.",qs:[
 {q:"Nolakoa da bere lepoa?",o:["Laburra eta zuzena","Oso lodia","Luzea eta kurbatua"],a:2,w:"Lepo luzea eta kurbatua du"},

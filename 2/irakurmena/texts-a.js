@@ -3,15 +3,15 @@ window.TEXTS=(window.TEXTS||[]).concat([
 eu:{title:"Eguzkilorea",text:"Gure aitonaren baserriko atean lore lehor bat dago. Eguzkilorea da. Txiki-txikia da eta eguzkiaren itxura du.\n\nEuskal Herrian, lore hori atean jartzeko ohitura zaharra dago. Jendeak uste zuen etxea babesten zuela. Mendian aurkitzen da eta nik ere ikusi dut batzuetan.",qs:[
 {q:"Non dago lore lehorra?",o:["Mahaian","Atean","Leihoan"],a:1,w:"Aitonaren baserriko atean dago."},
 {q:"Zein itxura du eguzkilorea?",o:["Eguzkiarena","Euriarena","Hodeiarena"],a:0,w:"Eguzkiaren itxura du."},
-{q:"Zer uste zuen jendeak?",o:["Jan zitekeela","Zaratak egiten zituela","Etxea babesten zuela"],a:2,w:"Jendeak uste zuen etxea babesten zuela."}]},
+{q:"Zer uste zuen jendeak?",o:["Euria ekartzen zuela","Etxea garbitzen zuela","Etxea babesten zuela"],a:2,w:"Jendeak uste zuen etxea babesten zuela."}]},
 es:{title:"La flor de la puerta",text:"En la puerta del caserío de mi abuelo hay una flor seca. Es el eguzkilore. Es muy pequeña y parece un sol.\n\nEn Euskal Herria hay una costumbre antigua de poner esta flor en la puerta. La gente creía que protegía la casa. Se encuentra en el monte y yo también la he visto alguna vez.",qs:[
 {q:"¿Dónde está la flor seca?",o:["En la mesa","En la puerta","En la ventana"],a:1,w:"Está en la puerta del caserío del abuelo."},
 {q:"¿Cómo es el eguzkilore?",o:["Parece un sol","Parece lluvia","Parece una nube"],a:0,w:"Parece un sol."},
-{q:"¿Qué creía la gente?",o:["Que se podía comer","Que hacía ruido","Que protegía la casa"],a:2,w:"La gente creía que protegía la casa."}]},
+{q:"¿Qué creía la gente?",o:["Que traía la lluvia","Que limpiaba la casa","Que protegía la casa"],a:2,w:"La gente creía que protegía la casa."}]},
 en:{title:"The flower on the door",text:"On the door of my grandfather's farmhouse there is a dry flower. It is called eguzkilore. It is very small and looks like a sun.\n\nIn the Basque Country there is an old custom of putting this flower on the door. People believed it protected the house. It grows in the mountains and I have seen it a few times.",qs:[
 {q:"Where is the dry flower?",o:["On the table","On the door","On the window"],a:1,w:"It is on the door of the farmhouse."},
 {q:"What does the eguzkilore look like?",o:["A sun","The rain","A cloud"],a:0,w:"It looks like a sun."},
-{q:"What did people believe?",o:["It could be eaten","It made noise","It protected the house"],a:2,w:"People believed it protected the house."}]}},
+{q:"What did people believe?",o:["It brought rain to the house","It cleaned the whole house","It protected the house"],a:2,w:"People believed it protected the house."}]}},
 
 {id:"a2",emoji:"🌰",tag:{eu:"Udazkena",es:"Otoño",en:"Autumn"},
 eu:{title:"Gaztainak",text:"Udazkenean gaztainak erortzen dira zuhaitzetik. Azala arantzaz beteta dago eta hatzak ziztatzen ditu. Barruan gaztaina marroiak daude.\n\nAitonak gaztainak su gainean erretzen ditu. Gero guztiok batera jaten ditugu, beroak daudela. Oso goxoak dira. Neguan gaztainak jatea asko gustatzen zait.",qs:[
@@ -45,15 +45,15 @@ en:{title:"The warm talo",text:"Talo is made with maize. Grandma mixes flour, wa
 eu:{title:"Tolosako babarrunak",text:"Tolosan babarrun beltzak egiten dira. Oso ilunak dira, ia beltzak. Babarrunak mantso-mantso egosten dira lapikoan, ordu askotan.\n\nHoriekin batera berza eta lukainka jaten dira. Negu hotzean oso plater ona da. Amonak esaten du babarrunak onak direla, eta pazientzia behar dela prestatzeko.",qs:[
 {q:"Zein kolore dute Tolosako babarrunek?",o:["Zuriak","Ia beltzak","Gorriak"],a:1,w:"Oso ilunak dira, ia beltzak."},
 {q:"Nola egosten dira?",o:["Azkar","Mantso-mantso","Gordinik"],a:1,w:"Mantso-mantso egosten dira."},
-{q:"Noiz da plater ona?",o:["Udan","Udaberrian","Negu hotzean"],a:2,w:"Negu hotzean oso plater ona da."}]},
+{q:"Noiz da plater ona?",o:["Uda beroko egunean","Udaberri epelean","Negu hotzean"],a:2,w:"Negu hotzean oso plater ona da."}]},
 es:{title:"Las alubias de Tolosa",text:"En Tolosa se hacen alubias negras. Son muy oscuras, casi negras. Las alubias se cuecen muy despacio en la olla, durante muchas horas.\n\nCon ellas se comen berza y chorizo. En el invierno frío es un plato muy bueno. La abuela dice que las alubias están ricas y que hace falta paciencia para prepararlas.",qs:[
 {q:"¿De qué color son las alubias de Tolosa?",o:["Blancas","Casi negras","Rojas"],a:1,w:"Son muy oscuras, casi negras."},
 {q:"¿Cómo se cuecen?",o:["Rápido","Muy despacio","Crudas"],a:1,w:"Se cuecen muy despacio."},
-{q:"¿Cuándo es un plato muy bueno?",o:["En verano","En primavera","En el invierno frío"],a:2,w:"En el invierno frío es un plato muy bueno."}]},
+{q:"¿Cuándo es un plato muy bueno?",o:["En el verano caluroso","En la primavera cálida","En el invierno frío"],a:2,w:"En el invierno frío es un plato muy bueno."}]},
 en:{title:"The beans of Tolosa",text:"In Tolosa they grow black beans. They are very dark, almost black. The beans are cooked very slowly in a pot, for many hours.\n\nPeople eat them with cabbage and sausage. On a cold winter day it is a very good dish. Grandma says the beans are tasty and that you need patience to cook them.",qs:[
 {q:"What colour are the beans of Tolosa?",o:["White","Almost black","Red"],a:1,w:"They are very dark, almost black."},
 {q:"How are they cooked?",o:["Quickly","Very slowly","Raw"],a:1,w:"They are cooked very slowly."},
-{q:"When is it a very good dish?",o:["In summer","In spring","On a cold winter day"],a:2,w:"It is a very good dish on a cold winter day."}]}},
+{q:"When is it a very good dish?",o:["On a hot summer day","On a warm spring day","On a cold winter day"],a:2,w:"It is a very good dish on a cold winter day."}]}},
 
 {id:"a5",emoji:"🐟",tag:{eu:"Janaria",es:"Comida",en:"Food"},
 eu:{title:"Marmitakoa",text:"Marmitakoa tonuarekin eta patatekin egiten den zopa lodia da. Itsasoan ibiltzen ziren arrantzaleek prestatzen zuten ontzian.\n\nIzena marmitatik dator. Marmita lapiko handi bat da. Arrantzaleek tonua arrantzatzen zuten eta patatak eramaten zituzten. Gaur egun, familia askok etxean prestatzen dute.",qs:[
@@ -87,15 +87,15 @@ en:{title:"The swallow and its nest",text:"In spring the swallows come back. The
 eu:{title:"Sai arrea",text:"Sai arrea hegazti handia da. Bere hegoak oso zabalak dira eta zeruan luze-luze hegaz egiten du, hegoak mugitu gabe. Gure mendietako haitzetan bizi da.\n\nSai arreak ez ditu animalia biziak ehizatzen. Hildako animaliak jaten ditu. Horrela, mendia garbi mantentzen laguntzen du. Oso erabilgarria da.",qs:[
 {q:"Nolakoak dira bere hegoak?",o:["Oso zabalak","Txiki-txikiak","Laburrak"],a:0,w:"Bere hegoak oso zabalak dira."},
 {q:"Non bizi da?",o:["Itsasoan","Mendietako haitzetan","Etxe barruan"],a:1,w:"Mendietako haitzetan bizi da."},
-{q:"Zer jaten du?",o:["Fruituak","Arrainak","Hildako animaliak"],a:2,w:"Hildako animaliak jaten ditu."}]},
+{q:"Zer jaten du?",o:["Fruitu gozoak eta ogia","Arrain freskoak ibaian","Hildako animaliak"],a:2,w:"Hildako animaliak jaten ditu."}]},
 es:{title:"El buitre leonado",text:"El buitre leonado es un ave grande. Tiene las alas muy anchas y vuela mucho tiempo en el cielo sin mover las alas. Vive en las rocas de nuestras montañas.\n\nEl buitre no caza animales vivos. Come animales muertos. Así ayuda a mantener limpio el monte. Es muy útil.",qs:[
 {q:"¿Cómo son sus alas?",o:["Muy anchas","Muy pequeñas","Cortas"],a:0,w:"Sus alas son muy anchas."},
 {q:"¿Dónde vive?",o:["En el mar","En las rocas de la montaña","Dentro de las casas"],a:1,w:"Vive en las rocas de nuestras montañas."},
-{q:"¿Qué come?",o:["Frutas","Peces","Animales muertos"],a:2,w:"Come animales muertos."}]},
+{q:"¿Qué come?",o:["Frutas y pan duro","Peces frescos del río","Animales muertos"],a:2,w:"Come animales muertos."}]},
 en:{title:"The griffon vulture",text:"The griffon vulture is a big bird. It has very wide wings and it glides in the sky for a long time without flapping them. It lives on the rocks of our mountains.\n\nThe vulture does not hunt live animals. It eats dead animals. In this way it helps to keep the mountain clean. It is very useful.",qs:[
 {q:"What are its wings like?",o:["Very wide","Very small","Short"],a:0,w:"Its wings are very wide."},
 {q:"Where does it live?",o:["In the sea","On the rocks of the mountains","Inside houses"],a:1,w:"It lives on the rocks of our mountains."},
-{q:"What does it eat?",o:["Fruit","Fish","Dead animals"],a:2,w:"It eats dead animals."}]}},
+{q:"What does it eat?",o:["Fruit and bread","Fresh river fish","Dead animals"],a:2,w:"It eats dead animals."}]}},
 
 {id:"a8",emoji:"🦢",tag:{eu:"Hegaztiak",es:"Aves",en:"Birds"},
 eu:{title:"Zikoina elizaren dorrean",text:"Zikoina hegazti handia da. Gorputza zuria du, hegoen puntak beltzak, eta mokoa eta hankak gorriak. Zango luzeak ditu eta uretan arrainak eta igelak bilatzen ditu.\n\nZikoinek habia handiak egiten dituzte makilekin. Askotan elizen dorreetan jartzen dituzte. Habian txitoak jaiotzen dira eta guraso biek zaintzen dituzte.",qs:[
@@ -142,15 +142,15 @@ en:{title:"A river's journey",text:"A river is born from a small spring, in the 
 {id:"a11",emoji:"🌳",tag:{eu:"Natura",es:"Naturaleza",en:"Nature"},
 eu:{title:"Pagadia udazkenean",text:"Pagadia pago askoz betetako basoa da. Pagoak zuhaitz altuak dira, azala leuna eta grisa dute. Irati Europako pago eta izei baso handienetako bat da.\n\nUdazkenean hostoak laranja eta marroi bihurtzen dira. Gero, erori egiten dira eta lurra estaltzen dute. Paseatzean, hosto lehorrak zapaltzen ditut eta kris-kras egiten dute.",qs:[
 {q:"Zer dira pagoak?",o:["Lore txikiak","Animaliak","Zuhaitz altuak"],a:2,w:"Pagoak zuhaitz altuak dira."},
-{q:"Zer koloretan bihurtzen dira hostoak?",o:["Laranja eta marroi","Urdin eta more","Zuri eta beltz"],a:0,w:"Hostoak laranja eta marroi bihurtzen dira."},
+{q:"Zer koloretan bihurtzen dira hostoak?",o:["Laranja eta marroi","Urdin argi eta more","Zuri garbi eta beltz"],a:0,w:"Hostoak laranja eta marroi bihurtzen dira."},
 {q:"Zer entzuten da hostoak zapaltzean?",o:["Mi-au","Kris-kras","Ton-ton"],a:1,w:"Kris-kras entzuten da."}]},
 es:{title:"El hayedo en otoño",text:"Un hayedo es un bosque lleno de hayas. Las hayas son árboles altos, con la corteza lisa y gris. Irati es uno de los mayores bosques de hayas y abetos de Europa.\n\nEn otoño las hojas se vuelven naranjas y marrones. Luego caen y cubren el suelo. Al pasear, piso las hojas secas y hacen crac, crac.",qs:[
 {q:"¿Qué son las hayas?",o:["Flores pequeñas","Animales","Árboles altos"],a:2,w:"Las hayas son árboles altos."},
-{q:"¿De qué colores se vuelven las hojas?",o:["Naranjas y marrones","Azules y moradas","Blancas y negras"],a:0,w:"Las hojas se vuelven naranjas y marrones."},
+{q:"¿De qué colores se vuelven las hojas?",o:["Naranjas y marrones","Azules y moradas claras","Blancas y muy negras"],a:0,w:"Las hojas se vuelven naranjas y marrones."},
 {q:"¿Qué ruido hacen las hojas al pisarlas?",o:["Miau","Crac, crac","Pum, pum"],a:1,w:"Hacen crac, crac."}]},
 en:{title:"The beech forest in autumn",text:"A beech forest is a forest full of beech trees. Beeches are tall trees with smooth, grey bark. Irati is one of the biggest beech and fir forests in Europe.\n\nIn autumn the leaves turn orange and brown. Then they fall and cover the ground. When I walk, I step on the dry leaves and they go crunch, crunch.",qs:[
 {q:"What are beeches?",o:["Small flowers","Animals","Tall trees"],a:2,w:"Beeches are tall trees."},
-{q:"What colours do the leaves turn?",o:["Orange and brown","Blue and purple","White and black"],a:0,w:"The leaves turn orange and brown."},
+{q:"What colours do the leaves turn?",o:["Orange and brown","Blue and light purple","White and very black"],a:0,w:"The leaves turn orange and brown."},
 {q:"What sound do the leaves make?",o:["Miaow","Crunch, crunch","Boom, boom"],a:1,w:"They go crunch, crunch."}]}},
 
 {id:"a12",emoji:"🪨",tag:{eu:"Natura",es:"Naturaleza",en:"Nature"},
@@ -170,15 +170,15 @@ en:{title:"The cliffs of Zumaia",text:"Next to the beach of Zumaia there are big
 {id:"a13",emoji:"🧂",tag:{eu:"Historia",es:"Historia",en:"History"},
 eu:{title:"Gatz-haran zaharra",text:"Arabako Gatzagan, haran batean, ur oso gazia ateratzen da iturri batetik. Jendeak duela mende asko gatza egiten zuen hor. Gaur egun ere, gatza egiten da.\n\nUra zurezko terrazetan jartzen da. Eguzkiak eta haizeak ura lehortzen dute, eta gatza geratzen da. Gatza janaria zaporetsua egiteko erabiltzen da eta baita janaria gordetzeko ere.",qs:[
 {q:"Zer ateratzen da iturritik?",o:["Ur oso gazia","Ur beroa","Esnea"],a:0,w:"Ur oso gazia ateratzen da."},
-{q:"Zerk lehortzen du ura?",o:["Hotzak","Eguzkiak eta haizeak","Euriak"],a:1,w:"Eguzkiak eta haizeak lehortzen dute."},
+{q:"Zerk lehortzen du ura?",o:["Hotz handiak eta elurrak","Eguzkiak eta haizeak","Euri handiak eta lainoak"],a:1,w:"Eguzkiak eta haizeak lehortzen dute."},
 {q:"Zertarako erabiltzen da gatza?",o:["Jolasteko","Margotzeko","Janaria zaporetsua egiteko"],a:2,w:"Janaria zaporetsua egiteko erabiltzen da."}]},
 es:{title:"El viejo valle de la sal",text:"En Salinas de Añana, en Álava, sale agua muy salada de una fuente. Hace muchos siglos la gente ya hacía sal allí. Hoy en día también se hace.\n\nEl agua se echa en terrazas de madera. El sol y el viento secan el agua y queda la sal. La sal sirve para dar sabor a la comida y también para conservarla.",qs:[
 {q:"¿Qué sale de la fuente?",o:["Agua muy salada","Agua caliente","Leche"],a:0,w:"Sale agua muy salada."},
-{q:"¿Qué seca el agua?",o:["El frío","El sol y el viento","La lluvia"],a:1,w:"El sol y el viento la secan."},
+{q:"¿Qué seca el agua?",o:["El frío y la nieve","El sol y el viento","La lluvia y la niebla"],a:1,w:"El sol y el viento la secan."},
 {q:"¿Para qué sirve la sal?",o:["Para jugar","Para pintar","Para dar sabor a la comida"],a:2,w:"Sirve para dar sabor a la comida."}]},
 en:{title:"The old salt valley",text:"In Salinas de Añana, in Álava, very salty water comes out of a spring. Many centuries ago people already made salt there. They still make it today.\n\nThe water is poured onto wooden terraces. The sun and the wind dry the water and the salt is left behind. Salt gives flavour to food and it also keeps food fresh.",qs:[
 {q:"What comes out of the spring?",o:["Very salty water","Hot water","Milk"],a:0,w:"Very salty water comes out."},
-{q:"What dries the water?",o:["The cold","The sun and the wind","The rain"],a:1,w:"The sun and the wind dry it."},
+{q:"What dries the water?",o:["The cold and the snow","The sun and the wind","The rain and the fog"],a:1,w:"The sun and the wind dry it."},
 {q:"What is salt used for?",o:["Playing","Painting","Giving flavour to food"],a:2,w:"It gives flavour to food."}]}},
 
 {id:"a14",emoji:"⛪",tag:{eu:"Lekuak",es:"Lugares",en:"Places"},
@@ -199,11 +199,11 @@ en:{title:"The island of Gaztelugatxe",text:"Gaztelugatxe is a small island on t
 eu:{title:"Urdaibai eta hegaztiak",text:"Urdaibai Bizkaian dago. Oka ibaia itsasora iristen den lekuan, padura handiak daude. Leku horretan ura eta lurra nahasten dira.\n\nUrdaibain hegazti asko bizi dira. Beste batzuk bidaia luzeetan etortzen dira eta atseden hartzen dute. Jendeak largabistak hartzen ditu hegaztiak begiratzeko. Hori egitean, isilik egon behar da.",qs:[
 {q:"Non dago Urdaibai?",o:["Gipuzkoan","Bizkaian","Araban"],a:1,w:"Urdaibai Bizkaian dago."},
 {q:"Zer egiten dute bidaian datozen hegaztiek?",o:["Atseden hartzen dute","Etxean lo egiten dute","Jolasten dute"],a:0,w:"Atseden hartzen dute."},
-{q:"Nola egon behar da hegaztiak begiratzean?",o:["Oihuka","Korrika","Isilik"],a:2,w:"Isilik egon behar da."}]},
+{q:"Nola egon behar da hegaztiak begiratzean?",o:["Oihu eginez","Kantari","Isilik"],a:2,w:"Isilik egon behar da."}]},
 es:{title:"Urdaibai y las aves",text:"Urdaibai está en Bizkaia. Donde el río Oka llega al mar hay grandes marismas. En ese lugar se mezclan el agua y la tierra.\n\nEn Urdaibai viven muchas aves. Otras llegan en viajes largos y descansan. La gente lleva prismáticos para mirar las aves. Al hacerlo, hay que estar en silencio.",qs:[
 {q:"¿Dónde está Urdaibai?",o:["En Gipuzkoa","En Bizkaia","En Álava"],a:1,w:"Urdaibai está en Bizkaia."},
 {q:"¿Qué hacen las aves que llegan de viaje?",o:["Descansan","Duermen en casa","Juegan"],a:0,w:"Descansan."},
-{q:"¿Cómo hay que estar al mirar las aves?",o:["Gritando","Corriendo","En silencio"],a:2,w:"Hay que estar en silencio."}]},
+{q:"¿Cómo hay que estar al mirar las aves?",o:["Gritando mucho","Hablando alto","En silencio"],a:2,w:"Hay que estar en silencio."}]},
 en:{title:"Urdaibai and its birds",text:"Urdaibai is in Bizkaia. Where the river Oka reaches the sea there are big marshes. In that place water and land mix.\n\nMany birds live in Urdaibai. Others arrive after long journeys and rest there. People bring binoculars to watch the birds. When we do this, we have to be quiet.",qs:[
 {q:"Where is Urdaibai?",o:["In Gipuzkoa","In Bizkaia","In Álava"],a:1,w:"Urdaibai is in Bizkaia."},
 {q:"What do birds on a long journey do there?",o:["They rest","They sleep at home","They play"],a:0,w:"They rest there."},
@@ -253,15 +253,15 @@ en:{title:"Mushrooms in the forest",text:"In autumn, after it rains, mushrooms c
 
 {id:"a19",emoji:"🧜",tag:{eu:"Mitologia",es:"Mitología",en:"Mythology"},
 eu:{title:"Lamiak ibaian",text:"Euskal Herriko ipuinetan, lamiak emakume ederrak dira. Ibaietan eta iturrietan bizi dira. Hankak ahatearenak edo arrainarenak dituzte.\n\nLamiek urrezko orrazi batekin orrazten dute ilea. Kantu politak abesten dituzte. Ipuin batzuen arabera, gau batean zubi bat egiten zuten. Baina oilarrak kantatzean, lana uzten zuten.",qs:[
-{q:"Non bizi dira lamiak?",o:["Ibaietan eta iturrietan","Mendi gainean","Etxeetan"],a:0,w:"Ibaietan eta iturrietan bizi dira."},
+{q:"Non bizi dira lamiak?",o:["Ibaietan eta iturrietan","Mendi gaineko haitzuloetan","Baserrietako sukaldeetan"],a:0,w:"Ibaietan eta iturrietan bizi dira."},
 {q:"Zerekin orrazten dute ilea?",o:["Eskuekin","Urrezko orrazi batekin","Lastoarekin"],a:1,w:"Urrezko orrazi batekin orrazten dute."},
 {q:"Zer gertatzen da oilarrak kantatzean?",o:["Jaten hasten dira","Dantzatzen dute","Lana uzten dute"],a:2,w:"Oilarrak kantatzean lana uzten dute."}]},
 es:{title:"Las lamias del río",text:"En los cuentos de Euskal Herria, las lamias son mujeres muy bellas. Viven en los ríos y las fuentes. Tienen patas de pato o de pez.\n\nLas lamias se peinan con un peine de oro. Cantan canciones bonitas. Según algunos cuentos, hacían un puente en una noche. Pero cuando cantaba el gallo, dejaban el trabajo.",qs:[
-{q:"¿Dónde viven las lamias?",o:["En los ríos y las fuentes","En lo alto del monte","En las casas"],a:0,w:"Viven en los ríos y las fuentes."},
+{q:"¿Dónde viven las lamias?",o:["En los ríos y las fuentes","En las cuevas de la montaña","En las cocinas de las casas"],a:0,w:"Viven en los ríos y las fuentes."},
 {q:"¿Con qué se peinan?",o:["Con las manos","Con un peine de oro","Con paja"],a:1,w:"Se peinan con un peine de oro."},
 {q:"¿Qué pasa cuando canta el gallo?",o:["Empiezan a comer","Bailan","Dejan el trabajo"],a:2,w:"Cuando canta el gallo dejan el trabajo."}]},
 en:{title:"The lamiak of the river",text:"In Basque tales, the lamiak are beautiful women. They live in rivers and springs. They have the feet of a duck or a fish.\n\nThe lamiak comb their hair with a golden comb. They sing lovely songs. In some tales, they built a bridge in one night. But when the rooster crowed, they stopped working.",qs:[
-{q:"Where do the lamiak live?",o:["In rivers and springs","On top of the mountain","In houses"],a:0,w:"They live in rivers and springs."},
+{q:"Where do the lamiak live?",o:["In rivers and springs","In caves on the mountain","In the farmhouse kitchens"],a:0,w:"They live in rivers and springs."},
 {q:"What do they comb their hair with?",o:["Their hands","A golden comb","Straw"],a:1,w:"They comb it with a golden comb."},
 {q:"What happens when the rooster crows?",o:["They start to eat","They dance","They stop working"],a:2,w:"When the rooster crows they stop working."}]}},
 
@@ -282,15 +282,15 @@ en:{title:"The jentilak and the stones",text:"In old tales, the jentilak were ve
 {id:"a21",emoji:"🧙‍♀️",tag:{eu:"Ipuina",es:"Cuento",en:"Story"},
 eu:{title:"Sorgin onaren sagarra",text:"Behin batean, sorgin zahar bat kobazulo batean bizi zen. Haurrek beldur zioten, baina sorgina oso ona zen.\n\nEgun batean, Ane neskatoa mendian galdu zen. Sorginak sagar bat eman zion eta bidea erakutsi zion. Ane etxera iritsi zen. Gero esan zuen: Sorginak ez dira beti txarrak. Hortik aurrera, haurrek ez zioten beldurrik izan.",qs:[
 {q:"Non bizi zen sorgina?",o:["Baserri batean","Hirian","Kobazulo batean"],a:2,w:"Kobazulo batean bizi zen."},
-{q:"Zer eman zion sorginak Aneri?",o:["Ogia","Ezer ez","Sagar bat"],a:2,w:"Sorginak sagar bat eman zion Aneri."},
+{q:"Zer eman zion sorginak Aneri?",o:["Ogi zati bat","Esne baso bat","Sagar bat"],a:2,w:"Sorginak sagar bat eman zion Aneri."},
 {q:"Nolakoa zen sorgina?",o:["Oso ona","Oso gaiztoa","Oso ergela"],a:0,w:"Sorgina oso ona zen."}]},
 es:{title:"La manzana de la bruja buena",text:"Había una vez una bruja vieja que vivía en una cueva. Los niños le tenían miedo, pero la bruja era muy buena.\n\nUn día la niña Ane se perdió en el monte. La bruja le dio una manzana y le enseñó el camino. Ane llegó a casa. Luego dijo: las brujas no siempre son malas. Desde entonces, los niños ya no le tuvieron miedo.",qs:[
 {q:"¿Dónde vivía la bruja?",o:["En un caserío","En la ciudad","En una cueva"],a:2,w:"Vivía en una cueva."},
-{q:"¿Qué le dio la bruja a Ane?",o:["Pan","Nada","Una manzana"],a:2,w:"La bruja le dio una manzana a Ane."},
+{q:"¿Qué le dio la bruja a Ane?",o:["Un trozo de pan","Un vaso de leche","Una manzana"],a:2,w:"La bruja le dio una manzana a Ane."},
 {q:"¿Cómo era la bruja?",o:["Muy buena","Muy mala","Muy tonta"],a:0,w:"La bruja era muy buena."}]},
 en:{title:"The good witch's apple",text:"Once upon a time there was an old witch who lived in a cave. The children were afraid of her, but the witch was very kind.\n\nOne day a girl called Ane got lost in the mountains. The witch gave her an apple and showed her the way. Ane got home. Then she said: witches are not always bad. From then on, the children were not afraid of her.",qs:[
 {q:"Where did the witch live?",o:["In a farmhouse","In the city","In a cave"],a:2,w:"She lived in a cave."},
-{q:"What did the witch give Ane?",o:["Bread","Nothing","An apple"],a:2,w:"The witch gave Ane an apple."},
+{q:"What did the witch give Ane?",o:["A piece of bread","A glass of milk","An apple"],a:2,w:"The witch gave Ane an apple."},
 {q:"What was the witch like?",o:["Very kind","Very bad","Very silly"],a:0,w:"The witch was very kind."}]}},
 
 {id:"a22",emoji:"🏡",tag:{eu:"Herri bizitza",es:"Vida rural",en:"Village life"},
@@ -337,15 +337,15 @@ en:{title:"The trikitixa",text:"The trikitixa is a Basque musical instrument. It
 
 {id:"a25",emoji:"🗣️",tag:{eu:"Hizkuntza",es:"Lengua",en:"Language"},
 eu:{title:"Euskara, gure hizkuntza",text:"Euskara Euskal Herriko hizkuntza da. Oso hizkuntza zaharra da. Ez da gaztelaniaren, ez frantsesaren antzekoa. Euskaldun askok hitz egiten dugu.\n\nHitz batzuk: kaixo esaten dugu elkar agurtzeko, eta eskerrik asko, eskertzeko. Eskolan euskaraz ikasten dut. Etxean ere hitz egiten dut. Euskara ikastea polita eta garrantzitsua da.",qs:[
-{q:"Zer da euskara?",o:["Euskal Herriko hizkuntza","Jolas bat","Herri bat"],a:0,w:"Euskal Herriko hizkuntza da."},
+{q:"Zer da euskara?",o:["Euskal Herriko hizkuntza","Euskal Herriko jolas zaharra","Euskal Herriko herri bat"],a:0,w:"Euskal Herriko hizkuntza da."},
 {q:"Zer esaten dugu eskertzeko?",o:["Kaixo","Agur","Eskerrik asko"],a:2,w:"Eskertzeko eskerrik asko esaten dugu."},
 {q:"Euskara antzekoa da gaztelaniaren?",o:["Bai","Ez","Ez dakigu"],a:1,w:"Ez da gaztelaniaren antzekoa."}]},
 es:{title:"El euskera, nuestra lengua",text:"El euskera es la lengua de Euskal Herria. Es una lengua muy antigua. No se parece ni al castellano ni al francés. Muchos vascos la hablamos.\n\nAlgunas palabras: decimos kaixo para saludar y eskerrik asko para dar las gracias. En el cole aprendo en euskera. En casa también hablo. Aprender euskera es bonito e importante.",qs:[
-{q:"¿Qué es el euskera?",o:["La lengua de Euskal Herria","Un juego","Un pueblo"],a:0,w:"Es la lengua de Euskal Herria."},
+{q:"¿Qué es el euskera?",o:["La lengua de Euskal Herria","Un juego de Euskal Herria","Un pueblo de Euskal Herria"],a:0,w:"Es la lengua de Euskal Herria."},
 {q:"¿Qué decimos para dar las gracias?",o:["Kaixo","Agur","Eskerrik asko"],a:2,w:"Para dar las gracias decimos eskerrik asko."},
 {q:"¿Se parece el euskera al castellano?",o:["Sí","No","No lo sabemos"],a:1,w:"No se parece al castellano."}]},
 en:{title:"Basque, our language",text:"Basque is the language of the Basque Country. It is a very old language. It is not like Spanish or French. Many Basque people speak it.\n\nSome words: we say kaixo to say hello and eskerrik asko to say thank you. At school I learn in Basque. I speak it at home too. Learning Basque is nice and important.",qs:[
-{q:"What is Basque?",o:["The language of the Basque Country","A game","A village"],a:0,w:"It is the language of the Basque Country."},
+{q:"What is Basque?",o:["The language of the Basque Country","A very old game played by many pupils","A village near the Basque coast"],a:0,w:"It is the language of the Basque Country."},
 {q:"What do we say to thank someone?",o:["Kaixo","Agur","Eskerrik asko"],a:2,w:"To say thank you we say eskerrik asko."},
 {q:"Is Basque like Spanish?",o:["Yes","No","We do not know"],a:1,w:"It is not like Spanish."}]}},
 
@@ -381,15 +381,15 @@ en:{title:"Lambs in spring",text:"In spring the lambs are born. The sheep live p
 eu:{title:"Belar ebaketa",text:"Udan, belarra mozten da. Baserritarrak makina batekin mozten du belardian. Moztutako belarra lurrean uzten da eta eguzkiak lehortzen du.\n\nBelar lehorra paka handietan batzen da. Neguan behiek eta zaldiek jaten dute. Negu osoan janaria edukitzeko egiten da. Eguzkitsua egiten duen egunetan egiten da.",qs:[
 {q:"Noiz mozten da belarra?",o:["Neguan","Udan","Udazkenean"],a:1,w:"Udan mozten da."},
 {q:"Zerk lehortzen du belarra?",o:["Haizeak","Euriak","Eguzkiak"],a:2,w:"Eguzkiak lehortzen du belarra."},
-{q:"Nork jaten du belar lehorra neguan?",o:["Behiek eta zaldiek","Txoriek","Arrainek"],a:0,w:"Neguan behiek eta zaldiek jaten dute."}]},
+{q:"Nork jaten du belar lehorra neguan?",o:["Behiek eta zaldiek","Txerriek eta oiloek","Arrainek eta ahateek"],a:0,w:"Neguan behiek eta zaldiek jaten dute."}]},
 es:{title:"La siega de la hierba",text:"En verano se corta la hierba. El baserritarra la corta en el prado con una máquina. La hierba cortada se deja en el suelo y el sol la seca.\n\nLa hierba seca se junta en grandes fardos. En invierno la comen las vacas y los caballos. Se hace para tener comida todo el invierno. Se hace en días de sol.",qs:[
 {q:"¿Cuándo se corta la hierba?",o:["En invierno","En verano","En otoño"],a:1,w:"Se corta en verano."},
 {q:"¿Qué seca la hierba?",o:["El viento","La lluvia","El sol"],a:2,w:"El sol seca la hierba."},
-{q:"¿Quién come la hierba seca en invierno?",o:["Las vacas y los caballos","Los pájaros","Los peces"],a:0,w:"En invierno la comen las vacas y los caballos."}]},
+{q:"¿Quién come la hierba seca en invierno?",o:["Las vacas y los caballos","Los cerdos y las gallinas","Los peces y los patos"],a:0,w:"En invierno la comen las vacas y los caballos."}]},
 en:{title:"Making hay",text:"In summer the grass is cut. The farmer cuts it in the meadow with a machine. The cut grass is left on the ground and the sun dries it.\n\nThe dry grass is gathered into big bales. In winter the cows and horses eat it. It is done so there is food all winter. It is done on sunny days.",qs:[
 {q:"When is the grass cut?",o:["In winter","In summer","In autumn"],a:1,w:"It is cut in summer."},
 {q:"What dries the grass?",o:["The wind","The rain","The sun"],a:2,w:"The sun dries the grass."},
-{q:"Who eats the dry grass in winter?",o:["Cows and horses","Birds","Fish"],a:0,w:"Cows and horses eat it in winter."}]}},
+{q:"Who eats the dry grass in winter?",o:["Cows and horses","Pigs and chickens","Fish and ducks"],a:0,w:"Cows and horses eat it in winter."}]}},
 
 {id:"a29",emoji:"🎒",tag:{eu:"Eskola",es:"Escuela",en:"School"},
 eu:{title:"Atsedenaldia",text:"Eskolan, goizean atsedenaldi bat dugu. Kanpora irteten gara patiora. Hamarretakoa jaten dugu: fruta, ogitartekoa edo galletak.\n\nGero lagunekin jolasten gara. Batzuk korrika, besteak pilotan edo sokasaltoan. Kanpaiak joten duenean, guztiok ilaran jartzen gara eta ikasgelara itzultzen gara. Atsedenaldia eguneko unerik onena da!",qs:[
