@@ -87,3 +87,44 @@ Facts to double check (all stated in rounded or hedged form):
 - bb18: Finland pilot (two years, unemployed group); results summarised in general terms (well-being up, no mass withdrawal from work).
 - bb19: mechanisation and migration to cities mid 20th century; no population figures given.
 - bb20: Statute of Gernika 1979, 1982 normalisation law, ikastolas from the 1960s, euskara batua proposed in the 1960s; "families contributed money and teachers were paid very little" is general and not sourced to a figure; Navarre and the French Basque Country only mentioned as "different scope".
+## b2 bb6-bb20
+
+Subjects: bb6 fast fashion, bb7 permafrost, bb8 motivation, bb9 printing press and censorship, bb10 cryptography, bb11 urban air quality, bb12 Ada Lovelace (short, 266 to 315 es words); bb13 Luddites, bb14 prisoner's dilemma, bb15 invasive species, bb16 1789 Declaration, bb17 burnout, bb18 doping, bb19 bertsolaritza, bb20 Neolithic revolution (harder, 423 to 483 es words).
+
+### Basque to check
+- bb6: "moda azkarra" (fast fashion), "jantzigintza-tailer", "berotegi-efektuko gasak", "erraustegi" (incinerator).
+- bb7: "permafrosta" (loanword), "berrelikadura positiboa" (positive feedback; consider "atzeraelikadura"), "zirkulu zoro" (vicious circle), "olio-hodi" (oil pipeline).
+- bb8: "gehiegizko justifikazioaren eragina" (overjustification effect), "autodeterminazioaren teoria", "kanpo-motibazioa / barne-motibazioa". The first paragraph of the experiment says "more than fifty years" instead of "the seventies".
+- bb9: "letra higikorreko inprimategia", "aurretiazko zentsura", "Liburu debekatuen indizea", "Inkisizioa".
+- bb10: "zifratu / deszifratu" (encrypt / decrypt), "gako publikoa / pribatua", "zenbaki lehen" (prime number), "Zesarren zifratzea".
+- bb11: "esekitako partikulak" (particulate matter), "emisio baxuko eremuak" (low-emission zones), "heriotza goiztiarrak", "konfinamendu".
+- bb12: "kalkulatzeko makina", "txartel zulatuak" (punched cards), "ehungailu" (loom), "Bernoulliren zenbakiak".
+- bb13: "ludditak", "ehungailu mekaniko", "Engelsen etena" (Engels' pause), "heriotza-zigor".
+- bb14: "presoaren dilema", "jokoen teoria", "begia begiagatik" (tit for tat), "aurpegiratzea" (reproach).
+- bb15: "espezie inbaditzaile", "Pampako lumaia-landarea" (pampas grass; the standard Basque name is unsure), "liztor asiarra", "zebra-muskuilua", "ibai-karramarro gorria", "artoxuria" (millet, unsure), "lastre-ura".
+- bb16: "Gizonaren eta Herritarraren Eskubideen Adierazpena", "errugabetasun-presuntzioa", "botereen banaketa", "indargabetu".
+- bb17: "lan-nekea / higadura-sindromea" (burnout), "errendimenduaren kultura", "deskonexio digitalerako eskubidea", "hipertentsioa".
+- bb18: "dopina", "Dopinaren Aurkako Munduko Agentzia", "balaztarik gabeko lasterketa", "Ekialdeko Alemania ohia" (a bit clumsy).
+- bb19: "bertsolaria / bertso-eskola" kept as Basque words; "txapelketa", "zuzenean eskaini". Check naturalness of "zorroztasuna da ... erantzutea".
+- bb20: "iraultza neolitikoa", "ehiztari-biltzaile", "txantxar" (tooth decay), "ale-biltegi" (granary), "artoxuria" (millet).
+
+### Facts to double check
+- bb6: Rana Plaza collapse in Bangladesh in 2013, "more than a thousand dead"; textile emissions given only as "a notable part".
+- bb7: permafrost "almost a quarter of the northern hemisphere land", "almost twice the carbon in the atmosphere" (rounded estimates); methane vs CO2 heat trapping stated qualitatively; revived organisms in the lab and preserved mammoths.
+- bb8: classic 1970s drawing experiment (overjustification); Deci and Ryan self-determination theory; "tends to forget" for those who study only to pass is a general statement.
+- bb9: Gutenberg around 1450 in Mainz; Luther 1517 spread in weeks; first Index in 1559; Milton "Areopagitica" 1644; 1789 Declaration includes freedom of expression; "millions of books in a few decades" is rounded.
+- bb10: Caesar shift of three (Suetonius); Enigma and Bletchley Park; public-key cryptography in the 1970s; Turing's role stated cautiously.
+- bb11: "about twenty thousand breaths a day"; NO2 mostly from diesel; 2020 lockdown drop in NO2 in several cities; WHO "millions of premature deaths".
+- bb12: Ada born 1815, died 1852 aged 36; met Babbage at 17; 1843 notes tripling Menabrea's article; first published program is flagged as debated; her mother's motive is given as "perhaps".
+- bb13: Luddites 1811 to 1816, death penalty for machine breaking (1812 law), leaders hanged or deported; "Engels' pause" is attributed to "some economists"; the 19th-century unions paragraph is general.
+- bb14: Flood and Dresher 1950, named by Tucker; payoffs 1/10/5 years; Axelrod tournaments in the 1980s, tit for tat won; experiments paragraph is general ("many studies").
+- bb15: rabbits in Australia ("hundreds of millions"), zebra mussel in the Great Lakes via ballast water, American mink and red swamp crayfish in Iberia, Asian hornet in the Basque Country "around 2010", EU list of invasive alien species.
+- bb16: Declaration August 1789; Olympe de Gouges 1791 declaration and 1793 execution; French slavery abolished 1794, restored 1802, abolished 1848; Cádiz Constitution 1812, abolished 1814.
+- bb17: WHO 2019 ICD-11 definition of burnout; Freudenberger (1970s) and Maslach; Spanish right to digital disconnection (2018 law).
+- bb18: WADA created 1999; state doping in East Germany and Russia; sample re-analysis and medal withdrawals years later.
+- bb19: first championship 1935 in San Sebastián; championship every four years; Maialen Lujanbio champion in 2009 and 2013; bertso-eskolak; "tradition kept in private settings after the war" is general.
+- bb20: about 10,000 years ago; crops by region; skeleton evidence in "average"; Diamond's "worst mistake" phrase (1987), flagged as provocative; inequality debate presented as open.
+
+### Method notes
+- Option length over bb1 to bb20 (100 questions per language): correct is the single longest in 20 % (es), 26 % (eu), 23 % (en) and the single shortest in 30 % (es), 21 % (eu), 24 % (en). bb1 to bb5 were left untouched.
+- Every marked option was printed next to its evidence quote and read; the evidence quotes are literal in each language (script checked).
