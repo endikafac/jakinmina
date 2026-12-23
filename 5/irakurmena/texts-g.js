@@ -5,7 +5,7 @@ qs:[
 {q:"Zein pertsonaia jaisten da mendietatik Gabonetan?",o:["Artzain bat","Olentzero","Errege Mago bat"],a:1,w:"Testuak dio ikazkin jatorra, Olentzero, jaisten dela Euskal Herriko mendietatik."},
 {q:"Noiz egiten da Santo Tomas feria?",o:["Abenduaren 25ean","Urtarrilaren 6an","Abenduaren 21ean"],a:2,w:"Santo Tomas feria abenduaren 21ean izaten da."},
 {q:"Zein da feriako plater izarra?",o:["Talo txistorrarekin","Pizza","Zopa"],a:0,w:"Testuak dio txistorra duten taloak direla plater izarra."},
-{q:"Testuan, \"postu\" hitzak esan nahi du:",o:["Eserlekuak","Gauzak saltzen diren mahaiak edo kioskoak","Lehiaketako sariak"],a:1,w:"Plazak postuz betetzen dira, eta bertan gazta, sagardoa eta talo saltzen dira."},
+{q:"Testuan, \"postu\" hitzak esan nahi du:",o:["Haurrek kantatu eta dantzatzen duten oholtzak","Gauzak saltzen diren mahaiak edo kioskoak","Gazta-lehiaketa batean ematen diren sariak"],a:1,w:"Plazak postuz betetzen dira, eta bertan gazta, sagardoa eta talo saltzen dira."},
 {q:"Zer ondoriozta daiteke jaiei buruz?",o:["Udan egiten direla","Helduek bakarrik ospatzen dutela","Jende asko biltzen dutela kalean"],a:2,w:"Jendea kalean itxaroten da eta plazak postuz betetzen dira."}
 ]},
 es:{title:"Olentzero y la Navidad",text:"Cada Navidad, un carbonero muy simpático baja de las montañas del País Vasco. Se llama Olentzero, lleva una boina y una pipa, y trae un saco lleno de regalos. La gente lo espera en las calles cantando y bailando, y los niños le preparan sus cartas.\n\nOtra cita importante es la feria de Santo Tomás, el 21 de diciembre. Ese día las plazas se llenan de puestos donde se venden queso, sidra, talos y chistorra. Los talos con chistorra son el plato estrella, y también hay concursos de productos del campo.\n\nPara terminar la fiesta, el 6 de enero llegan los Reyes Magos con más regalos. Dato curioso: según la tradición, Olentzero pasa todo el año haciendo carbón en el bosque, y por eso lo llaman carbonero.",
@@ -13,7 +13,7 @@ qs:[
 {q:"¿Qué personaje baja de las montañas en Navidad?",o:["Un pastor","Olentzero","Un rey mago"],a:1,w:"El texto dice que un carbonero simpático, Olentzero, baja de las montañas."},
 {q:"¿Qué día se celebra la feria de Santo Tomás?",o:["El 25 de diciembre","El 6 de enero","El 21 de diciembre"],a:2,w:"La feria de Santo Tomás es el 21 de diciembre."},
 {q:"¿Cuál es el plato estrella de la feria?",o:["Talos con chistorra","Pizza","Sopa"],a:0,w:"El texto dice que los talos con chistorra son el plato estrella."},
-{q:"En el texto, \"puestos\" significa:",o:["Sillas para sentarse","Mesas o casetas donde se venden cosas","Premios de un concurso"],a:1,w:"Las plazas se llenan de puestos donde se venden queso, sidra y talos."},
+{q:"En el texto, \"puestos\" significa:",o:["Escenarios donde cantan y bailan los niños","Mesas o casetas donde se venden cosas","Premios que se dan en un concurso de quesos"],a:1,w:"Las plazas se llenan de puestos donde se venden queso, sidra y talos."},
 {q:"¿Qué se puede deducir de estas fiestas?",o:["Que ocurren en verano","Que solo las celebran los adultos","Que reúnen a mucha gente en la calle"],a:2,w:"La gente espera a Olentzero en las calles y las plazas se llenan de puestos."}
 ]},
 en:{title:"Olentzero and Christmas",text:"Every Christmas, a friendly coal maker comes down from the mountains of the Basque Country. His name is Olentzero. He wears a beret, has a pipe and carries a bag full of presents. People wait for him in the streets, singing and dancing. Children write letters to him.\n\nAnother big day is the Santo Tomas fair on December 21. The squares fill with stalls that sell cheese, cider, talos and sausages. Talo with chistorra is the star dish. There are also contests for farm products.\n\nThe party ends on January 6, when the Three Kings bring more presents. Fun fact: in the story, Olentzero spends the whole year making charcoal in the forest, so people call him the coal maker.",
@@ -21,7 +21,7 @@ qs:[
 {q:"Which character comes down from the mountains at Christmas?",o:["A shepherd","Olentzero","One of the Three Kings"],a:1,w:"The text says a friendly coal maker, Olentzero, comes down from the mountains."},
 {q:"When is the Santo Tomas fair?",o:["December 25","January 6","December 21"],a:2,w:"The Santo Tomas fair is on December 21."},
 {q:"What is the star dish of the fair?",o:["Talo with chistorra","Pizza","Soup"],a:0,w:"The text says talo with chistorra is the star dish."},
-{q:"In the text, \"stalls\" means:",o:["Seats","Tables where people sell things","Prizes in a contest"],a:1,w:"The squares fill with stalls that sell cheese, cider and talos."},
+{q:"In the text, \"stalls\" means:",o:["Stages where children sing and dance","Tables where people sell things","Prizes given in a cheese contest"],a:1,w:"The squares fill with stalls that sell cheese, cider and talos."},
 {q:"What can we understand about these festivals?",o:["They happen in summer","Only adults celebrate them","They bring many people to the streets"],a:2,w:"People wait for Olentzero in the streets and the squares fill with stalls."}
 ]}},
 {id:"g2",emoji:"🎩",tag:{eu:"Zientzia",es:"Ciencia",en:"Science"},
@@ -30,7 +30,7 @@ qs:[
 {q:"Zerekin egiten dituzte magoek trikimailuak?",o:["Botere sekretuekin","Eskuekin eta arretarekin","Aparatu elektrikoekin"],a:1,w:"Magoek eskuekin eta arretarekin egiten dituzte trikimailuak."},
 {q:"Nork interpretatzen du begiek ikusten dutena?",o:["Bihotzak","Azalak","Garunak"],a:2,w:"Begiek irudiak ikusten dituzte, baina garunak interpretatzen ditu."},
 {q:"Zer egiten dute magoek trikimailua erakutsi aurretik?",o:["Askotan entseatu","Asko lo egin","Historia liburuak irakurri"],a:0,w:"Magoek trikimailu bera askotan entseatzen dute erakutsi aurretik."},
-{q:"\"Engainatu\" hitzak esan nahi du:",o:["Opari bat egin","Egia ez dena sinestarazi","Ikasgai bat irakatsi"],a:1,w:"Trikimailuek egia ez dena sinestarazten dute, hau da, engainatzen dute."},
+{q:"\"Engainatu\" hitzak esan nahi du:",o:["Zerbait eskuekin desagerrarazi","Egia ez dena sinestarazi","Zerbait askotan errepikatu"],a:1,w:"Trikimailuek egia ez dena sinestarazten dute, hau da, engainatzen dute."},
 {q:"Zergatik dirudi erraza trikimailu bat?",o:["Magoak botereak dituelako","Ikusleek ez dutelako begiratzen","Magoak asko praktikatu duelako"],a:2,w:"Magoek askotan entseatzen dute, eta horregatik dirudi erraza."}
 ]},
 es:{title:"Magia e ilusiones ópticas",text:"¿Cómo puede un mago hacer desaparecer una moneda? No es magia de verdad: es ciencia y mucha práctica. Los magos hacen sus trucos con las manos y con la atención. Mientras tú miras una mano, la otra hace el truco. Tu cerebro solo puede fijarse bien en pocas cosas a la vez.\n\nLas ilusiones ópticas funcionan de forma parecida. Tus ojos ven las imágenes, pero es el cerebro quien las interpreta, y a veces se equivoca. Por ejemplo, dos líneas del mismo largo pueden parecer distintas si tienen flechas diferentes en las puntas.\n\nDato curioso: los magos ensayan un mismo truco muchas veces antes de enseñarlo. Por eso parece tan fácil, aunque no lo sea. Si lo practicas, ¡quizá logres engañar a tu familia!",
@@ -38,7 +38,7 @@ qs:[
 {q:"¿Con qué hacen los magos sus trucos?",o:["Con poderes secretos","Con las manos y con la atención","Con aparatos eléctricos"],a:1,w:"Los magos hacen sus trucos con las manos y con la atención."},
 {q:"¿Quién interpreta lo que ven los ojos?",o:["El corazón","La piel","El cerebro"],a:2,w:"Los ojos ven las imágenes, pero es el cerebro quien las interpreta."},
 {q:"¿Qué hacen los magos antes de enseñar un truco?",o:["Ensayarlo muchas veces","Dormir mucho","Leer libros de historia"],a:0,w:"Los magos ensayan un mismo truco muchas veces antes de enseñarlo."},
-{q:"\"Engañar\" significa:",o:["Regalar algo","Hacer creer algo que no es cierto","Enseñar una lección"],a:1,w:"Los trucos hacen creer algo que no es cierto, es decir, engañan."},
+{q:"\"Engañar\" significa:",o:["Hacer desaparecer algo con las manos","Hacer creer algo que no es cierto","Repetir algo muchas veces seguidas"],a:1,w:"Los trucos hacen creer algo que no es cierto, es decir, engañan."},
 {q:"¿Por qué un truco parece fácil?",o:["Porque el mago tiene poderes","Porque el público no mira","Porque el mago ha practicado mucho"],a:2,w:"Los magos ensayan muchas veces, y por eso parece fácil."}
 ]},
 en:{title:"Magic and Optical Illusions",text:"How can a magician make a coin disappear? It is not real magic. It is science and a lot of practice. Magicians use their hands and your attention. While you look at one hand, the other hand does the trick. Your brain can only watch a few things well at the same time.\n\nOptical illusions work in a similar way. Your eyes see the pictures, but your brain explains them, and sometimes it makes a mistake. For example, two lines of the same length can look different if the ends have different arrows.\n\nFun fact: magicians practise one trick many times before they show it. That is why it looks easy, but it is not. If you practise, maybe you can fool your family!",
@@ -46,32 +46,32 @@ qs:[
 {q:"What do magicians use for their tricks?",o:["Secret powers","Hands and attention","Electric machines"],a:1,w:"Magicians use their hands and your attention."},
 {q:"Who explains what the eyes see?",o:["The heart","The skin","The brain"],a:2,w:"Your eyes see the pictures, but your brain explains them."},
 {q:"What do magicians do before they show a trick?",o:["Practise it many times","Sleep a lot","Read history books"],a:0,w:"Magicians practise one trick many times before they show it."},
-{q:"\"Fool\" means:",o:["Give a present","Make someone believe something false","Teach a lesson"],a:1,w:"Tricks make people believe something that is not true, so they fool them."},
+{q:"\"Fool\" means:",o:["Make something vanish with your hands","Make someone believe something false","Repeat something many times in a row"],a:1,w:"Tricks make people believe something that is not true, so they fool them."},
 {q:"Why does a trick look easy?",o:["The magician has powers","The audience does not look","The magician has practised a lot"],a:2,w:"Magicians practise many times, so the trick looks easy."}
 ]}},
 {id:"g3",emoji:"🧗",tag:{eu:"Kirola",es:"Deporte",en:"Sport"},
 eu:{title:"Haurrak eskalatzen",text:"Kolore askoko pareta batetik gora igotzea superheroiena dirudi, eta gero eta haur gehiagok egiten dute harkaitz-horman. Harkaitz-horma plastikozko heldulekuz betetako pareta bat da, forma eta kolore askotakoa. Kolore bakoitzak ibilbide bat markatzen du, errazetik zailera.\n\nSegurtasuna da lehenengo. Eskalatzaileek arnesa darabilte, hau da, gerriko berezi bat, sokari lotua. Beste pertsona batek, aseguratzaileak, sokaren beste muturra eusten du eta balaztatu egiten du norbait irristatzen bada. Kanpoan eskalatzean kaskoa ere erabiltzen da, harriak erori daitezkeelako. Eta igo aurretik, korapiloak beti begiratzen dira.\n\nDatu bitxia: eskalatzean burua asko erabiltzen da. Urrats bakoitza aurretik pentsatzen da, puzzle bat balitz bezala, eta hankek besoek baino lan gehiago egiten dute.",
 qs:[
-{q:"Zer da harkaitz-horma?",o:["Patinaje-parke bat","Uhinak dituen igerilekua","Eskalatzeko heldulekuak dituen pareta"],a:2,w:"Harkaitz-horma plastikozko heldulekuz betetako pareta bat da."},
+{q:"Zer da harkaitz-horma?",o:["Kulunkak eta txirrista dituen parkea","Salto-ohol oso altua duen igerileku bat","Eskalatzeko heldulekuak dituen pareta"],a:2,w:"Harkaitz-horma plastikozko heldulekuz betetako pareta bat da."},
 {q:"Zer egiten du aseguratzaileak?",o:["Koloreak aukeratzen ditu","Soka eusten du eta irristatzen bada balaztatzen du","Sokak mozten ditu"],a:1,w:"Aseguratzaileak sokaren beste muturra eusten du eta balaztatu egiten du norbait irristatzen bada."},
 {q:"Zergatik erabiltzen da kaskoa kanpoan?",o:["Azkarrago joateko","Politagoa ikusteko","Harriak erori daitezkeelako"],a:2,w:"Kanpoan kaskoa erabiltzen da harriak erori daitezkeelako."},
-{q:"Testuan, \"heldulekuak\" dira:",o:["Mendiko botak","Eskuak heltzeko eta oinak jartzeko piezak","Kolore bateko kaskoak"],a:1,w:"Heldulekuak hormako plastikozko piezak dira, eskalatzeko erabiltzen direnak."},
+{q:"Testuan, \"heldulekuak\" dira:",o:["Eskalatzen duena eusten duten soka sendoak","Eskuak heltzeko eta oinak jartzeko piezak","Sokari lotzen zaizkion korapilodun gerrikoak"],a:1,w:"Heldulekuak hormako plastikozko piezak dira, eskalatzeko erabiltzen direnak."},
 {q:"Zergatik begiratzen dira korapiloak igo aurretik?",o:["Istripuak saihesteko","Horma apaintzeko","Azkarrago igotzeko"],a:0,w:"Segurtasuna da lehenengo, eta korapiloak begiratzeak soka ez huts egitea ziurtatzen du."}
 ]},
 es:{title:"Niños que escalan",text:"Trepar por una pared de colores parece cosa de superhéroes, y cada vez más niños lo practican en rocódromos. Un rocódromo es una pared con agarres de plástico de muchas formas y colores. Cada color marca una ruta distinta, de fácil a difícil.\n\nLa seguridad es lo primero. Los escaladores llevan un arnés, que es un cinturón especial, atado a una cuerda. Otra persona, el asegurador, sujeta el otro extremo y frena si alguien resbala. Al aire libre también se usa casco, porque pueden caer piedras. Y antes de subir, siempre se revisan los nudos.\n\nDato curioso: en escalada se usa mucho la cabeza. Cada paso se piensa antes, como en un puzle, y las piernas hacen más trabajo que los brazos.",
 qs:[
-{q:"¿Qué es un rocódromo?",o:["Un parque de patinaje","Una piscina con olas","Una pared con agarres para escalar"],a:2,w:"Un rocódromo es una pared con agarres de plástico de muchas formas y colores."},
+{q:"¿Qué es un rocódromo?",o:["Un parque con columpios y toboganes","Una piscina con trampolín muy alto","Una pared con agarres para escalar"],a:2,w:"Un rocódromo es una pared con agarres de plástico de muchas formas y colores."},
 {q:"¿Qué hace el asegurador?",o:["Elige los colores","Sujeta la cuerda y frena si alguien resbala","Corta las cuerdas"],a:1,w:"El asegurador sujeta el otro extremo de la cuerda y frena si alguien resbala."},
 {q:"¿Por qué se usa casco al aire libre?",o:["Para ir más rápido","Para verse mejor","Porque pueden caer piedras"],a:2,w:"Al aire libre se usa casco porque pueden caer piedras."},
-{q:"En el texto, \"agarres\" son:",o:["Botas de montaña","Piezas donde se agarran las manos y se apoyan los pies","Cascos de colores"],a:1,w:"Los agarres son las piezas de plástico de la pared que se usan para escalar."},
+{q:"En el texto, \"agarres\" son:",o:["Cuerdas fuertes que sujetan a quien escala","Piezas donde se agarran las manos y se apoyan los pies","Cinturones especiales con nudos que se atan a la cuerda"],a:1,w:"Los agarres son las piezas de plástico de la pared que se usan para escalar."},
 {q:"¿Por qué se revisan los nudos antes de subir?",o:["Para evitar accidentes","Para decorar la pared","Para subir más rápido"],a:0,w:"La seguridad es lo primero, y revisar los nudos asegura que la cuerda no falle."}
 ]},
 en:{title:"Kids Who Climb",text:"Climbing a colourful wall looks like something a superhero does, and more kids now try it at indoor climbing gyms. An indoor wall has plastic holds of many shapes and colours. Each colour shows a different route, from easy to hard.\n\nSafety comes first. Climbers wear a harness, a special belt tied to a rope. Another person, the belayer, holds the other end and stops the rope if someone slips. Outdoors, climbers also wear a helmet because stones can fall. Before climbing, they always check the knots.\n\nFun fact: climbers use their heads a lot. They plan each step like a puzzle, and the legs do more work than the arms.",
 qs:[
-{q:"What is an indoor climbing wall?",o:["A skate park","A pool with waves","A wall with holds for climbing"],a:2,w:"An indoor wall has plastic holds of many shapes and colours."},
+{q:"What is an indoor climbing wall?",o:["A park with swings and slides","A pool with a very high diving board","A wall with holds for climbing"],a:2,w:"An indoor wall has plastic holds of many shapes and colours."},
 {q:"What does the belayer do?",o:["Chooses the colours","Holds the rope and stops it if someone slips","Cuts the ropes"],a:1,w:"The belayer holds the other end and stops the rope if someone slips."},
 {q:"Why do climbers wear a helmet outdoors?",o:["To go faster","To look nice","Because stones can fall"],a:2,w:"Outdoors, climbers wear a helmet because stones can fall."},
-{q:"In the text, \"holds\" are:",o:["Mountain boots","Pieces where hands grip and feet rest","Coloured helmets"],a:1,w:"Holds are the plastic pieces on the wall that climbers use."},
+{q:"In the text, \"holds\" are:",o:["Strong ropes that hold up the climber","Pieces where hands grip and feet rest","Belts with knots that tie onto the rope"],a:1,w:"Holds are the plastic pieces on the wall that climbers use."},
 {q:"Why do climbers check the knots?",o:["To avoid accidents","To decorate the wall","To climb faster"],a:0,w:"Safety comes first, and checking the knots helps the rope not to fail."}
 ]}},
 {id:"g4",emoji:"🐼",tag:{eu:"Animaliak",es:"Animales",en:"Animals"},
@@ -102,26 +102,26 @@ qs:[
 {id:"g5",emoji:"🛴",tag:{eu:"Segurtasuna",es:"Seguridad",en:"Safety"},
 eu:{title:"Patineteak eta bizikletak: kasko eta arauak",text:"Patinete elektrikoak eta bizikleta elektrikoak azkarrak eta dibertigarriak dira, baina arauak errespetatzea ere eskatzen dute. Patinete elektriko batek oinez doan pertsona batek baino askoz azkarrago egin dezake, eta babesik gabeko kolpe bat larria izan daiteke. Horregatik, garrantzitsuena kasko ondo doitua da: kopeta estali behar du eta ez da mugitu behar.\n\nGainera, trafiko-arauak daude. Baimendutako bideetatik joan behar da, ez jendez betetako espaloitik. Semaforo gorrian gelditu behar da, eta bidegurutzeetan alde bietara begiratu. Gauez, argiak eta arropa argia eramatea lagungarria da, ikus zaitzaten.\n\nDatu bitxia: arauak hiriaren eta adinaren arabera alda daitezke, beraz, komeni da heldu bati galdetzea irten aurretik. Gidari onak beti pentsatzen du besteengan.",
 qs:[
-{q:"Zer da garrantzitsuena?",o:["Argiak","Kasko ondo doitua","Txirrina"],a:1,w:"Testuak dio garrantzitsuena kasko ondo doitua dela."},
+{q:"Zer da garrantzitsuena?",o:["Argiak eta arropa argia","Kasko ondo doitua","Txirrina eta balaztak"],a:1,w:"Testuak dio garrantzitsuena kasko ondo doitua dela."},
 {q:"Nondik ez da joan behar?",o:["Jendez betetako espaloitik","Baimendutako bidetik","Bidegorritik"],a:0,w:"Baimendutako bideetatik joan behar da, ez jendez betetako espaloitik."},
 {q:"Zer egin behar da semaforo gorrian?",o:["Poliki pasatu","Txirrina jo","Gelditu"],a:2,w:"Semaforo gorrian gelditu behar da."},
-{q:"Kasko \"ondo doitua\" izateak esan nahi du:",o:["Oso garestia dela","Kolore bizikoa dela","Buruari ondo lotua dagoela"],a:2,w:"Kopeta estali behar du eta ez da mugitu behar, hau da, ondo doituta dago."},
+{q:"Kasko \"ondo doitua\" izateak esan nahi du:",o:["Marka ezagun batekoa dela","Kolore bizi eta distiratsuak dituela","Buruari ondo lotua dagoela"],a:2,w:"Kopeta estali behar du eta ez da mugitu behar, hau da, ondo doituta dago."},
 {q:"Zergatik komeni da heldu bati galdetzea irten aurretik?",o:["Patinetea berria delako","Arauak lekuaren eta adinaren arabera alda daitezkeelako","Argirik ez dagoelako"],a:1,w:"Arauak hiriaren eta adinaren arabera alda daitezke."}
 ]},
 es:{title:"Patinetes y bicis: casco y normas",text:"Los patinetes y las bicicletas eléctricas son rápidos y divertidos, pero también exigen respetar las normas. Un patinete eléctrico puede ir mucho más rápido que una persona andando, y un golpe sin protección puede ser grave. Por eso, lo más importante es el casco bien ajustado: debe cubrir la frente y no moverse.\n\nAdemás, hay normas de tráfico. Se debe ir por las vías permitidas y no por una acera llena de gente. Hay que parar en los semáforos en rojo y mirar a ambos lados en los cruces. De noche, llevar luces y ropa clara ayuda a que te vean.\n\nDato curioso: las normas pueden cambiar según la ciudad y la edad, así que conviene preguntar a un adulto antes de salir. Un buen conductor siempre piensa en los demás.",
 qs:[
-{q:"¿Qué es lo más importante?",o:["Las luces","El casco bien ajustado","El timbre"],a:1,w:"El texto dice que lo más importante es el casco bien ajustado."},
+{q:"¿Qué es lo más importante?",o:["Las luces y la ropa clara","El casco bien ajustado","El timbre y los frenos nuevos"],a:1,w:"El texto dice que lo más importante es el casco bien ajustado."},
 {q:"¿Por dónde no se debe ir?",o:["Por una acera llena de gente","Por una vía permitida","Por un carril bici"],a:0,w:"Se debe ir por las vías permitidas y no por una acera llena de gente."},
 {q:"¿Qué hay que hacer en un semáforo en rojo?",o:["Pasar despacio","Tocar el timbre","Parar"],a:2,w:"Hay que parar en los semáforos en rojo."},
-{q:"Un casco \"bien ajustado\" es el que:",o:["Es muy caro","Es de color vivo","Está bien sujeto a la cabeza"],a:2,w:"Debe cubrir la frente y no moverse, es decir, estar bien ajustado."},
+{q:"Un casco \"bien ajustado\" es el que:",o:["Es de una marca muy conocida","Tiene colores muy vivos y brillantes","Está bien sujeto a la cabeza"],a:2,w:"Debe cubrir la frente y no moverse, es decir, estar bien ajustado."},
 {q:"¿Por qué conviene preguntar a un adulto antes de salir?",o:["Porque el patinete es nuevo","Porque las normas cambian según el lugar y la edad","Porque no hay luces"],a:1,w:"Las normas pueden cambiar según la ciudad y la edad."}
 ]},
 en:{title:"Scooters and Bikes: Helmet and Rules",text:"Electric scooters and electric bikes are fast and fun, but you must follow the rules. An electric scooter can go much faster than a person walking, and a fall without protection can be serious. So the most important thing is a helmet that fits well. It should cover your forehead and not move.\n\nThere are also traffic rules. Use the roads and lanes that are allowed, not a busy pavement. Stop at red lights and look both ways at crossings. At night, lights and light-coloured clothes help people see you.\n\nFun fact: the rules can change by city and by age, so ask an adult before you go out. A good rider always thinks about other people.",
 qs:[
-{q:"What is the most important thing?",o:["Lights","A helmet that fits well","A bell"],a:1,w:"The text says the most important thing is a helmet that fits well."},
+{q:"What is the most important thing?",o:["The lights and light clothes","A helmet that fits well","The bell and the brakes"],a:1,w:"The text says the most important thing is a helmet that fits well."},
 {q:"Where should you not ride?",o:["On a busy pavement","On an allowed lane","On a bike path"],a:0,w:"Use the roads and lanes that are allowed, not a busy pavement."},
 {q:"What should you do at a red light?",o:["Go slowly","Ring the bell","Stop"],a:2,w:"You must stop at red lights."},
-{q:"A helmet that \"fits well\" is one that:",o:["Is very expensive","Has a bright colour","Stays in place on your head"],a:2,w:"It should cover your forehead and not move, so it fits well."},
+{q:"A helmet that \"fits well\" is one that:",o:["Comes from a very famous brand","Has bright and shiny colours","Stays in place on your head"],a:2,w:"It should cover your forehead and not move, so it fits well."},
 {q:"Why should you ask an adult before you go out?",o:["Because the scooter is new","Because rules can change by place and age","Because there are no lights"],a:1,w:"The rules can change by city and by age."}
 ]}},
 {id:"g6",emoji:"🌙",tag:{eu:"Espazioa",es:"Espacio",en:"Space"},
@@ -129,7 +129,7 @@ eu:{title:"Ilargia eta lehen urratsak",text:"Ilargia gure bizilagun hurbilena da
 qs:[
 {q:"Zenbat denbora behar du Ilargiak Lurraren inguruan itzulia emateko?",o:["Egun bat","Ia hilabete bat","Urte bat"],a:1,w:"Ilargiak ia hilabete bat behar du Lurraren inguruan itzulia emateko."},
 {q:"Zergatik ikusten dugu Ilargia?",o:["Argi propioa duelako","Urrutiko izar batek argiztatzen duelako","Eguzkiaren argia islatzen duelako"],a:2,w:"Ilargiak ez du berez distiratzen: Eguzkiaren argia islatzen du."},
-{q:"Zergatik eraman zituzten jantzi bereziak?",o:["Han ez dagoelako airerik arnasteko","Haize handia egiten duelako","Modagatik"],a:0,w:"Jantzi bereziak eraman zituzten han ez dagoelako airerik arnasteko."},
+{q:"Zergatik eraman zituzten jantzi bereziak?",o:["Han ez dagoelako airerik arnasteko","Han haize eta hauts asko dagoelako","Han euri eta hotz handia egiten duelako"],a:0,w:"Jantzi bereziak eraman zituzten han ez dagoelako airerik arnasteko."},
 {q:"\"Fase\" hitzak esan nahi du:",o:["Astronauten bidaiak","Ilargiaren forma-aldaketen etapak","Jantzi motak"],a:1,w:"Ilargiaren forma-aldaketei faseak esaten zaie."},
 {q:"Zer gertatuko litzateke Ilargian jauzi eginez gero?",o:["Lurrean baino goragoraino iritsiko zinateke","Gutxiago jauziko zenuke","Ezin izango zenuke jauzi egin"],a:0,w:"Grabitatea askoz txikiagoa da, eta jauzi bakoitza goragoraino iristen da."}
 ]},
@@ -137,7 +137,7 @@ es:{title:"La Luna y los primeros pasos",text:"La Luna es nuestra vecina más ce
 qs:[
 {q:"¿Cuánto tarda la Luna en dar una vuelta a la Tierra?",o:["Un día","Casi un mes","Un año"],a:1,w:"La Luna tarda casi un mes en dar una vuelta a la Tierra."},
 {q:"¿Por qué vemos la Luna?",o:["Porque tiene luz propia","Porque la ilumina una estrella lejana","Porque refleja la luz del Sol"],a:2,w:"La Luna no brilla por sí sola: refleja la luz del Sol."},
-{q:"¿Por qué llevaron trajes especiales?",o:["Porque allí no hay aire para respirar","Porque hace mucho viento","Por moda"],a:0,w:"Llevaron trajes especiales porque en la Luna no hay aire para respirar."},
+{q:"¿Por qué llevaron trajes especiales?",o:["Porque allí no hay aire para respirar","Porque allí hace mucho viento y polvo","Porque en la Luna hace mucha lluvia y frío"],a:0,w:"Llevaron trajes especiales porque en la Luna no hay aire para respirar."},
 {q:"\"Fases\" significa:",o:["Viajes de los astronautas","Etapas del cambio de forma de la Luna","Tipos de trajes"],a:1,w:"Los cambios de forma de la Luna se llaman fases."},
 {q:"¿Qué pasaría si saltaras en la Luna?",o:["Saltarías más alto que en la Tierra","Saltarías menos alto","No podrías saltar"],a:0,w:"La gravedad es mucho menor, así que cada salto llega más alto."}
 ]},
@@ -145,7 +145,7 @@ en:{title:"The Moon and the First Steps",text:"The Moon is our closest neighbour
 qs:[
 {q:"How long does the Moon take to go around the Earth?",o:["One day","Almost a month","One year"],a:1,w:"It takes almost a month to go around the Earth."},
 {q:"Why can we see the Moon?",o:["It has its own light","A far star lights it","It reflects the light of the Sun"],a:2,w:"The Moon does not make its own light. It reflects the light of the Sun."},
-{q:"Why did the first visitors wear special suits?",o:["There is no air to breathe there","There is a lot of wind","For fashion"],a:0,w:"They wore special suits because there is no air to breathe on the Moon."},
+{q:"Why did the first visitors wear special suits?",o:["There is no air to breathe there","There is a lot of wind and dust","There is heavy rain and it is very cold"],a:0,w:"They wore special suits because there is no air to breathe on the Moon."},
 {q:"\"Phases\" means:",o:["Trips of the astronauts","Steps in the changing shape of the Moon","Types of suits"],a:1,w:"The changes in the Moon's shape are called phases."},
 {q:"What would happen if you jumped on the Moon?",o:["You would jump higher than on Earth","You would jump less high","You could not jump"],a:0,w:"Gravity is much weaker, so every jump goes higher."}
 ]}},
@@ -153,7 +153,7 @@ qs:[
 eu:{title:"Mutil berria gelan",text:"Astelehenean mutil berri bat iritsi zen bosgarren mailako gelara. Ibai zuen izena, eta beste hiri batetik zetorren. Oso isila zegoen, motxila bularraren kontra estututa, eta jolas-orduan bakarrik gelditu zen hesiaren ondoan.\n\nLeirek ikusi zuen eta baloiarekin hurbildu zitzaion. «Gurekin jolastu nahi duzu?», galdetu zion. Ibaik lehen aldiz irribarre egin zuen. Mikelek jolasaren arauak azaldu zizkion, eta laster hirurak patioan zebiltzan korrika.\n\nHurrengo egunean beste haur batzuek ere gonbidatu zuten. Ibaik kontatu zuen bere ikastetxe zaharrean kromoak biltzen zituela, eta gelak trukatze-egun bat antolatu zuen. Astea amaitu zenean, Ibai ez zen jada mutil berria. Bat gehiago zen. Leirek pentsatu zuen keinu txiki batek norbaiten eguna alda dezakeela.",
 qs:[
 {q:"Nondik zetorren Ibai?",o:["Beste hiri batetik","Beste herrialde batetik","Alboko herritik"],a:0,w:"Ibai beste hiri batetik zetorren."},
-{q:"Zer galdetu zion Leirek?",o:["Askaldu nahi zuen","Gurekin jolastu nahi zuen","Bidea ezagutzen zuen"],a:1,w:"Leirek galdetu zion gurekin jolastu nahi zuen."},
+{q:"Zer galdetu zion Leirek?",o:["Berekin askaldu nahi zuen","Gurekin jolastu nahi zuen","Ba al zekien ikasgela non zegoen"],a:1,w:"Leirek galdetu zion gurekin jolastu nahi zuen."},
 {q:"Zer biltzen zuen Ibaik?",o:["Txanponak","Animalien pegatinak","Kromoak"],a:2,w:"Ibaik bere ikastetxe zaharrean kromoak biltzen zituen."},
 {q:"\"Isila\" hitzak esan nahi du:",o:["Korrika asko egiten duena","Gutxi hitz egiten duena","Haserre dagoena"],a:1,w:"Ibai oso isila zegoen: ez zuen ia hitz egiten, motxila estututa zuela."},
 {q:"Zergatik zegoen Ibai bakarrik hesiaren ondoan?",o:["Lotsatuta zegoelako eta inor ez zuelako ezagutzen","Patioa gustatzen ez zitzaiolako","Zigortuta zegoelako"],a:0,w:"Mutil berria zen, isila, eta jolas-orduan bakarrik gelditu zen."}
@@ -161,7 +161,7 @@ qs:[
 es:{title:"El niño nuevo",text:"El lunes llegó un niño nuevo a la clase de quinto. Se llamaba Ibai y venía de otra ciudad. Estaba muy callado, con la mochila apretada contra el pecho, y en el recreo se quedó solo junto a la valla.\n\nLeire lo vio y se acercó con su balón. «¿Quieres jugar con nosotros?», le preguntó. Ibai sonrió por primera vez. Mikel le explicó las reglas del juego, y pronto los tres corrían por el patio.\n\nAl día siguiente, otros niños también lo invitaron. Ibai contó que en su antiguo colegio coleccionaba cromos, y la clase organizó un día de intercambio. Al terminar la semana, Ibai ya no era el niño nuevo. Era uno más. Leire pensó que un pequeño gesto puede cambiar el día de alguien.",
 qs:[
 {q:"¿De dónde venía Ibai?",o:["De otra ciudad","De otro país","Del pueblo de al lado"],a:0,w:"Ibai venía de otra ciudad."},
-{q:"¿Qué le preguntó Leire?",o:["Si quería merendar","Si quería jugar con ellos","Si sabía el camino"],a:1,w:"Leire le preguntó si quería jugar con ellos."},
+{q:"¿Qué le preguntó Leire?",o:["Si quería merendar con ella","Si quería jugar con ellos","Si sabía dónde estaba la clase"],a:1,w:"Leire le preguntó si quería jugar con ellos."},
 {q:"¿Qué coleccionaba Ibai?",o:["Monedas","Pegatinas de animales","Cromos"],a:2,w:"En su antiguo colegio, Ibai coleccionaba cromos."},
 {q:"En el texto, \"callado\" significa:",o:["Que corre mucho","Que habla poco","Que está enfadado"],a:1,w:"Ibai estaba muy callado: casi no hablaba y apretaba la mochila."},
 {q:"¿Por qué estaba Ibai solo junto a la valla?",o:["Porque se sentía tímido y no conocía a nadie","Porque no le gustaba el patio","Porque estaba castigado"],a:0,w:"Era el niño nuevo, estaba callado y se quedó solo en el recreo."}
@@ -169,7 +169,7 @@ qs:[
 en:{title:"The New Kid",text:"On Monday, a new boy came to the fifth-grade class. His name was Ibai and he came from another city. He was very quiet. He held his backpack tight, and at break time he stood alone by the fence.\n\nLeire saw him and walked over with her ball. 'Do you want to play with us?' she asked. Ibai smiled for the first time. Mikel explained the rules of the game, and soon the three of them were running around the yard.\n\nThe next day, other kids invited him too. Ibai said he collected cards at his old school, so the class organised a swap day. By the end of the week, Ibai did not feel new. He felt like one of the group. Leire thought that a small act can change someone's day.",
 qs:[
 {q:"Where did Ibai come from?",o:["Another city","Another country","The next village"],a:0,w:"Ibai came from another city."},
-{q:"What did Leire ask him?",o:["If he wanted a snack","If he wanted to play with them","If he knew the way"],a:1,w:"Leire asked if he wanted to play with them."},
+{q:"What did Leire ask him?",o:["If he wanted a snack with her","If he wanted to play with them","If he knew where the classroom was"],a:1,w:"Leire asked if he wanted to play with them."},
 {q:"What did Ibai collect at his old school?",o:["Coins","Animal stickers","Cards"],a:2,w:"Ibai said he collected cards at his old school."},
 {q:"In the text, \"quiet\" means:",o:["Runs a lot","Does not talk much","Is angry"],a:1,w:"Ibai was very quiet: he held his backpack tight and did not talk."},
 {q:"Why was Ibai alone by the fence?",o:["He felt shy and knew nobody","He did not like the yard","He was in trouble"],a:0,w:"He was the new boy, he was quiet, and he stood alone at break time."}
@@ -179,7 +179,7 @@ eu:{title:"Birziklatze erronka",text:"Ikastetxean, Nerea irakasleak erronka bat 
 qs:[
 {q:"Nork proposatu zuen erronka jolas bihurtzea?",o:["Nerea","Unai","Epaile batek"],a:1,w:"Unaik izan zuen ideia: erronka jolas bihurtzea."},
 {q:"Zein ontzitan doaz papera eta kartoia?",o:["Horian","Marroian","Urdinean"],a:2,w:"Papera eta kartoia ontzi urdinean botatzen dira."},
-{q:"Zer sari jaso zuen gelak?",o:["Zuhaitz bat landatzea","Txango bat","Liburu bat"],a:0,w:"Nereak sari bat eman zien: zuhaitz bat landatzea patioan."},
+{q:"Zer sari jaso zuen gelak?",o:["Zuhaitz bat landatzea","Baso batera txango bat","Birziklapenari buruzko liburu bat"],a:0,w:"Nereak sari bat eman zien: zuhaitz bat landatzea patioan."},
 {q:"\"Hondakin\" hitzak esan nahi du:",o:["Patioko lekuak","Behar ez dugulako botatzen ditugun gauzak","Jolas-taldeak"],a:1,w:"Hondakinak ondo botatzeagatik irabazten ziren puntuak: botatzen diren gauzak dira."},
 {q:"Zergatik funtzionatu zuen hobeto jolas gisa?",o:["Puntuek eta taldeek dibertigarri egin zutelako","Derrigorrezkoa zelako","Zabor gutxiago zegoelako"],a:0,w:"Hasieran inork ez zuen gogorik, eta jolas bihurtuta puntuak eta taldeak egon ziren."}
 ]},
@@ -187,7 +187,7 @@ es:{title:"El reto del reciclaje",text:"En el colegio, la profesora Nerea lanzó
 qs:[
 {q:"¿Quién propuso convertir el reto en un juego?",o:["Nerea","Unai","Un árbitro"],a:1,w:"Unai tuvo la idea de convertir el reto en un juego."},
 {q:"¿En qué cubo van el papel y el cartón?",o:["En el amarillo","En el marrón","En el azul"],a:2,w:"El papel y el cartón van en el cubo azul."},
-{q:"¿Qué premio recibió la clase?",o:["Plantar un árbol","Una excursión","Un libro"],a:0,w:"Nerea les dio un premio: plantar un árbol en el patio."},
+{q:"¿Qué premio recibió la clase?",o:["Plantar un árbol","Una excursión al bosque","Un libro sobre reciclaje"],a:0,w:"Nerea les dio un premio: plantar un árbol en el patio."},
 {q:"En el texto, \"residuos\" son:",o:["Lugares del patio","Cosas que se tiran porque ya no sirven","Equipos de juego"],a:1,w:"Ganaban puntos por tirar bien los residuos, es decir, lo que se tira."},
 {q:"¿Por qué funcionó mejor el reto como juego?",o:["Porque los puntos y los equipos lo hacían divertido","Porque era obligatorio","Porque había menos basura"],a:0,w:"Al principio nadie tenía ganas, y con puntos y equipos el reto se hizo divertido."}
 ]},
@@ -195,7 +195,7 @@ en:{title:"The Recycling Challenge",text:"At school, the teacher Nerea gave the 
 qs:[
 {q:"Who suggested turning the challenge into a game?",o:["Nerea","Unai","A referee"],a:1,w:"Unai had the idea to turn the challenge into a game."},
 {q:"Which bin is for paper and cardboard?",o:["The yellow one","The brown one","The blue one"],a:2,w:"Paper and cardboard go in the blue bin."},
-{q:"What prize did the class get?",o:["Planting a tree","A trip","A book"],a:0,w:"Nerea gave them a prize: planting a tree in the yard."},
+{q:"What prize did the class get?",o:["Planting a tree","A trip to the forest","A book about recycling"],a:0,w:"Nerea gave them a prize: planting a tree in the yard."},
 {q:"In the text, \"waste\" means:",o:["Places in the yard","Things we throw away because we do not need them","Game teams"],a:1,w:"Teams won points for putting waste in the right bin: the things we throw away."},
 {q:"Why did the challenge work better as a game?",o:["The points and teams made it fun","It was compulsory","There was less rubbish"],a:0,w:"At first nobody was excited, and the points and teams made it fun."}
 ]}},
@@ -203,33 +203,33 @@ qs:[
 eu:{title:"Egun bat akuarioan",text:"Gaur gela akuariora doa, eta lehen geldialdia kristalezko tunela da. Zure buruaren gainean koloretako arrainak eta arraia handi bat igeri doaz, uretan hegan egiten ari dela dirudi. Arraiak marrazoen ahaideak dira, eta ez dute hezurrik: kartilagozko eskeletoa dute, zure sudurrekoaren antzekoa.\n\nGero, izurdeen ikuskizuna dator. Zaintzaileek arraina ematen diete eta baloiekin eta eraztunekin jolasten dute haiekin. Izurdeak oso argiak dira eta txistu eta klik hotsekin komunikatzen dira. Albaitariek maiz aztertzen dute haien osasuna, eta ura egunero garbitu eta kontrolatzen da. Zaintzaile batek azaldu du animaliak ondo zaintzeak lekua, janari egokia eta jarduerak ematea dakarrela, aspertu ez daitezen.",
 qs:[
 {q:"Zer dute arraiek hezurren ordez?",o:["Eskamak","Kartilagoa","Maskorra"],a:1,w:"Arraiek ez dute hezurrik: kartilagozko eskeletoa dute."},
-{q:"Nola komunikatzen dira izurdeak?",o:["Koloreekin","Zaunkekin","Txistu eta klik hotsekin"],a:2,w:"Izurdeak txistu eta klik hotsekin komunikatzen dira."},
+{q:"Nola komunikatzen dira izurdeak?",o:["Larruaren kolorea aldatuz","Zaunka eta marruka indartsuekin","Txistu eta klik hotsekin"],a:2,w:"Izurdeak txistu eta klik hotsekin komunikatzen dira."},
 {q:"Nork aztertzen du izurdeen osasuna?",o:["Albaitariek","Bisitariek","Arrantzaleek"],a:0,w:"Albaitariek maiz aztertzen dute haien osasuna."},
 {q:"\"Zaintzaile\" hitzak adierazten du:",o:["Bisitariak","Animaliez arduratzen diren pertsonak","Arrain handiak"],a:1,w:"Zaintzaileek arraina ematen diete eta haiekin jolasten dute: animaliez arduratzen dira."},
-{q:"Zergatik jolasten da izurdeekin?",o:["Gutxiago jan dezaten","Nekatu eta lo egin dezaten","Aspertu ez daitezen eta aktibo egon daitezen"],a:2,w:"Animaliei jarduerak ematen zaizkie aspertu ez daitezen."}
+{q:"Zergatik jolasten da izurdeekin?",o:["Gutxiago jan dezaten eta gizen ez daitezen","Nekatu eta gau osoan lasai lo egin dezaten","Aspertu ez daitezen eta aktibo egon daitezen"],a:2,w:"Animaliei jarduerak ematen zaizkie aspertu ez daitezen."}
 ]},
 es:{title:"Un día en el acuario",text:"Hoy la clase visita un acuario, y la primera parada es el túnel de cristal. Sobre tu cabeza nadan peces de colores y una enorme raya, que parece volar bajo el agua. Las rayas son parientes de los tiburones y no tienen huesos: su esqueleto es de cartílago, como el de tu nariz.\n\nDespués llega el espectáculo de los delfines. Los cuidadores les dan pescado y juegan con ellos con pelotas y aros. Los delfines son muy listos y se comunican con silbidos y chasquidos. Los veterinarios revisan su salud con frecuencia, y el agua se limpia y se controla cada día. Un cuidador explica que cuidar bien a los animales significa darles espacio, comida adecuada y actividades para que no se aburran.",
 qs:[
 {q:"¿Qué tienen las rayas en lugar de huesos?",o:["Escamas","Cartílago","Caparazón"],a:1,w:"Las rayas no tienen huesos: su esqueleto es de cartílago."},
-{q:"¿Cómo se comunican los delfines?",o:["Con colores","Con ladridos","Con silbidos y chasquidos"],a:2,w:"Los delfines se comunican con silbidos y chasquidos."},
+{q:"¿Cómo se comunican los delfines?",o:["Con cambios de color en la piel","Con ladridos y gruñidos fuertes","Con silbidos y chasquidos"],a:2,w:"Los delfines se comunican con silbidos y chasquidos."},
 {q:"¿Quién revisa la salud de los delfines?",o:["Los veterinarios","Los visitantes","Los pescadores"],a:0,w:"Los veterinarios revisan su salud con frecuencia."},
 {q:"En el texto, \"cuidadores\" son:",o:["Visitantes","Personas que se ocupan de los animales","Peces grandes"],a:1,w:"Los cuidadores dan pescado a los delfines y juegan con ellos."},
-{q:"¿Por qué se juega con los delfines?",o:["Para que coman menos","Para cansarlos y que duerman","Para que no se aburran y estén activos"],a:2,w:"Se les dan actividades para que no se aburran."}
+{q:"¿Por qué se juega con los delfines?",o:["Para que coman menos y no engorden","Para cansarlos y que duerman toda la noche","Para que no se aburran y estén activos"],a:2,w:"Se les dan actividades para que no se aburran."}
 ]},
 en:{title:"A Day at the Aquarium",text:"Today the class visits an aquarium. The first stop is a glass tunnel. Colourful fish and a huge ray swim over your head. The ray looks like it is flying under the water. Rays are cousins of sharks. They have no bones. They have a skeleton of cartilage, like the soft part of your nose.\n\nNext is the dolphin show. The keepers give the dolphins fish and play with them using balls and rings. Dolphins are very clever. They talk with whistles and clicks. Vets check their health often, and the water is cleaned and checked every day. A keeper explains that good care means space, the right food and activities, so the animals do not get bored.",
 qs:[
 {q:"What do rays have instead of bones?",o:["Scales","Cartilage","A shell"],a:1,w:"Rays have no bones. They have a skeleton of cartilage."},
-{q:"How do dolphins talk?",o:["With colours","With barks","With whistles and clicks"],a:2,w:"Dolphins talk with whistles and clicks."},
+{q:"How do dolphins talk?",o:["By changing the colour of their skin","With loud barks and growls","With whistles and clicks"],a:2,w:"Dolphins talk with whistles and clicks."},
 {q:"Who checks the dolphins' health?",o:["Vets","Visitors","Fishermen"],a:0,w:"Vets check their health often."},
 {q:"In the text, \"keepers\" are:",o:["Visitors","People who look after the animals","Big fish"],a:1,w:"The keepers give the dolphins fish and play with them."},
-{q:"Why do keepers play with the dolphins?",o:["So they eat less","So they get tired and sleep","So they do not get bored and stay active"],a:2,w:"Good care includes activities so the animals do not get bored."}
+{q:"Why do keepers play with the dolphins?",o:["So they eat less fish and do not get too fat","So they get tired and sleep all night","So they do not get bored and stay active"],a:2,w:"Good care includes activities so the animals do not get bored."}
 ]}},
 {id:"g10",emoji:"🏃",tag:{eu:"Kirola",es:"Deporte",en:"Sport"},
 eu:{title:"Zeinek egiten du korrika azkarrago?",text:"Nork irabaziko luke lasterketa bat: zuk ala gepardo batek? Ziur gepardoak. Lurreko animalia azkarrena da, eta orduko ehun kilometro inguruko abiadura hartu dezake, segundo gutxiz. Zaldi batek orduko 50 kilometro baino gehiago egiten ditu galopean, eta ostruka batek, hegan egiten ez duen hegaztiak, orduko 70 inguru.\n\nEta gizakiak? Ahalegin handiz korrika egiten duen haur batek orduko 20 kilometro inguru egin ditzake. Atletismoan, esprintlariak, hau da, distantzia laburrak oso azkar korrika egiten dituztenak, 100 metroak hamar bat segundotan egiten dituzte. Onenek orduko 40 kilometro baino gehiago gainditzen dute.\n\nDatu bitxia: gepardoa azkar nekatzen da, baina gizakiok lasterketa luzeak ondo jasaten ditugu.",
 qs:[
 {q:"Zein da Lurreko animalia azkarrena?",o:["Zaldia","Gepardoa","Ostruka"],a:1,w:"Gepardoa da Lurreko animalia azkarrena."},
 {q:"Zein hegazti ez da hegan egiten baina oso azkar korrika egiten du?",o:["Arrano bat","Loro bat","Ostruka bat"],a:2,w:"Ostruka hegan egiten ez duen hegaztia da, eta orduko 70 inguru egiten ditu."},
-{q:"Zenbateko abiadura gainditzen dute esprintlari onenek?",o:["Orduko 40 km baino gehiago","Orduko 10 km","Orduko 100 km"],a:0,w:"Esprintlari onenek orduko 40 kilometro baino gehiago gainditzen dute."},
+{q:"Zenbateko abiadura gainditzen dute esprintlari onenek?",o:["Orduko 40 km baino gehiago","Orduko 20 km baino gutxiago","Orduko 70 km baino gehiago"],a:0,w:"Esprintlari onenek orduko 40 kilometro baino gehiago gainditzen dute."},
 {q:"\"Esprintlari\" hitzak adierazten du:",o:["Distantzia luzeak poliki egiten dituen pertsona","Distantzia laburrak oso azkar korrika egiten dituen pertsona","Animalia azkar bat"],a:1,w:"Esprintlariak distantzia laburrak oso azkar korrika egiten dituztenak dira."},
 {q:"Zergatik ez luke gepardoak lasterketa oso luzea irabaziko?",o:["Azkar nekatzen delako","Asko pisatzen duelako","Ez zaiolako korrika egitea gustatzen"],a:0,w:"Gepardoa azkar nekatzen da, eta abiadura segundo gutxiz mantentzen du."}
 ]},
@@ -237,7 +237,7 @@ es:{title:"¿Quién corre más rápido?",text:"¿Quién ganaría una carrera: t�
 qs:[
 {q:"¿Cuál es el animal terrestre más rápido?",o:["El caballo","El guepardo","El avestruz"],a:1,w:"El guepardo es el animal terrestre más rápido."},
 {q:"¿Qué ave no vuela pero corre muy rápido?",o:["Un águila","Un loro","Un avestruz"],a:2,w:"El avestruz es un ave que no vuela y corre a unos 70 kilómetros por hora."},
-{q:"¿Qué velocidad superan los mejores velocistas?",o:["Más de 40 km/h","10 km/h","100 km/h"],a:0,w:"Los mejores velocistas superan los 40 kilómetros por hora."},
+{q:"¿Qué velocidad superan los mejores velocistas?",o:["Más de 40 km/h","Menos de 20 km/h","Más de 70 km/h"],a:0,w:"Los mejores velocistas superan los 40 kilómetros por hora."},
 {q:"En el texto, \"velocista\" es:",o:["Una persona que recorre distancias largas despacio","Una persona que corre distancias cortas muy rápido","Un animal veloz"],a:1,w:"Los velocistas son quienes corren distancias cortas muy rápido."},
 {q:"¿Por qué un guepardo no ganaría una carrera muy larga?",o:["Porque se cansa enseguida","Porque pesa mucho","Porque no le gusta correr"],a:0,w:"El guepardo se cansa enseguida y solo mantiene su velocidad unos segundos."}
 ]},
@@ -245,7 +245,7 @@ en:{title:"How Fast Can You Run?",text:"Who would win a race: you or a cheetah? 
 qs:[
 {q:"Which is the fastest land animal?",o:["The horse","The cheetah","The ostrich"],a:1,w:"The cheetah is the fastest land animal."},
 {q:"Which bird cannot fly but runs fast?",o:["An eagle","A parrot","An ostrich"],a:2,w:"An ostrich is a bird that cannot fly, but it runs at about 70 kilometres an hour."},
-{q:"How fast are the best sprinters?",o:["More than 40 km/h","10 km/h","100 km/h"],a:0,w:"The best sprinters go faster than 40 kilometres an hour."},
+{q:"How fast are the best sprinters?",o:["More than 40 km/h","Less than 20 km/h","More than 70 km/h"],a:0,w:"The best sprinters go faster than 40 kilometres an hour."},
 {q:"In the text, \"sprinters\" are:",o:["People who walk long distances slowly","People who run short distances very fast","A fast animal"],a:1,w:"Sprinters run short distances very fast."},
 {q:"Why would a cheetah not win a very long race?",o:["It gets tired quickly","It is heavy","It does not like running"],a:0,w:"The cheetah gets tired quickly and can only run fast for a few seconds."}
 ]}}
