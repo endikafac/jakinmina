@@ -26,3 +26,11 @@ for (const c of COURSES) for (const prefix of NEW_SETS[c]) test(`should_keep_the
   if (mine.length < 10) return;                               // set not merged yet
   assert.ok(longestShare(mine) <= 45, `course ${c}: new set ${prefix} at ${longestShare(mine).toFixed(1)} % longest-option answers`);
 });
+
+// The mirror cue: the correct option being the single SHORTEST one (chance 33 %). New sets must not tilt that way either.
+const shortestShare = (T) => { let n = 0, k = 0; for (const t of T) for (const q of t.es.qs) { n++; const L = q.o.map((o) => o.length), mn = Math.min(...L); if (L[q.a] === mn && L.filter((v) => v === mn).length === 1) k++; } return n ? (100 * k) / n : 0; };
+for (const c of COURSES) for (const prefix of NEW_SETS[c]) test(`should_not_make_the_shortest_option_the_answer_when_course_${c}_set_${prefix}`, () => {
+  const mine = loadTexts(c).filter((t) => new RegExp(`^${prefix}\\d+$`).test(t.id));
+  if (mine.length < 10) return;
+  assert.ok(shortestShare(mine) <= 45, `course ${c}: new set ${prefix} at ${shortestShare(mine).toFixed(1)} % shortest-option answers`);
+});
