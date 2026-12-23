@@ -20,7 +20,7 @@ const longestShare = (T) => { let n = 0, l = 0; for (const t of T) for (const q 
 for (const c of COURSES) test(`should_not_let_the_longest_option_give_the_answer_away_more_than_before_when_course_${c}`, () => {
   assert.ok(longestShare(loadTexts(c)) <= CEILING[c], `course ${c}: ${longestShare(loadTexts(c)).toFixed(1)} % of correct answers are the longest option (ceiling ${CEILING[c]})`);
 });
-const NEW_SETS = { 1: ["p", "ba", "bb"], 2: ["r", "ba", "bb"], 3: ["z", "ba", "bb"], 4: ["m", "ba", "bb"], 5: ["ae", "ba", "bb"], 6: ["n", "ba", "bb"], e1: ["o", "ba", "bb"], e2: ["o", "ba", "bb"], e3: ["n", "ba", "bb"], e4: ["o", "ba", "bb"], b1: ["q", "ba", "bb"], b2: ["p", "ba"] };
+const NEW_SETS = { 1: ["p", "ba", "bb"], 2: ["r", "ba", "bb"], 3: ["z", "ba", "bb"], 4: ["m", "ba", "bb"], 5: ["ae", "ba", "bb"], 6: ["n", "ba", "bb"], e1: ["o", "ba", "bb"], e2: ["o", "ba", "bb"], e3: ["n", "ba", "bb"], e4: ["o", "ba", "bb"], b1: ["q", "ba", "bb"], b2: ["p", "ba", "bb"] };
 for (const c of COURSES) for (const prefix of NEW_SETS[c]) test(`should_keep_the_new_texts_balanced_when_course_${c}_set_${prefix}`, () => {
   const mine = loadTexts(c).filter((t) => new RegExp(`^${prefix}\\d+$`).test(t.id));
   if (mine.length < 10) return;                               // set not merged yet
