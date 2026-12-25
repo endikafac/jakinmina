@@ -18,7 +18,7 @@ window.UNIT_SETS = [
     ["farmer", "nekazaria", "agricultor", "🧑‍🌾"], ["cook", "sukaldaria", "cocinero", "🧑‍🍳"], ["pilot", "pilotua", "piloto", "🧑‍✈️"], ["artist", "artista", "artista", "🧑‍🎨"],
     ["astronaut", "astronauta", "astronauta", "🧑‍🚀"], ["singer", "abeslaria", "cantante", "🧑‍🎤"] ] },
   { k: "toys", e: "🧸", eu: "Jostailuak", es: "Juguetes", items: [
-    ["teddy bear", "panpina-hartza", "osito de peluche", "🧸"], ["kite", "milaka", "cometa", "🪁"], ["robot", "robota", "robot", "🤖"], ["puzzle", "puzzlea", "puzle", "🧩"],
+    ["teddy bear", "peluxezko hartza", "osito de peluche", "🧸"], ["kite", "kometa", "cometa", "🪁"], ["robot", "robota", "robot", "🤖"], ["puzzle", "puzzlea", "puzle", "🧩"],
     ["drum", "danborra", "tambor", "🥁"], ["balloon", "globoa", "globo", "🎈"], ["train", "trena", "tren", "🚂"], ["bike", "bizikleta", "bici", "🚲"] ] },
   { k: "sports", e: "⚽", eu: "Kirolak", es: "Deportes", items: [
     ["football", "futbola", "fútbol", "⚽"], ["basketball", "saskibaloia", "baloncesto", "🏀"], ["tennis", "tenisa", "tenis", "🎾"], ["swimming", "igeriketa", "natación", "🏊"],
