@@ -22,3 +22,13 @@ Actor: child, 7 years, on a phone, tablet or computer. Page: `2/ingelesa/`, topi
 
 ## Checked by
 `e2e/ingles-2.spec.js` (flow, back button, exam, no text in images), `e2e/pages.spec.js` (320 px, axe, 44 px targets), `tools/check-ingles2.test.mjs` (clue data, audio files, images).
+
+## UC-JM-05b Juegos de ingles: parejas, memoria, ahorcado y numeros
+
+- **Parejas (en el camino)**: dos columnas a la vista, se toca palabra e imagen/significado. Un fallo no bloquea: siempre se puede terminar.
+- **Memoria (solo juego libre)**: cartas boca abajo. Al terminar siempre se aprueba (minimo 60 %), nunca bloquea el paso al siguiente ejercicio.
+- **Ahorcado**: 9/8/7 vidas segun nivel, mas letras erroneas que vidas (el muneco se puede ahorcar de verdad), puntuacion tolerante (cada fallo despues del segundo resta poco). Guiones y signos visibles.
+- **Numeros**: temas 11-19, decenas, 21-40, 41-60, 61-80, 81-100, 200-10000 (en, eu, es; vigesimal vasco). Datos generados por `tools/gen-numbers.mjs` en `data-numbers.js`.
+- **Pistas y frases**: cada palabra tiene al menos 8 pistas y 6 frases por nivel (`clues/c*.js`, `x1..x3.js`, `more.js`); en cada ronda se elige una distinta al azar.
+- Pruebas: `e2e/ingles-2-games.spec.js`, `tools/check-ingles-more.test.mjs`.
+- Pendiente: revision de euskera por persona nativa; mp3 de pistas/frases nuevas (de momento voz del navegador).
