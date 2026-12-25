@@ -71,10 +71,12 @@ h1{font-size:1.6rem;margin:6px 0}.card{background:var(--card);border:1px solid v
 .mc .tx{font-size:clamp(.78rem,3.4vw,1.1rem);padding:2px;line-height:1.15;overflow-wrap:anywhere}.mc.back{font-size:clamp(1.4rem,6vw,2.4rem)}
 @media(min-width:760px){.mg{gap:14px;max-width:1200px;margin:0 auto}.mg.n8,.mg.n12,.mg.n16{--cols:4}.mg.n8 .mc{aspect-ratio:1}.mg.n12 .mc{aspect-ratio:4/3}.mg.n16 .mc{aspect-ratio:16/9}.mc .tx{font-size:clamp(1rem,1.8vw,1.8rem)}.mc.back{font-size:clamp(1.8rem,3vw,3rem)}}
 .emo{font-size:clamp(4rem,22vw,8rem);line-height:1}.opt .emo,.xi .emo{font-size:2.8rem}.it .emo{font-size:3.4rem}.mc .emo,.xs .emo{font-size:2.2rem}.pics .emo{font-size:clamp(3rem,14vw,5rem)}
+.mg.up{grid-template-columns:1fr 1fr;align-items:start}.mg.up .mcol{display:grid;gap:8px;align-content:start}.mg.up .mc{aspect-ratio:auto;height:clamp(64px,17vw,104px)}.mg.up .mc .im,.mg.up .mc .sw,.mg.up .mc .nm{object-fit:contain}.mc.sel{outline:4px solid var(--pri,#6366f1);outline-offset:2px}.mc.done{opacity:.4}
 </style></head><body><main id="m"></main>
 <script src="data-places.js"></script>
 <script src="data-units.js"></script>
-<script src="clues/c1.js" onerror="void 0"></script><script src="clues/c2.js" onerror="void 0"></script><script src="clues/c3.js" onerror="void 0"></script><script src="clues/c4.js" onerror="void 0"></script><script src="clues/c5.js" onerror="void 0"></script>
+<script src="data-numbers.js"></script>
+<script src="clues/c1.js" onerror="void 0"></script><script src="clues/c2.js" onerror="void 0"></script><script src="clues/c3.js" onerror="void 0"></script><script src="clues/c4.js" onerror="void 0"></script><script src="clues/c5.js" onerror="void 0"></script><script src="clues/x1.js" onerror="void 0"></script><script src="clues/x2.js" onerror="void 0"></script><script src="clues/x3.js" onerror="void 0"></script><script src="clues/more.js"></script>
 <script>
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const bi=o=>`<span class="eu">${o.eu}</span><span class="es">${o.es}</span>`;
@@ -89,8 +91,8 @@ const SETS=[
  {k:"places",e:"🏙️",eu:"Hiriko lekuak",es:"Lugares de la ciudad",items:[["castle","gaztelua","castillo"],["cinema","zinema","cine"],["museum","museoa","museo"],["station","geltokia","estación"],["hospital","ospitalea","hospital"],["park","parkea","parque"],["library","liburutegia","biblioteca"],["shop","denda","tienda"],["restaurant","jatetxea","restaurante"],["swimming pool","igerilekua","piscina"]].map(([en,eu,es])=>({en,eu,es,img:"img/"+slug(en)+".svg",cl:window.PLACES_CL[en],au:"audio/en/"}))}
 ];
 SETS[3].items.forEach((w,k,a)=>w.nb=a[(k+1)%a.length]);
-(window.UNIT_SETS||[]).forEach(u=>SETS.push({k:u.k,e:u.e,eu:u.eu,es:u.es,items:u.items.map(([en,eu,es,p])=>({en,eu,es,au:"audio/en/",img:"img/"+slug(en)+".svg",em:p}))}));
-SETS.forEach(st=>st.items.forEach(w=>{const c=(window.UNIT_CL||{})[w.en];if(c&&!w.cl){w.cl=c.cl;w.sents=c.s}}));
+(window.UNIT_SETS||[]).forEach(u=>SETS.push({k:u.k,e:u.e,eu:u.eu,es:u.es,items:u.items.map(([en,eu,es,p])=>u.digits?({en,eu,es,au:"audio/en/",num:p}):({en,eu,es,au:"audio/en/",img:"img/"+slug(en)+".svg",em:p}))}));
+SETS.forEach(st=>st.items.forEach(w=>{const c=(window.UNIT_CL||{})[w.en];if(c){if(!w.cl&&c.cl)w.cl=c.cl;if(!w.sents&&c.s&&c.s.some(a=>a.length))w.sents=c.s}}));
 let cur=null,au=null,lv=1,curStep=null,seqTok=0,back=null,endless=false,stopFn=null;
 const deal=(s,n)=>{const k=endless?40:1;let a=[];for(let j=0;j<k;j++)a=a.concat(shuffle(s.items).slice(0,Math.min(n,s.items.length)));return a};
 document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest("#stopE")&&stopFn)stopFn()});
@@ -100,7 +102,7 @@ const SFX=(()=>{let AC,on=true;try{on=localStorage.getItem("jm2en:sfx")!=="0"}ca
  const beep=(f,d,t,v,dl)=>{if(!on)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain(),T=AC.currentTime+(dl||0);o.type=t||"sine";o.frequency.value=f;g.gain.setValueAtTime(v||.1,T);g.gain.exponentialRampToValueAtTime(.001,T+d);o.connect(g);g.connect(AC.destination);o.start(T);o.stop(T+d)}catch(e){}};
  return{ok:()=>{beep(660,.14);beep(880,.2,"sine",.1,.12)},ko:()=>beep(200,.25,"triangle",.09),win:()=>[523,659,784,1047].forEach((f,i)=>beep(f,.22,"sine",.1,i*.13)),toggle:()=>{on=!on;try{localStorage.setItem("jm2en:sfx",on?"1":"0")}catch(e){}return on},get on(){return on}}})();
 const PRAISE=["Great!","Super!","Well done!","Fantastic!","Excellent!","Brilliant!","Perfect!"],OOPS=["Try again!","Nearly!","Look again!","Not yet!"];
-const LP=()=>({1:{n:6,opts:3,decoy:0,gap:.35,hearts:6,pairs:4,exI:6,exW:3},2:{n:8,opts:4,decoy:2,gap:.6,hearts:5,pairs:6,exI:8,exW:4},3:{n:10,opts:4,decoy:4,gap:.85,hearts:4,pairs:8,exI:10,exW:5}})[lv];
+const LP=()=>({1:{n:6,opts:3,decoy:0,gap:.35,hearts:9,pairs:4,exI:6,exW:3},2:{n:8,opts:4,decoy:2,gap:.6,hearts:8,pairs:6,exI:8,exW:4},3:{n:10,opts:4,decoy:4,gap:.85,hearts:7,pairs:8,exI:10,exW:5}})[lv];
 const KEY=(s,l)=>"jm2en:"+s.k+":L"+(l||lv);
 const getDone=(s,l)=>{try{return JSON.parse(localStorage.getItem(KEY(s,l))||"[]")}catch(e){return[]}};
 const markDone=(s,id)=>{try{const d=getDone(s);if(!d.includes(id)){d.push(id);localStorage.setItem(KEY(s),JSON.stringify(d))}}catch(e){}};
@@ -127,16 +129,18 @@ const STEPS=[
  {id:"flash",ic:"🃏",eu:"Flashcard-ak",es:"Flashcards",run:s=>flash(s)},
  {id:"listen",ic:"🔊",eu:"Entzun eta aukeratu",es:"Escucha y elige",run:s=>listen(s)},
  {id:"meaning",ic:"🇬🇧",eu:"Zer esan nahi du?",es:"¿Qué significa?",run:s=>meaning(s)},
- {id:"pairs",ic:"🧩",eu:"Bikoteak",es:"Parejas",run:s=>pairs(s)},
+ {id:"pairs",ic:"🧩",eu:"Bikoteak: ikusi eta lotu",es:"Parejas: mira y une",run:s=>pairs(s)},
  {id:"clues",ic:"❓",eu:"Asmatu: zer da?",es:"Adivina: ¿qué es?",run:s=>clues(s),need:s=>!!s.items[0].cl},
  {id:"spell",ic:"🔤",eu:"Ordenatu letrak",es:"Ordena las letras",run:s=>spell(s)},
  {id:"gaps",ic:"🪢",eu:"Ahorkatua: osatu hitza",es:"Ahorcado: completa",run:s=>gaps(s)},
  {id:"order",ic:"💬",eu:"Ordenatu esaldia",es:"Ordena la frase",run:s=>order(s),need:s=>!!s.items[0].cl},
  {id:"typed",ic:"⌨️",eu:"Idatzi bakarrik",es:"Escribe tú solo",run:s=>typed(s)},
  {id:"mix",ic:"🎲",eu:"Nahasketa: sorpresa",es:"Mezcla sorpresa",run:s=>mix(s)},
- {id:"exam",ic:"📝",eu:"Azterketa",es:"Examen",run:s=>exam(s)}
+ {id:"exam",ic:"📝",eu:"Azterketa",es:"Examen",run:s=>exam(s)},
+ {id:"memory",ic:"🧠",eu:"Memoria: estalitako txartelak",es:"Memoria: cartas tapadas",run:s=>memory(s),opt:true}
 ];
-const stepsOf=s=>STEPS.filter(t=>!t.need||t.need(s));
+const playOf=s=>STEPS.filter(t=>!t.need||t.need(s));
+const stepsOf=s=>playOf(s).filter(t=>!t.opt);
 const start=(s,id)=>{endless=false;curStep=id;STEPS.find(t=>t.id===id).run(s)};
 const free=(s,id)=>{endless=false;curStep=null;STEPS.find(t=>t.id===id).run(s)};
 const freeE=(s,id)=>{endless=true;curStep=null;STEPS.find(t=>t.id===id).run(s)};
@@ -152,8 +156,8 @@ function menu(s){cur=s;curStep=null;lv=levelOf(s);back={fn:home,label:"Topics",h
  <p class="note">${bi({eu:"Maila zailagoa ireki nahi baduzu, osatu oraingo bide osoa.",es:"Para abrir el siguiente nivel, completa todo el camino de este."})}</p>
  <h2 class="sec">🧭 ${bi({eu:"Ikasteko bidea: pausoz pauso",es:"Ruta de aprendizaje: paso a paso"})}</h2><div class="prog"><i style="width:${nd*100/L.length}%"></i></div><p class="note">${nd}/${L.length} ✓ · ${bi({eu:"Gutxienez %60 lortu hurrengoa irekitzeko.",es:"Saca al menos el 60 % para abrir el siguiente."})}</p>
  <div class="path">${L.map((t,i)=>{const dn=done.includes(t.id),lk=!dn&&i>nowIdx&&nowIdx>=0;return `<button class="st ${dn?"done":""} ${i===nowIdx?"now":""} ${lk?"lock":""}" data-id="${t.id}" ${lk?'aria-disabled="true"':""}><span class="n">${dn?"✓":lk?"🔒":i+1}</span><span><b>${t.ic} ${bi(t)}</b><small>${i===nowIdx?bi({eu:"Hemen zaude",es:"Estás aquí"}):dn?bi({eu:"Eginda",es:"Hecho"}):""}</small></span></button>`}).join("")}</div>
- <h2 class="sec">🎮 ${bi({eu:"Joko librea",es:"Juego libre"})}</h2><div class="tools">${L.map(t=>`<button class="b fr" data-id="${t.id}">${t.ic} ${bi(t)}</button>`).join("")}</div>
- <h2 class="sec">♾️ ${bi({eu:"Amaigabea: galderak inoiz ez dira bukatzen",es:"Sin fin: las preguntas nunca se acaban"})}</h2><div class="tools">${L.filter(t=>!["learn","flash"].includes(t.id)).map(t=>`<button class="b fe" data-id="${t.id}">${t.ic} ${bi(t)}</button>`).join("")}</div>
+ <h2 class="sec">🎮 ${bi({eu:"Joko librea",es:"Juego libre"})}</h2><div class="tools">${playOf(s).map(t=>`<button class="b fr" data-id="${t.id}">${t.ic} ${bi(t)}</button>`).join("")}</div>
+ <h2 class="sec">♾️ ${bi({eu:"Amaigabea: galderak inoiz ez dira bukatzen",es:"Sin fin: las preguntas nunca se acaban"})}</h2><div class="tools">${playOf(s).filter(t=>!["learn","flash"].includes(t.id)).map(t=>`<button class="b fe" data-id="${t.id}">${t.ic} ${bi(t)}</button>`).join("")}</div>
  <h2 class="sec">🗂️ ${bi({eu:"Hitzak",es:"Las palabras"})}</h2><div class="items">${s.items.map((w,i)=>`<div class="it" data-i="${i}">${vis(w)}<div class="w">${w.en}</div><div class="note">${bi(w)}</div></div>`).join("")}</div><p class="note">${bi({eu:"Sakatu txartel bat hitza entzuteko.",es:"Toca una tarjeta para oír la palabra."})}</p>
  <p class="note"><button class="b sm" id="sfx">${SFX.on?"🔔":"🔕"} ${bi({eu:"Soinuak",es:"Sonidos"})}</button> ⌨️ Enter = next/check · 1-4 = choose · a-z = letters · Backspace = undo · Esc = back</p>`);
  back={fn:()=>menu(s),label:"Back",html:bi({eu:"Atzera",es:"Volver"})+" · "+s.e};
@@ -210,11 +214,20 @@ const listen=s=>quiz(s,w=>pick([askA,askA,askB,...(lv>1?[askC]:[]),...(lv>2?[ask
 const meaning=s=>quiz(s,askM);
 const clues=s=>quiz(s,askK);
 const mix=s=>quiz(s,w=>pick([askA,askB,askC,askT,askM,...(w.cl?[askK,askK]:[])])(w));
-function pairs(s){const P=LP(),ch=shuffle(s.items).slice(0,P.pairs),cards=shuffle(ch.flatMap(w=>[{w,t:"w"},{w,t:"p"}]));let first=null,lock=false,found=0,miss=0;
- view(`<h1>🧩 ${bi({eu:"Bikoteak",es:"Parejas"})} ${stars(lv)}</h1><p class="note">${bi({eu:"Bilatu hitza eta bere irudia.",es:"Busca la palabra y su imagen."})}</p><div class="mg n${cards.length}">${cards.map((c,k)=>`<button class="mc back" data-k="${k}" aria-label="card">?</button>`).join("")}</div>`);
+function pairs(s){const P=LP(),ch=shuffle(s.items).slice(0,P.pairs),words=shuffle(ch.map(w=>({w}))),pics=shuffle(ch.map(w=>({w})));let sel=null,found=0,miss=0,lock=false;
+ view(`<h1>🧩 ${bi({eu:"Bikoteak",es:"Parejas"})} ${stars(lv)}</h1><p class="note">${bi({eu:"Ukitu hitz bat eta gero bere irudia.",es:"Toca una palabra y luego su dibujo."})}</p><div class="mg up n${ch.length*2}"><div class="mcol" id="mw">${words.map((c,k)=>`<button class="mc" data-t="w" data-k="${k}"><span class="tx">${c.w.en}</span></button>`).join("")}</div><div class="mcol" id="mp">${pics.map((c,k)=>`<button class="mc" data-t="p" data-k="${k}">${vis(c.w)}</button>`).join("")}</div></div>`);
+ const card=b=>(b.dataset.t==="w"?words:pics)[+b.dataset.k];
+ $$(".mc").forEach(b=>b.onclick=()=>{if(lock||b.classList.contains("done"))return;const c=card(b);if(b.dataset.t==="w")say(c.w);
+  if(!sel||sel.dataset.t===b.dataset.t){if(sel)sel.classList.remove("sel");sel=b;b.classList.add("sel");return}
+  const a=card(sel);
+  if(a.w===c.w){[sel,b].forEach(x=>{x.classList.remove("sel");x.classList.add("done")});sel=null;found++;SFX.ok();window.JM&&JM.xp(1);if(found===ch.length)setTimeout(()=>endless?pairs(s):end(s,Math.max(0,ch.length-Math.floor(miss/2)),ch.length,()=>pairs(s)),600)}
+  else{miss++;lock=true;SFX.ko();const f=sel;[f,b].forEach(x=>x.classList.add("shake"));setTimeout(()=>{[f,b].forEach(x=>x.classList.remove("shake","sel"));sel=null;lock=false},700)}})}
+/* Memory: the cards are face down. Guessing is part of the game, so finishing it always opens the next step: the stars say how well the child remembered. */
+function memory(s){const P=LP(),ch=shuffle(s.items).slice(0,P.pairs),cards=shuffle(ch.flatMap(w=>[{w,t:"w"},{w,t:"p"}]));let first=null,lock=false,found=0,miss=0;
+ view(`<h1>🧠 ${bi({eu:"Memoria",es:"Memoria"})} ${stars(lv)}</h1><p class="note">${bi({eu:"Txartelak estalita daude: bilatu hitza eta bere irudia. Gogoratu non zeuden!",es:"Las cartas están tapadas: busca la palabra y su dibujo. ¡Recuerda dónde estaban!"})}</p><div class="mg n${cards.length}">${cards.map((c,k)=>`<button class="mc back" data-k="${k}" aria-label="card">?</button>`).join("")}</div>`);
  $$(".mc").forEach(b=>b.onclick=()=>{if(lock||!b.classList.contains("back")||b.classList.contains("done"))return;const c=cards[+b.dataset.k];b.classList.remove("back");b.innerHTML=c.t==="w"?`<span class="tx">${c.w.en}</span>`:vis(c.w);if(c.t==="w")say(c.w);
   if(!first){first=b;return}const a=cards[+first.dataset.k];
-  if(a.w===c.w&&a.t!==c.t){first.classList.add("done");b.classList.add("done");first=null;found++;SFX.ok();window.JM&&JM.xp(1);if(found===ch.length)setTimeout(()=>endless?pairs(s):end(s,Math.max(0,ch.length-Math.floor(miss/2)),ch.length,()=>pairs(s)),600)}
+  if(a.w===c.w&&a.t!==c.t){first.classList.add("done");b.classList.add("done");first=null;found++;SFX.ok();window.JM&&JM.xp(1);if(found===ch.length)setTimeout(()=>{const n=ch.length,ok=Math.max(Math.ceil(.6*n),n-Math.floor(miss/2));endless?memory(s):end(s,ok,n,()=>memory(s))},600)}
   else{miss++;lock=true;SFX.ko();const f=first;f.classList.add("shake");b.classList.add("shake");setTimeout(()=>{[f,b].forEach(x=>{x.classList.add("back");x.classList.remove("shake");x.textContent="?"});first=null;lock=false},900)}})}
 /* Generic builder: slots + pool. Tap a piece to place it, tap a filled slot to take it back, Check marks wrong slots red, Hint places one correct piece. */
 function builder(cfg){const T=cfg.target,pool=cfg.pool.map((t,k)=>({t,k,slot:-1})),slots=T.map(()=>-1),fixed=T.map(()=>false);let solved=false,tries=0,hints=0;
@@ -248,7 +261,7 @@ function gaps(s){const P=LP(),items=deal(s,P.n);let i=0,ok=0;
  const go=()=>{if(i>=items.length)return end(s,ok,items.length,()=>gaps(s));stopFn=()=>end(s,ok,Math.max(i,1),()=>gaps(s));const w=items[i],full=word(w),t=norm(w.en),uniq=[...new Set(t)],base=t.length<=4?2:t.length<=7?3:4,nh=Math.max(1,Math.min(uniq.length-1,Math.max(2,base+[0,-1,0,1][lv]))),hid=new Set(shuffle(uniq).slice(0,nh)),shown=new Set(uniq.filter(c=>!hid.has(c)));
   const pool=lv===3?"abcdefghijklmnopqrstuvwxyz".split(""):shuffle([...hid,...decoys(t,lv===1?3:Math.max(2,10-hid.size))]).sort();let hearts=P.hearts,mist=0,hints=0,fin=false;
   const draw=()=>{$("#wd").innerHTML=[...full].map(ch=>ch===" "?'<span class="lt sp"></span>':`<span class="lt ${shown.has(ch)?"on":""}">${shown.has(ch)?ch:""}</span>`).join("");$("#hr").innerHTML=man(Math.round(mist*MAN.length/P.hearts))};
-  const win=()=>{fin=true;if(mist<=2&&!hints){ok++;window.JM&&JM.xp(2)}fbox(true,`<b>${w.en}</b> · ${bi(w)}`);say(w);$("#nx").disabled=false;$("#nx").focus()};
+  const win=()=>{fin=true;ok+=Math.max(.5,1-.15*Math.max(0,mist-2)-.15*hints);if(mist<=2&&!hints)window.JM&&JM.xp(2);fbox(true,`<b>${w.en}</b> · ${bi(w)}`);say(w);$("#nx").disabled=false;$("#nx").focus()};
   const lose=()=>{fin=true;uniq.forEach(c=>shown.add(c));draw();fbox(false,bi({eu:"Hitza:",es:"La palabra es:"})+` <b>${w.en}</b>`);say(w);$("#nx").disabled=false;$("#nx").focus()};
   const tap=ch=>{if(fin)return;const b=$$(".key").find(k=>k.textContent===ch&&!k.disabled);if(!b)return;b.disabled=true;
    if(hid.has(ch)&&!shown.has(ch)){shown.add(ch);b.classList.add("okk");SFX.ok();draw();if(uniq.every(c=>shown.has(c)))win()}
