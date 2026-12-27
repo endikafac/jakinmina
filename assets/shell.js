@@ -112,6 +112,8 @@
   lb.onclick = (e) => { const b = e.target.closest("button"); if (b) applyLang(b.dataset.l, true); };
   applyLang(lang, false);
   const kit = document.createElement("script"); kit.src = base + "assets/kit.js"; document.head.append(kit);
+  window.JM_YEAR = year;
+  const gl = document.createElement("script"); gl.src = base + "assets/gameshub.js"; document.head.append(gl); // links to Games Hub practice games (UC-JM-07)
   const gs = document.createElement("script"); gs.src = base + "assets/gh-sync.js"; document.head.append(gs); // optional Games Hub sync, inert until the user clicks
   const ab = document.createElement("script"); ab.src = base + "assets/appbar.js"; document.head.append(ab);
   const theme = document.createElement("meta"); theme.name = "theme-color"; theme.content = S ? S.c : "#17202e"; document.head.append(theme);
